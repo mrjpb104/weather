@@ -1,28 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "b54b7087-7c74-44c1-9e63-1e176caad19e",
-  "afd_issued": "2026-11-28T18:02:00Z",
-  "generated": "2026-11-28T18:25:52Z",
-  "headline": "After a breezy, dry weekend, a fast-moving storm brings a quick soaking of 0.75 to 1 inch of rain and strong gusty winds Sunday night into Monday.",
+  "afd_id": null,
+  "afd_issued": "2026-11-28T20:10:00Z",
+  "generated": "2026-11-28T20:25:24Z",
+  "headline": "After a dry, breezy weekend, a fast-moving storm brings a quick soaking of 0.75 to 1 inch of rain and strong gusty winds Sunday night into Monday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Saturday stays dry, breezy and seasonable in New York City and around the region, with gusts of 25 to 30 mph and plenty of clouds, mainly into the early afternoon. A brief period of lower clouds is possible this afternoon, mostly north and west of the city. Winds gradually ease Saturday night."
+      "text": "Saturday stays dry and breezy in New York City and around the region, with seasonable temperatures and wind gusts of 25 to 30 mph. A brief period of lower clouds is possible this afternoon, mainly north and west of the city. Winds gradually ease Saturday night."
     },
     {
       "title": "Short Term",
-      "text": "Sunday is dry with lighter south to southwest winds by the afternoon. A storm from the Southern Plains passing to the north brings a period of moderate rain Sunday night into Monday morning ahead of a cold front, totaling 0.75 to 1 inch over 6 to 12 hours, with no flooding concerns expected. South winds gust around 25 to 35 mph late Sunday night, a thin line of heavier showers could sweep across Long Island and Connecticut Monday morning (lightning isn't expected, but it could briefly bring stronger gusts), and west winds gust around 30 to 40 mph on Monday. A Wind Advisory is possible, most likely Monday afternoon behind the front, before winds die down Monday night."
+      "text": "Sunday is dry with highs in the mid to upper 50s and lighter south to southwest winds of about 10 mph by the afternoon. A storm system then brings a quick burst of heavy rain and strong winds Sunday night into Monday, with rain most likely after midnight through Monday morning and a widespread 0.75 to 1 inch falling over 6 to 12 hours; no flooding concerns are expected. South winds gust around 25 to 35 mph late Sunday night, and a thin line of heavier showers could sweep across Long Island and Connecticut Monday morning along the cold front (lightning isn't expected, but it could briefly bring stronger gusts and heavier rain). West winds gust around 30 to 40 mph on Monday, with a chance of reaching Wind Advisory levels, most likely Monday afternoon behind the front, before winds gradually die down Monday night."
     },
     {
       "title": "Long Term",
       "text": "Tuesday through Thursday look quiet, with the aviation outlook calling for good flying conditions and no rain or low clouds. The discussion gives no further detail on temperatures or rain chances for the rest of the week."
     }
   ],
-  "coast": "Small Craft Advisories are in effect across all coastal waters on Saturday and expire in steps from Saturday evening through early Sunday morning as winds lighten. Small craft or gale conditions return Sunday night through Monday night with the frontal system: south gusts up to 40 knots (about 45 mph) are possible late Sunday night into Monday morning, and gusts up to 40 knots may continue through Monday as winds shift to the west and northwest.",
+  "coast": "Small Craft Advisories are in effect across all coastal waters and expire in steps as winds lighten: 6 PM Saturday for New York Harbor, 1 AM Sunday for most bays, the Sound and nearshore waters, and 6 AM Sunday for some ocean waters. A new Gale Watch covers all waters from late Sunday night through late Monday night, with south wind gusts up to 40 knots (about 45 mph) possible late Sunday night into Monday before winds shift to the west and northwest.",
   "watch_for": [
     "Possible Wind Advisory, most likely Monday afternoon",
-    "A thin line of heavier showers and stronger gusts Monday morning on Long Island and in Connecticut"
+    "A thin line of heavier showers and stronger gusts Monday morning on Long Island and in Connecticut",
+    "Gale Watch on all coastal waters late Sunday night through Monday night"
   ],
-  "confidence": "Forecasters are confident in the breezy, dry weekend and in a quick round of rain and wind Sunday night into Monday; whether gusts reach advisory levels and whether Monday's line of showers brings stronger winds are less certain."
+  "confidence": "Forecasters are confident in the dry weekend and a quick round of rain and wind Sunday night into Monday; whether gusts reach advisory levels and whether Monday morning's line of showers brings stronger winds are less certain."
 }
