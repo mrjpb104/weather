@@ -1,14 +1,14 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "13ef70bb-5414-4706-9715-c114049d9eab",
-  "afd_issued": "2026-11-28T22:01:00Z",
-  "generated": "2026-11-28T22:25:33Z",
+  "afd_id": "bf7b5eed-f678-4692-bb62-af3855be6b4a",
+  "afd_issued": "2026-11-28T23:54:00Z",
+  "generated": "2026-11-29T00:27:07Z",
   "headline": "After light rain Sunday night into Monday morning, a much stronger storm Monday night through Tuesday night could drop 0.5 to 2.5 inches of rain on the LA and Ventura county coasts and valleys and 2.5 to 5-plus inches in the foothills and mountains, with thunderstorms, intense downpours and a significant flood risk.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Saturday marks the start of a cooling trend as the dry winds from inland die down and a breeze off the ocean takes over. Tonight stays dry ahead of Sunday's first storm. There is about a 30 percent chance of low clouds around Burbank and Van Nuys, near Glendale, from roughly 2 AM to noon Sunday."
+      "text": "A cooling trend is under way as the dry winds from inland die down and a breeze off the ocean takes over. Tonight stays dry ahead of Sunday's first storm, with low clouds likely forming at coastal spots and lasting through much of Sunday. Near Glendale, there is about a 20 percent chance of low clouds around 800 to 1,200 feet at Burbank and Van Nuys from roughly 2 AM to noon Sunday."
     },
     {
       "title": "Short Term",
@@ -16,14 +16,14 @@
     },
     {
       "title": "Long Term",
-      "text": "Rain lingers into at least Wednesday morning, then high pressure builds in, keeping Wednesday afternoon and Thursday dry with highs in the 60s to low 70s. Another storm arrives Friday and Saturday, but it looks much weaker than Tuesday's, with about a quarter inch of rain or less. A few forecast scenarios still show heavier rain from that storm, so it is being watched closely."
+      "text": "Rain lingers into at least Wednesday morning, then high pressure builds in, keeping Wednesday and Thursday dry with highs in the 60s to low 70s. Another storm arrives Friday and Saturday, but it looks much weaker than Tuesday's, with about a quarter inch of rain or less. A few forecast scenarios still show heavier rain from that storm, so it is being watched closely."
     }
   ],
-  "coast": "High surf continues through Saturday afternoon along the Central Coast, Ventura and LA County beaches, with High Surf Advisories until 4 PM or 9 PM depending on the beach, a Beach Hazards Statement until 4 PM, and a Coastal Flood Advisory for the Ventura County coast until 4 PM. Expect many strong rip currents, strong currents along the shore, some risk of sneaker waves, heavy shore break and beach erosion, making swimming dangerous; surf stays at or near advisory levels through the week with possible minor tidal overflow at high tide. Another large swell arrives with the storm Tuesday into Wednesday and could bring high surf again, but high tides drop to 5.7–6.2 feet by Wednesday (rising back to 6.5–7.0 feet next weekend), so coastal flooding is less of a concern, though minor overflow is possible at the most exposed west-facing beaches. Beaches have a 20–40 percent chance of thunderstorms Tuesday, mainly south of Point Conception, with dangerous lightning, blinding downpours, damaging gusts and small hail. For boaters, conditions stay below advisory levels through Monday, then winds and seas build Monday night; a Gale Watch runs from late Monday night through Wednesday morning, with a 40–60 percent chance of gale-force winds (39 mph or more) across all waters by Tuesday morning, rough seas into Wednesday night, squalls with thunderstorms, possible waterspouts and poor visibility in heavy rain.",
+  "coast": "A High Surf Advisory continues until 9 PM Saturday for the San Luis Obispo, Santa Barbara and Ventura county beaches (the LA County advisory, Ventura's Coastal Flood Advisory and the Beach Hazards Statement ended at 4 PM), with strong rip currents nearly everywhere, strong along-shore currents, some risk of sneaker waves, large shore break and coastal erosion making swimming dangerous. Surf stays at or near advisory levels through the week with possible minor tidal overflow at high tide, and another large swell brings a chance of high surf again Tuesday into Wednesday; high tides drop to 5.7 to 6.2 feet by Wednesday (so coastal flooding is less of a concern than recent events, though minor overflow is possible on the most vulnerable west-facing beaches), then climb back to 6.5 to 7.0 feet next weekend. Beaches have a 20 to 40 percent chance of thunderstorms Tuesday, highest south of Point Conception, with dangerous lightning, blinding downpours, locally damaging gusts and small hail possible. Boating conditions stay below advisory levels through Monday, then winds and seas build Monday night, with a 40 to 60 percent chance of gale-force winds on all waters by Tuesday morning lasting possibly into Wednesday morning (rough seas into Wednesday night), plus squalls, waterspouts and poor visibility in heavy rain; a Gale Watch runs from late Monday night through Wednesday morning.",
   "watch_for": [
-    "Possible Flash Flood Watches for Monday night and Tuesday's heavy rain, in and outside burn areas",
-    "Strong thunderstorms with intense downpours Tuesday, especially in southern and eastern LA County",
-    "Whether the storm's southward-trending track changes rain totals, and whether Friday's storm ends up wetter"
+    "Flash flooding Monday night and Tuesday in LA and Ventura counties, in and outside burn areas — Flash Flood Watches may be issued",
+    "Strong thunderstorms Monday night and Tuesday, especially in southern and eastern LA County",
+    "A southward shift in the storm's track that could change rain totals, and whether the Friday–Saturday storm turns out wetter"
   ],
-  "confidence": "Forecasters have good confidence in the overall pattern through Tuesday, though the storm's track could still shift rain totals, and decent confidence for Wednesday through Saturday, with Friday's storm watched closely because a few scenarios show more rain."
+  "confidence": "Forecasters say the models agree well on the overall pattern through Tuesday and into the weekend, but the strong storm's exact track (trending a bit south) could change rain totals, and a few scenarios still show more rain from the Friday–Saturday storm."
 }

@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "4bd22e80-b736-4290-8bff-7296109c4c56",
-  "afd_issued": "2026-11-28T18:30:00Z",
-  "generated": "2026-11-28T19:25:38Z",
-  "headline": "Saturday is a dry break, then rain returns Sunday and a stronger, windier storm moves inland Monday with gusts in the 30s and 40s mph (50s on the coast and in the northwest interior), renewed river flooding near Hood Canal and another round of coastal flooding risk around Puget Sound.",
+  "afd_id": "eb652742-5b46-4677-af17-d3574f3c559c",
+  "afd_issued": "2026-11-28T23:37:00Z",
+  "generated": "2026-11-29T00:27:07Z",
+  "headline": "Light rain returns Sunday, then a strong storm comes ashore near Grays Harbor County on Monday with the heaviest rain, gusts in the 30s and 40s mph (50s on the coast and in the northwest interior), renewed river flooding on the Olympic Peninsula and another coastal flooding risk around Puget Sound.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Saturday stays dry under weak high pressure. Low clouds hang along the Strait of Juan de Fuca through the day, while morning fog over Puget Sound burns off around noon to 1 PM before mid- and high-level clouds move in for a mostly cloudy afternoon. Highs reach near 50, and Saturday night stays dry as clouds thicken ahead of the next storm."
+      "text": "Saturday's dry break continues into tonight across the north Olympic Peninsula, the Strait of Juan de Fuca shore and the Puget Sound lowlands, as the morning fog has cleared and high clouds stream in ahead of the next storm. Skies turn overcast by late afternoon and clouds keep thickening tonight as the area of high pressure moves off to the east. It should stay dry overnight, with rain holding off until Sunday morning."
     },
     {
       "title": "Short Term",
-      "text": "A low pressure system off the coast brings mostly light rain Sunday, starting around Seattle as early as 3 AM and becoming steady after about 7 AM, then widespread by afternoon; it turns wetter and windier Monday as the storm moves inland. From Sunday through Monday, expect up to an inch of rain in the interior lowlands, including the Strait shore and Puget Sound, 1 to 2 inches on the coast, and 2 to 3 inches in the Olympics, with snow only above about 4,000 feet in the Cascades. Typical gusts Monday are in the 30s and 40s mph, with the strongest reaching the 50s along the coast and in the northwest interior. A Flood Watch runs from Sunday evening through Tuesday afternoon for the Olympics and their foothills, southern Hood Canal, Olympia and the southern Puget Sound, the Willapa and Black Hills and the middle Chehalis valley, mainly because the Skokomish River is expected to return to at least minor flooding; rain and wind ease Monday night as the storm weakens and moves north into British Columbia."
+      "text": "Rain starts Sunday morning and becomes widespread by Sunday afternoon, though amounts on Sunday stay mostly light. A strong low pressure system then comes ashore Monday, most likely near Grays Harbor County, before weakening as it moves inland toward British Columbia, bringing the heaviest rain Monday: about 1 to 1.25 inches in the lowlands and 1 to 2 inches along the coast, plus 2 to 3 more inches in the Olympic Mountains basin late Sunday into Monday. Gusts are expected in the 30s and 40s mph, with the strongest gusts reaching the 50s along the coast and in the Northwest Interior, and a Flood Watch runs from Sunday evening through Tuesday afternoon for the Olympics and their western and southern foothills, southern Hood Canal, Olympia and the southern Puget Sound area, the middle Chehalis River valley and the Willapa and Black Hills, with a river there expected back into at least minor flooding. In the Cascades, snow levels run 3,700 to 5,000 feet (lowest in the north), with 2 to 5 inches possible at the passes and more higher up, before rain and wind ease Monday night as the storm weakens and moves into British Columbia."
     },
     {
       "title": "Long Term",
-      "text": "Tuesday brings a break in the weather as weak high pressure moves in. A weak storm that splits apart as it arrives brings a chance of rain Wednesday and Thursday. Low pressure then passes to the south late in the week, keeping western Washington mainly dry Friday, with temperatures close to average throughout."
+      "text": "Tuesday and early Wednesday look generally drier under weak high pressure. A weak storm that splits apart as it arrives brings a chance of rain Wednesday and Thursday. Late in the week the storm track shifts south into California, keeping western Washington drier."
     }
   ],
-  "coast": "A Coastal Flood Advisory runs until 11 AM Saturday for minor flooding at high tide around Puget Sound and the northern inland waters, including Seattle, Everett, eastern Kitsap County, the Pierce and south King County lowlands, western Skagit, northwestern Snohomish and western Whatcom counties and the San Juan Islands. A Coastal Flood Watch covers the San Juan Islands for Sunday morning's high tide, with minor to moderate flooding possible; lower pressure, stronger winds and rain bring another coastal flooding threat around Monday's high tide, and high tides keep the risk going Tuesday. On the water, east winds develop Saturday afternoon and continue Sunday, with locally advisory-level gusts possible Sunday at the western entrance to the Strait of Juan de Fuca and on the southern coastal waters, before winds turn southeast Sunday night. South winds peak Monday, with a 50 to 70 percent chance of gale-force gusts on the coastal waters and 25 to 35 percent on the inland waters; seas of 5 to 8 feet Saturday and Sunday build to 15 to 18 feet Monday, and winds stay elevated at times through the week.",
+  "coast": "A Coastal Flood Advisory covers San Juan County from 7 AM to noon Sunday for minor to moderate flooding at high tide, and a Coastal Flood Watch runs Monday morning through Monday afternoon for Puget Sound and nearby shorelines (Seattle, Everett/Marysville, Shoreline/Lynnwood, eastern Kitsap County, the Pierce and southern King County lowlands, western Skagit, northwestern Snohomish and western Whatcom counties, and the San Juans) as low pressure, strong winds and rain combine with Monday's high tide; very high tides keep coastal flooding a threat Tuesday and early Wednesday too. On the water, a Small Craft Advisory covers the central Strait of Juan de Fuca from 7 PM Saturday to 4 AM Monday, another starts Sunday afternoon for the outer coastal waters, and south winds peak Monday with a 60 to 80 percent chance of gale-force gusts on the coastal waters and 25 to 35 percent on the inland waters. Seas run 5 to 8 feet Sunday, building to 12 to 15 feet Monday, and winds ease Tuesday but stay elevated at times through the week.",
   "watch_for": [
-    "The exact track and strength of Monday's storm, which decides how strong the winds get",
-    "Coastal flooding at high tide Sunday morning (San Juans) and Monday around Puget Sound",
-    "Skokomish River flooding Sunday night into Tuesday under the Flood Watch"
+    "Monday's storm track and wind gusts — strongest on the coast and in the Northwest Interior",
+    "River flooding on the Olympic Peninsula and southern Puget Sound area under the Flood Watch, Sunday evening through Tuesday",
+    "Coastal flooding around Puget Sound at Monday's high tide, with risk lingering into Tuesday and early Wednesday"
   ],
-  "confidence": "Forecasters are confident in a dry Saturday and in Monday's wind and rain arriving, but the exact track and strength of Monday's storm remain uncertain, and the Wednesday–Thursday rain chances hinge on a weak, disorganized system."
+  "confidence": "Forecasters are growing more confident that Monday's storm comes ashore near Grays Harbor County, which raises confidence in the wind forecast, though some uncertainty in its exact track remains; the drier second half of the week looks more settled."
 }

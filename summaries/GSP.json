@@ -1,18 +1,18 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": null,
-  "afd_issued": "2026-11-28T17:27:00Z",
-  "generated": "2026-11-28T18:25:52Z",
-  "headline": "A strong cold front brings a brief round of rain, gusty winds and maybe a rumble of thunder late Sunday into early Monday, followed by dry, cooler weather for most of the week.",
+  "afd_id": "dd5f60cf-592a-41c3-98e7-2f09111f2988",
+  "afd_issued": "2026-11-28T23:47:00Z",
+  "generated": "2026-11-29T00:27:07Z",
+  "headline": "A strong cold front brings a brief round of rain, gusty winds and maybe a rumble of thunder Sunday night, followed by dry, cooler weather through at least Thursday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Saturday stays dry and quiet around Charlotte and across the Upstate and Piedmont, with southwest winds gusting around 15 to 25 knots (about 17 to 29 mph) at Charlotte, Greenville-Spartanburg and Anderson through early evening. Winds ease overnight, and it stays dry Saturday night."
+      "text": "Saturday evening stays dry and quiet around Charlotte and across the Upstate and Piedmont. Winds turn light from the southwest this evening and stay that way through daybreak Sunday, with clouds thickening from the west by morning."
     },
     {
       "title": "Short Term",
-      "text": "Clouds lower around Charlotte Sunday afternoon as a strong cold front approaches, bringing a brief round of showers late Sunday afternoon into Sunday night, with heavy rain and gusty winds the main concerns. A rumble of thunder can't be ruled out, but the overnight timing limits thunderstorm fuel, so storms are less certain than the rain. Rain amounts are 0.1 to 0.75 inch east of the mountains, including Charlotte, and up to 2 inches in the western North Carolina mountains, where a Wind Advisory may be needed for the higher elevations. The front clears out early Monday, bringing drier, cooler air."
+      "text": "Sunday starts dry, but low clouds move in from midday and lower through the afternoon ahead of a band of rain coming from the west, with a chance of light rain by late afternoon or early evening and steadier rain more likely Sunday evening; in Charlotte, rain and possibly very low clouds arrive Sunday night. A strong cold front moves through Sunday night with showers, gusty winds (especially in the mountains) and possibly thunderstorms — a rumble of thunder can't be ruled out given very strong winds a mile or so up (50 to 70 knots), but the overnight timing leaves almost no storm fuel, so heavy rain and gusty winds are the main concerns. Rain totals run 0.1 to 0.75 inch east of the mountains, including Charlotte, and up to 2 inches in the western North Carolina mountains, where a Wind Advisory may be needed for the higher elevations. The front moves east of the region by daybreak Monday, bringing drier, cooler air."
     },
     {
       "title": "Long Term",
@@ -24,5 +24,5 @@
     "A rumble of thunder or brief heavy rain with the front Sunday night",
     "A possible end-of-week storm whose track is still uncertain"
   ],
-  "confidence": "Confidence is higher for rain with Sunday night's front than for thunderstorms, high for the dry stretch through Thursday, and low for the end-of-week system because models disagree on its track."
+  "confidence": "Confidence is higher for rain with Sunday night's front than for thunderstorms, high for the dry stretch through at least Thursday, and low for the end-of-week system because models disagree on its track."
 }
