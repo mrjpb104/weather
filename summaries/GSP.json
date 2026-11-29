@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "dd5f60cf-592a-41c3-98e7-2f09111f2988",
-  "afd_issued": "2026-11-28T23:47:00Z",
-  "generated": "2026-11-29T00:27:07Z",
-  "headline": "A strong cold front brings a brief round of rain, gusty winds and maybe a rumble of thunder Sunday night, followed by dry, cooler weather through at least Thursday.",
+  "afd_id": "a3f477de-4e57-4c78-b71b-a3176693338f",
+  "afd_issued": "2026-11-29T07:08:00Z",
+  "generated": "2026-11-29T08:25:10Z",
+  "headline": "A fast-moving cold front brings a band of rain and gusty winds to Charlotte Sunday evening into the early hours of Monday, then dry weather returns through Thursday before more showers late Friday into Saturday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Saturday evening stays dry and quiet around Charlotte and across the Upstate and Piedmont. Winds turn light from the southwest this evening and stay that way through daybreak Sunday, with clouds thickening from the west by morning."
+      "text": "Sunday starts dry around Charlotte with clouds increasing from the west, and south winds gusting about 15 to 30 mph build in by afternoon. Light rain arrives mainly after 3 PM, with steady rain from around 7 PM until about 1 to 3 AM Monday; gusts may top 30 mph in lower elevations. Most of the area, including the Charlotte area, should get less than half an inch of rain, while far western North Carolina and northeast Georgia get 0.5 to 1.5 inches, with 1 inch or more mainly along the Blue Ridge Escarpment. A few lightning strikes are possible, but the air is too stable for much thunderstorm activity, tornadoes look unlikely, and flooding potential is minimal because the front moves through so quickly."
     },
     {
       "title": "Short Term",
-      "text": "Sunday starts dry, but low clouds move in from midday and lower through the afternoon ahead of a band of rain coming from the west, with a chance of light rain by late afternoon or early evening and steadier rain more likely Sunday evening; in Charlotte, rain and possibly very low clouds arrive Sunday night. A strong cold front moves through Sunday night with showers, gusty winds (especially in the mountains) and possibly thunderstorms — a rumble of thunder can't be ruled out given very strong winds a mile or so up (50 to 70 knots), but the overnight timing leaves almost no storm fuel, so heavy rain and gusty winds are the main concerns. Rain totals run 0.1 to 0.75 inch east of the mountains, including Charlotte, and up to 2 inches in the western North Carolina mountains, where a Wind Advisory may be needed for the higher elevations. The front moves east of the region by daybreak Monday, bringing drier, cooler air."
+      "text": "Rain pushes east quickly, with clearing skies by daybreak Monday and dry weather by Monday afternoon. In the mountains, gusts of 40 to 50 mph are possible early Monday before tapering off in the afternoon, and a Wind Advisory may be needed for the higher elevations. Cool, dry high pressure follows, with temperatures dipping just below normal Tuesday and staying dry through midweek."
     },
     {
       "title": "Long Term",
-      "text": "High pressure keeps the region dry through at least Thursday, with temperatures near normal through Tuesday and then gradually warming toward next weekend. Another storm system could bring more rain by the end of the week, along with another cold front. Whether it brings more showers and thunderstorms depends on its track: a more northern path would mean fewer, a more southern path more."
+      "text": "Dry, quiet weather lasts through Thursday as temperatures warm back above normal for the second half of the week. Another low pressure system and cold front approach from the west, with the front most likely crossing late Friday into early Saturday and bringing likely widespread showers. A few thunderstorms are possible, though confidence is lower that far out, and it should be warm enough for rain only."
     }
   ],
   "watch_for": [
-    "Gusty winds and a possible Wind Advisory in the mountains Sunday night",
-    "A rumble of thunder or brief heavy rain with the front Sunday night",
-    "A possible end-of-week storm whose track is still uncertain"
+    "Possible Wind Advisory for 40 to 50 mph gusts in the mountains early Monday",
+    "Brief heavier rain and a few lightning strikes as the front passes Sunday night",
+    "Timing and thunderstorm potential with the next front late Friday into Saturday"
   ],
-  "confidence": "Confidence is higher for rain with Sunday night's front than for thunderstorms, high for the dry stretch through at least Thursday, and low for the end-of-week system because models disagree on its track."
+  "confidence": "Forecasters are confident in a quick round of rain and wind Sunday into early Monday followed by dry weather through Thursday, with rain totals trending slightly lower; models are coming into better agreement on the late-week front, but thunderstorm details remain uncertain nearly a week out."
 }

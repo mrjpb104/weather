@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "b6e998f5-08f8-4f5f-8e3a-002881df3817",
-  "afd_issued": "2026-11-29T05:48:00Z",
-  "generated": "2026-11-29T07:25:23Z",
-  "headline": "After a dry, seasonable Sunday, a fast-moving storm brings a quick 0.75 to 1 inch of rain and strong gusty winds late Sunday night into Monday, with a chance of Wind Advisory-level gusts Monday afternoon.",
+  "afd_id": "11f0f8db-9286-4d17-9e68-02045b09670e",
+  "afd_issued": "2026-11-29T07:16:00Z",
+  "generated": "2026-11-29T08:25:10Z",
+  "headline": "A fast-moving storm brings about an inch of rain late Sunday night into Monday morning, followed by west winds gusting up to 40 mph Monday afternoon, then a dry, sunny stretch that warms into the 60s by Thursday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Gusty winds of 25 to 30 mph early this morning around New York City gradually ease. Sunday is dry with highs in the mid to upper 50s and light south to southwest winds in the afternoon. Sunday night a storm approaches, with rain moving in after midnight, heavy at times, and south winds increasing late with gusts around 25 to 30 mph."
+      "text": "Sunday stays dry around New York City with high pressure in control, and winds turn light from the southwest to south this afternoon. Rain moves in after midnight Sunday night as a storm system approaches, and south winds pick up late, gusting around 25 to 30 mph."
     },
     {
       "title": "Short Term",
-      "text": "Rain continues Monday morning, with a widespread 0.75 to 1 inch falling over 6 to 12 hours; no flooding concerns are expected. A thin line of heavier showers could sweep across Long Island and Connecticut Monday morning along the cold front — lightning isn't expected, but it could briefly bring stronger gusts and heavier rain. Rain clears by Monday afternoon as west winds gust around 30 to 40 mph, with a chance of marginal Wind Advisory levels (most likely that afternoon), before winds gradually die down Monday night; Tuesday looks dry."
+      "text": "Rain continues through at least Monday morning, mostly light to moderate with brief heavier bursts, adding up to around 1 inch for most places; no flooding is expected. Lightning is unlikely, but a few low-topped storms near the cold front could produce isolated gusts up to around 50 mph, most likely on Long Island and in southern Connecticut. Behind the front Monday afternoon, widespread west winds gust up to 40 mph, and a Wind Advisory can't be completely ruled out (confidence is low); winds ease Monday night. Tuesday and Wednesday are sunny and dry, with Tuesday's highs only in the 40s, below normal."
     },
     {
       "title": "Long Term",
-      "text": "Wednesday and Thursday look quiet and dry, according to the aviation outlook. The discussion gives no further detail on temperatures or rain chances for the rest of the week."
+      "text": "A warming trend takes highs back into the 60s on Thursday and Friday. The next storm system arrives late in the week into the start of next weekend, likely another quick-moving one with about 0.50 to 0.75 inch of rain over 6 to 12 hours and little concern for flooding or strong winds; it is too far out for specific details."
     }
   ],
-  "coast": "Small Craft Advisories run until 1 AM Sunday for parts of the eastern bays, Long Island Sound and nearshore waters, and until 6 AM Sunday for the eastern ocean waters off Long Island, followed by calmer conditions during the day Sunday. A Gale Watch covers all waters from late Sunday night through late Monday night, with south wind gusts up to 40 knots (about 45 mph) possible late Sunday night into Monday before winds shift to the west and northwest.",
+  "coast": "A Small Craft Advisory runs until 5 AM Sunday for Long Island Sound east of New Haven/Port Jefferson and Peconic and Gardiners Bays, and until 10 AM Sunday for the ocean waters east of Fire Island Inlet, for lingering 25 to 30 knot gusts and 5-foot seas. Gale Warnings then cover all waters: the ocean waters from 3 AM Monday to 1 AM Tuesday, and Long Island Sound, New York Harbor and the south shore bays from 6 AM to 10 PM Monday. The strongest gusts may come Monday afternoon after the wind shifts to the west, with ocean seas peaking around 8 to 12 feet; small-craft-level conditions could return late in the week with the next storm.",
   "watch_for": [
-    "Possible Wind Advisory, most likely Monday afternoon behind the cold front",
-    "A thin line of heavier showers and stronger gusts Monday morning on Long Island and in Connecticut",
-    "Gale Watch on all coastal waters late Sunday night through late Monday night"
+    "Possible Wind Advisory for gusts up to 40 mph Monday afternoon (low confidence)",
+    "Isolated gusts to around 50 mph with heavier showers late Sunday night into Monday morning, mainly Long Island and southern Connecticut",
+    "Timing and rain totals of the next storm late this week into the weekend"
   ],
-  "confidence": "Forecasters report no significant changes and are confident in a dry Sunday and a quick round of rain and wind Sunday night into Monday; whether gusts reach advisory levels and whether Monday morning's line of showers brings stronger winds are less certain."
+  "confidence": "Forecasters are fairly confident in about an inch of rain Sunday night into Monday and the dry midweek stretch, less confident about lightning and whether gusts reach Wind Advisory levels, and say details of the late-week storm are still too far out to pin down."
 }
