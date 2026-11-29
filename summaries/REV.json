@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "dc09ed89-79b0-410f-b25c-7b23e87db3c6",
-  "afd_issued": "2026-11-28T20:02:00Z",
-  "generated": "2026-11-28T20:25:24Z",
-  "headline": "Strong winds and a mild rain-and-snow storm arrive Sunday afternoon, followed by a colder storm Monday night into Tuesday that could bring around 4 inches of snow to Mammoth Lakes and a slick Tuesday morning commute.",
+  "afd_id": "1971af62-d387-4943-bc2c-c9605af9a041",
+  "afd_issued": "2026-11-29T08:33:00Z",
+  "generated": "2026-11-29T09:25:00Z",
+  "headline": "Damaging-strength winds and rain and mountain snow arrive Sunday afternoon, then a colder storm Monday night into Tuesday brings a 50–70% chance of at least 4 inches of snow at Mammoth Lakes and likely trouble for the Tuesday morning commute.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Saturday is mild across the region, including Mammoth Lakes and the Eastern Sierra, and forecasters say today and Sunday will be the warmest days for at least the next 10 to 14 days. Conditions stay quiet through tonight, with light winds in the Reno area. A pattern change toward colder, stormier weather begins Sunday."
+      "text": "Sunday starts clear and mild, the warmest day for the foreseeable future, with valley highs in the 50s and low 60s, but strong south-southwest winds build through the day ahead of the first Pacific storm. In Mono County, including the Mammoth Lakes area, gusts of 50–60 mph are expected in wind-prone spots and Sierra ridgetops could top 95 mph; a Wind Advisory runs from 1 PM Sunday to 10 AM Monday for Mono County and from 7 AM Sunday to 10 AM Monday for the Lake Tahoe area, while the Reno area and northeast California see gusts of 30–40 mph and a Lake Wind Advisory covers Pyramid Lake from 7 PM Sunday to 7 AM Monday. Rain and snow reach the Sierra this afternoon and the Eastern Sierra and western Nevada by evening, with snow mainly above 8,000–8,500 feet at first (falling to 7,000–7,500 feet by Monday morning), so Mammoth-elevation towns may see a rain/snow mix. Mono County could get 2–6 inches of snow (locally up to 10 inches on higher terrain, with bursts of 2–2.5 inches an hour possible early Monday) and the Tahoe area 2–4 inches, while the Sierra has a better than 90% chance of precipitation and the Reno area and western Nevada valleys 40–60%, mostly rain showers from roughly 7 PM to 4 AM."
     },
     {
       "title": "Short Term",
-      "text": "Strong south-southwest winds are the main impact of the first storm from Sunday afternoon into Monday morning, with gusts over 50 mph from Lake Tahoe down into Mono County, especially Sunday night and Monday morning; mountain airports such as Mammoth may see gusts around 45 to 60 mph from about 1 PM Sunday to 10 AM Monday, and gusty downslope winds are favored along Highway 395 near Topaz Lake and Bridgeport. Wind Advisories run from Sunday (7 AM for the Tahoe area, 1 PM for Mono County) until 10 AM Monday, waves on Lake Tahoe could build to about 5 feet, especially toward Incline Village, and western Nevada valleys may not get strong winds until late Sunday or Sunday night, peaking around 7 PM to 1 AM but likely below advisory levels. This first storm is fairly warm, with snow mostly above 7,000 to 8,000 feet and a 30 to 40 percent chance of 2 inches of wet, slushy snow at Mammoth Lakes and Donner Pass; pass travel impacts should be intermittent, though the higher Mt. Rose Highway could see more snow trouble. A colder storm Monday night into Tuesday could cause travel problems for the Tuesday morning commute above about 5,500 to 6,000 feet, with a 50 to 70 percent chance of 4 inches of snow at Mammoth Lakes, 30 to 40 percent at Donner Pass, and only 10 percent at Tahoe and Truckee; the western Nevada foothills and Virginia City have a 50 to 70 percent chance of an inch, and Reno has about a 20 percent chance of snowflakes early Tuesday, though little chance of it sticking."
+      "text": "Showers linger in the mountains early Monday before tapering off by late morning, and the strong winds gradually ease, followed by a short dry break Monday afternoon. A colder storm moves in Monday night into Tuesday with much weaker winds and snow levels falling from about 7,000 feet to 6,000–6,500 feet by Tuesday morning: there is a 50–70% chance of at least 4 inches of snow around Mammoth Lakes, 30–50% near Donner Pass, and 2–6 inches along the Sierra crest. A band of heavier snow could set up over the I-80 corridor from Truckee to Lovelock early Tuesday, making the Tuesday morning commute difficult on mountain passes and in foothill communities like Geiger Grade and Virginia City; Reno, Carson City, Minden and especially Susanville could see a rain/snow mix, and one model shows 1–4 inches from Carson City to Cold Springs around sunrise, though forecasters give only a 20% chance of an inch or more near Stead and Cold Springs. Precipitation winds down Tuesday afternoon, with valley highs only in the 40s to low 50s and mountain towns near 40, and Wednesday turns drier but stays cool."
     },
     {
       "title": "Long Term",
-      "text": "A brief quiet period is expected Tuesday afternoon through Wednesday. From Thursday into next weekend, computer models all show more storms but disagree on timing, strength and track, so confidence is low. With temperatures trending colder, any additional storms could bring snow to lower elevations and valleys. The snowpack is already in good shape after the mid-November storms, and these next couple of storms should add only about half an inch to an inch of melted-water content along the Sierra crest by the end of Tuesday."
+      "text": "Temperatures keep trending colder, and the weather looks unsettled again from Thursday into next weekend as another dip in the jet stream may push into the western U.S. Most computer model runs favor that stormier pattern returning by Friday, but the timing, track and strength of any storms are still very uncertain."
     }
   ],
   "watch_for": [
-    "Gusts over 50 mph from Tahoe into Mono County Sunday night into Monday morning, including along Highway 395",
-    "Snow and slick roads at Mammoth Lakes and other spots above 5,500 to 6,000 feet for the Tuesday morning commute",
-    "The track of the Monday night–Tuesday storm, which has been trending south with less precipitation here"
+    "Gusts of 50–60 mph in Mono County (and 95+ mph on Sierra ridges) Sunday afternoon through Monday morning",
+    "Snow at Mammoth Lakes and a slick Tuesday morning commute on passes, Geiger Grade and Virginia City",
+    "Whether snow mixes in or sticks in Reno, Carson City and Susanville around sunrise Tuesday"
   ],
-  "confidence": "Forecasters are fairly confident in strong winds with the Sunday–Monday storm, call the Monday night–Tuesday storm tricky because it has been trending south, and have low confidence in the timing and strength of storms Thursday into next weekend."
+  "confidence": "Forecasters are fairly confident in the Sunday–Monday winds and the colder Monday night–Tuesday storm, have low-to-medium confidence in whether Reno-area valleys get snow Tuesday morning, and have low confidence in storm details Thursday into next weekend."
 }
