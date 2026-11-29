@@ -1,14 +1,14 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "11f0f8db-9286-4d17-9e68-02045b09670e",
-  "afd_issued": "2026-11-29T07:16:00Z",
-  "generated": "2026-11-29T08:25:10Z",
+  "afd_id": "09cfea74-0e39-4e8b-8771-3526bc61c162",
+  "afd_issued": "2026-11-29T08:55:00Z",
+  "generated": "2026-11-29T10:25:30Z",
   "headline": "A fast-moving storm brings about an inch of rain late Sunday night into Monday morning, followed by west winds gusting up to 40 mph Monday afternoon, then a dry, sunny stretch that warms into the 60s by Thursday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Sunday stays dry around New York City with high pressure in control, and winds turn light from the southwest to south this afternoon. Rain moves in after midnight Sunday night as a storm system approaches, and south winds pick up late, gusting around 25 to 30 mph."
+      "text": "Sunday stays dry around New York City under high pressure, with light west winds this morning turning southwest to south and staying light this afternoon. Rain likely moves in late Sunday night, mainly after midnight, as a storm system approaches, and south winds pick up late with gusts around 25 to 30 mph."
     },
     {
       "title": "Short Term",
@@ -16,10 +16,10 @@
     },
     {
       "title": "Long Term",
-      "text": "A warming trend takes highs back into the 60s on Thursday and Friday. The next storm system arrives late in the week into the start of next weekend, likely another quick-moving one with about 0.50 to 0.75 inch of rain over 6 to 12 hours and little concern for flooding or strong winds; it is too far out for specific details."
+      "text": "A warming trend takes highs back into the 60s on Thursday and Friday. The next storm system arrives late in the week into the start of next weekend, likely another quick-moving one with about 0.50 to 0.75 inch of rain over 6 to 12 hours and little concern for flooding or strong winds, though it is too far out for specific details."
     }
   ],
-  "coast": "A Small Craft Advisory runs until 5 AM Sunday for Long Island Sound east of New Haven/Port Jefferson and Peconic and Gardiners Bays, and until 10 AM Sunday for the ocean waters east of Fire Island Inlet, for lingering 25 to 30 knot gusts and 5-foot seas. Gale Warnings then cover all waters: the ocean waters from 3 AM Monday to 1 AM Tuesday, and Long Island Sound, New York Harbor and the south shore bays from 6 AM to 10 PM Monday. The strongest gusts may come Monday afternoon after the wind shifts to the west, with ocean seas peaking around 8 to 12 feet; small-craft-level conditions could return late in the week with the next storm.",
+  "coast": "A Small Craft Advisory runs until 5 AM Sunday for Long Island Sound east of New Haven/Port Jefferson and Peconic and Gardiners Bays, and has been extended until 10 AM Sunday for the ocean waters east of Fire Island Inlet, for lingering 25 to 30 knot gusts and 5-foot seas. Gale Warnings (upgraded from watches) then cover all waters: the ocean waters from 3 AM Monday to 1 AM Tuesday, and Long Island Sound, New York Harbor and the south shore bays from 6 AM to 10 PM Monday. The strongest gusts may come Monday afternoon after the wind shifts to the west, with ocean seas peaking around 8 to 12 feet; small-craft-level conditions could return late in the week with the next storm.",
   "watch_for": [
     "Possible Wind Advisory for gusts up to 40 mph Monday afternoon (low confidence)",
     "Isolated gusts to around 50 mph with heavier showers late Sunday night into Monday morning, mainly Long Island and southern Connecticut",
