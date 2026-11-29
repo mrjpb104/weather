@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "a3f477de-4e57-4c78-b71b-a3176693338f",
-  "afd_issued": "2026-11-29T07:08:00Z",
-  "generated": "2026-11-29T08:25:10Z",
-  "headline": "A fast-moving cold front brings a band of rain and gusty winds to Charlotte Sunday evening into the early hours of Monday, then dry weather returns through Thursday before more showers late Friday into Saturday.",
+  "afd_id": "9dc6c9e0-a6bc-40b9-8f3d-0ebe9a2d5799",
+  "afd_issued": "2026-11-29T11:36:00Z",
+  "generated": "2026-11-29T12:25:51Z",
+  "headline": "A fast-moving cold front brings a band of rain and gusty winds to Charlotte Sunday evening into the early hours of Monday, then dry weather returns through Thursday before likely showers late Friday into Saturday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Sunday starts dry around Charlotte with clouds increasing from the west, and south winds gusting about 15 to 30 mph build in by afternoon. Light rain arrives mainly after 3 PM, with steady rain from around 7 PM until about 1 to 3 AM Monday; gusts may top 30 mph in lower elevations. Most of the area, including the Charlotte area, should get less than half an inch of rain, while far western North Carolina and northeast Georgia get 0.5 to 1.5 inches, with 1 inch or more mainly along the Blue Ridge Escarpment. A few lightning strikes are possible, but the air is too stable for much thunderstorm activity, tornadoes look unlikely, and flooding potential is minimal because the front moves through so quickly."
+      "text": "Sunday starts dry around Charlotte with clouds increasing from the west, and south winds gusting about 15 to 30 mph build through the afternoon. Light rain arrives later in the afternoon, mainly after 3 PM, becoming steady rain from around 7 PM until roughly 1 to 3 AM Monday as the cold front sweeps through. Most of the lower elevations, including Charlotte, should get less than half an inch, with 0.5 to 1.5 inches over far western North Carolina and northeast Georgia (over an inch mainly along the Blue Ridge Escarpment); flooding is not expected because the front moves quickly. A few lightning strikes are possible, but the atmosphere is too stable for organized severe storms or tornadoes."
     },
     {
       "title": "Short Term",
-      "text": "Rain pushes east quickly, with clearing skies by daybreak Monday and dry weather by Monday afternoon. In the mountains, gusts of 40 to 50 mph are possible early Monday before tapering off in the afternoon, and a Wind Advisory may be needed for the higher elevations. Cool, dry high pressure follows, with temperatures dipping just below normal Tuesday and staying dry through midweek."
+      "text": "The rain clears out by daybreak Monday, winds turn west-northwest, and dry, cool air moves in. Gusts may top 30 mph in the lower elevations, while the mountains could see 40 to 50 mph gusts early Monday before winds ease in the afternoon; a Wind Advisory may be needed for the higher elevations. High pressure keeps it dry and quiet through midweek, with Tuesday slightly cooler than normal."
     },
     {
       "title": "Long Term",
-      "text": "Dry, quiet weather lasts through Thursday as temperatures warm back above normal for the second half of the week. Another low pressure system and cold front approach from the west, with the front most likely crossing late Friday into early Saturday and bringing likely widespread showers. A few thunderstorms are possible, though confidence is lower that far out, and it should be warm enough for rain only."
+      "text": "Temperatures warm back above normal during the second half of the week, with dry weather lasting through Thursday. Another low pressure system and cold front will likely bring widespread showers late Friday into early Saturday, possibly with some thunderstorms, and it should be warm enough for only rain."
     }
   ],
   "watch_for": [
     "Possible Wind Advisory for 40 to 50 mph gusts in the mountains early Monday",
-    "Brief heavier rain and a few lightning strikes as the front passes Sunday night",
-    "Timing and thunderstorm potential with the next front late Friday into Saturday"
+    "Isolated lightning with the front Sunday evening into early Monday",
+    "Timing and thunderstorm potential of the late Friday–Saturday front"
   ],
-  "confidence": "Forecasters are confident in a quick round of rain and wind Sunday into early Monday followed by dry weather through Thursday, with rain totals trending slightly lower; models are coming into better agreement on the late-week front, but thunderstorm details remain uncertain nearly a week out."
+  "confidence": "Forecasters are confident in a quick round of rain and gusty winds Sunday night and dry weather Monday afternoon through Thursday, with models coming into better agreement on the late-week front but lower confidence in thunderstorm potential that far out."
 }

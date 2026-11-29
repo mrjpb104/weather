@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "8ed1efe7-0d2d-411c-8299-50542ffb563e",
-  "afd_issued": "2026-11-29T10:07:00Z",
-  "generated": "2026-11-29T11:25:57Z",
-  "headline": "A quick-moving storm brings around an inch of rain late Sunday night into Monday morning, then west winds gusting up to 40 mph Monday afternoon, followed by a dry, sunny stretch that warms into the 60s by Thursday and Friday.",
+  "afd_id": "a093a805-0de7-46d6-9bee-da35f2d89a25",
+  "afd_issued": "2026-11-29T11:20:00Z",
+  "generated": "2026-11-29T12:25:51Z",
+  "headline": "A frontal system brings around an inch of rain late Sunday night into Monday morning, then west-northwest winds gusting up to 40 mph Monday afternoon, followed by a dry, sunny stretch that warms into the 60s by Thursday and Friday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Sunday stays dry around New York City under high pressure, with west winds around 10 mph this morning easing and turning southwest to south this afternoon. Rain likely moves in late Sunday night, mainly after midnight, as a storm passes to the north, and south winds pick up late with gusts around 25 to 30 mph."
+      "text": "Sunday stays dry around New York City under high pressure, with west winds around 10 mph easing this morning and turning light southwest to south this afternoon. Rain likely moves in late Sunday night as a storm passes to the north, and south winds pick up late with gusts around 20 to 30 mph; forecasters have trended these pre-front winds lower than before."
     },
     {
       "title": "Short Term",
-      "text": "Rain continues through at least Monday morning, mostly light to moderate with brief heavier bursts, totaling around 1 inch for most places; no flooding is expected. Lightning is unlikely, but a few low-topped storms near the cold front could bring isolated gusts up to around 50 mph, most likely on Long Island and in southern Connecticut. Skies improve Monday afternoon, but behind a stronger cold front widespread west winds gust up to 40 mph; a Wind Advisory can't be completely ruled out (confidence is low), and winds ease Monday night. Tuesday and Wednesday are sunny and dry, with Tuesday's highs only in the 40s, below normal."
+      "text": "Rain continues through at least Monday morning, mostly light to moderate with brief heavier bursts, totaling around 1 inch for most places; no flooding is expected. Lightning is unlikely, but a few low-topped storms near the cold front could bring isolated gusts up to around 50 mph, most likely on Long Island and in southern Connecticut. Behind the cold front Monday afternoon, widespread northwest gusts up to 40 mph are possible; a Wind Advisory can't be completely ruled out (low confidence), and winds ease Monday night. Tuesday and Wednesday are sunny and dry, with Tuesday's highs only in the 40s, below normal."
     },
     {
       "title": "Long Term",
-      "text": "A warming trend brings highs back into the 60s on Thursday and Friday. The next storm system arrives late in the week into the start of next weekend, likely another quick-moving one with about 0.50 to 0.75 inch of rain over 6 to 12 hours and little concern for flooding or strong winds, though it is too far out for specific details."
+      "text": "A warming trend brings highs back into the 60s on Thursday and Friday. The next frontal system arrives late in the week into the start of next weekend, likely another quick-moving one with about 0.50 to 0.75 inch of rain over 6 to 12 hours and little concern for flooding or strong winds, though it is too far out for specific details."
     }
   ],
-  "coast": "A Small Craft Advisory has been extended until 10 AM Sunday for the ocean waters east of Fire Island Inlet, for lingering 25 to 30 knot gusts and 5-foot seas. Gale Warnings (upgraded from watches) then cover all waters: the ocean waters from 3 AM Monday to 1 AM Tuesday, and Long Island Sound, Peconic and Gardiners Bays, New York Harbor and the south shore bays from 6 AM to 10 PM Monday. The strongest gusts for many waters may come Monday afternoon after the wind shifts to the west, with ocean seas peaking around 8 to 13 feet; small-craft-level conditions could return late in the week into the start of next weekend with the next storm.",
+  "coast": "A Small Craft Advisory continues until 10 AM Sunday for the ocean waters east of Fire Island Inlet for lingering 5-foot seas. The Gale Watch has been upgraded to Gale Warnings for all waters: the ocean waters from 3 AM Monday to 1 AM Tuesday, and Long Island Sound, the bays and New York Harbor from 6 AM to 10 PM Monday. The strongest gusts for many waters may come Monday afternoon after the wind shift, with ocean seas peaking around 8 to 13 feet; small-craft-level conditions could return late in the week into the start of next weekend with the next system.",
   "watch_for": [
-    "Possible Wind Advisory for west gusts up to 40 mph Monday afternoon (low confidence)",
-    "Isolated gusts to around 50 mph with heavier showers late Sunday night into Monday morning, mainly on Long Island and in southern Connecticut",
-    "Timing and rain totals of the next storm late this week into the weekend"
+    "Possible Wind Advisory for gusts up to 40 mph Monday afternoon (low confidence)",
+    "Isolated gusts to around 50 mph in heavier showers late Sunday night into Monday morning, mainly on Long Island and in southern Connecticut",
+    "Timing and rain totals of the next system late this week into the weekend"
   ],
-  "confidence": "Forecasters are fairly confident in about an inch of rain Sunday night into Monday and the dry, warming midweek stretch, less confident about lightning and whether gusts reach Wind Advisory levels, and say details of the late-week storm are still too far out to pin down."
+  "confidence": "Forecasters are fairly confident in about an inch of rain Sunday night into Monday and the dry, warming midweek stretch, less confident about lightning and whether gusts reach Wind Advisory levels, and say the late-week system is still too far out for specifics."
 }
