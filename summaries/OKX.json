@@ -1,28 +1,28 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "6c75cd83-20cb-44d2-a252-d998a4d9bb3f",
-  "afd_issued": "2026-11-30T12:24:00Z",
-  "generated": "2026-11-30T13:26:29Z",
-  "headline": "Monday morning's rain clears New York City by about 9 to 10 AM, leaving a sunny-but-windy afternoon with west-northwest gusts around 40 mph, then dry, chilly weather Tuesday warming to the upper 50s by Thursday and Friday before more rain late in the week.",
+  "afd_id": "4a59d31b-ee7d-4895-9a56-7a02943e6eaa",
+  "afd_issued": "2026-11-30T14:40:00Z",
+  "generated": "2026-11-30T15:25:24Z",
+  "headline": "Monday's rain is moving offshore and skies brighten this afternoon, but a windy west-northwest wind with gusts around 40 mph follows; then sunny, dry weather Tuesday through midweek warms from the 40s to the upper 50s before another round of rain arrives late in the week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Light to moderate rain this morning totals about 0.75 to 1 inch for most places, and New York City and areas north and west may dry out as early as 9 to 10 AM, with eastern Long Island and Connecticut drying out after noon; no flooding is expected. Brief heavier downpours can't be ruled out on Long Island and maybe southeastern Connecticut, though most of that stays over the ocean, and lightning is not expected. Once a cold front passes and winds turn west-northwest this afternoon, expect widespread gusts around 40 mph, with an isolated 45 mph gust possible, though forecasters are confident it won't reach Wind Advisory levels; gusts ease this evening and overnight."
+      "text": "The strong cold front's rain is already moving offshore around New York City this morning, lingering only on eastern Long Island and the Connecticut shore until about 11 AM, with skies gradually clearing through the afternoon. Once winds turn to the west-northwest this afternoon, expect widespread gusts around 40 mph, with an isolated 45 mph gust possible, though forecasters are now confident it won't reach Wind Advisory levels. Winds start easing this evening and the gusts die down overnight."
     },
     {
       "title": "Short Term",
-      "text": "High pressure takes over Tuesday and holds through at least midweek, bringing plenty of sun and dry weather. Tuesday is colder than normal, with highs in the 40s and northwest gusts around 20 mph in the morning, before a warming trend begins Wednesday. Thursday brings highs back into the upper 50s with some afternoon southwest breezes."
+      "text": "High pressure takes over Tuesday and holds through at least midweek, bringing plenty of sun and dry weather. Tuesday is colder than normal, with highs in the 40s and northwest gusts around 15 to 20 mph mainly in the morning, before a warming trend begins. Thursday brings highs back into the upper 50s, with southwest gusts up to about 20 mph in the afternoon and evening."
     },
     {
       "title": "Long Term",
-      "text": "Friday stays mild, with highs in the upper 50s, before the next frontal system arrives late Friday into the start of the weekend, likely bringing rain Friday night. It's too early for details, but forecasters expect a fast-moving system with little flooding or wind concern and about 0.50 to 0.75 inch of rain."
+      "text": "Friday stays mild, with highs in the upper 50s, before the next frontal system, fed by a storm system that comes ashore in Southern California Tuesday night, arrives late Friday into the start of the weekend, likely bringing rain Friday night. It's too far out for details, but forecasters expect another fast-moving system with little flooding or wind concern and about 0.50 to 0.75 inch of rain."
     }
   ],
-  "coast": "A Gale Warning runs until 10 PM tonight for the harbor, bays and Long Island Sound, and until 1 AM Tuesday for the ocean waters, with gusts peaking around 40 mph this afternoon and ocean seas of 8 to 10 feet. After it ends, a Small Craft Advisory may be needed on the ocean into Tuesday for lingering 5-foot seas, then calmer conditions are expected until the next system arrives at the end of the week.",
+  "coast": "A Gale Warning runs until 10 PM tonight for the harbor, bays and Long Island Sound, and until 1 AM Tuesday for the ocean waters, with the strongest winds this afternoon (gusts peaking around 40 mph) and ocean seas of 8 to 10 feet. After it ends, a Small Craft Advisory may be needed on the ocean into Tuesday for lingering 5-foot seas, then calmer conditions are expected until the next system arrives at the end of the week into the weekend.",
   "watch_for": [
     "West-northwest gusts around 40 mph this afternoon, with an isolated 45 mph gust possible",
     "Timing and rainfall from the late-week system Friday night into Saturday"
   ],
-  "confidence": "Forecasters are confident in today's rain and wind (and that gusts stay below advisory levels) and in the dry midweek stretch, but say it's too early for details on the late-week system."
+  "confidence": "Forecasters are highly confident in today's gusty winds staying below advisory levels and in the dry midweek stretch, but say it's too early for specific details on the late-week rain."
 }
