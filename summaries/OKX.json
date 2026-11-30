@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "a9b0614d-0626-4a5a-b911-ae46c090fcdf",
-  "afd_issued": "2026-11-29T20:28:00Z",
-  "generated": "2026-11-29T21:25:03Z",
-  "headline": "About six hours of moderate rain late Sunday night into Monday morning (around an inch east of New York City) gives way to a windy Monday afternoon with gusts up to 40 mph, then a dry, sunny stretch that warms into the 60s by Thursday and Friday.",
+  "afd_id": "b82b1260-3d61-4245-9065-d8daf08de638",
+  "afd_issued": "2026-11-29T23:38:00Z",
+  "generated": "2026-11-30T00:25:46Z",
+  "headline": "A strong front brings about six hours of moderate rain late tonight into Monday morning, around an inch east of New York City, followed by a windy Monday afternoon and evening with gusts up to 40 mph, then a dry, sunny stretch that warms to the 60s by Thursday and Friday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "The rest of Sunday afternoon and evening stays dry around New York City, with light southwest to south winds. A strong front pushes in late Sunday night, bringing rain and south winds that ramp up with gusts of 15 to 25 mph, highest near the coast."
+      "text": "Dry this evening around New York City, then a moisture-rich front brings rain in after about 1 AM, with clouds lowering ahead of it. South winds ramp up late tonight with gusts of 15 to 25 mph, strongest near the coast. Thunder is unlikely."
     },
     {
       "title": "Short Term",
-      "text": "Monday morning brings about a six-hour period of moderate rain, possibly briefly heavy, though thunder is unlikely; totals are around an inch east of New York City, dropping to under half an inch well north and west, and the rain clears far eastern Long Island and southeast Connecticut around noon. Behind a cold front late Monday morning into early afternoon, winds swing to the west at 20 to 25 mph with gusts up to 40 mph, a bit weaker than earlier forecasts and short of Wind Advisory levels. It stays windy Monday afternoon and evening before winds ease overnight into Tuesday morning. High pressure brings plenty of sun and dry weather Tuesday and Wednesday, with Tuesday's highs only in the 40s, below normal."
+      "text": "Moderate, at times briefly heavy, rain falls for about six hours through the Monday morning commute, totaling around an inch east of the city and less than half an inch well north and west, before clearing the city by about 1 PM and far eastern Long Island and southeast Connecticut around noon. Behind the front, colder air arrives and winds swing to the west and northwest late Monday morning into the afternoon at 20 to 25 mph with gusts up to 40 mph, staying windy into the evening commute and easing overnight into Tuesday morning; gusts are expected to fall short of Wind Advisory levels and could come in a bit lower. High pressure then brings plenty of sun on Tuesday and Wednesday, with Tuesday's highs in the 40s, below normal, before a warming trend begins."
     },
     {
       "title": "Long Term",
-      "text": "A warming trend continues late in the week, with highs back around the 60s on Thursday and Friday. The next frontal system arrives late in the week into the start of next weekend, with rain possible by Friday; it looks like another quick-moving system with about 0.50 to 0.75 inch of rain and little concern for flooding or strong winds, though it is still too far out for specific details."
+      "text": "Dry weather continues through at least midweek, with highs climbing back to around the 60s on Thursday and Friday. The next front arrives late in the week into the start of next weekend, with rain possibly starting later Friday; long-range guidance points to 0.50 to 0.75 inches of rain and, as a fast-moving system, few flooding or wind concerns, though it is too far out for details."
     }
   ],
-  "coast": "Gale Warnings are in effect for all waters Monday: Long Island Sound, the bays and New York Harbor from 6 AM to 10 PM Monday, and the ocean waters from 6 AM Monday to 1 AM Tuesday. On the ocean, a southerly gale ahead of the cold front Monday morning (mainly the eastern waters) is followed by marginal westerly gales on all waters, with ocean seas peaking around 6 to 12 feet. Small-craft-level conditions may linger on the ocean into Tuesday morning, then calmer seas midweek, with the next chance of small-craft conditions at the end of the week into the start of next weekend.",
+  "coast": "Gale Warnings are in effect for all waters on Monday: from 6 AM to 10 PM for Long Island Sound, New York Harbor and the bays, and from 6 AM Monday to 1 AM Tuesday for the ocean waters. The ocean sees a southerly gale Monday morning ahead of the cold front, mainly over the eastern waters, followed by marginal westerly gales across all waters, with ocean seas peaking around 6 to 12 feet. Small-craft conditions likely linger on the ocean into Tuesday morning, calmer seas follow midweek, and small-craft conditions may return with the next front late in the week into next weekend.",
   "watch_for": [
-    "Gust strength Monday afternoon: up to 40 mph, and forecasters say winds may need to be nudged down further",
-    "Brief heavy downpours during Monday morning's rain",
-    "Timing and rain totals of the next system late this week into the weekend"
+    "Rain heaviest during the Monday morning commute, especially east of the city",
+    "Gusty west to northwest winds up to 40 mph Monday afternoon and evening",
+    "Timing of the next front late Friday into next weekend"
   ],
-  "confidence": "Forecasters are confident in Monday morning's rain and the dry, warming midweek stretch, somewhat less sure how strong Monday afternoon's winds will get, and say the late-week system is still too far out for specifics."
+  "confidence": "Forecasters made no significant changes and are confident in Monday's rain and wind timing, though winds may need to be nudged down; details of the late-week system are still too far out to pin down."
 }
