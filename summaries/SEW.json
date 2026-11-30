@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "f69252e2-52b1-40d0-826f-461cab313232",
-  "afd_issued": "2026-11-29T23:49:00Z",
-  "generated": "2026-11-30T00:25:46Z",
-  "headline": "A low-pressure system moving inland Monday brings a wet, gusty day with about an inch of rain in the lowlands, a Coastal Flood Warning for Puget Sound shorelines Monday morning, and a Flood Watch for the southern Olympic Peninsula and Hood Canal, before drier weather arrives Wednesday.",
+  "afd_id": "a1b0c8d9-9a41-471e-b87c-b0c2f6322f05",
+  "afd_issued": "2026-11-30T10:11:00Z",
+  "generated": "2026-11-30T11:26:18Z",
+  "headline": "A strong low-pressure system moves inland Monday with another 1 to 1.5 inches of rain in the lowlands, south-wind gusts of 40 to 50 mph near Puget Sound in the afternoon and evening, and high-tide coastal flooding Monday morning, before things calm down Tuesday and dry out briefly Wednesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Rain spreads across Western Washington this evening, including the Puget Sound lowlands and the Olympic Peninsula, with cloud bases lowering overnight and occasional reduced visibility in rain bands. Winds pick up late tonight from the east-northeast. A Flood Watch begins at 10 PM for the western and southern Olympic foothills, the Olympics, southern Hood Canal, Olympia and the southern Puget Sound area, the Willapa and Black Hills and the middle Chehalis valley."
+      "text": "Monday is wet and windy across Western Washington as a strong low moves inland: the interior lowlands, including the Puget Sound area and the north Olympic Peninsula, can expect another 1 to 1.5 inches of rain, with 1 to 2 inches along the coast. Winds turn south and get gusty in the south Sound this morning, then in the Seattle metro this afternoon and evening, with the strongest gusts of 40 to 50 mph near Puget Sound; Wind Advisories run until 10 PM for Olympia and the south Sound and from 1 PM to 10 PM for Seattle, Everett, Shoreline/Lynnwood, the Eastside, eastern Kitsap, Island County and the Pierce and south King lowlands. Heavy rain in the Olympics keeps the Skokomish River in Mason County running high with possible flooding, under a Flood Watch through Tuesday afternoon for the Olympics, the western and southern Olympic foothills, southern Hood Canal, Olympia and the south Sound, the Willapa and Black Hills and the middle Chehalis valley. Wind and rain ease late this evening as the storm moves north into British Columbia."
     },
     {
       "title": "Short Term",
-      "text": "Monday is wet and windy as the low moves inland, with about 1 to 1.25 inches of rain in the lowlands, 1 to 2 inches on the coast and 2 to 6 inches of snow in the Cascades. Winds turn south-southwest between about 10 AM and 1 PM with gusts of roughly 25 to 35 mph around the Sound, but exact wind speeds depend heavily on the low's track: one model brings stronger winds into northwest Washington and the interior, while another keeps the strongest winds down in Oregon. The Skokomish River in Mason County could reach minor flood stage Monday night into Tuesday, with no other rivers forecast to flood, and the Flood Watch runs through Tuesday afternoon. The low weakens quickly, leaving lingering light rain or showers on Tuesday."
+      "text": "Tuesday's showers stay mostly in the Cascades, helped by moist ocean air pushing inland and a convergence zone (a band where winds meet and squeeze out showers); snow levels drop to about 3,500 to 4,000 feet with a few inches of snow in the central and northern Cascades. Weak high pressure brings a brief break on Wednesday with a slightly cooler air mass: morning lows in the 30s, near freezing around the south Sound, and highs near 50. No river flooding is expected away from the Skokomish over the next 7 days."
     },
     {
       "title": "Long Term",
-      "text": "High pressure builds over the Pacific Northwest on Wednesday for a break in the rain, and the rest of the week looks generally drier. Storm systems are expected to split off offshore and head toward California later in the week, but they could clip Western Washington with some chances of rain."
+      "text": "The next Pacific storm passes to the southwest and south on Thursday and Friday, bringing a chance of rain to Western Washington as the leading edge of its milder, moist air clips the area. High pressure returns late Friday and into the weekend for mainly dry weather, with cooler lows in the 30s and highs in the 40s."
     }
   ],
-  "coast": "Lower air pressure and stronger winds raise the risk of widespread coastal flooding at high tide early this week, including moderate to major flooding along the inland waters; a Coastal Flood Warning runs 7 AM to 1 PM Monday for Seattle, Everett/Marysville, Shoreline/Lynnwood, eastern Kitsap County, Island and San Juan counties, the Pierce and south King lowlands, and the western Skagit and Whatcom lowlands, while no coastal flooding is expected on the Pacific coast. Small Craft Advisories are up for the central and western Strait of Juan de Fuca until noon Monday, Puget Sound and Hood Canal from noon Monday to 4 AM Tuesday, the coastal waters until 4 AM Tuesday, and the Grays Harbor Bar from 7 AM Monday to 4 AM Tuesday. The strongest winds are over the coastal waters, with occasional gusts to about 35 knots (40 mph) and a 35 to 50 percent chance of gale-force winds on the southern coastal waters, and seas building to 10 to 14 feet by Monday afternoon and staying elevated into early Thursday. Winds ease Tuesday, but weak systems may brush the waters later in the week.",
+  "coast": "Low pressure plus a high astronomical tide brings coastal flooding this morning: a Coastal Flood Advisory runs 7 AM to 1 PM for the eastern Strait of Juan de Fuca and the Port Townsend area, and a Coastal Flood Warning runs 7 AM to 1 PM for Seattle, Everett/Marysville, Shoreline/Lynnwood, eastern Kitsap, Island and San Juan counties, northern and southern Hood Canal, Olympia and the south Sound, the Pierce and south King lowlands, and the western Skagit, northwest Snohomish and western Whatcom lowlands. Another round of minor tidal overflow is possible on the inland waters with Tuesday morning's high tide. On the water, the strongest winds are on the coastal waters, with seas building to 10 to 14 feet by this afternoon and staying there into early Thursday; Small Craft Advisories run until 10 AM Tuesday for the coastal waters and the central and western Strait, noon today to 10 AM Tuesday for the eastern Strait, noon today to 4 AM Tuesday for Admiralty Inlet, Puget Sound and Hood Canal, and 7 AM today to 10 AM Tuesday for the Grays Harbor Bar. Winds ease Tuesday, but weak systems may brush the waters later in the week.",
   "watch_for": [
-    "The low's exact track Monday, which decides how strong the winds get in the interior lowlands",
-    "High-tide coastal flooding along Puget Sound shorelines Monday morning",
-    "Possible minor flooding on the Skokomish River Monday night into Tuesday"
+    "Gusts of 40 to 50 mph near Puget Sound this afternoon and evening",
+    "High-tide coastal flooding this morning, and possible minor overflow again Tuesday morning",
+    "Possible flooding on the Skokomish River through Tuesday"
   ],
-  "confidence": "Confidence is low on Monday's winds because models disagree on where the low comes ashore, higher on the rain totals and Wednesday's dry break, and only moderate on whether late-week systems clip the area."
+  "confidence": "The discussion gives no explicit confidence statement, but it speaks firmly about Monday's rain and wind and Wednesday's dry break, and is more tentative about rain chances Thursday and Friday."
 }
