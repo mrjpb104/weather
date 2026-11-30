@@ -1,27 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "8601c90a-e10c-41ca-95d3-a515d5ce1f4c",
-  "afd_issued": "2026-11-30T06:41:00Z",
-  "generated": "2026-11-30T07:25:27Z",
-  "headline": "The cold front and its showers clear east of Charlotte early Monday morning, leaving a breezy, dry day and a dry stretch through Thursday before another round of widespread rain arrives late Friday into early Saturday.",
+  "afd_id": "63977299-0ea5-4c37-a39b-5a7927b99673",
+  "afd_issued": "2026-11-30T11:31:00Z",
+  "generated": "2026-11-30T13:26:29Z",
+  "headline": "The cold front and its showers move east of the Charlotte area this morning, leaving dry, breezy weather that lasts through Thursday, with a cool Tuesday followed by above-normal warmth and a good chance of rain late Friday into early Saturday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Showers move east of the area before sunrise Monday, after a few spots in the mountains picked up a little over 1.25 inches; no flooding is expected and thunderstorms are unlikely. Around Charlotte and the rest of the lower terrain, gusty northwest winds die down shortly after sunrise, skies clear through the day and drier air moves in. In the mountains, gusts of 40 to 50 mph are possible through late morning, especially along the Blue Ridge Escarpment and higher peaks, with a Wind Advisory for Avery County and elevations above 3,500 feet in Yancey and Mitchell counties until noon; low clouds linger over the mountains."
+      "text": "Showers taper off from west to east this morning as the cold front moves out, and no thunderstorms or flooding are expected; rain totals have been modest, with only a handful of spots in the southern Blue Ridge Escarpment and far western North Carolina topping 1.25 inches. Around Charlotte, skies clear for much of the day, with northwest gusts around 20 mph this morning that fade by evening. In the mountains, gusts of 40 to 50 mph are possible along the Blue Ridge Escarpment and higher peaks through late morning, with a Wind Advisory until noon for Avery County and elevations above 3,500 feet in Yancey and Mitchell counties; mountain clouds linger before scattering this evening."
     },
     {
       "title": "Short Term",
-      "text": "Cool, dry high pressure settles over the region through the middle of the week, with temperatures slightly below normal on Tuesday. It stays dry through Thursday, with temperatures warming back above normal late in the week."
+      "text": "Cool, dry high pressure settles over the region from Tuesday through midweek, with winds turning northeast by Tuesday morning. Tuesday is a little cooler than normal, then temperatures warm above normal over the second half of the week. Dry weather continues through Thursday."
     },
     {
       "title": "Long Term",
-      "text": "Another low pressure system and cold front forms over the southern Plains on Thursday and approaches by Friday, with most long-range guidance bringing the front through late Friday into early Saturday. Widespread rain showers are likely, and expected rain amounts have increased with this update; some thunderstorms are possible, though confidence is lower since it is almost a week out. It will be warm enough for only rain, and above-normal temperatures continue into the weekend."
+      "text": "Another low-pressure system develops over the southern Plains on Thursday and approaches by the end of the week, with its cold front most likely crossing the area late Friday into early Saturday. Widespread rain showers are likely to near-certain with that front, and a few thunderstorms are possible, though confidence in storms is lower this far out. Temperatures stay warm enough for only rain, and above-normal warmth continues into the weekend."
     }
   ],
   "watch_for": [
-    "Mountain gusts of 40 to 50 mph through late Monday morning under a Wind Advisory",
-    "Widespread rain, possibly with thunderstorms, late Friday into early Saturday"
+    "Mountain gusts of 40 to 50 mph through late morning in the northern North Carolina mountains",
+    "Rain and possible thunderstorms with the cold front late Friday into early Saturday"
   ],
-  "confidence": "Forecasters are confident in the front clearing out Monday and the dry midweek stretch; confidence is lower in the details of the late-week system, especially any thunderstorms."
+  "confidence": "Forecasters made no major changes and are confident in the dry stretch through Thursday, with rain likely late Friday into Saturday but lower confidence in any thunderstorms."
 }
