@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "10a0f366-0a0e-4adb-8c5a-65c763466008",
-  "afd_issued": "2026-11-30T01:40:00Z",
-  "generated": "2026-11-30T02:25:40Z",
-  "headline": "Strong winds and mountain snow tonight into Monday morning, with 2 to 6 inches in Mono County's higher elevations around Mammoth Lakes and a Wind Advisory now extended to Reno, Carson City and Minden, followed by a colder storm Monday night into Tuesday with snow down to the foothills and likely travel impacts.",
+  "afd_id": "f7d5a5a7-6b9c-4130-a8bb-6eec9771303d",
+  "afd_issued": "2026-11-30T09:25:00Z",
+  "generated": "2026-11-30T10:25:26Z",
+  "headline": "After this morning's windstorm and light snow, a colder storm Monday night through early Wednesday focuses on Mono County Tuesday afternoon and night, with 6 to 12 inches possible along the Sierra crest near Mammoth Lakes and slick roads likely on Sierra passes.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Wind Advisories cover Mono County and the Tahoe area into Monday morning, with gusts up to about 85 mph along the Sierra crest; this evening the advisory was expanded to Reno, Carson City and Minden until 10 AM Monday, where valley gusts could reach 50 mph and wind-prone spots and western foothills near 65 mph, so secure any outdoor holiday decorations. Rain and snow showers continue tonight, with a 75 to 95 percent chance in the Sierra, 50 to 80 percent along the Sierra Front (Reno has a 60 to 80 percent chance of light rain roughly 9 PM to 4 AM, possibly with a few flakes but no accumulation) and 15 percent or less farther east. Snow levels fall from about 8,000 feet to 6,500 to 7,500 feet by Monday morning, so Sierra towns see rain mixing with snow overnight. By Monday morning, higher elevations of Mono County could get 2 to 6 inches (up to 9 to 10 inches on the highest peaks, with bursts of 1.5 to 2 inches per hour possible early Monday) and the Tahoe Basin's higher elevations 1 to 4 inches, so expect slick roads for the Monday morning commute."
+      "text": "Wind Advisories run until 10 AM Monday for Mono County and the Tahoe area, with gusts of 75 to 90 mph on the Sierra crest (as high as 115 mph on the highest ridges); the current storm's last snow adds about 2 to 6 inches in Mono County and 1 to 4 inches around Tahoe, falling mainly above 7,500 feet, so the highest passes could be slick for the Monday morning commute. In Reno, Carson City and Minden, a Wind Advisory runs until 10 AM with valley gusts of 40 to 50 mph and 55 to 65 mph in wind-prone spots along US-395. Showers fade by Monday afternoon, winds ease, and western Nevada valleys warm to the mid 50s to near 60. A deeper, colder storm then brings rain and snow to northeast California and the Tahoe Basin Monday evening, with much lighter winds this time."
     },
     {
       "title": "Short Term",
-      "text": "Showers end late Monday morning for a short break Monday afternoon, then a colder storm with much lighter winds brings a 60 to 90 percent chance of rain and snow Monday night into Tuesday morning, with snow levels dropping from 6,500 to 7,000 feet Monday evening to 5,500 to 6,500 feet by Tuesday morning. Late Tuesday afternoon, 40 to 80 percent chances shift to areas along and south of US-50, including Mono County; through Tuesday night there is a 20 to 30 percent chance of 4 inches at Mammoth Mountain and a 40 to 50 percent chance at Donner Pass, with 2 to 6 inches along the Sierra crest, and a winter weather advisory is possible. A narrow band of heavier snow could set up along I-80 from Truckee to Lovelock Tuesday morning and affect the commute, and Virginia City has a 50 to 70 percent chance of an inch or more. Tuesday is colder, with highs in the mid 30s to low 40s in Sierra towns and the mid 40s to low 50s in western Nevada valleys, and the storm moves out Wednesday morning."
+      "text": "Rain and snow spread to Reno and Carson City before dawn Tuesday, and a narrow band of heavier precipitation could set up along I-80 from Truckee to Lovelock Tuesday morning; with snow levels around 5,700 to 6,000 feet, snow will accumulate at Lake Tahoe and pass level, Virginia City and the higher west sides of Reno and Carson City could see slushy accumulations, and wet flakes are possible in Reno itself, so check traffic before heading out Tuesday morning. The storm then shifts south toward Mono County Tuesday afternoon and evening, with 6 to 12 inches possible along the Sierra crest there (up to 12 inches in southern Mono County, near Mammoth Lakes), versus a 50 percent chance of at least 2 inches near Donner Pass. Slick roads are likely across Sierra passes Tuesday morning and afternoon, and precipitation winds down Tuesday night into early Wednesday, with dry weather Wednesday."
     },
     {
       "title": "Long Term",
-      "text": "Thursday looks dry under a brief area of high pressure, before another storm brings a return of rain and snow late Thursday into Friday. Saturday may offer a short break, with another wintry storm possible by next Sunday. Temperatures keep trending colder and more impactful Sierra snow is possible, but the details of these late-week storms are still quite uncertain."
+      "text": "Dry weather continues through Thursday morning, then chances of rain and snow rise again Thursday afternoon into Friday as a pair of slow-moving storms approach the West Coast. Widespread precipitation looks likely Friday into Friday night, most likely in the Sierra and less so in western Nevada. Colder air with these storms could drop snow levels to around 4,500 to 5,500 feet, bringing another round of significant Sierra snow and possibly light accumulations on valley floors through the weekend."
     }
   ],
   "watch_for": [
-    "Damaging gusts up to 50 mph in Reno-area valleys and near 65 mph in foothills overnight into Monday morning",
-    "Possible winter weather advisory for Monday night–Tuesday; snow amounts still uncertain, including a possible heavy snow band on I-80 Tuesday morning",
-    "Late-week storms Thursday night through next Sunday could bring more significant Sierra snow"
+    "Snow totals near Mammoth Lakes Tuesday afternoon into Tuesday night, up to 12 inches in southern Mono County",
+    "A possible band of heavier snow along I-80 from Truckee to Lovelock, and wet snow in Reno, Tuesday morning",
+    "Colder storms Friday into the weekend that could bring snow down to 4,500 to 5,500 feet"
   ],
-  "confidence": "Forecasters are increasingly confident in strong winds tonight and fairly confident in the colder Monday night–Tuesday storm, though its snow totals remain uncertain, and confidence is low on the specifics of the storms Thursday through next weekend."
+  "confidence": "Forecasters are confident in this morning's winds and in Tuesday's colder storm and slick Sierra passes, less sure whether snow sticks in Reno-area valleys, and are still working out the details of the Friday-through-weekend storms."
 }
