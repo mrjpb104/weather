@@ -1,14 +1,14 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "dbc36194-7164-4c8b-b60f-8dd4b177be06",
-  "afd_issued": "2026-11-30T03:24:00Z",
-  "generated": "2026-11-30T04:24:57Z",
-  "headline": "After light rain tonight, a powerful winter storm Monday night through Wednesday morning could bring 2 to 4 inches of rain to the Los Angeles coast and valleys and 4 to 8 inches to the foothills and mountains, with possible life-threatening flooding, mudslides and burn-scar debris flows; a Flood Watch covers Santa Barbara, Ventura and LA counties from 1 AM to 10 PM Tuesday.",
+  "afd_id": "58fdc95e-060e-4db1-9a1f-831b5ecc1139",
+  "afd_issued": "2026-11-30T04:31:00Z",
+  "generated": "2026-11-30T06:25:27Z",
+  "headline": "After light rain tonight into Monday, a powerful winter storm Monday night through Wednesday morning could bring 2 to 4 inches of rain to the Los Angeles coast and valleys and 4 to 8 inches to the foothills and mountains, with possible life-threatening flooding, mudslides and burn-scar debris flows; a Flood Watch covers Santa Barbara, Ventura and LA counties from 1 AM to 10 PM Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "The first, weaker storm moves through later tonight, with light rain spreading south and east across the area and most places likely getting at least some measurable rain. Around Glendale, Burbank and LAX, light showers could begin as early as about 10 PM, and low clouds could arrive a couple of hours earlier or later than expected. Totals look to be a third of an inch or less, with the most in northwest San Luis Obispo County."
+      "text": "The first, weaker storm is already bringing light rain to San Luis Obispo and Santa Barbara counties, with a trace to a third of an inch so far along the Central Coast. Light rain spreads south through Ventura and Los Angeles counties overnight, and around Glendale and Burbank showers could begin as early as about 10 PM. Totals from this first storm by Monday afternoon will mostly be about a tenth to half an inch, with minimal impacts."
     },
     {
       "title": "Short Term",
@@ -19,11 +19,11 @@
       "text": "Thursday is a calm break under high pressure, with only a chance of a few very light afternoon or evening showers and highs in the upper 50s and 60s, near normal. Two more storms are likely, one Friday into Saturday and another on Sunday; the official forecast calls for half an inch of rain or less with each, but computer models disagree on their tracks and some show the potential for higher totals."
     }
   ],
-  "coast": "Surf stays at or near High Surf Advisory levels through the week, with possible minor tidal overflow at high tide, and the Tuesday–Wednesday storm brings another large west-northwest swell plus large south wind-driven waves that could bring high surf again. High tides drop to 5.5 to 6.0 feet by Wednesday, lowering the coastal flooding concern compared with recent events, though the storm's low pressure and onshore winds could still push water higher; tides climb back to 6.5 to 7.0 feet next weekend. Beaches have a 20 to 40 percent chance of thunderstorms Monday night and Tuesday, mainly south of Point Conception, with dangerous lightning, downpours, damaging gusts and small hail possible. On the water, conditions stay below Small Craft Advisory levels into Monday night; a Gale Watch runs late Monday night through Wednesday morning, with a 40 to 60 percent chance of gale-force winds across much of the waters Tuesday into Wednesday morning, squalls with lightning, small hail and possible waterspouts, and rough seas into Wednesday night, though the inner waters south of Point Conception likely calm down Wednesday morning.",
+  "coast": "Surf stays at or near High Surf Advisory levels through the week, with possible minor tidal overflow at high tide; a swell Monday and Monday night raises surf to near (but most likely below) advisory levels, and the Tuesday–Wednesday storm brings another large west-northwest swell plus large south wind-driven waves that could bring high surf again. High tides drop to 5.5 to 6.0 feet by Wednesday, lowering the coastal flooding concern compared with recent events, though the storm's low pressure and onshore winds could still push water higher; tides climb back to 6.5 to 7.0 feet next weekend. Beaches have a 20 to 40 percent chance of thunderstorms Monday night and Tuesday, mainly south of Point Conception, with dangerous lightning, downpours, damaging gusts and small hail possible. On the water, conditions stay below Small Craft Advisory levels through Monday night, with seas briefly near or above 10 feet in the outer waters Monday night; around 8 to 10 AM Tuesday south winds ramp up quickly over the southernmost waters (Gale Watch Tuesday morning through late Tuesday night), northwest gales hit the outer waters from Tuesday afternoon into Wednesday morning (Gale Watch), and the other nearshore waters get a Small Craft Advisory from 11 AM Tuesday to 3 AM Wednesday with a 30 percent chance of gale-force gusts. Thunderstorms over the water late Monday night through Tuesday night could bring lightning, erratic gusts, small hail and a small chance of waterspouts, seas build again Tuesday night through Wednesday night, and conditions calm late Wednesday night into Thursday, staying below advisory levels through Friday night.",
   "watch_for": [
     "Flood Watch from 1 AM to 10 PM Tuesday for Santa Barbara, Ventura and LA counties: flooded roads, mudslides and debris flows near burn scars",
     "Strong to locally severe thunderstorms Tuesday and Tuesday evening, with downpours up to 1.5 inches per hour and possible weak tornadoes",
     "Friday–Saturday and Sunday storms could bring more than the forecast half inch each"
   ],
-  "confidence": "Forecasters have good confidence in the timing and strength of the Monday night–Wednesday storm, with models trending wetter and stormier, moderate confidence in the exact timing of tonight's showers, and low confidence in the details of next weekend's storms."
+  "confidence": "Forecasters say the major Monday night–Tuesday night storm remains on track, with models in good agreement and trending wetter and stormier, moderate confidence in the exact timing of showers tonight, and low confidence in the details of next weekend's storms."
 }
