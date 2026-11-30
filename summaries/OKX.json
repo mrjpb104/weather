@@ -1,22 +1,22 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "2864ee52-db50-410d-9d2b-f6039f556ef7",
-  "afd_issued": "2026-11-30T18:23:00Z",
-  "generated": "2026-11-30T20:25:13Z",
-  "headline": "Gusty west-northwest winds with gusts of 30 to 40 mph last into this evening, then high pressure brings dry weather through early Friday with near-normal temperatures that warm somewhat late in the week before the next rain late Friday into Saturday morning.",
+  "afd_id": "85ddf532-eb89-4202-af49-15ed5a5eb64f",
+  "afd_issued": "2026-11-30T20:09:00Z",
+  "generated": "2026-11-30T21:25:00Z",
+  "headline": "Gusty west-northwest winds of 30 to 40 mph ease this evening, then high pressure keeps things dry through early Friday with near-normal temperatures that turn somewhat milder late in the week ahead of rain Friday night into Saturday morning.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "The morning rain has ended behind a cold front, and a second front this afternoon swings winds to the west-northwest around New York City and across the area at 15 to 20 mph with gusts of 30 to 40 mph; a brief isolated gust near 45 mph is possible. Winds start weakening after about 7 PM, with gusts ending roughly between 10 PM and 1 AM, and continue to ease late tonight as high pressure settles in."
+      "text": "The rain is over behind this morning's cold front, and a second front this afternoon has swung winds to the west-northwest around New York City and across the area at 15 to 20 mph with gusts of 30 to 40 mph; a brief isolated gust near 45 mph is still possible. Winds should start weakening after about 7 PM, with gusts ending roughly between 10 PM and 1 AM (possibly an hour or so off either way), and keep easing late tonight as high pressure settles in. Skies stay dry."
     },
     {
       "title": "Short Term",
-      "text": "High pressure builds in from the west Tuesday and Wednesday, keeping things dry with temperatures near normal for early December and a lighter west-northwest breeze around 10 mph on Tuesday. Light winds and clear skies will let temperatures drop efficiently the next few nights. On Thursday high pressure shifts offshore and temperatures begin to warm somewhat, with a southwest breeze gusting around 20 mph in the afternoon and evening."
+      "text": "High pressure builds in from the west Tuesday and Wednesday, keeping things dry with temperatures near normal for early December and a lighter west-northwest breeze around 10 mph on Tuesday. Light winds and clear skies will let temperatures drop efficiently the next few nights. On Thursday high pressure shifts offshore and temperatures warm somewhat, with a southwest breeze gusting around 20 mph in the afternoon and evening."
     },
     {
       "title": "Long Term",
-      "text": "Friday stays dry and somewhat milder through at least the early part of the day. The next frontal system, coming from a storm that moves into southern California on Tuesday, arrives Friday night into Saturday with rain that should end Saturday morning; it is too far out for specifics, but it looks like another fast-moving system with little flooding or wind concern, and long-range guidance continues to show about 0.50 to 0.75 inch of rain. West winds gust to about 25 to 30 mph on Saturday."
+      "text": "Friday stays dry and a bit milder through at least the early part of the day. The next frontal system, coming from a storm that moves into southern California late Tuesday, brings rain Friday night into Saturday that should end Saturday morning, with clearing possible Saturday afternoon. It is too far out for specifics, but it looks like another fast-moving system with little flooding or wind concern, and long-range guidance continues to show about 0.50 to 0.75 inch of rain; west winds gust to about 25 to 30 mph on Saturday."
     }
   ],
   "coast": "A Gale Warning runs until 10 PM tonight for the harbor, bays and Long Island Sound, and until 1 AM Tuesday for the ocean waters, with gusts generally peaking around 40 mph this afternoon and evening and ocean seas of 8 to 10 feet. A Small Craft Advisory may be needed on the ocean into Tuesday for lingering 5-foot seas, then calmer conditions hold until the next front late in the week into the weekend.",
@@ -24,5 +24,5 @@
     "Gusty winds of 30 to 40 mph into this evening, with a brief isolated 45 mph gust possible",
     "Rain amounts and timing for the Friday night–Saturday system"
   ],
-  "confidence": "Confidence is good for tonight's gusty winds and dry weather through early Friday, while details of the Friday night–Saturday system remain uncertain this far out."
+  "confidence": "Confidence is good for this evening's winds easing and dry weather through early Friday, while details of the Friday night–Saturday rain remain uncertain this far out."
 }
