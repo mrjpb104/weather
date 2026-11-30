@@ -1,28 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "a6df2476-de50-4b29-8d32-1a3553b0a265",
-  "afd_issued": "2026-11-29T23:28:00Z",
-  "generated": "2026-11-30T00:25:46Z",
-  "headline": "A fast-moving cold front brings a band of showers and a few possible lightning strikes tonight, with brief gusts up to 40 to 45 mph and a Wind Advisory for the northern North Carolina mountains, before dry weather settles in from Monday afternoon through Thursday.",
+  "afd_id": "8601c90a-e10c-41ca-95d3-a515d5ce1f4c",
+  "afd_issued": "2026-11-30T06:41:00Z",
+  "generated": "2026-11-30T07:25:27Z",
+  "headline": "The cold front and its showers clear east of Charlotte early Monday morning, leaving a breezy, dry day and a dry stretch through Thursday before another round of widespread rain arrives late Friday into early Saturday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Light showers are spreading northeast across the Carolinas and northeast Georgia this evening, followed by a band of steadier rain ahead of the cold front through the late evening, with low clouds around Charlotte. A few isolated lightning strikes are possible, and for about an hour just ahead of the rain band a few gusts of 40 to 45 mph could briefly reach the ground, though severe storms are not expected. The rain ends quickly in the early morning hours, and with the storm moving fast no flooding is expected; the highest totals, 1 to 1.5 inches, stay on the southern Blue Ridge escarpment. In the mountains, a Wind Advisory runs from midnight to noon Monday for Avery County and elevations above 3,500 feet in Yancey and Mitchell counties, with gusts of 40 to 50 mph possible along the escarpment and higher peaks."
+      "text": "Showers move east of the area before sunrise Monday, after a few spots in the mountains picked up a little over 1.25 inches; no flooding is expected and thunderstorms are unlikely. Around Charlotte and the rest of the lower terrain, gusty northwest winds die down shortly after sunrise, skies clear through the day and drier air moves in. In the mountains, gusts of 40 to 50 mph are possible through late morning, especially along the Blue Ridge Escarpment and higher peaks, with a Wind Advisory for Avery County and elevations above 3,500 feet in Yancey and Mitchell counties until noon; low clouds linger over the mountains."
     },
     {
       "title": "Short Term",
-      "text": "The front itself crosses the Charlotte area late Monday morning or early afternoon, with winds shifting slightly but skies improving, while low clouds may linger in the French Broad valley near Asheville Monday morning. Dry, quiet weather returns Monday afternoon as a large high-pressure system settles over the region. A shot of cooler air brings temperatures near normal on Tuesday, and a warming trend begins by midweek."
+      "text": "Cool, dry high pressure settles over the region through the middle of the week, with temperatures slightly below normal on Tuesday. It stays dry through Thursday, with temperatures warming back above normal late in the week."
     },
     {
       "title": "Long Term",
-      "text": "Dry weather lasts through Thursday as highs climb into the low to upper 60s for mid to late week. Another storm system tracking from the Plains toward the Ohio Valley and Great Lakes will likely bring more rain in the Friday to Saturday timeframe. Timing and strength still vary between models, and if the low tracks farther north with a longer flow of moisture ahead of it, the rain could come with more thunderstorms."
+      "text": "Another low pressure system and cold front forms over the southern Plains on Thursday and approaches by Friday, with most long-range guidance bringing the front through late Friday into early Saturday. Widespread rain showers are likely, and expected rain amounts have increased with this update; some thunderstorms are possible, though confidence is lower since it is almost a week out. It will be warm enough for only rain, and above-normal temperatures continue into the weekend."
     }
   ],
   "watch_for": [
-    "Brief strong gusts of 40 to 45 mph with the rain band tonight",
-    "Gusts of 40 to 50 mph in the northern mountains overnight into Monday morning",
-    "Timing and storm potential of the next system Friday into Saturday"
+    "Mountain gusts of 40 to 50 mph through late Monday morning under a Wind Advisory",
+    "Widespread rain, possibly with thunderstorms, late Friday into early Saturday"
   ],
-  "confidence": "Forecasters have good confidence in tonight's front and the dry stretch through Thursday, with a strong signal for rain Friday into Saturday but uncertain timing and strength for that system."
+  "confidence": "Forecasters are confident in the front clearing out Monday and the dry midweek stretch; confidence is lower in the details of the late-week system, especially any thunderstorms."
 }
