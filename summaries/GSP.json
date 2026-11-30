@@ -1,27 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "63977299-0ea5-4c37-a39b-5a7927b99673",
-  "afd_issued": "2026-11-30T11:31:00Z",
-  "generated": "2026-11-30T13:26:29Z",
-  "headline": "The cold front and its showers move east of the Charlotte area this morning, leaving dry, breezy weather that lasts through Thursday, with a cool Tuesday followed by above-normal warmth and a good chance of rain late Friday into early Saturday.",
+  "afd_id": "bd3d0506-9271-49a7-a025-eb4c86fe1ba2",
+  "afd_issued": "2026-11-30T18:00:00Z",
+  "generated": "2026-11-30T18:25:45Z",
+  "headline": "Dry weather with gradually warming temperatures lasts through Thursday around Charlotte and the region, then rain chances keep rising for Friday into early Saturday as an active, stormy pattern returns.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Showers taper off from west to east this morning as the cold front moves out, and no thunderstorms or flooding are expected; rain totals have been modest, with only a handful of spots in the southern Blue Ridge Escarpment and far western North Carolina topping 1.25 inches. Around Charlotte, skies clear for much of the day, with northwest gusts around 20 mph this morning that fade by evening. In the mountains, gusts of 40 to 50 mph are possible along the Blue Ridge Escarpment and higher peaks through late morning, with a Wind Advisory until noon for Avery County and elevations above 3,500 feet in Yancey and Mitchell counties; mountain clouds linger before scattering this evening."
+      "text": "Dry air has swept in behind last night's cold front, so skies are clear around Charlotte and most of the region, with only some lingering low clouds in the mountains near Asheville. Gusty winds continue this afternoon, then ease as high pressure settles in, leaving light to calm northeast winds and a chilly, clear night with efficient cooling."
     },
     {
       "title": "Short Term",
-      "text": "Cool, dry high pressure settles over the region from Tuesday through midweek, with winds turning northeast by Tuesday morning. Tuesday is a little cooler than normal, then temperatures warm above normal over the second half of the week. Dry weather continues through Thursday."
+      "text": "Tuesday brings a brief shot of cooler air, with highs around normal for early December. It stays dry as temperatures warm again Wednesday and Thursday, with highs back in the low to upper 60s by Thursday."
     },
     {
       "title": "Long Term",
-      "text": "Another low-pressure system develops over the southern Plains on Thursday and approaches by the end of the week, with its cold front most likely crossing the area late Friday into early Saturday. Widespread rain showers are likely to near-certain with that front, and a few thunderstorms are possible, though confidence in storms is lower this far out. Temperatures stay warm enough for only rain, and above-normal warmth continues into the weekend."
+      "text": "A busier pattern arrives late in the week: the storm now heading into southern California crosses the Southwest and southern Plains, then lifts across the Ohio Valley Friday, pulling deep moisture north from the Gulf and Atlantic and dragging a cold front toward the area. Rain chances ramp up quickly Friday into early Saturday morning and have increased since the last forecast, though the strength and track of the storm are still uncertain; muggier air arrives, but thunderstorm fuel looks limited, and forecasters will watch for any flooding or severe weather threat. Saturday likely turns warm, with highs in the 70s, the front may sag into the area briefly on Sunday, and another round of rain looks likely late Sunday into Monday as the active pattern continues."
     }
   ],
   "watch_for": [
-    "Mountain gusts of 40 to 50 mph through late morning in the northern North Carolina mountains",
-    "Rain and possible thunderstorms with the cold front late Friday into early Saturday"
+    "How much rain falls Friday into early Saturday, and whether any flooding or severe weather threat develops",
+    "Whether the front stalls near the area Sunday before the next rain late Sunday into Monday"
   ],
-  "confidence": "Forecasters made no major changes and are confident in the dry stretch through Thursday, with rain likely late Friday into Saturday but lower confidence in any thunderstorms."
+  "confidence": "Confidence is high in dry, warming weather through Thursday; models agree broadly on the Friday storm, but its strength, track and the cold front's progress remain uncertain."
 }
