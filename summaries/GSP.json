@@ -1,27 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "848cce62-4a91-4b64-9ed0-a397dfc3ea55",
-  "afd_issued": "2026-12-01T11:38:00Z",
-  "generated": "2026-12-01T12:26:21Z",
-  "headline": "Dry weather continues around Charlotte through Thursday with temperatures warming into the mid to upper 60s, before a wetter, warmer pattern brings rain Friday into early Saturday and again late Sunday into Monday.",
+  "afd_id": "a19bf7d0-1796-4730-9f66-32851f091f5b",
+  "afd_issued": "2026-12-01T19:30:00Z",
+  "generated": "2026-12-01T21:25:36Z",
+  "headline": "Dry weather continues around Charlotte through Thursday with temperatures warming to as much as 10 degrees above normal, before rain returns Friday and again Sunday into Monday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Dry high pressure stays in control around Charlotte and across the region, with mostly clear skies after a morning start a few degrees below normal. Highs this afternoon are near or slightly below normal with light northeast to east-northeast winds. Winds go light tonight under some high, thin clouds, and fog may form in mountain valleys and near lakes before daybreak Wednesday, after this morning's patchy freezing fog in those spots."
+      "text": "Dry high pressure stays in control around Charlotte and across the region this afternoon, with scattered high, thin clouds and a light east-northeast breeze. Tonight winds turn light or calm under mostly clear skies, letting lows fall to around 5 degrees below normal. Fog is expected again in the mountain valleys, and some patchy fog is possible near rivers and lakes elsewhere toward daybreak Wednesday."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday and Thursday stay dry as the high drifts off the Atlantic coast and winds turn southerly. Temperatures climb back above normal, with highs in the mid to upper 60s by Thursday. Rain from the next system may start moving in Thursday night."
+      "text": "Wednesday and Thursday stay dry as the high slides off the Mid-Atlantic coast and light southerly winds bring in milder air. Temperatures rise to a few degrees above normal Wednesday and up to 10 degrees above normal Thursday. Rain from the next storm system could begin moving in as early as Thursday night."
     },
     {
       "title": "Long Term",
-      "text": "A storm system and cold front pull in deep Gulf and Atlantic moisture, so rain chances ramp up quickly Friday and linger into early Saturday as the front moves through. How far the front gets is uncertain, but Saturday stays warm, with highs in the 70s across lower elevations including the Charlotte area. Any cooler air Sunday looks short-lived, as another storm from the Southern Plains sends the front back north as a warm front late Sunday into Monday, bringing more rain showers."
+      "text": "A cold front pulls a deep plume of Gulf and Atlantic moisture across the region Friday, so rain chances ramp up quickly; a few rumbles of thunder are possible, but a layer of cool air trapped near the ground against the mountains should keep the chance of severe storms low. Rain looks moderate at best, with the highest totals around an inch west of the I-26 corridor (Charlotte lies east of it), and it ends Saturday, followed by a brief dry spell Saturday and Saturday night. Another system brings rapidly rising rain chances Sunday continuing into Monday, with heavy rain and storms possible, though details are less certain that far out."
     }
   ],
   "watch_for": [
-    "Timing of rain Friday into early Saturday",
-    "Another round of rain late Sunday into Monday"
+    "Timing of rain Friday, which could start as early as Thursday night",
+    "Heavy rain and possible storms Sunday into Monday"
   ],
-  "confidence": "Forecasters are confident in dry, warming weather through Thursday; how far Friday's cold front pushes, and the details of the next system Sunday into Monday, are less certain."
+  "confidence": "Forecasters made no major changes and are confident in dry, warming weather through Thursday and Friday's moderate rain, with more uncertainty about how heavy the Sunday–Monday rain and storms will be."
 }
