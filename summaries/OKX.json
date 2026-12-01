@@ -1,14 +1,14 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "6ee2bfb0-3c74-481d-b0ae-157d5dc4576c",
-  "afd_issued": "2026-11-30T22:45:00Z",
-  "generated": "2026-12-01T00:28:00Z",
-  "headline": "Gusty winds die down tonight, leaving a dry, seasonably cool stretch through early Friday before a fast-moving front brings about half to three-quarters of an inch of rain Friday night into Saturday morning.",
+  "afd_id": "a25a87dd-4ad5-4d1a-ad04-b2964880cbc3",
+  "afd_issued": "2026-12-01T02:26:00Z",
+  "generated": "2026-12-01T03:25:45Z",
+  "headline": "Gusty winds die down overnight, leaving a dry, seasonably cool stretch through early Friday before a fast-moving front brings about half to three-quarters of an inch of rain Friday night into Saturday morning.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around New York City and the rest of the area, this evening stays windy, with sustained winds of 15 to 20 mph and gusts around 35 mph. The gusts should end by roughly 10 PM to 1 AM (give or take an hour or two), and winds keep easing overnight as high pressure settles in. Skies stay dry."
+      "text": "Around New York City and the rest of the area, this evening stays breezy, with sustained winds of 15 to 20 mph and gusts around 35 mph. The gusts should end by around 1 AM (give or take an hour or so), and winds keep easing overnight as high pressure settles in. Skies stay dry."
     },
     {
       "title": "Short Term",
@@ -16,12 +16,13 @@
     },
     {
       "title": "Long Term",
-      "text": "Thursday into Friday turns somewhat milder as high pressure shifts offshore and a ridge builds over the eastern U.S.; southwest gusts of 15 to 20 knots (roughly 17 to 23 mph) are possible Thursday afternoon and evening. It stays dry through early Friday, then a frontal system, fed by a storm that comes ashore in southern California Tuesday night and lifts northeast through the week, brings rain Friday night into Saturday morning, with longer-range guidance favoring 0.50 to 0.75 inch. It looks like a fast-moving system without flooding or wind concerns, though it could turn breezy Saturday with west gusts of 20 to 25 knots (roughly 23 to 29 mph) and clearing possible Saturday afternoon."
+      "text": "Thursday into Friday turns somewhat milder as high pressure shifts offshore and a ridge of high pressure builds over the eastern U.S.; southwest gusts of 15 to 20 knots (roughly 17 to 23 mph) are possible Thursday afternoon and evening. It stays dry through early Friday, then a frontal system, fed by a storm that comes ashore in southern California Tuesday night and lifts northeast through the week, brings rain Friday night into Saturday morning, with longer-range guidance favoring 0.50 to 0.75 inch. It looks like a fast-moving system without flooding or wind concerns, though Saturday could turn breezy with west gusts of 20 to 25 knots (roughly 23 to 29 mph) and clearing possible Saturday afternoon."
     }
   ],
-  "coast": "A Gale Warning runs until 10 PM this evening for Long Island Sound, the south shore bays, New York Harbor and Peconic and Gardiners Bays, and until 1 AM Tuesday for the ocean waters, with gusts peaking around 35 knots and ocean seas of 8 to 10 feet. Once the gale warning ends, a Small Craft Advisory may be needed on the ocean waters into Tuesday with lingering 5-foot seas. Conditions then stay below advisory levels until the next front moves through at the end of the week into the weekend.",
+  "coast": "The Gale Warning has ended: a Small Craft Advisory now covers Long Island Sound, the south shore bays, New York Harbor, Peconic and Gardiners Bays and the nearshore ocean waters until 6 AM Tuesday, while the outer ocean warning was simply canceled. The advisory may be extended into Tuesday for parts of the ocean because of lingering rough seas. Conditions then stay below advisory levels until the next front moves through at the end of the week into the weekend.",
   "watch_for": [
-    "Gusts around 35 mph until late this evening",
+    "Gusts around 35 mph until around 1 AM",
+    "Whether the Small Craft Advisory is extended into Tuesday for ocean waters",
     "Timing and rain totals for the Friday night–Saturday morning front (currently 0.50 to 0.75 inch)"
   ],
   "confidence": "Forecasters are confident in tonight's winds easing and dry, near-normal weather through early Friday, while specific details of the late-week system are still too far out to pin down."
