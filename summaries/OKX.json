@@ -1,28 +1,28 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "628d0a45-ed77-4e63-b783-68bd4cab8432",
-  "afd_issued": "2026-12-01T12:01:00Z",
-  "generated": "2026-12-01T12:26:21Z",
-  "headline": "High pressure keeps the New York area dry and increasingly mild through Friday, with highs reaching the low to mid 60s by Saturday before rain late Friday into Saturday morning and a wetter system Sunday night into Monday.",
+  "afd_id": "7c37c071-28a0-4b40-b61b-9790237d2ba6",
+  "afd_issued": "2026-12-01T14:36:00Z",
+  "generated": "2026-12-01T17:25:08Z",
+  "headline": "High pressure keeps the New York area dry and turning increasingly mild through most of Friday, with highs in the low to mid 60s Saturday after rain late Friday into Saturday morning, then a wetter system Sunday night into Monday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Dry weather continues across New York City and the region as high pressure builds in from the west. Temperatures run a few degrees above normal today, with west-northwest winds around 10 mph and occasional gusts to around 20 mph in the city through midday. Winds turn light tonight under mostly clear skies, letting temperatures drop off efficiently."
+      "text": "Tuesday stays dry across New York City and the region as high pressure builds in from the west, with temperatures a few degrees above normal. West-northwest winds around 10 knots (about 12 mph) this morning and afternoon turn light and variable tonight. Mostly clear skies and calm air will let temperatures drop off efficiently overnight."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday stays dry with temperatures closer to normal and light southerly winds developing in the afternoon, followed by another clear, chilly night. As the high slides offshore, southwesterly winds bring in milder air, and temperatures turn well above normal starting Thursday, with gusts of 15 to 20 mph Thursday afternoon and evening. Friday is mostly dry and mild, though rain could arrive a bit earlier than forecast in the afternoon."
+      "text": "Wednesday is dry with temperatures closer to normal, followed by another clear, chilly night. As the high slides offshore, southwesterly winds bring in milder air and temperatures turn well above normal starting Thursday, with gusts of 15 to 20 knots (roughly 17 to 23 mph) possible Thursday afternoon and evening. Friday is mostly dry and mild, though rain could arrive a little earlier than forecast in the afternoon."
     },
     {
       "title": "Long Term",
-      "text": "A frontal system brings rain late Friday into Friday night, ending by around daybreak Saturday or shortly after. Saturday is the warmest day, with widespread highs in the low to mid 60s before a cold front passes late in the afternoon, bringing west winds gusting 15 to 25 mph. Sunday is somewhat cooler but still above normal, and a second system Sunday night into Monday could bring more rain than the first, possibly up to half to three-quarters of an inch, followed by temperatures closer to normal."
+      "text": "A frontal system brings rain late Friday into Friday night, ending by daybreak Saturday or shortly after. Saturday is the warmest day, with widespread highs in the low to mid 60s before a cold front passes late in the afternoon, and west winds gusting 15 to 20 knots, occasionally near 25 knots (about 30 mph). Sunday is somewhat cooler but still above normal, and a second system Sunday night into Monday may combine with energy from the north to bring more rain than the first, possibly up to half to three-quarters of an inch, followed by temperatures closer to normal."
     }
   ],
-  "coast": "Small Craft Advisories end at 9 AM for eastern Long Island Sound, the eastern Long Island bays and ocean waters west of Fire Island Inlet, where northwest winds are still gusting 25 to 30 knots; rough seas linger on near-shore ocean waters east of Fire Island Inlet into late morning and early afternoon (advisories until noon and 3 PM there). Marginal small-craft conditions are possible on near-shore ocean waters east of Moriches Inlet Friday night into Saturday morning as the front passes.",
+  "coast": "Small Craft Advisories remain for near-shore ocean waters east of Fire Island Inlet—until noon from Fire Island Inlet to Moriches Inlet and until 3 PM from Moriches Inlet to Montauk Point—where hazardous seas linger into late morning and early afternoon after northwest winds gusting 25 to 30 knots. Advisories for eastern Long Island Sound, the eastern Long Island bays and ocean waters west of Fire Island Inlet were set to end at 9 AM. Marginal small-craft conditions are possible on near-shore ocean waters east of Moriches Inlet Friday night into Saturday morning as the front passes.",
   "watch_for": [
     "Rain possibly arriving earlier Friday afternoon than forecast",
     "How much rain the Sunday night–Monday system brings (possibly up to 1/2 to 3/4 inch)"
   ],
-  "confidence": "Forecasters are confident in dry, warming weather through Friday; the timing of Friday's rain is a little uncertain, and the Sunday night–Monday rain amounts depend on how two weather systems combine."
+  "confidence": "Forecasters are confident in dry, warming weather through most of Friday; the timing of Friday's rain is a little uncertain, and Sunday night–Monday rain amounts depend on how two weather systems combine."
 }
