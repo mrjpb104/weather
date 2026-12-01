@@ -1,27 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "14c09ccf-444f-4089-928a-02d9053b6935",
-  "afd_issued": "2026-11-30T23:21:00Z",
-  "generated": "2026-12-01T00:33:00Z",
-  "headline": "Dry, calm weather and gradual warming last through Thursday, then an active stretch brings rain chances Friday into early Saturday, unusually warm 70s Saturday, and another round of rain around Monday.",
+  "afd_id": "0a00687d-3f5a-4301-810c-3076ba1d41b9",
+  "afd_issued": "2026-12-01T05:37:00Z",
+  "generated": "2026-12-01T07:25:49Z",
+  "headline": "Dry weather and steady warming last through Thursday, then an active stretch brings rain Friday into early Saturday, warm 70s Saturday, and another round of rain late Sunday into Monday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around Charlotte and across the region, today's gusty northwest winds have already died down after sunset, leaving a light north to northwest breeze that turns northeast by daybreak. A large area of high pressure drifting from the Mississippi Valley toward the Appalachians keeps skies mostly clear aside from some thin high clouds, letting temperatures drop efficiently overnight. It stays dry."
+      "text": "Around Charlotte and across the region, a large area of dry high pressure keeps skies mostly clear, with just a few thin high clouds. After a morning a few degrees below normal, highs Tuesday reach near or slightly below normal, with light northeast breezes of about 5 to 9 mph. Winds go light and variable after sunset, and a little fog is possible in mountain valleys and near lakes before daybreak, though forecasters aren't confident it forms."
     },
     {
       "title": "Short Term",
-      "text": "Tuesday brings a brief shot of cooler air, with highs near normal for early December and light northeast winds that go calm around sunset. The dry air mass holds through Wednesday and Thursday even as a few weak disturbances pass overhead, and temperatures warm steadily, with highs back in the 60s by Thursday. Clouds and rain chances begin to increase Thursday night ahead of the next storm."
+      "text": "The dry high pressure stays in control through Thursday as it slowly drifts off the Atlantic coast, turning winds southerly. Temperatures warm back above normal day by day, with highs in the mid to upper 60s by Thursday. Clouds and rain chances begin to increase Thursday night ahead of the next storm."
     },
     {
       "title": "Long Term",
-      "text": "An active pattern returns as a storm now affecting southern California lifts through the Ohio Valley Friday, dragging a cold front toward the area and pulling deep Gulf and Atlantic moisture north; rain chances ramp up quickly Friday into early Saturday morning. The storm's strength and track are still uncertain, and while noticeably more humid air arrives, there should be little fuel for strong storms away from the coast — forecasters are watching for any trend toward a flooding or severe-weather threat. Saturday likely turns warm, with highs commonly in the 70s, before the front may briefly sag into the area Sunday with a short-lived cool-down; it then likely lifts back north as a warm front late Sunday into Monday, bringing another round of rain."
+      "text": "An active pattern returns as a storm moving out of the Southwest lifts through the Ohio Valley Friday, sending a cold front toward the area along with a deep plume of Gulf and Atlantic moisture; rain chances ramp up quickly Friday and linger into early Saturday. How far the front pushes through is uncertain, and Saturday is now trending a bit warmer, with highs in the 70s across the lower elevations. Any cool-down Sunday looks short-lived, and rain chances have increased for late Sunday into Monday as another storm moves out of the Southern Plains and the stalled front lifts back north as a warm front, bringing more showers."
     }
   ],
   "watch_for": [
-    "Trends in the strength and track of Friday's storm and whether any flooding or severe-weather threat develops",
-    "Timing of the front around Sunday and the next round of rain late Sunday into Monday"
+    "How far Friday's cold front pushes through and how much rain falls Friday into early Saturday",
+    "Increasing rain chances for the next system late Sunday into Monday"
   ],
-  "confidence": "Forecasters are confident in dry, gradually warming weather through Thursday and in models' general agreement on Friday's storm, but less sure of its strength and track and of how far the weekend front progresses."
+  "confidence": "Forecasters are confident in dry, gradually warming weather through Thursday, but less sure how far Friday's cold front progresses and how the weekend and early-next-week systems play out."
 }
