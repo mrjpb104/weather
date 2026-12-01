@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "bdd2f800-6032-449a-bc3b-b2b0bee78148",
-  "afd_issued": "2026-12-01T17:31:00Z",
-  "generated": "2026-12-01T19:26:32Z",
-  "headline": "Showers and breezy winds ease this afternoon, a weak system brings light rain and pass snow Wednesday night into Thursday, then a drier, chillier stretch runs through Saturday before possibly stormy weather returns next week.",
+  "afd_id": "723c9559-9c8b-4ad1-928c-9ef4baf5c364",
+  "afd_issued": "2026-12-01T22:07:00Z",
+  "generated": "2026-12-01T23:25:08Z",
+  "headline": "A brief dry, foggy break Wednesday gives way to light rain and pass snow Wednesday night into Thursday, a drier stretch Friday into the weekend, and a possibly stormy turn with heavy rain, mountain snow and strong winds as early as next Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Showers continue this morning as last night's low weakens and moves inland, while gusty south winds slowly ease and turn westerly this afternoon. That shift sets up a convergence zone (a band where winds collide and squeeze out heavier showers) over the central Puget Sound area this afternoon, sliding east into the Cascades this evening; with snow levels dropping to about 3,500 feet, there is a 60–70% chance of an inch or more of snow near Stevens Pass and the central Cascades by Wednesday morning. The Skokomish River, swollen by 4 to 5 inches of rain over the southern Olympics in two days, is in moderate flood and cresting this morning; it should fall tonight and drop below flood stage Wednesday night. Showers taper off overnight."
+      "text": "Showers from a convergence zone (a band where winds collide and squeeze out heavier showers) continue into this evening, mainly north of Snoqualmie Pass, and could leave a dusting of snow at Stevens Pass, though no significant problems are expected. Elsewhere, including the north Olympic Peninsula, showers wind down as weak high pressure builds in tonight. With recent rain and light overnight winds, expect a cloudy and foggy start Wednesday morning across western Washington."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday starts calmer, but another weak front brings rain to the coast as early as midday Wednesday, with the bulk of the rain crossing the region, including the north Olympic Peninsula and Puget Sound lowlands, Wednesday night into Thursday morning and showers lingering Thursday. Amounts are light: most places get less than half an inch, with the most along the Pacific coast. Snow levels of 3,500 to 4,000 feet bring chances of light snow at the higher passes, and it dries out by Thursday evening as the system drops south."
+      "text": "Wednesday brings a short break from the wet weather after the morning fog, before rain chances return to the coast Wednesday afternoon as the next system arrives. Rain in the lowlands, including the Puget Sound area and the north Olympic Peninsula, and snow in the mountains spread across the region late Wednesday into Thursday, with showers lingering through much of Thursday behind the front. Snow levels of 2,500 to 3,500 feet mean more light snow at the Cascade passes. The Skokomish River, which crested in moderate flood Tuesday morning after heavy rain in the southern Olympics, is now in minor flood and should drop below flood stage Wednesday night; no other river flooding is expected for now."
     },
     {
       "title": "Long Term",
-      "text": "High pressure brings drier weather from Thursday night through Saturday, along with cooler temperatures: highs in the mid 40s and lows in the low to mid 30s. A weak system may pass Sunday into early next week, though computer models disagree on its timing. Longer-range models increasingly show active weather returning Tuesday into the middle of next week, potentially with heavy rain, mountain snow and strong winds."
+      "text": "A stronger area of high pressure builds along the coast Friday, bringing drier weather to western Washington into the weekend, with only a few light showers, mainly in the mountains. A weak disturbance may bring more light rain on Sunday, then Monday looks drier again. Forecasters see a more active pattern arriving by the middle of next week that could bring heavy lowland rain, heavy mountain snow and strong winds as early as Tuesday, possibly with some local river flooding, though timing and details are still uncertain."
     }
   ],
-  "coast": "Minor tidal overflow is possible along inland Salish Sea shorelines around the late-morning high tide, with a Coastal Flood Advisory until 2 PM today for Seattle, Everett/Marysville, Shoreline/Lynnwood, eastern Kitsap, Island and San Juan counties, northern and southern Hood Canal, Olympia and the south Sound, the Pierce and south King lowlands, and the western Skagit, northwest Snohomish and western Whatcom lowlands; tides drop through the week and rising pressure lowers the risk of more coastal flooding. On the water, breezy conditions last into early afternoon with Small Craft Advisories until 4 PM for the Strait of Juan de Fuca (west, central and east), Admiralty Inlet, Puget Sound and Hood Canal, the coastal waters and the Grays Harbor Bar, then calmer conditions late today and tonight. Seas of 9 to 14 feet, steep at times, ease to 7 to 9 feet late this afternoon and 6 to 8 feet Wednesday, then build to 8 to 12 feet Thursday and likely stay there through the weekend; Thursday's front should bring less widespread marine advisories, and high pressure calms the waters into the weekend.",
+  "coast": "A Coastal Flood Advisory is in effect from 9 AM to 4 PM Wednesday for San Juan County, where minor coastal flooding is possible during Wednesday afternoon's high tide. Other Puget Sound and northern inland-water shorelines may come close to minor flood levels, but widespread problems aren't expected, and the coastal flood risk keeps dropping through the week as tides ease. On the water, today's breezy conditions calm this evening and overnight, with a Small Craft Advisory until 4 PM today for the Strait of Juan de Fuca, Admiralty Inlet, Puget Sound and Hood Canal, the Grays Harbor Bar and the coastal waters. Another low brings a new Small Craft Advisory for the Pacific coastal waters from 4 AM Wednesday to 10 AM Thursday, with gusts to about 21 knots and seas building to around 10 feet into Thursday; high pressure calms the winds over the weekend, though seas stay just above 10 feet.",
   "watch_for": [
-    "Skokomish River in moderate flood, cresting this morning and falling below flood stage Wednesday night",
-    "An inch or more of snow near Stevens Pass by Wednesday morning (60–70% chance)",
-    "Possible heavy rain, mountain snow and strong winds returning Tuesday into mid next week"
+    "Fog Wednesday morning across western Washington",
+    "Minor coastal flooding in San Juan County Wednesday afternoon (advisory 9 AM–4 PM)",
+    "Possible heavy rain, mountain snow, strong winds and river flooding starting as early as next Tuesday"
   ],
-  "confidence": "Forecasters say the near-term forecast is on track with no changes needed and are confident in Thursday's light rain and a drier, cooler weekend, but the timing of a weak Sunday system is uncertain and next week's stormy turn is only a growing possibility."
+  "confidence": "Forecasters are fairly confident in the brief Wednesday break, the light Wednesday-night-into-Thursday system and a drier Friday into the weekend, but the timing and details of next week's stormier pattern remain uncertain."
 }

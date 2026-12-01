@@ -1,29 +1,29 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": null,
-  "afd_issued": "2026-12-01T18:37:00Z",
-  "generated": "2026-12-01T19:26:32Z",
-  "headline": "A major storm is dumping heavy rain on Los Angeles County through this afternoon, with dangerous flooding, mudslides, burn-scar debris flows, damaging winds and possible thunderstorms, before drying out Wednesday.",
+  "afd_id": "33cc9c6c-4931-4152-8a79-bc714ab49141",
+  "afd_issued": "2026-12-01T22:25:00Z",
+  "generated": "2026-12-01T23:25:08Z",
+  "headline": "A strong storm is focusing moderate to heavy rain on Los Angeles County, including Glendale, through this evening, with dangerous flooding, damaging winds, many downed trees and possible thunderstorms before mostly dry weather Wednesday and Thursday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A powerful storm has slowed and is dropping heavy rain from southeastern Santa Barbara County into western Los Angeles County: over 7 inches has fallen in and around the Santa Monica Mountains and 3 to 5 inches is common, while southeast LA County has seen barely half an inch so far. Peak rain in LA County runs until about 4 PM, with heavier rain reaching southern LA County this afternoon; storm totals of 3 to 6 inches are common across LA, Ventura and southern Santa Barbara counties, with 6 to 12 inches in the favored south-facing foothills, and rates of 0.75 to 1.5 inches per hour (locally 2). There is a high risk of dangerous flooding on roads and streets, mudslides on canyon roads like Topanga, and debris flows in the Palisades, Eaton and Bridge burn areas under a Flood Watch until 10 PM, plus a 25–50% chance of thunderstorms (except in San Luis Obispo County) with damaging winds, small hail and possibly a brief tornado; gusty, shifting winds bring down trees, with Wind Advisories and High Wind Warnings until 2 PM. Rain rates should mostly fall below a quarter inch per hour by late afternoon, highs are well below normal in the 60s, lows tonight are mild in the low to mid 50s, and snow levels drop to 7,000–8,000 feet with several inches possible at resort level into Wednesday morning."
+      "text": "After soaking Ventura County since last night, the heaviest rain has shifted into Los Angeles County, where rain rates up to an inch per hour are expected through this evening around Glendale and the rest of the county. Dangerous flooding and wind damage, including many downed trees, are likely, and a severe thunderstorm or even a small tornado can't be ruled out until the storm passes later tonight; there's a 30–40% chance of thunderstorms through about 5 PM. A Flood Watch is in effect until 10 PM for much of the region. In Ventura County, where Thousand Oaks reported over 9 inches of rain and the Oxnard Plain about 5 inches, rain has eased, but streams and small rivers that overflowed remain a concern this evening."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday is dry after a few lingering morning showers, with clearing skies and highs warming into the mid 60s to lower 70s. Clouds return Thursday as a fast-moving, moisture-starved system brings a chance of rain, with rain likely on the Central Coast by the afternoon and highs dropping back into the 60s. Rain chances continue Friday morning (highest on the Central Coast), fade in the afternoon and end Friday evening, with totals mostly under a tenth of an inch for Thursday and Friday combined."
+      "text": "Wednesday looks dry as the storm moves away. A very weak system may bring very light rain Thursday afternoon and evening, but most of Thursday stays dry. Another weak storm is likely on Friday."
     },
     {
       "title": "Long Term",
-      "text": "Saturday is dry but cool, with highs only in the 60s across the coast and valleys. Another quick system brings a chance of rain Sunday, with amounts under a quarter inch and highs in the 60s. Monday looks cool and dry for now, though computer models don't agree well."
+      "text": "Saturday stays dry but cool, with highs only in the 60s across the coast and valleys, including Glendale. Another chance of rain spreads in on Sunday, though amounts look light, under a quarter inch, and clouds and rain hold highs in the 60s. Monday looks cool and dry, though computer models don't agree well on that day."
     }
   ],
-  "coast": "A large westerly swell plus big wind-driven seas bring high surf to west-facing beaches, with High Surf Advisories through 10 PM Wednesday for the Central Coast and the Ventura and LA county coasts, and a Beach Hazards Statement for elevated surf on the Santa Barbara South Coast through Wednesday evening; high surf may last through Friday, especially on the Central Coast and Ventura coast. High tides of 5.5 to 6 feet through Wednesday rise to 6.5 to 7 feet Thursday into the weekend; these are lower than recent tides, so coastal flooding concerns are reduced, though spots already hit by flooding and beach erosion remain vulnerable. Beaches have a 20–40% chance of thunderstorms through this evening, highest south of Point Conception, with lightning, downpours, damaging gusts and small hail. Ocean travel is dangerous through tonight with gale-force winds, steep choppy seas, possible waterspouts and Gale Warnings into Wednesday; outer-water seas peak at 14 to 16 feet, conditions drop below advisory levels Thursday, and there is a 50–70% chance of advisory-level winds and seas again Friday into Saturday.",
+  "coast": "A large westerly swell combined with big wind-driven seas brings high surf to west-facing beaches, with High Surf Advisories through 10 PM Wednesday for the Central Coast and the Ventura and LA county coasts, and a Beach Hazards Statement for elevated surf on the Santa Barbara South Coast through Wednesday evening; high surf may continue through Friday, especially on the Central Coast and Ventura coast. High tides of 5.5 to 6.4 feet through Wednesday rise to 6.5 to 7.4 feet Thursday into the weekend; these are lower than recent tides, so coastal flooding concerns are reduced, though spots already hit by flooding and beach erosion remain more vulnerable. LA County coastal areas have a 20–40% chance of thunderstorms through this evening, with dangerous lightning, heavy downpours, damaging gusts and small hail. Ocean travel is dangerous through tonight, with gusty winds, steep choppy seas and possible waterspouts; boats should stay in or seek safe harbor. A Gale Warning runs until 3 PM Wednesday for the outer waters, where seas peak at 15 to 17 feet, and a Small Craft Advisory covers the inner waters until 3 AM Thursday; conditions mostly drop below advisory levels Thursday, with a 50–70% chance of advisory-level winds or seas returning Thursday night or Friday into Saturday.",
   "watch_for": [
-    "Heavy rain reaching southern LA County this afternoon, with flooding and burn-scar debris flows until the Flood Watch ends at 10 PM",
-    "Thunderstorms through this evening with damaging winds, small hail and a possible brief tornado",
-    "Downed trees from gusty, shifting winds"
+    "Flooding and downed trees in LA County through this evening (Flood Watch until 10 PM)",
+    "Possible severe thunderstorm or small tornado until the storm passes tonight",
+    "Weak storms Friday and Sunday, with Sunday rain under a quarter inch"
   ],
-  "confidence": "Forecasters are confident in the major storm today and a dry Wednesday, but exact timing of heavy downpours through this evening is hard to pin down, and confidence drops by Monday, when models disagree."
+  "confidence": "Forecasters are confident the storm moves out tonight and conditions improve by Wednesday morning, while Monday's forecast is less certain because computer models disagree."
 }

@@ -1,27 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "64f9b389-98e1-4336-b03a-faec773780d1",
-  "afd_issued": "2026-12-01T11:02:00Z",
-  "generated": "2026-12-01T12:26:21Z",
-  "headline": "Light snow continues in the Mammoth Lakes area and southern Mono County today into early Wednesday, a dry, mild Wednesday follows, and a colder storm Thursday afternoon into Friday could bring snow to valley floors and slow travel.",
+  "afd_id": "6bfb4041-a646-4763-95a5-b9dc5be8a8c1",
+  "afd_issued": "2026-12-01T21:33:00Z",
+  "generated": "2026-12-01T23:25:08Z",
+  "headline": "After a dry, mild Wednesday, a colder, quick-moving storm brings rain and mountain snow from Thursday afternoon through Friday, including the Mammoth Lakes area, with slick Sierra travel and strong ridgetop winds.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "The storm's track well to the south is sparing the region its worst, but Mono County still gets periods of snow through very early Wednesday: 0 to 3 inches below 8,000 feet, 3 to 6 inches along the crest north of Mono Lake and 6 to 10 inches on the crest south of Mono Lake, with 1 to 3 inches possible at Mammoth's airport by this afternoon. Snow levels stay high around 6,500 to 7,500 feet today, dropping to 6,000 to 7,000 feet through Wednesday morning, and the best snow chances are 4 AM to 10 AM. Elsewhere, Lake Tahoe communities get up to an inch, Sierra passes 1 to 2 inches and the Tahoe crest 1 to 5 inches, with a 10–30% chance of up to an inch in Sierra Front foothills above 5,500 feet (Verdi, Galena, Virginia City) through 10 AM, while Reno-area valleys mostly see rain with little chance of any snow. Crest winds gust 25 to 35 mph from the southwest, turning north to northeast tonight."
+      "text": "Light rain and mountain snow showers continue this evening as a strong storm swings through southern California, possibly adding another 1 to 3 inches of snow on the highest peaks south of Tahoe, including the high country around Mammoth Lakes. Showers wind down later this evening. Overnight, winds pick up along Sierra ridges, with east to northeast gusts up to 60 mph."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday is dry and mild to cool under a brief area of high pressure, with light winds lasting into Thursday afternoon. A colder storm from the north Pacific then arrives Thursday afternoon, bringing renewed rain and mountain snow and travel impacts into Friday. The heaviest snow currently looks to fall Thursday, but some forecasts keep it going into Friday, and if precipitation lingers Friday, snow levels could drop to valley floors Friday morning and affect the morning commute."
+      "text": "Wednesday into Thursday morning brings a brief stretch of dry, mild weather, with possible freezing fog in northeast California and Sierra valleys early Thursday. A colder storm reaches northeast California and the Tahoe Basin late Thursday morning and spreads into Mono County, including Mammoth Lakes, and western Nevada Thursday afternoon and evening, with snow above 6,000–6,500 feet at first and snow levels falling to around 5,000–5,500 feet by early Friday. By Saturday there's a 50–70% chance of 6 inches or more of new snow along the Sierra crest, similar odds of 3 inches or more on Tahoe-area passes like Donner, Carson, Ebbetts and Mt. Rose Summit, and 1 to 3 inches possible at Truckee, lake level and Mono County communities along and west of US-395. It's not a major winter storm, but expect slick roads and poor visibility in the Sierra, especially during the Thursday evening and Friday morning commutes, plus ridgetop gusts of 60–80 mph; a fast-moving band of snow could also sweep across western Nevada valleys, including Reno, Carson City and Minden, sometime Friday, though its timing and location are very uncertain."
     },
     {
       "title": "Long Term",
-      "text": "The weekend looks cool and drier. Another system is possible Sunday into Monday, though current forecasts take it on a southern track that mostly misses the region again."
+      "text": "Drier and cooler weather is favored from Saturday afternoon into Sunday. Another system could pass Sunday evening into Monday on a more southerly track, bringing a low 10–20% chance of rain or snow to areas south of US-50, which includes Mono County."
     }
   ],
   "watch_for": [
-    "Timing and moisture of Thursday afternoon–Friday storm, including possible valley-floor snow for Friday's morning commute",
-    "Lingering snow in Mono County through early Wednesday morning"
+    "Slick Sierra roads and poor visibility during the Thursday evening and Friday morning commutes",
+    "A possible quick burst of snow in the Reno-Carson-Minden area sometime Friday (low confidence)",
+    "Freezing fog in Sierra valleys early Thursday"
   ],
-  "confidence": "Forecasters are fairly confident in today's light snow and a dry Wednesday, but uncertain about the timing and moisture of the Thursday–Friday storm and whether next week's system stays south."
+  "confidence": "Forecasters are fairly confident in the dry Wednesday and the Thursday-to-Friday storm, with a 50–70% chance of the stated snow amounts by Saturday, but have very low confidence in whether a snow band hits western Nevada valleys on Friday."
 }
