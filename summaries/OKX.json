@@ -1,28 +1,28 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "67dc92c6-287b-4301-bf0f-0e66baf56882",
-  "afd_issued": "2026-12-01T20:38:00Z",
-  "generated": "2026-12-01T21:25:36Z",
+  "afd_id": "9bafc233-4e1a-4246-af46-31c25d503ed1",
+  "afd_issued": "2026-12-01T23:08:00Z",
+  "generated": "2026-12-02T00:25:45Z",
   "headline": "Dry weather lasts through Friday afternoon and turns unusually mild late in the week, with a brief shot of rain Friday night and a stronger, windier rainstorm late Sunday into Monday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "High pressure building in from the west keeps New York City and the surrounding area dry with clear skies this afternoon, temperatures near normal and a west-northwest breeze around 10 knots (about 12 mph) that weakens into the evening. Tonight winds go light and variable under mostly clear skies, ideal conditions for temperatures to drop efficiently, so expect a chilly night."
+      "text": "High pressure building in from the west keeps New York City and the surrounding area dry, with temperatures near normal today. Tonight winds go light and variable under mostly clear skies, ideal conditions for temperatures to drop efficiently, so expect a chilly night with no advisories in effect anywhere in the area."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday stays dry with near-normal temperatures and a light southwest breeze under 10 knots in the afternoon, followed by another clear, calm and chilly night. As the high moves offshore, southwest winds pull in milder air and temperatures climb well above normal starting Thursday, with gusts of 15–20 knots (about 17–23 mph) possible Thursday afternoon and evening. Friday stays dry through the afternoon before a weak front brings a brief round of rain Friday evening into early Saturday; it could arrive a little earlier, Friday afternoon, since the system is moving quickly."
+      "text": "Wednesday stays dry with near-normal temperatures and a light southwest breeze under 10 knots (about 12 mph) near the coast in the afternoon, followed by another clear, calm and chilly night. As the high moves offshore, southwest winds pull in milder air and temperatures climb well above normal starting Thursday, with gusts of 15–20 knots (about 17–23 mph) possible Thursday afternoon and evening. Friday stays dry through most of the day before a weak front brings a brief round of rain Friday evening into early Saturday; it could arrive a little earlier, by late Friday afternoon, since the system is moving quickly."
     },
     {
       "title": "Long Term",
-      "text": "Rain ends by midday Saturday or shortly after, and Saturday is the warmest day, with highs widely in the lower to mid 60s before a cold front passes late in the afternoon, along with west gusts of 15–20 knots and occasionally 25 knots (about 17–29 mph). Sunday is somewhat cooler but still above normal. A stronger storm, a low from Colorado that deepens as it heads toward the Great Lakes, brings a better chance of widespread rain and a return of strong winds late Sunday into Monday; rainfall amounts are still uncertain because computer models differ on how much moisture it will tap."
+      "text": "Rain ends Saturday morning or by midday, and Saturday is the warmest day, with highs widely in the lower to mid 60s before a cold front passes late in the afternoon, along with west gusts of 15–20 knots and occasionally 25 knots (about 17–29 mph); low clouds may linger Saturday afternoon. Sunday is somewhat cooler but still above normal. A stronger storm, a low from Colorado that deepens as it heads toward the Great Lakes, brings a better chance of widespread rain and a return of strong winds late Sunday into Monday; rainfall amounts are still uncertain because computer models differ on how much moisture it will tap."
     }
   ],
   "coast": "The Small Craft Advisory was cancelled early as ocean waves have dropped below 5 feet, and conditions stay below advisory levels on all waters through Friday. Marginal small craft conditions are possible on the nearshore ocean waters east of Moriches Inlet Friday night into Saturday morning as the front moves through.",
   "watch_for": [
-    "Exact start time of Friday's rain, which could arrive Friday afternoon",
+    "Exact start time of Friday's rain, which could arrive by late Friday afternoon",
     "Rainfall amounts and strong winds with the late Sunday–Monday storm"
   ],
-  "confidence": "Forecasters made no significant changes and are confident in the dry, warming trend through Friday and the brief Friday night rain, but less sure how much rain the late Sunday–Monday storm will bring."
+  "confidence": "Forecasters are confident in the dry, warming trend through Friday and the brief Friday night rain, but less sure how much rain the late Sunday–Monday storm will bring."
 }
