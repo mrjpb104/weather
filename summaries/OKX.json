@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "c489d03c-5ef6-4476-b724-ff49395caa2c",
-  "afd_issued": "2026-12-02T18:20:00Z",
-  "generated": "2026-12-02T19:26:06Z",
+  "afd_id": "be2a49ab-337f-4227-9c49-14c038e68e37",
+  "afd_issued": "2026-12-02T20:30:00Z",
+  "generated": "2026-12-02T21:25:51Z",
   "headline": "Dry weather and a steady warm-up through Friday lead to a quick shot of rain Friday night, possible record warmth Saturday, then a stronger windy, soaking storm Sunday night into Monday night.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "New York City stays dry today with temperatures near normal. Tonight is partly cloudy with light winds, making for one more cool night: lows near 40 in the city and 25 to 30 inland outside the metro area and in the Long Island Pine Barrens."
+      "text": "New York City stays dry today with temperatures near normal as high pressure moves offshore. Tonight is partly cloudy with light winds, making for one more cool night: lows near 40 in the city and 25 to 30 inland outside the metro area and in the Long Island Pine Barrens."
     },
     {
       "title": "Short Term",
-      "text": "Thursday warms to above normal with highs in the mid 50s and a milder night, lows in the mid 30s to mid 40s, and Friday reaches the mid to upper 50s, about 10 degrees above normal, staying dry through the afternoon. A quick-moving system brings light to moderate rain Friday night into early Saturday morning, with a quarter to half an inch possible. Saturday turns unseasonably mild before a cold front late in the day, with widespread 60s (up to 20 degrees above normal) and possible daily record highs; the records for December 5 are 70 in Central Park, 72 at Newark, 69 at LaGuardia and 65 at JFK."
+      "text": "Thursday warms to above normal with highs in the mid 50s and a milder night, lows in the mid 30s to mid 40s, and Friday reaches the mid to upper 50s, about 10 degrees above normal, staying dry through the afternoon. A weak, quick-moving system brings light to moderate rain Friday night into early Saturday morning, with a quarter to half an inch possible. Saturday turns unseasonably mild before a cold front late in the day, with widespread 60s (up to 20 degrees above normal) and possible daily record highs; the records for December 5 are 70 in Central Park, 72 at Newark, 69 at LaGuardia and 65 at JFK."
     },
     {
       "title": "Long Term",
-      "text": "A stronger storm tracks to the north Sunday night into Monday night, with widespread rain of half an inch to an inch, locally more, and windy conditions both before and after it. Southeast winds could gust around 20 to 25 knots Sunday afternoon and 25 to 30 knots Sunday night, with rain Monday morning giving way to drier weather Monday afternoon as winds shift northwest and gust around 30 to 35 knots. Temperatures stay above normal until a cold front passes Monday night."
+      "text": "A stronger storm passes to the north Sunday night into Monday night, with widespread rain of half an inch to an inch, locally more, and windy conditions both before and after it. Southeast winds could gust around 20 to 25 knots Sunday afternoon and 25 to 30 knots Sunday night, then rain Monday morning gives way to drier weather Monday afternoon as winds shift northwest and gust around 30 to 35 knots. Temperatures stay above normal until a cold front passes Monday night."
     }
   ],
-  "coast": "Small craft conditions are possible but marginal on the ocean waters east of Moriches Inlet Friday night into Saturday. A better chance of small craft conditions comes Sunday night through Tuesday with strengthening southeast to south winds ahead of the stronger storm, and gale-force gusts over 34 knots may occur on most, if not all, waters from early Monday into early Tuesday.",
+  "coast": "Small craft conditions are possible but marginal on the ocean waters east of Moriches Inlet Friday night into Saturday as the first system passes. A better chance of small craft conditions comes Sunday night through Tuesday with strengthening southeast to south winds ahead of the stronger storm, and gale-force gusts over 34 knots may occur on most, if not all, waters from early Monday into early Tuesday.",
   "watch_for": [
     "Possible daily record highs Saturday",
     "Strong winds and half an inch to an inch of rain Sunday night into Monday night",
     "Gales on the coastal waters early Monday into early Tuesday"
   ],
-  "confidence": "Forecasters made no significant changes and are confident in dry weather through Friday, while the Sunday night to Monday system is still described as something that could bring heavier rain and wind."
+  "confidence": "Forecasters made no significant changes and are confident in dry weather through Friday; the Sunday night to Monday storm has model agreement on widespread rain, though it is still described as a system that could bring heavier rain and wind."
 }
