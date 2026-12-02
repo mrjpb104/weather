@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "d94a6055-9162-4270-8ccb-fe1b994767c8",
-  "afd_issued": "2026-12-02T10:34:00Z",
-  "generated": "2026-12-02T12:26:12Z",
-  "headline": "A quiet, mild Wednesday gives way to a colder storm that now arrives earlier, Thursday morning into Thursday evening, bringing rain and mostly light Sierra snow around Mammoth Lakes before a dry, warmer stretch this weekend.",
+  "afd_id": null,
+  "afd_issued": "2026-12-02T22:27:00Z",
+  "generated": "2026-12-02T23:25:46Z",
+  "headline": "A colder storm brings rain and mountain snow Thursday through Friday, with 1 to 4 inches on Sierra passes, slick roads for the Thursday evening commute and ridgetop gusts of 60 to 80 mph, before a dry weekend.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "The last few light rain and snow showers in the Sierra and far eastern Churchill and Pershing counties should end before sunrise, leaving a mild, dry day with light winds. Low clouds may linger all day in Sierra valleys from the Tahoe Basin down into parts of Mono County, including Mammoth Lakes, while western Nevada and northeast California valleys slowly clear this afternoon. Freezing fog is possible around Truckee tonight (40–60% chance)."
+      "text": "High pressure keeps today dry and mild across Mono County, including Mammoth Lakes, and the rest of the region, though it is gloomy for most. Tonight, clouds thin enough for areas of freezing fog to form in northeastern California and the Sierra valleys, including around Truckee from about midnight to 8 AM."
     },
     {
       "title": "Short Term",
-      "text": "The next, colder storm now arrives Thursday morning into early afternoon, earlier than expected yesterday, with most of the rain and snow falling Thursday afternoon and evening; snow levels start around 6,500 to 7,000 feet and drop below 5,000 feet by Thursday evening. Sierra snow amounts look light: a 50–70% chance of 6 inches along the Sierra crest, 30–60% for 3 inches on the passes, and 10–50% for 2 inches in Sierra communities like Mammoth Lakes and Virginia City, so expect renewed mountain travel slowdowns. Reno, Carson City and Minden have only a 5–15% chance of any snow by Friday morning, though roads that don't dry out Thursday night could be a problem for the Friday morning commute. East of US-95, snow keeps going through Friday night, with 2 to 5 inches possible on US-50 between Middlegate and New Pass and on US-359 south of Hawthorne from Alum Creek to the California line (40–80% chance of more than 4 inches, especially at New Pass), and Winter Weather Advisories may be needed Thursday night into Friday evening."
+      "text": "A band of rain and mountain snow ahead of a Pacific front reaches northeastern California and the Tahoe Basin mid-morning Thursday and spreads into Mono County and western Nevada in the late morning and afternoon, turning showery Thursday night and tapering off early Friday; the Sierra blocks most spillover into Reno and the Sierra Front until the front sweeps through Thursday afternoon and evening. A second front brings more showers Friday morning and afternoon before the storm leaves by Saturday. Expect 1 to 4 inches on Sierra passes and 3 to 6 inches along the Sierra crest (up to 8 on the highest peaks), with a 10% or lower chance of 6 to 12 inches, so plan for slick roads and poor visibility on mountain passes, especially during the Thursday evening commute; up to 2 inches is possible along US-50 in eastern Churchill County, and light snow may reach western Nevada valley floors Thursday night with little or no accumulation. Ridgetop winds gust 60 to 80 mph Thursday, affecting backcountry recreation and making flights bumpy."
     },
     {
       "title": "Long Term",
-      "text": "Skies clear across most of the region by late Friday afternoon and evening, and high pressure brings drier, warmer weather through the weekend and much of next week. A quick, weak system could bring a little rain or snow late Sunday into Monday, but chances are only 5–15% and, for now, limited to Mono County (including the Mammoth area) and southern Mineral County."
+      "text": "Dry weather is favored after Friday through the weekend and early next week, with freezing fog possible again some nights around Truckee. The only rain or snow chance is a low chance of showers in Mono County on Monday. Storms may return late next week, though confidence is low that far out."
     }
   ],
   "watch_for": [
-    "Thursday's storm timing (now earlier) and snow on Sierra passes and around Mammoth Lakes Thursday afternoon and evening",
-    "Possible slick roads for the Friday morning commute around Reno, Carson City and Minden",
-    "Possible Winter Weather Advisories east of US-95 (US-50 near New Pass) Thursday night into Friday evening"
+    "Slick roads and reduced visibility on Sierra passes Thursday into Friday, especially the Thursday evening commute",
+    "Ridgetop gusts of 60 to 80 mph Thursday for backcountry travelers",
+    "A low-chance outlier of 6 to 12 inches at pass level and on the crest"
   ],
-  "confidence": "Forecasters have only moderate confidence in Thursday's storm because its arrival time moved earlier, but are confident in today's quiet weather and the dry, warmer weekend."
+  "confidence": "Forecasters are confident in Thursday-Friday's storm being a modest snow producer and in a dry weekend, but have low confidence in storms returning late next week."
 }

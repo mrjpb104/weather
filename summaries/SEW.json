@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "34e4f8a0-952a-420e-aeb4-97a6b6e0093c",
-  "afd_issued": "2026-12-02T17:15:00Z",
-  "generated": "2026-12-02T19:26:06Z",
-  "headline": "A quick round of light rain and mountain snow moves in tonight into Thursday, followed by a dry, colder weekend before a potentially stormy, high-impact pattern arrives as early as Tuesday.",
+  "afd_id": "555888ad-7a0e-46d0-ac18-5f587b4d2c54",
+  "afd_issued": "2026-12-02T21:37:00Z",
+  "generated": "2026-12-02T23:25:46Z",
+  "headline": "Light rain and mountain snow move in tonight and linger as showers Thursday, then high pressure brings drier, seasonable weather into the weekend before a possible atmospheric river (a long plume of tropical moisture) arrives around Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Morning valley fog burns off around Sequim, Port Angeles and the Puget Sound lowlands, then clouds increase this afternoon ahead of the next storm, with highs in the mid to upper 40s after lows in the 30s to near 40. Showers begin along the coast this evening, and the best chance of rain area-wide is overnight into Thursday morning. The Skokomish River, in minor flood, is expected to drop below flood stage this afternoon."
+      "text": "Rain starts moving inland along the Pacific and north coasts this afternoon as a low pressure system pushes in, then fills in across western Washington tonight, including Sequim, Port Angeles and the Puget Sound lowlands, as a front passes through. Most of the moisture stays along the coast, so amounts elsewhere will be light; around Seattle rain should arrive roughly 2 to 4 AM Thursday."
     },
     {
       "title": "Short Term",
-      "text": "Rain is light, with most areas getting a quarter inch or less, and snow levels around 3,000 to 3,500 feet bring 1 to 2 inches to the Cascade passes. Rain and snow end Thursday evening. On Friday the storm slides south along the coast, leaving western Washington mostly dry as high pressure rebuilds."
+      "text": "Showers linger throughout the day Thursday, and snow levels of 2,500 to 3,000 feet bring 1 to 2 inches of snow to the Cascade passes. On Friday high pressure builds in as the storm slides south toward California; a few sprinkles are possible over higher terrain into Friday afternoon, but otherwise it dries out with lots of clouds and likely patchy fog Friday morning. Highs Friday are right around normal, in the upper 40s across the lowlands."
     },
     {
       "title": "Long Term",
-      "text": "High pressure brings dry weather Friday night and Saturday with colder nights; Saturday night into Sunday morning looks coldest, with many rural lowland spots dipping just below freezing. A weak system may brush the area Sunday, though some models keep it offshore, and Monday looks dry. By the middle of next week a more active, impactful pattern may bring heavy lowland rain, heavy mountain snow and strong winds as early as Tuesday, possibly with localized river flooding, though timing and details are still uncertain."
+      "text": "Saturday stays seasonable and drier under high pressure. Rain chances remain in the forecast Sunday, but the incoming front may fall apart before reaching the coast, which could keep things drier through Monday. A more active pattern is on track by Tuesday, with a potential atmospheric river that could bring heavy lowland rain, heavy mountain snow, strong winds and possibly localized river flooding, though it is currently aimed at British Columbia and the timing and details depend heavily on its track."
     }
   ],
-  "coast": "Right off Sequim and Port Angeles, a Small Craft Advisory covers the eastern Strait of Juan de Fuca from 4 PM today to 10 AM Thursday for winds of 20 to 30 knots tonight and overnight; the Pacific coastal waters are also under a Small Craft Advisory until 10 AM Thursday, with seas building to 8 to 10 feet by late this morning and 10 to 12 feet Thursday, easing back to 8 to 10 feet Friday and through the weekend as calmer high pressure settles in. The coastal flood threat keeps shrinking as tides lower toward the new moon: a Coastal Flood Advisory remains for San Juan County until 4 PM for minor tidal overflow at high tide, and other interior Salish Sea shores could see localized minor overflow around the late-morning high tide, though water levels are forecast to just miss flood thresholds.",
+  "coast": "Calmer waters this afternoon give way to building winds and seas as the storm approaches: a Small Craft Advisory covers the eastern Strait of Juan de Fuca (right off Sequim and Port Angeles) from 4 PM today to 10 AM Thursday for increasing southerly winds, and the Pacific coastal waters from Cape Flattery to Cape Shoalwater are also under a Small Craft Advisory until 10 AM Thursday. Coastal seas of 6 to 8 feet this afternoon build to 8 to 10 feet by Thursday morning and 10 to 12 feet by late Thursday, staying in that range through the weekend, so small-craft conditions may continue on the coast after winds ease Thursday afternoon. A Coastal Flood Advisory is in effect for San Juan County until 4 PM today, and wind and lower pressure could cause minor tidal overflow on San Juan shorelines again during Thursday's afternoon high tide; widespread coastal flooding elsewhere is not expected as tides keep lowering.",
   "watch_for": [
-    "A potentially stormy pattern as early as Tuesday with heavy lowland rain, heavy mountain snow, strong winds and possible river flooding",
-    "Freezing temperatures in rural lowlands Saturday night into Sunday morning",
-    "Whether Sunday's weak system reaches land or stays offshore"
+    "A possible atmospheric river around Tuesday with heavy lowland rain, heavy mountain snow, strong winds and possible river rises; its track is still uncertain",
+    "1 to 2 inches of snow on the Cascade passes through Thursday",
+    "Whether Sunday's front falls apart before reaching the coast"
   ],
-  "confidence": "Forecasters say tonight's light rain is on track, are less sure whether Sunday's weak system reaches land, and call the timing and details of next week's stormier pattern still somewhat uncertain."
+  "confidence": "Forecasters are fairly confident in light rain tonight and Thursday and drier weather Friday and Saturday, less sure about Sunday, and call next week's stormy pattern likely but its timing, track and details still uncertain."
 }
