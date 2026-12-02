@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "8be9314e-a161-4010-ade4-57a1ccb569e6",
-  "afd_issued": "2026-12-02T04:23:00Z",
-  "generated": "2026-12-02T05:24:51Z",
-  "headline": "A brief dry but foggy break Wednesday gives way to light rain and pass snow Wednesday night into Thursday, a drier stretch Friday into the weekend, and a possibly stormy turn with heavy rain, mountain snow and strong winds as early as next Tuesday.",
+  "afd_id": "546db294-1f11-42c5-9d9b-930c33fd2d32",
+  "afd_issued": "2026-12-02T10:14:00Z",
+  "generated": "2026-12-02T12:25:34Z",
+  "headline": "A light round of rain arrives tonight into Thursday before a dry, chilly stretch Friday through Monday, but forecasters are watching for a much stormier pattern with heavy rain, mountain snow and strong winds as early as next Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A few leftover showers along the King–Snohomish county line this evening are fading as the convergence zone (a band where winds collide and squeeze out heavier showers) weakens, and any lingering mountain showers could still leave a dusting of snow at Stevens Pass without significant problems. Across the north Olympic Peninsula and the Puget Sound lowlands, weak high pressure builds in tonight and starts a roughly 24-hour dry spell. With recent rain and light overnight winds, expect a cloudy and foggy start Wednesday morning across western Washington."
+      "text": "Wednesday starts cool and mostly dry, with temperatures in the mid to upper 30s early and patchy fog (mainly in southwest Washington valleys) burning off after sunrise. Clouds increase this afternoon ahead of the next system, with highs in the mid to upper 40s. Showers start along the coast this evening and spread across western Washington overnight, including Sequim, Port Angeles and the Puget Sound lowlands, with the best chance of rain late tonight into Thursday morning. Tides are low enough now that coastal flooding is fading: a Coastal Flood Advisory covers the San Juan Islands from 9 AM to 4 PM for minor flooding at high tide, and other interior Puget Sound and Strait shorelines could see spotty minor overflow around the late-morning high tide, though gauges are forecast to fall just short of flood levels."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday stays mostly dry after the morning fog, but light rain reaches the coast Wednesday evening and spreads across interior areas, including Sequim, Port Angeles and the Puget Sound lowlands, near or before daybreak Thursday. Showers linger through much of Thursday behind the front, and snow levels of 2,500 to 3,500 feet mean more light snow at the Cascade passes. The Skokomish River, which crested in moderate flood Tuesday morning after heavy rain in the southern Olympics, is now in minor flood and should drop below flood stage Wednesday night; no other river flooding is expected for now."
+      "text": "Rain is light Thursday morning, with most places getting about a quarter inch or less, and it ends Thursday evening. Snow levels around 3,000 to 3,500 feet mean the Cascade passes could pick up 1 to 2 inches of snow. Friday turns mostly dry as the storm slides south along the coast and high pressure rebuilds. The Skokomish River, in minor flood, is expected to drop below flood stage this afternoon, and no other river flooding is expected over the next week."
     },
     {
       "title": "Long Term",
-      "text": "A stronger area of high pressure builds along the coast Friday, bringing drier weather to western Washington into the weekend, with only a few light showers, mainly in the mountains. A weak disturbance may bring more light rain on Sunday, then Monday looks drier again. Forecasters see a more active pattern arriving by the middle of next week that could bring heavy lowland rain, heavy mountain snow and strong winds as early as Tuesday, possibly with some local river flooding, though timing and details are still uncertain."
+      "text": "High pressure keeps Friday night and Saturday dry with colder nights; Saturday night into Sunday morning looks like the coldest of the week, with many rural lowland spots dipping just below freezing. A weak system could bring some rain Sunday, though some computer models keep it offshore, and Monday is favored to be dry. By the middle of next week, possibly starting as early as Tuesday, a much more active pattern could bring heavy lowland rain, heavy mountain snow and strong winds, with localized river flooding not ruled out, but timing and details are still uncertain."
     }
   ],
-  "coast": "A Coastal Flood Advisory is in effect from 9 AM to 4 PM Wednesday for San Juan County, where minor coastal flooding is possible during Wednesday afternoon's high tide. Other Puget Sound and northern inland-water shorelines, including the Strait of Juan de Fuca, may come close to minor flood levels, but widespread problems aren't expected, and the coastal flood risk keeps dropping through the week as tides ease. On the water, this afternoon's breezy conditions have eased and should stay calm overnight. Another low brings a Small Craft Advisory for the Pacific coastal waters from 4 AM Wednesday to 10 AM Thursday, with gusts to about 21 knots and seas building to around 10 feet into Thursday; high pressure calms the winds over the weekend, though seas stay just above 10 feet.",
+  "coast": "Coastal waters are turning rough, with a Small Craft Advisory from 4 AM today until 10 AM Thursday for the outer coast from Cape Flattery to Cape Shoalwater; seas build to 8 to 10 feet by late this morning and 10 to 12 feet Thursday as the front moves through, then ease back to 8 to 10 feet Friday and through the weekend. Forecasters also flag the eastern Strait of Juan de Fuca for a Small Craft Advisory with winds of 23 to 35 mph (20 to 30 knots) tonight and overnight, which matters for boaters near Sequim and Port Angeles; other inland waters stay below advisory levels. Coastal flooding is limited to the San Juan Islands advisory today (9 AM to 4 PM), and calmer conditions return over the weekend as high pressure builds.",
   "watch_for": [
-    "Fog Wednesday morning across western Washington",
-    "Minor coastal flooding in San Juan County Wednesday afternoon (advisory 9 AM–4 PM)",
-    "Possible heavy rain, mountain snow, strong winds and river flooding starting as early as next Tuesday"
+    "A potentially much stormier pattern as early as next Tuesday: heavy lowland rain, heavy mountain snow, strong winds and possible river flooding",
+    "Below-freezing lows in rural lowlands Saturday night into Sunday morning",
+    "Whether Sunday's weak system reaches land or stays offshore"
   ],
-  "confidence": "Forecasters are confident in the brief Wednesday break (no changes were needed this evening), the light Wednesday-night-into-Thursday system and a drier Friday into the weekend, but the timing and details of next week's stormier pattern remain uncertain."
+  "confidence": "Forecasters are confident in tonight's light rain and the dry, cold weekend, less sure about Sunday's weak system, and uncertain about the exact timing and details of next week's stormier pattern."
 }

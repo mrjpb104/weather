@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "d346b906-3344-46e4-9333-cb090533bee1",
-  "afd_issued": "2026-12-02T06:58:00Z",
-  "generated": "2026-12-02T07:26:07Z",
-  "headline": "Tuesday's powerful, near-record-moisture storm keeps showers and thunderstorms going over the San Diego County coast and valleys tonight under a Flood Watch until 4 AM, with rain ending Wednesday morning and only modest chances of more rain late Thursday and Sunday night.",
+  "afd_id": "2a875263-2487-4463-b0c0-5f89d191a805",
+  "afd_issued": "2026-12-02T12:01:00Z",
+  "generated": "2026-12-02T12:25:34Z",
+  "headline": "Tuesday's record-setting storm is moving off into Arizona, with leftover showers ending by this evening, but another round of mostly light showers is likely from late tonight through Thursday night.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Showers and thunderstorms continue over San Diego County this evening, then gradually thin out and end from northwest to southeast late tonight into Wednesday morning, with more scattered and uneven additional rain. Storm totals through tonight are expected to reach 3 to 4 inches on the coast and western valleys, including Carlsbad (more than the whole December average in many coastal spots and near double in some), 2.5 to 3.5 inches in the mountains and inland valleys, and 0.50 to 1 inch in the lower deserts (up to 1.5 inches near the desert-facing mountain slopes); a Flood Watch covers the San Diego County coast, valleys, mountains, deserts and the Coachella Valley until 4 AM Wednesday, and the San Diego River is forecast to flood low-water crossings from about 7 PM, crest just above minor flood stage (just over 10 feet) after midnight, and keep those crossings flooded into Wednesday night. Any thunderstorm, most likely near the coast, can bring lightning, gusts of 50 to 60 mph and isolated brief tornadoes. Farther north, Orange County, the Inland Empire and the San Bernardino Mountains had a 75% or greater chance of widespread flash flooding (over 40% elsewhere), with 3.5 to 4.5 inches expected on the Orange County coastal plain and western Inland Empire (5 to 7 inches in the foothills north of I-10), 8 to 10 inches in the San Bernardino Mountains (over 12 inches west of Cajon Pass), and 2.5 to 6 inches in the high desert west of I-15, enough to send water down the Mojave River."
+      "text": "Showers keep fading today as Tuesday's storm moves into Arizona, mostly ending by evening; the last lingering showers are in southern San Diego County and the San Bernardino County mountains and deserts, and extra rain should mostly be a quarter inch or less. Clouds lift and break up by mid-morning around Carlsbad and the rest of the coast and valleys, though southwestern San Diego County keeps more clouds and a few isolated showers. Low clouds redevelop near the coast after about 10 PM, and chances for showers rise again late tonight as another storm moves in along the West Coast. Tuesday's rain topped the entire December average in one day at San Diego (2.15 inches vs. 1.67), Vista (2.16 vs. 1.94), Ramona, Riverside, Lake Elsinore, Palm Springs and Indio."
     },
     {
       "title": "Short Term",
-      "text": "Any leftover showers end Wednesday morning, and lighter west winds return for the daytime with generally improving skies, though clouds and fog may keep the coastal mountain slopes hidden through Wednesday. Dry weather is expected from late Wednesday into early Thursday. Another chance of rain arrives late Thursday into early Friday, but the chance of 1 inch or more from the coast to the mountains is mostly 35% or less."
+      "text": "Showers are likely at times Thursday through Thursday night before tapering off Friday, but this is a much weaker system: the chance of getting half an inch or more of rain is under 25%. Highs stay near normal at the coast and 5 to 10 degrees below normal inland through Friday, mostly in the 60s for the coast and inland valleys, mid 30s to mid 50s in the mountains, and mid to upper 60s in the lower deserts."
     },
     {
       "title": "Long Term",
-      "text": "After the late Thursday to early Friday system, another chance of rain comes around Sunday night into Monday. Again, the chance of an inch or more from the coast to the mountains is mostly 35% or less, so neither system looks anywhere near as wet as Tuesday's storm."
+      "text": "Daytime highs change little over the weekend, but nights turn colder, with lows mostly in the 40s across the coast and valleys, patchy frost in low-lying, wind-sheltered inland valley spots, more widespread frost in the Apple and Lucerne Valleys, and mid teens to mid 20s in the mountains above 6,000 feet. More showers, mostly light, are possible sometime from late Sunday into early Tuesday, followed by dry and warmer weather for the rest of next week."
     }
   ],
-  "coast": "Storm swell and strong onshore winds bring surf of 4 to 8 feet with sets up to 10 feet through Wednesday, under a High Surf Advisory for the Orange and San Diego County coasts until 10 PM Wednesday. Very low pressure and onshore winds are raising sea levels, which with the high surf could cause minor coastal flooding, especially around the early-morning high tides. Isolated thunderstorms are possible tonight, and waterspouts would become tornadoes if they move ashore. Offshore, the deep storm center brings strong, gusty winds that shift direction rapidly before easing early Wednesday; a Small Craft Advisory runs until 10 AM Wednesday within 10 miles of shore and until 10 PM Wednesday from 10 to 60 miles out, including San Clemente Island, with winds and seas staying elevated in the outer waters through Wednesday evening. After lighter west winds Thursday, stronger west-northwest winds Thursday night through Friday night will likely make boating hazardous again, followed by weaker northwest breezes Saturday.",
+  "coast": "Large swell keeps surf at 4 to 8 feet with sets up to 10 feet today under a High Surf Advisory for the Orange and San Diego County coasts until 10 PM tonight, with dangerous swimming conditions, beach erosion and minor coastal flooding, especially around the early-morning high tide. Offshore, winds ease this morning but pick back up in the outer waters later today; a Small Craft Advisory runs until 10 AM within 10 miles of shore and until 10 PM tonight from 10 to 60 miles out, including San Clemente Island. Lighter onshore winds follow tonight through Thursday morning, then the next system brings stronger winds and building seas late Thursday through Friday night, with no hazardous boating conditions expected over the weekend.",
   "watch_for": [
-    "Flash flooding and thunderstorms (lightning, 50–60 mph gusts, brief tornadoes near the coast) until showers end late tonight into Wednesday morning",
-    "San Diego River flooding low-water crossings from about 7 PM into Wednesday night; the crest could be higher and come sooner if more rain falls in the basin than forecast",
-    "Minor coastal flooding around the early-morning high tides through Wednesday"
+    "Another round of showers late tonight through Thursday night; heavier totals (half an inch or more) are possible but under 25% likely",
+    "Patchy frost in sheltered inland valleys this weekend, more widespread in the Apple and Lucerne Valleys",
+    "Timing of the light showers sometime late Sunday into early Tuesday"
   ],
-  "confidence": "Forecasters are highly confident in the heavy rain and flooding from this storm through tonight, expect more variable amounts in the lingering showers, and give only low odds (35% or less) of significant rain from the late-Thursday and Sunday-night systems."
+  "confidence": "Forecasters are confident today's showers wind down and that the Thursday system will be light, while the timing of the late Sunday to early Tuesday showers is still loose."
 }
