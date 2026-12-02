@@ -1,29 +1,28 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "2a875263-2487-4463-b0c0-5f89d191a805",
-  "afd_issued": "2026-12-02T12:01:00Z",
-  "generated": "2026-12-02T12:25:34Z",
-  "headline": "Tuesday's record-setting storm is moving off into Arizona, with leftover showers ending by this evening, but another round of mostly light showers is likely from late tonight through Thursday night.",
+  "afd_id": "a4acf383-3588-4ede-bde1-ea3333b2662e",
+  "afd_issued": "2026-12-02T18:24:00Z",
+  "generated": "2026-12-02T19:26:06Z",
+  "headline": "Tuesday's strong storm is moving off into Arizona and showers fade today, but a weaker system brings another round of mostly light showers from late tonight through Thursday night.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Showers keep fading today as Tuesday's storm moves into Arizona, mostly ending by evening; the last lingering showers are in southern San Diego County and the San Bernardino County mountains and deserts, and extra rain should mostly be a quarter inch or less. Clouds lift and break up by mid-morning around Carlsbad and the rest of the coast and valleys, though southwestern San Diego County keeps more clouds and a few isolated showers. Low clouds redevelop near the coast after about 10 PM, and chances for showers rise again late tonight as another storm moves in along the West Coast. Tuesday's rain topped the entire December average in one day at San Diego (2.15 inches vs. 1.67), Vista (2.16 vs. 1.94), Ramona, Riverside, Lake Elsinore, Palm Springs and Indio."
+      "text": "Showers keep decreasing today as Tuesday's storm moves into Arizona. Around Carlsbad and the rest of the coast and valleys, low clouds slowly thin out this afternoon, though San Diego County keeps more clouds and a few isolated light showers that may hang on, and mountain fog clears through the evening. Low clouds fill back in over the coast and valleys late tonight (roughly 10 PM to 4 AM) with high clouds arriving, and shower chances rise again late tonight as the next system moves in along the West Coast."
     },
     {
       "title": "Short Term",
-      "text": "Showers are likely at times Thursday through Thursday night before tapering off Friday, but this is a much weaker system: the chance of getting half an inch or more of rain is under 25%. Highs stay near normal at the coast and 5 to 10 degrees below normal inland through Friday, mostly in the 60s for the coast and inland valleys, mid 30s to mid 50s in the mountains, and mid to upper 60s in the lower deserts."
+      "text": "Scattered light showers spread over the coast and valleys Thursday morning (roughly 4 to 10 AM), and chances for showers continue through Thursday night before tapering off during Friday. This is a much weaker system than Tuesday's: the chance of getting half an inch or more of rain is less than 25%."
     },
     {
       "title": "Long Term",
-      "text": "Daytime highs change little over the weekend, but nights turn colder, with lows mostly in the 40s across the coast and valleys, patchy frost in low-lying, wind-sheltered inland valley spots, more widespread frost in the Apple and Lucerne Valleys, and mid teens to mid 20s in the mountains above 6,000 feet. More showers, mostly light, are possible sometime from late Sunday into early Tuesday, followed by dry and warmer weather for the rest of next week."
+      "text": "After Friday, the next chance for showers comes from a storm dropping in from the northwest sometime between late Sunday and early Tuesday, with mostly lighter rainfall. The discussion gives no further detail on the weekend or the rest of next week."
     }
   ],
-  "coast": "Large swell keeps surf at 4 to 8 feet with sets up to 10 feet today under a High Surf Advisory for the Orange and San Diego County coasts until 10 PM tonight, with dangerous swimming conditions, beach erosion and minor coastal flooding, especially around the early-morning high tide. Offshore, winds ease this morning but pick back up in the outer waters later today; a Small Craft Advisory runs until 10 AM within 10 miles of shore and until 10 PM tonight from 10 to 60 miles out, including San Clemente Island. Lighter onshore winds follow tonight through Thursday morning, then the next system brings stronger winds and building seas late Thursday through Friday night, with no hazardous boating conditions expected over the weekend.",
+  "coast": "A big swell keeps surf at 4 to 7 feet with sets up to 9 feet today under a High Surf Advisory for the Orange and San Diego County coasts until 10 PM tonight, bringing dangerous swimming conditions, beach erosion and minor coastal flooding, mainly around this morning's high tide. Offshore, high, steep seas of 8 to 12 feet (highest in the outer waters) and west winds gusting 20 to 25 knots continue through this evening, with a Small Craft Advisory until 10 PM for waters 10 to 60 miles out from San Mateo Point to the Mexican border, including San Clemente Island. Lighter onshore winds follow tonight through Thursday morning, then the next system brings stronger winds and building seas late Thursday through Friday night; no hazardous boating conditions are expected over the weekend.",
   "watch_for": [
-    "Another round of showers late tonight through Thursday night; heavier totals (half an inch or more) are possible but under 25% likely",
-    "Patchy frost in sheltered inland valleys this weekend, more widespread in the Apple and Lucerne Valleys",
-    "Timing of the light showers sometime late Sunday into early Tuesday"
+    "Another round of showers late tonight through Thursday night; half an inch or more is possible but under 25% likely",
+    "Possible light showers again sometime late Sunday into early Tuesday"
   ],
-  "confidence": "Forecasters are confident today's showers wind down and that the Thursday system will be light, while the timing of the late Sunday to early Tuesday showers is still loose."
+  "confidence": "This update is brief and gives no explicit confidence statement, but it treats Thursday's system as light and leaves the timing of the late Sunday to early Tuesday showers loose."
 }

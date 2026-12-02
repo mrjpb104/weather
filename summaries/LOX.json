@@ -1,29 +1,29 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "9d638026-6b4c-459d-aa2a-110509602364",
-  "afd_issued": "2026-12-02T10:54:00Z",
-  "generated": "2026-12-02T12:26:01Z",
-  "headline": "After Tuesday's soaking, LA County's last light showers clear out this morning, leaving a cool week with highs in the 60s, a little light rain Thursday evening, and gusty north winds Friday.",
+  "afd_id": "bbd45e17-8472-4deb-be05-7fb79b83955d",
+  "afd_issued": "2026-12-02T17:47:00Z",
+  "generated": "2026-12-02T19:26:06Z",
+  "headline": "Today turns dry and mostly sunny after Tuesday's record storm, with a little light rain Thursday evening, gusty north winds into the LA and Ventura valleys Friday, and cool, mostly dry weather after that.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Leftover showers from Tuesday's storm are still spinning across Los Angeles County, including the Glendale area, early this morning, but they are light and should add up to no more than a quarter inch. Skies start clearing mid-morning and should be mostly sunny by afternoon, with highs mostly in the mid to upper 60s and a few spots near 70. San Luis Obispo, Santa Barbara and Ventura counties stay dry and partly cloudy at most, and tonight is dry as a brief stretch of high pressure passes through."
+      "text": "Leftover light showers in Los Angeles County this morning should add up to no more than a quarter inch, then skies clear from mid-morning and the Glendale area and the rest of the region turn mostly sunny by afternoon, with highs mostly in the mid to upper 60s and a few spots near 70. Santa Barbara, San Luis Obispo and Ventura counties stay dry and partly cloudy at worst. Storm impacts will linger for several days in hard-hit areas, especially Ventura County, and Lancaster's 4.67 inches on Tuesday (shattering its daily record of 0.22 and all-time record of 2.46) has likely caused significant Antelope Valley impacts not yet reported. Tonight is dry, with a 20 to 30% chance of low clouds at the coast."
     },
     {
       "title": "Short Term",
-      "text": "A fast-moving, fairly dry storm brings clouds by mid to late morning Thursday, rain to the Central Coast in the afternoon, and light rain to most of the area, including LA County, Thursday evening; totals are only a tenth or two north of Point Conception and under a tenth of an inch to the south, with highs back in the 60s. Friday is mostly dry and partly cloudy, aside from a chance of showers on the north-facing slopes near the Kern County line, but strong north winds could reach advisory levels in some mountains and possibly in coast and valley spots below north-south passes and canyons. Highs Friday stay cool, mostly in the low to mid 60s, 4 to 8 degrees below normal."
+      "text": "Thursday clouds over by mid to late morning, followed by a chance of very light rain in the afternoon on the Central Coast and in the evening across most of the area: one to two tenths of an inch north of Point Conception and less than a tenth south of it, including Los Angeles. Friday is mostly dry and partly cloudy (a few showers are possible on north-facing slopes along the Kern County line), but gusty north winds are expected in the mountains and spilling into the LA and Ventura valleys and below north-south passes and canyons, and wind advisories will likely be needed. Highs stay in the 60s, mostly low to mid 60s on Friday, about 4 to 8 degrees below normal."
     },
     {
       "title": "Long Term",
-      "text": "Saturday is dry and mostly sunny, with highs up a few degrees but still mostly in the 60s. Another weak, dry storm passes Sunday with low rain chances and no more than a tenth of an inch if any falls, and highs stay in the 60s, 3 to 6 degrees below normal. Computer models still disagree somewhat on early next week, but most point to mostly clear, dry weather with light to perhaps moderate offshore winds and a degree or two of warming each day."
+      "text": "Saturday is dry and mostly sunny, with highs up a few degrees but still mostly in the 60s. Another weak, fast-moving, moisture-starved storm passes Sunday with low rain chances, a tenth of an inch at most, and possibly not many clouds; highs stay in the 60s, 3 to 6 degrees below normal. Early next week is less certain, but most computer model runs point to mostly clear, dry weather with weak to perhaps moderate winds blowing from inland toward the coast and highs warming 1 to 2 degrees each day."
     }
   ],
-  "coast": "A large west swell plus building northwest wind waves keep surf high through this evening, with High Surf Advisories until 10 PM for the Central Coast and the Ventura and Los Angeles County beaches and a Beach Hazards Statement for the Santa Barbara South Coast; there's a 30% chance high surf continues through Friday, especially on the Central Coast and Ventura County coast. High tides of 6.5 to 7.4 feet Thursday into the weekend are lower than recent ones, so coastal flooding is less of a concern, though beaches already damaged by flooding and erosion are more vulnerable. Offshore, a Gale Warning runs until 3 PM today for the outer waters with seas peaking at 15 to 17 feet, and a Small Craft Advisory covers the inner waters until 3 AM Thursday. Conditions ease Thursday, then there's a 50–70% chance of hazardous small-craft winds and seas again Thursday night through Saturday, with rough seas lingering in the outer waters into Monday.",
+  "coast": "A large westerly swell plus building northwest wind waves bring high surf through late this evening, with High Surf Advisories until 10 PM for the Central Coast and the Ventura and LA county beaches and a Beach Hazards Statement for the Santa Barbara South Coast; there is a 30% chance high surf continues through Friday, mainly on the Central Coast and Ventura County coast. High tides rise to 6.5 to 7.4 feet Thursday into the weekend, lower than the recent ones, so coastal flooding is less of a concern, though beaches already hit by flooding and erosion are more vulnerable. Offshore, Small Craft Advisories run through tonight (outer-water seas peaking at 15 to 18 feet today); after a brief break, small-craft-level winds and steep, choppy seas return Thursday afternoon through at least Friday, including the waters south of Point Conception, with a 30% chance of gale-force winds in the outer waters Thursday night. Inner waters south of Point Conception calm down Saturday through Monday night, while outer-water seas rapidly build again early Monday.",
   "watch_for": [
-    "Gusty, possibly advisory-level north winds Friday, especially below passes and canyons",
-    "Light rain Thursday evening (under a tenth of an inch south of Point Conception)",
-    "High surf possibly lingering through Friday on the Central Coast and Ventura County coast (30% chance)"
+    "Gusty north winds Friday reaching the LA and Ventura valleys; wind advisories are likely",
+    "Lingering storm impacts in Ventura County and the Antelope Valley over the next several days",
+    "A 30% chance high surf continues through Friday on the Central Coast and Ventura County coast"
   ],
-  "confidence": "Forecasters are confident in today's clearing and the light Thursday rain, moderately confident in the marine forecast, and less sure about early next week, though most models favor dry weather."
+  "confidence": "Forecasters have good confidence in today's clearing and in Thursday's rain staying light, while agreement on early next week is still not great."
 }

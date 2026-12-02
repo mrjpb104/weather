@@ -1,28 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "38ee7ee2-1e58-43ee-93ae-f5edbb69f47f",
-  "afd_issued": "2026-12-02T11:20:00Z",
-  "generated": "2026-12-02T12:26:25Z",
-  "headline": "Quiet and slightly warmer than normal through Thursday, then an unsettled stretch begins with rain Friday, a mild break Saturday with highs likely in the 70s around Charlotte, and a second, potentially heavier rain Sunday into Monday before cooler air returns.",
+  "afd_id": "289cc628-73f5-4b08-97c0-86e77e1c9b5e",
+  "afd_issued": "2026-12-02T18:25:00Z",
+  "generated": "2026-12-02T19:26:06Z",
+  "headline": "A mild, quiet Thursday gives way to an unsettled stretch, with widespread showers Friday and a potentially heavier, more impactful rain on Sunday before cooler air arrives Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "High pressure keeps Wednesday quiet across the Charlotte area and the rest of the region, with mostly clear skies, light east-southeast breezes and highs a little above normal. Some high, thin clouds drift in later today, and winds go calm tonight; any fog or low clouds should be confined mainly to mountain valleys and possibly spots near lakes and rivers around daybreak."
+      "text": "Quiet weather continues around Charlotte and across the region, with lows near normal tonight. High clouds thicken overnight; patchy fog or low clouds are possible but now look less likely, even in the usual mountain valleys."
     },
     {
       "title": "Short Term",
-      "text": "Thursday stays dry and turns warmer, with mid-level clouds arriving by morning. Rain chances rise Thursday night in the west, especially along the south-facing Blue Ridge Escarpment, then spread and increase through Friday; Friday could end up a few degrees below normal if rain falling into the dry air locks in cool air east of the mountains, but precipitation should be all rain, and a few embedded rumbles of thunder can't be ruled out, which could briefly make rain heavier. Rain mostly ends late Friday night, though showers may linger near the Tennessee border into Saturday, and Saturday turns much warmer than normal, likely into the 70s in many places east of the mountains, including Charlotte."
+      "text": "Thursday stays dry and mild, with highs up to 10 degrees above normal, and rain could begin as early as Thursday night. Widespread showers develop Friday, but amounts have been lowered: maybe an inch west of the French Broad Valley and along the Blue Ridge Escarpment near the Georgia–North Carolina–South Carolina border, and a quarter inch or less along and east of the I-26 corridor, including Charlotte. A few rumbles of thunder are possible with locally heavier rain, and showers taper off Friday night, though a few spotty showers could linger Saturday as highs turn warmer."
     },
     {
       "title": "Long Term",
-      "text": "Rain chances climb again Sunday ahead of a deeper, stronger storm, peaking Sunday night and tapering off Monday, and this second system looks like a slightly greater heavy-rain concern than Friday's, especially if it tracks through the Ohio Valley as several computer models suggest. Rain is very likely, but forecasters still have low confidence in specific impacts because models disagree on how fast the storm strengthens and exactly where it tracks. Temperatures stay mild through Monday, then more seasonable air returns Monday night and Tuesday, and it's not yet clear whether snow showers could develop in the mountains Monday night."
+      "text": "Sunday's storm has more potential for impacts, though forecast models differ: widespread rain is expected, some heavy rain is possible with more moisture in the air than Friday, and the atmosphere could be unstable enough for thunderstorms. Rain continues Sunday night and tapers off Monday. Temperatures stay above normal through Monday, then cooler air brings seasonable temperatures Tuesday and Wednesday."
     }
   ],
   "watch_for": [
-    "Heavy rain potential with the Sunday night into Monday storm",
-    "Possible embedded thunder with Friday's rain",
-    "Whether mountain snow showers develop Monday night as colder air arrives"
+    "Sunday's storm: possible heavy rain and thunderstorms, with impacts still uncertain",
+    "Friday's rain totals, highest in the mountains west of the French Broad Valley and lightest east of I-26"
   ],
-  "confidence": "Forecasters are confident in quiet weather through Thursday and in rain on Friday and again Sunday into Monday, but confidence in the details and impacts of the second storm is relatively low."
+  "confidence": "Forecasters have moderate confidence in widespread rain on Sunday but low confidence in its exact impacts, and they have trimmed Friday's rain totals."
 }
