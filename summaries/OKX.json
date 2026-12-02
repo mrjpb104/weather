@@ -1,18 +1,18 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "0198a488-ac30-4173-99eb-4794dc633929",
-  "afd_issued": "2026-12-02T11:39:00Z",
-  "generated": "2026-12-02T12:25:47Z",
-  "headline": "Dry and steadily warming through Friday, a quick quarter to half inch of rain Friday night, then near-record warmth Saturday with highs in the 60s before a stronger, windier storm brings more rain Sunday night into Monday night.",
+  "afd_id": "1ae41277-ee93-4fd3-94b6-c0ec97353434",
+  "afd_issued": "2026-12-02T14:49:00Z",
+  "generated": "2026-12-02T17:24:51Z",
+  "headline": "Dry and steadily warming through Friday, a quick quarter to half inch of rain Friday night, then a now-warmer Saturday with widespread 60s and possible record highs before a stronger, windier storm brings more rain Sunday night into Monday night.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "High pressure keeps Wednesday dry with near-normal temperatures and light winds, shifting from the northeast to the south-southwest this afternoon. Tonight looks clear and calm, letting temperatures drop to around 40 in New York City and 25 to 30 in the suburbs, inland areas and the Long Island Pine Barrens."
+      "text": "High pressure keeps Wednesday dry and sunny with near-normal temperatures and light winds, turning south-southeast this afternoon. Tonight looks clear and calm, letting temperatures drop to around 40 in New York City and 25 to 30 in the suburbs, inland areas and the Long Island Pine Barrens."
     },
     {
       "title": "Short Term",
-      "text": "Thursday and Friday stay dry as the high moves offshore and southwesterly winds bring in milder air, with Thursday afternoon turning a bit breezy (gusts around 15 to 20 mph) and Friday reaching about 10 degrees above normal. Rain moves in late Friday afternoon or Friday night and ends Saturday morning, totaling a quarter to half inch. Saturday turns unusually mild ahead of a cold front, up to 20 degrees above normal with widespread 60s and a chance of tying or breaking daily records (December 5 records: Central Park 70, Newark 72, LaGuardia 69, JFK 65, Islip 70, Bridgeport 62), along with west winds gusting to about 20 mph, occasionally near 30."
+      "text": "Thursday and Friday stay dry as the high moves offshore and southwesterly winds bring in milder air, with Thursday afternoon turning a bit breezy (gusts around 15 to 20 mph) and Friday reaching about 10 degrees above normal. Rain moves in late Friday afternoon or Friday night and ends Saturday morning, totaling a quarter to half inch. Saturday is now trending warmer: up to 20 degrees above normal ahead of a late-day cold front, with widespread 60s and possible daily records at a few sites (December 5 records: Central Park 70, Newark 72, LaGuardia 69, JFK 65, Islip 70, Bridgeport 62), plus west winds gusting around 20 mph, occasionally near 30."
     },
     {
       "title": "Long Term",
@@ -21,7 +21,7 @@
   ],
   "coast": "Boating conditions stay fine through Friday. Marginal Small Craft Advisory conditions are possible Saturday on the ocean waters east of Moriches Inlet as the front passes, and a better chance comes Sunday night, mainly on the ocean and the south shore bays, as southeast to south winds strengthen ahead of the bigger storm. No advisories are in effect now.",
   "watch_for": [
-    "Possible record highs on Saturday (Central Park's record is 70)",
+    "Possible record highs on Saturday, December 5 (Central Park's record is 70, Bridgeport's 62)",
     "Rain and gusty winds from the Sunday night to Monday night storm, with locally more than an inch of rain possible"
   ],
   "confidence": "Forecasters are confident in the dry, warming trend through Friday and the brief Friday-night rain, and there is some agreement among models on the half inch to an inch of rain from Sunday night into Monday night."
