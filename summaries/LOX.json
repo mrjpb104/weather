@@ -1,14 +1,14 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "1f0341f3-a227-4a11-a8c3-f4b46645e1b7",
-  "afd_issued": "2026-12-02T04:11:00Z",
-  "generated": "2026-12-02T05:24:51Z",
-  "headline": "Today's record-setting storm is winding down, with wrap-around showers over Los Angeles County, including Glendale, easing after midnight and ending around 3 AM, followed by mostly dry weather Wednesday and Thursday.",
+  "afd_id": "8f3c8329-e8f2-41c0-9b8e-6787926fcce7",
+  "afd_issued": "2026-12-02T05:51:00Z",
+  "generated": "2026-12-02T07:26:07Z",
+  "headline": "Tuesday's record-setting storm is winding down, with wrap-around showers over Los Angeles County, including Glendale, easing after midnight and likely ending around 3 AM, followed by mostly dry weather Wednesday and Thursday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Rain has ended in San Luis Obispo and Santa Barbara counties and is down to light showers in Ventura County, but a storm center about 100 miles west of San Diego is still sending numerous showers into Los Angeles County. Around Glendale and most of the county, rain is falling at a tenth to two tenths of an inch per hour, and up to two thirds of an inch per hour on the slopes of the eastern San Gabriel Mountains. The showers should last until about midnight, then taper off and likely end around 3 AM, adding another third to half inch on the coast and valleys and about an inch in the eastern San Gabriels. Earlier in the storm, Thousand Oaks picked up more than 9 inches and the Oxnard Plain about 5 inches, and several rainfall records were set today."
+      "text": "Rain has ended in San Luis Obispo and Santa Barbara counties and is down to light rain in Ventura County, but a storm center about 100 miles west of San Diego is still sending numerous showers into Los Angeles County. Around Glendale and most of the county, rain is falling at a tenth to two tenths of an inch per hour, and a quarter to two thirds of an inch per hour on the slopes of the eastern San Gabriel Mountains. The showers should last until about midnight, then taper off and likely end around 3 AM, adding another third to half inch on the coast and valleys and about an inch in the eastern San Gabriels; a strong storm or small tornado can't be ruled out until the system passes later tonight. Earlier in the storm, the Thousand Oaks area picked up more than 9 inches and the Oxnard Plain about 5 inches, several streams and small rivers overflowed their banks, and many daily rainfall records were set."
     },
     {
       "title": "Short Term",
@@ -19,10 +19,10 @@
       "text": "Saturday stays dry but cool, with highs only in the 60s across the coast and valleys, including Glendale. Another chance of rain spreads in on Sunday, though amounts look light, under a quarter inch, and clouds and rain hold highs in the 60s. Monday looks cool and dry, though computer models don't agree well on that day."
     }
   ],
-  "coast": "A large westerly swell combined with building northwest wind-driven seas brings elevated to high surf to the beaches, with High Surf Advisories through 10 PM Wednesday for the Central Coast and the Ventura and LA county coasts, and a Beach Hazards Statement for elevated surf on the Santa Barbara South Coast through Wednesday evening; there's a 30% chance high surf continues through Friday, especially on the Central Coast and Ventura coast. High tides of 5.5 to 6.4 feet through Wednesday rise to 6.5 to 7.4 feet Thursday into the weekend; these are lower than recent tides, so coastal flooding concerns are reduced, though spots already hit by flooding and beach erosion remain more vulnerable. Ocean travel is dangerous tonight in the southern coastal waters, with reduced visibility, gusty winds, rain, steep choppy seas and possible thunderstorms and waterspouts; boats should stay in or seek safe harbor. A Gale Warning runs until 3 PM Wednesday for the outer waters, where seas peak at 15 to 17 feet, and a Small Craft Advisory covers the inner waters until 3 AM Thursday; conditions mostly drop below advisory levels Thursday, with a 50–70% chance of advisory-level winds or seas returning Thursday night or Friday into Saturday.",
+  "coast": "A large westerly swell plus building northwest wind-driven seas bring elevated to high surf to the beaches, with High Surf Advisories through 10 PM Wednesday for the Central Coast and the Ventura and LA county coasts, and a Beach Hazards Statement for elevated surf on the Santa Barbara South Coast through Wednesday evening; there's a 30% chance high surf continues through Friday, especially on the Central Coast and Ventura coast. High tides rise to 6.5 to 7.4 feet Thursday into the weekend; these are lower than recent tides, so coastal flooding concerns are reduced, though spots already hit by flooding and beach erosion remain more vulnerable. Offshore, a Gale Warning runs until 3 PM Wednesday for the outer waters, where seas peaked at 15 to 17 feet and diminish overnight, and a Small Craft Advisory covers the inner waters until 3 AM Thursday. Conditions drop below advisory levels Thursday, then there's a 50–70% chance of advisory-level winds or seas returning Thursday night or Friday into Saturday, with advisory-level seas possible in the outer waters Saturday night into Monday.",
   "watch_for": [
-    "Lingering showers in LA County until they end around 3 AM, heaviest in the eastern San Gabriels",
-    "Streams and small rivers that overflowed earlier in Ventura County",
+    "Lingering showers in LA County until they end around 3 AM, heaviest in the eastern San Gabriels, with a small chance of a strong storm or brief tornado",
+    "Streams and small rivers that overflowed earlier, especially in Ventura County",
     "Weak storms Friday and Sunday, with Sunday rain under a quarter inch"
   ],
   "confidence": "Forecasters are confident the storm winds down overnight and Wednesday is dry, while Monday's forecast is less certain because computer models disagree."
