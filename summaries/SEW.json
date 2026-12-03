@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "555888ad-7a0e-46d0-ac18-5f587b4d2c54",
-  "afd_issued": "2026-12-02T21:37:00Z",
-  "generated": "2026-12-02T23:25:46Z",
-  "headline": "Light rain and mountain snow move in tonight and linger as showers Thursday, then high pressure brings drier, seasonable weather into the weekend before a possible atmospheric river (a long plume of tropical moisture) arrives around Tuesday.",
+  "afd_id": "189888e9-57ef-4875-9798-b6aed6a0d3c0",
+  "afd_issued": "2026-12-03T05:38:00Z",
+  "generated": "2026-12-03T06:25:40Z",
+  "headline": "Another round of light lowland rain and Cascade pass snow comes through tonight and Thursday, the weekend looks mostly dry, and a potential atmospheric river could bring heavy rain, mountain snow and strong winds starting around Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Rain starts moving inland along the Pacific and north coasts this afternoon as a low pressure system pushes in, then fills in across western Washington tonight, including Sequim, Port Angeles and the Puget Sound lowlands, as a front passes through. Most of the moisture stays along the coast, so amounts elsewhere will be light; around Seattle rain should arrive roughly 2 to 4 AM Thursday."
+      "text": "Rain that moved onto the Pacific and north coasts this afternoon fills in across western Washington tonight as a storm system and its front come through, reaching the Puget Sound area this evening with clouds lowering overnight. Most of the moisture stays along the coast, so amounts on the north Olympic Peninsula, along the Strait and in the Puget Sound lowlands will be light. Winds are mostly southerly to southeasterly around 10 to 12 mph."
     },
     {
       "title": "Short Term",
-      "text": "Showers linger throughout the day Thursday, and snow levels of 2,500 to 3,000 feet bring 1 to 2 inches of snow to the Cascade passes. On Friday high pressure builds in as the storm slides south toward California; a few sprinkles are possible over higher terrain into Friday afternoon, but otherwise it dries out with lots of clouds and likely patchy fog Friday morning. Highs Friday are right around normal, in the upper 40s across the lowlands."
+      "text": "Showers linger through the day Thursday, and with snow levels of 2,500 to 3,000 feet the Cascade passes pick up 1 to 2 inches of snow. Friday turns drier as high pressure builds in and the storm slides south toward California, though a few sprinkles over higher terrain are possible into Friday afternoon; expect lots of clouds, patchy morning fog, and lowland highs near normal in the upper 40s."
     },
     {
       "title": "Long Term",
-      "text": "Saturday stays seasonable and drier under high pressure. Rain chances remain in the forecast Sunday, but the incoming front may fall apart before reaching the coast, which could keep things drier through Monday. A more active pattern is on track by Tuesday, with a potential atmospheric river that could bring heavy lowland rain, heavy mountain snow, strong winds and possibly localized river flooding, though it is currently aimed at British Columbia and the timing and details depend heavily on its track."
+      "text": "Saturday stays seasonable and dry. Some chance of rain remains Sunday, but the incoming front may fall apart before reaching the Washington coast, which could keep things drier through Monday. By Tuesday a much more active pattern is expected, possibly including an atmospheric river (a long, narrow plume of deep Pacific moisture) that could bring heavy lowland rain, heavy mountain snow and strong winds; timing and details are still uncertain because it is currently aimed at British Columbia, and some local river flooding next week can't be ruled out."
     }
   ],
-  "coast": "Calmer waters this afternoon give way to building winds and seas as the storm approaches: a Small Craft Advisory covers the eastern Strait of Juan de Fuca (right off Sequim and Port Angeles) from 4 PM today to 10 AM Thursday for increasing southerly winds, and the Pacific coastal waters from Cape Flattery to Cape Shoalwater are also under a Small Craft Advisory until 10 AM Thursday. Coastal seas of 6 to 8 feet this afternoon build to 8 to 10 feet by Thursday morning and 10 to 12 feet by late Thursday, staying in that range through the weekend, so small-craft conditions may continue on the coast after winds ease Thursday afternoon. A Coastal Flood Advisory is in effect for San Juan County until 4 PM today, and wind and lower pressure could cause minor tidal overflow on San Juan shorelines again during Thursday's afternoon high tide; widespread coastal flooding elsewhere is not expected as tides keep lowering.",
+  "coast": "A Coastal Flood Advisory is in effect for San Juan County from 9 AM to 3 PM Thursday, when wind and low pressure may push the afternoon high tide over low spots along the shoreline; elsewhere coastal flooding should be limited as tides continue to get lower. A weakening low-pressure system offshore brings southeasterly winds strong enough for small boats across the coastal waters and near the entrances to the Strait, with seas building to 10 to 12 feet in parts of the coastal waters. Small Craft Advisories run until 10 AM Thursday for the eastern entrance of the Strait of Juan de Fuca and until 4 AM Friday for the coastal waters from Cape Flattery to Cape Shoalwater. Calmer weather returns Friday into Saturday before a weakening front Sunday into Monday, and more widespread marine advisories are expected around the middle of next week.",
   "watch_for": [
-    "A possible atmospheric river around Tuesday with heavy lowland rain, heavy mountain snow, strong winds and possible river rises; its track is still uncertain",
     "1 to 2 inches of snow on the Cascade passes through Thursday",
-    "Whether Sunday's front falls apart before reaching the coast"
+    "Potential atmospheric river from about Tuesday: heavy rain, heavy mountain snow, strong winds and possible river flooding, depending on its track",
+    "Minor tidal flooding along San Juan County shorelines at Thursday afternoon's high tide"
   ],
-  "confidence": "Forecasters are fairly confident in light rain tonight and Thursday and drier weather Friday and Saturday, less sure about Sunday, and call next week's stormy pattern likely but its timing, track and details still uncertain."
+  "confidence": "Confidence is good in light rain tonight and Thursday and a drier Friday and Saturday, lower for Sunday-Monday as the next front may fall apart, and the timing, track and impacts of next week's possible atmospheric river remain uncertain."
 }

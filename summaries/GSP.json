@@ -1,27 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "bf4eb124-b922-4ce4-b659-62eecf3c4b90",
-  "afd_issued": "2026-12-02T23:26:00Z",
-  "generated": "2026-12-03T01:25:40Z",
-  "headline": "A mild, quiet Thursday gives way to an unsettled stretch, with widespread showers Friday and a potentially heavier, more impactful rain Sunday into Monday before cooler air arrives Tuesday.",
+  "afd_id": "dd24119b-fb44-468a-bfbb-f70a83aa1a81",
+  "afd_issued": "2026-12-03T05:15:00Z",
+  "generated": "2026-12-03T06:25:40Z",
+  "headline": "After a dry, mild Thursday, rain arrives Friday into Friday night, Saturday turns record-warm, and a stronger storm Sunday night into early Monday brings heavier rain and a small chance of severe storms.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Quiet, dry weather continues tonight around Charlotte and across the region, with lows near normal. Mostly high, thin clouds increase overnight; fog looks unlikely, and if any forms it should stay in the Little Tennessee Valley in the mountains."
+      "text": "High pressure off the East Coast keeps Thursday dry and mild around Charlotte and across the region, with thin high clouds increasing in the afternoon and light southwest winds of 3 to 7 mph. Lower clouds build in tonight ahead of the next storm, and a few mountain valleys could see patchy fog around daybreak."
     },
     {
       "title": "Short Term",
-      "text": "Thursday stays dry and mild, with highs up to 10 degrees above normal and light southwest winds, and rain could arrive as early as Thursday night. Widespread showers develop Friday, but amounts look modest: perhaps an inch west of the French Broad Valley and along the Blue Ridge Escarpment near the Georgia–North Carolina–South Carolina border, and a quarter inch or less along and east of the I-26 corridor, which includes Charlotte. A few rumbles of thunder are possible with locally heavier rain; showers taper off Friday night, though spotty showers could linger Saturday as highs turn warmer."
+      "text": "Rain is most likely to start early Friday morning in the mountains and during Friday elsewhere, including Charlotte, becoming more likely Friday night; despite unusually moisture-rich air, the chance of even 2 inches in 24 hours is very low and soils are dry, so flooding risk is little to none even though amounts have trended a bit higher. Saturday and at least part of Sunday look mostly dry east of the mountains, with Saturday highs 15 or more degrees above normal and very near daily records (Charlotte's record for December 5 is 75, set in 1998). Sunday is still about 10 degrees above normal, with rain chances spreading from west to east during the day."
     },
     {
       "title": "Long Term",
-      "text": "Sunday's storm has more potential for impacts, though forecast models differ on how much: widespread rain is expected, some heavy rain is possible with more moisture in the air than Friday, and there could be enough instability for thunderstorms. Rain continues Sunday night and tapers off Monday. Temperatures stay above normal through Monday, then cooler air brings seasonable temperatures Tuesday and Wednesday."
+      "text": "A deeper, stronger storm with more Gulf moisture brings the best rain chances Sunday night or early Monday before a cold front sweeps through. The odds of 2 or more inches in 24 hours are higher this time, especially along and south of the Blue Ridge Escarpment, and flooding risk will depend partly on how much rain falls Friday; a small chance of severe thunderstorms also exists Sunday night or early Monday. Monday starts very mild, with morning lows near normal daytime highs, and highs reach the 70s in many areas outside the mountains, close to records (Charlotte's record for December 7 is 76), then light mountain showers may linger into Tuesday morning (too warm for snow) with near-normal highs Tuesday, and another storm could bring rain chances again starting Wednesday."
     }
   ],
   "watch_for": [
-    "Sunday's storm: possible heavy rain and thunderstorms, with impacts still uncertain",
-    "Friday's rain totals, highest in the mountains west of the French Broad Valley and lightest east of I-26"
+    "Heavier rain Sunday night into early Monday, especially along and south of the Blue Ridge Escarpment, with flooding risk depending on Friday's rain",
+    "Small chance of severe thunderstorms Sunday night or early Monday",
+    "Possible third storm starting Wednesday, with a lot of uncertainty about its track and strength"
   ],
-  "confidence": "Forecasters are confident in quiet weather through Thursday, have moderate confidence in widespread rain Sunday, but low confidence in that storm's exact impacts."
+  "confidence": "Confidence is good in a dry Thursday and low flood risk from Friday's rain, increasing for the Sunday night-Monday storm, and low for the details of the possible midweek storm."
 }

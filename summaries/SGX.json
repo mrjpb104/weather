@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "ada1ff95-d1bc-428a-8e21-ee74500fb87a",
-  "afd_issued": "2026-12-03T01:02:00Z",
-  "generated": "2026-12-03T03:25:12Z",
-  "headline": "Showers spread back in tonight and continue on and off through early Friday, mostly light (a quarter inch or less, up to half an inch in the mountains), before a dry, chilly weekend with frost possible in sheltered inland valleys.",
+  "afd_id": "8c858f6c-1a6f-4146-b0ef-bbecdb47ddf1",
+  "afd_issued": "2026-12-03T05:21:00Z",
+  "generated": "2026-12-03T06:25:40Z",
+  "headline": "Light showers become more widespread tonight and continue on and off through early Friday (a quarter inch or less, up to half an inch in the mountains), then a dry, chilly Friday and Saturday with frost possible in sheltered inland valleys.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Wednesday's showers were mostly isolated and light, with rain over a recent three-hour stretch mostly 0.15 inch or less. That follows a remarkable Monday, when San Diego (2.15 inches), Vista (2.16), Riverside, Lake Elsinore, Ramona, Palm Springs and Indio each got more rain in one day than they normally see in all of December. This evening has a few scattered clouds, then low clouds thicken and lower near the coast after about 10 PM and inland after about 1 AM, with light showers starting near the coast first and spreading inland toward the mountains overnight, becoming more widespread and light to locally moderate."
+      "text": "Showers are isolated this evening, then become more widespread overnight, starting near the coast and spreading inland, with rain light to locally moderate. Clouds sit mostly between 3,000 and 5,000 feet, dropping to around 2,500 feet in heavier showers. A rainfall summary for the past 48 hours is posted on the weather.gov/sandiego homepage."
     },
     {
       "title": "Short Term",
-      "text": "Showers continue over the coast, valleys and foothills Thursday, and a storm system dropping south into California Thursday evening into Friday brings more rounds of scattered light to locally moderate showers. Rain will mostly fall at 0.10 inch per hour or less, locally up to 0.20 inch per hour late Thursday into early Friday, and totals from Thursday morning to Friday morning will be a quarter inch or less, locally up to half an inch in the mountains. Expect periods of clouds with some sunshine west of the mountains, highs near average at the coast and 5 to 10 degrees below average inland through Friday, and showers tapering off Friday morning."
+      "text": "Scattered light showers continue Thursday, and a storm system dropping south into California Thursday evening into Friday brings more rounds of light to locally moderate showers. Rain will mostly fall at 0.10 inch per hour or less, locally up to 0.20 inch per hour late Thursday into early Friday, with totals from Thursday morning to Friday morning of a quarter inch or less, locally up to half an inch in the mountains. West of the mountains expect periods of clouds with pockets of sunshine, highs near average at the coast and 5 to 10 degrees below average inland through Friday; showers taper off Friday morning, and most of Friday and Saturday are dry."
     },
     {
       "title": "Long Term",
-      "text": "Most of Friday and Saturday are dry with little change in daytime highs but colder nights: patchy frost is possible in low-lying, wind-sheltered spots, with a 60 to 80% chance of lows of 36 or colder Saturday and Sunday mornings in sheltered valleys of the Inland Empire and San Diego County, and lows below 33 nearly certain in the Apple and Lucerne Valleys. Elsewhere on the coast and in the valleys, lows are mostly in the 40s, while mountains above 6,000 feet drop to the mid teens to mid 20s. More showers, mostly light, are possible sometime from late Sunday into early Tuesday, then the rest of next week turns dry and warmer."
+      "text": "Daytime highs change little into the weekend, but nights turn colder: there is a 60 to 80% chance of lows of 36 or colder Saturday and Sunday mornings in wind-sheltered valleys of the Inland Empire and San Diego County, with patchy frost possible, and lows below 33 are nearly certain in the Apple and Lucerne Valleys. Elsewhere on the coast and in the valleys, lows are mostly in the 40s, while mountains above 6,000 feet drop to the mid teens to mid 20s. More showers, mostly light, are possible sometime from late Sunday into early Tuesday, then the rest of next week turns dry and warmer."
     }
   ],
-  "coast": "A big swell keeps surf at 4 to 7 feet with sets up to 9 feet this evening under a High Surf Advisory for the Orange and San Diego County coasts until 10 PM, bringing dangerous swimming conditions, minor coastal flooding and beach erosion. Offshore, high, steep seas of 8 to 12 feet (highest in the outer waters) and west winds gusting 20 to 25 knots continue this evening, with a Small Craft Advisory until 10 PM for waters 10 to 60 miles out from San Mateo Point to the Mexican border, including San Clemente Island. Lighter onshore winds follow tonight through Thursday morning, then the next system brings stronger winds and building seas again: a new Small Craft Advisory runs from 8 PM Thursday to 8 AM Saturday for those outer waters, and from 10 PM Thursday to midnight Friday night for coastal waters within 10 miles of shore. No hazardous boating conditions are expected over the weekend.",
+  "coast": "The High Surf Advisory for the Orange and San Diego County coasts ends at 10 PM tonight as the swell eases; surf drops to 2 to 4 feet with sets to 5 feet Thursday, then a west-northwest swell brings elevated surf of 3 to 6 feet with local sets to 7 feet on Friday. Offshore, high, steep seas of 8 to 13 feet (highest in the outer waters) and west winds gusting to around 20 knots continue this evening, with a Small Craft Advisory until 10 PM for waters 10 to 60 miles out from San Mateo Point to the Mexican border, including San Clemente Island. Winds ease tonight through Thursday morning, then pick up again late Thursday through Friday night with gusts of 20 to 25 knots and seas up to 15 feet: Small Craft Advisories run from 8 PM Thursday to 8 AM Saturday for those outer waters and from 10 PM Thursday to midnight Friday night for coastal waters within 10 miles of shore. No hazardous boating conditions are expected over the weekend.",
   "watch_for": [
-    "Showers overnight through early Friday, locally moderate; totals mostly a quarter inch or less, up to half an inch in the mountains",
-    "Patchy frost in sheltered inland valleys Saturday and Sunday mornings (60-80% chance of 36 or colder)",
+    "Showers overnight through early Friday, locally moderate late Thursday into early Friday; totals mostly a quarter inch or less, up to half an inch in the mountains",
+    "Frost in sheltered inland valleys Saturday and Sunday mornings (60-80% chance of 36 or colder; below 33 nearly certain in the Apple and Lucerne Valleys)",
     "Possible light showers again sometime late Sunday into early Tuesday"
   ],
-  "confidence": "Forecasters give no explicit confidence statement; the Thursday-Friday showers and weekend frost are spelled out with specific numbers, while the timing of the late Sunday to early Tuesday showers remains loose."
+  "confidence": "Forecasters give no explicit confidence statement; the Thursday-Friday showers and weekend cold nights are spelled out with specific numbers, while the timing of the late Sunday to early Tuesday showers is left loose."
 }
