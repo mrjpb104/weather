@@ -1,14 +1,14 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "cab69427-557b-493d-b402-bb2161946a27",
-  "afd_issued": "2026-12-03T10:11:00Z",
-  "generated": "2026-12-03T11:25:26Z",
-  "headline": "A fast-moving cold storm brings rain and Sierra snow today, with 3 to 6 inches most likely on the crest and passes (possibly up to a foot), ridgetop gusts to 60 to 80 mph and icy roads tonight, before a dry weekend and a breezy Monday.",
+  "afd_id": "5d6b5903-4b78-4131-b3b7-df7e1171ac10",
+  "afd_issued": "2026-12-03T14:20:00Z",
+  "generated": "2026-12-03T16:25:16Z",
+  "headline": "A fast-moving cold storm brings Sierra snow today into this evening, with 2 to 6 inches near the crest around Mammoth (heaviest 5 to 8 PM), 6 to 10 inches possible on the Tahoe crest, ridgetop gusts up to 80 mph and icy roads tonight, before a dry weekend and a breezy Monday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A cold front sweeps through today, with a brief mix of rain and snow around Mammoth Lakes quickly turning to snow showers by late morning to around noon and lasting into early evening, lowering visibility at times. Along the Sierra crest and passes, the forecast is 3 to 6 inches of snow, though amounts could range anywhere from 1 to 4 inches up to 9 to 12 inches; travelers should cross before 11 AM to noon or wait until after 10 to 11 PM, or better yet Friday morning, and expect slick, icy roads overnight. Ridgetop gusts reach 40 to 60 mph today and 60 to 80 mph on the Sierra crest, with 15 to 30 mph gusts elsewhere, including 20 to 30 mph on Lake Tahoe this afternoon and evening. In western Nevada and northeast California valleys, including Reno, the rain mostly ends before snow levels drop to the valley floors between 6 and 10 PM, with a 20 to 40% chance of rain this afternoon and evening in Reno and a 40% chance of a rain-snow mix this evening."
+      "text": "A cold front sweeps through today, with a brief rain-snow mix around Mammoth Lakes turning to snow showers by late morning to around noon. Snow levels start around 6,500 to 7,000 feet this morning and drop to 4,000 to 5,000 feet this evening; near the crest from Alpine County south into Mono County, expect 2 to 6 inches total, falling around half an inch per hour and up to an inch per hour between 5 and 8 PM, while the Tahoe Basin crest could see 6 to 10 inches, heaviest from 2 to 7 PM. The overall Sierra snow forecast is boom-or-bust (anywhere from 1 to 4 inches up to 9 to 12 inches on the crest and passes), so cross the Sierra before 11 AM to noon or wait until after 10 to 11 PM, or better yet Friday morning, and expect slick, icy roads overnight. Ridgetop gusts reach 40 to 60 mph today and up to 80 mph on the highest peaks, with 15 to 30 mph gusts elsewhere, including 20 to 30 mph on Lake Tahoe; in Reno and other western Nevada and northeast California valleys, there is a 20 to 40% chance of rain this afternoon and evening and a 40% chance of a rain-snow mix this evening, with most of it over before snow levels reach the valley floors between 6 and 10 PM."
     },
     {
       "title": "Short Term",
@@ -20,9 +20,9 @@
     }
   ],
   "watch_for": [
-    "Sierra snow totals today, which could end up much higher (9 to 12 inches) than forecast",
+    "Sierra snow totals today, which could end up well above or below forecast",
     "Icy roads tonight and Friday morning on Sierra passes",
     "Gusty north winds on ridges Monday"
   ],
-  "confidence": "Confidence is high in the storm's fast timing today and a dry weekend, but low on exact Sierra snow amounts, which could be well below or above the forecast, and moderate for Monday's winds."
+  "confidence": "Confidence is high in the storm's fast timing today and a dry weekend, but low on exact Sierra snow amounts, which forecasters call boom-or-bust, and moderate for Monday's winds."
 }
