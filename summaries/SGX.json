@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "73a20c48-79b5-44bf-ac7e-c725f3f9b553",
-  "afd_issued": "2026-12-03T18:30:00Z",
-  "generated": "2026-12-03T20:25:45Z",
-  "headline": "Scattered showers this afternoon through late tonight bring around a tenth of an inch at the coast and up to a third of an inch near the mountains, then a dry weekend with chilly nights and patchy frost in sheltered inland valleys.",
+  "afd_id": "709f4073-164a-4edf-b445-38baacf81ecc",
+  "afd_issued": "2026-12-03T20:49:00Z",
+  "generated": "2026-12-03T22:25:33Z",
+  "headline": "Scattered light showers wind down early Friday, followed by a dry weekend with frosty nights in sheltered inland valleys and warm, dry Santa Ana winds likely by Tuesday and Wednesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Scattered showers come and go from the coast to the mountains today, with the best chances from this afternoon through late tonight and the most rain toward the mountains. Showers become more widespread from about 1 PM to 7 PM for most places, and linger in San Diego County until about 4 AM Friday. Totals through early Friday range from around 0.10 inch near the coast to 0.25 to 0.35 inch near the mountains, with isolated amounts of 0.50 to 1 inch in the mountains themselves. Showers drop off sharply after about 4 AM, with skies clearing by Friday morning."
+      "text": "Scattered showers continue from the coast to the mountains, picking up from about 1 PM to 7 PM for most places and lingering in San Diego County until around 4 AM Friday. Rain will mostly fall at 0.10 inch per hour or less (locally 0.20 inch per hour this evening), adding up to 0.25 inch or less through Friday morning, though the mountains could get 0.50 to 1 inch. Winds pick up over the mountains and locally into the deserts tonight into Friday morning, gusting 30 to 40 mph and up to 45 mph in the windiest spots. Highs today are near average at the coast and 5 to 10 degrees below average inland."
     },
     {
       "title": "Short Term",
-      "text": "Friday and Saturday turn dry with light offshore (land-to-sea) breezes. Nights get colder: Friday night and Saturday night lows are mostly in the 40s on the coast and in the valleys, but locally in the 30s in low-lying, wind-sheltered inland valley spots, with patchy frost. Highs on the coast and in the valleys stay mostly in the 60s through the weekend; the mountains see highs in the 30s and 40s and lows from the upper teens up high to the mid 30s lower down, while the Apple and Lucerne Valleys drop to the mid 20s to mid 30s with areas of frost. The high desert tops out around 50 and the lower deserts around 70."
+      "text": "Skies clear Friday morning, and Friday through Saturday stay dry with highs similar to today (near average at the coast, 5 to 10 degrees below inland). Nights turn colder: on Saturday and Sunday there's a 70 to 90% chance that wind-sheltered valleys in the Inland Empire and San Diego County drop to 36 degrees or lower, bringing patchy frost, and the Apple and Lucerne Valleys are nearly certain to fall below 33 with areas of frost. Elsewhere on the coast and in the valleys, lows are mostly in the 40s, while the mountains above 6,000 feet drop to the mid teens to mid 20s; in the Coachella Valley, frost is most likely near Thermal."
     },
     {
       "title": "Long Term",
-      "text": "A weak storm system sliding south along the California coast on Sunday should be mostly dry. Another one may follow around Monday, bringing a slight chance of showers. After that it stays dry and gradually warms, with highs around average on Wednesday and about 5 degrees above average on Thursday, mostly in the lower to mid 70s on the coast and in the valleys."
+      "text": "A weak storm system drops through Southern California Sunday into Monday with only a slight chance of showers from the coast to the mountains, and any rain should be light. By Tuesday the storm moves east, turning winds offshore (blowing from land out to sea): there's an 80 to 100% chance of at least weak Santa Ana winds Tuesday and Wednesday and a 20 to 40% chance of weak to moderate ones, with stronger winds if the storm stalls near the California/Arizona border. Skies clear and highs west of the mountains could reach the low 70s."
     }
   ],
-  "coast": "Northwest winds pick up offshore late today, making boating hazardous through Friday night. Small Craft Advisories run from 10 PM tonight to midnight Friday night for coastal waters from San Mateo Point to the Mexican border out to 10 miles, and from 8 PM tonight to 8 AM Saturday for waters 10 to 60 miles out, including San Clemente Island. Offshore winds develop near shore Friday night and spread across the waters Saturday morning, calming things from east to west; no further hazardous boating conditions are expected Saturday through Monday. The discussion doesn't address surf or tides.",
+  "coast": "Northwest winds strengthen late today, making boating hazardous through Friday night: a Small Craft Advisory runs from 10 PM tonight to midnight Friday night for waters from San Mateo Point to the Mexican border out to 10 miles, and until 8 AM Saturday for waters 10 to 60 miles out, including San Clemente Island; seas of 5 to 8 feet arrive close together, making them steep. A Beach Hazards Statement is in effect through Saturday afternoon for Orange and San Diego County beaches, with surf of 4 to 6 feet and sets to 7 feet into Friday, then smaller but still elevated surf into Saturday, plus strong rip currents. High tides climb Sunday and peak Monday and Tuesday around 7.0 to 7.2 feet, bringing periods of minor coastal flooding.",
   "watch_for": [
-    "Showers this afternoon through late tonight, lingering in San Diego County until early Friday (isolated 0.50 to 1 inch in the mountains)",
-    "Frost Friday night and Saturday night in sheltered inland valleys and the Apple and Lucerne Valleys",
-    "Slight chance of showers around Monday if a second low drops down the coast"
+    "Showers lingering in San Diego County until about 4 AM Friday, with up to 0.50 to 1 inch in the mountains",
+    "Frost Saturday and Sunday in sheltered inland valleys, the Apple and Lucerne Valleys, and near Thermal",
+    "Santa Ana winds Tuesday and Wednesday — strength depends on where the storm sets up to our east"
   ],
-  "confidence": "The discussion gives no explicit confidence statement; today's showers and the cold weekend nights come with specific numbers, while Monday's shower chance is only slight because that storm 'may' move down the coast."
+  "confidence": "Confidence is good for today's light showers and the frosty weekend nights; Monday's shower chance is only slight, and computer models agree on offshore winds next Tuesday and Wednesday but split evenly on how strong they will be."
 }

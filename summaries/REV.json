@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "5d6b5903-4b78-4131-b3b7-df7e1171ac10",
-  "afd_issued": "2026-12-03T14:20:00Z",
-  "generated": "2026-12-03T16:25:16Z",
-  "headline": "A fast-moving cold storm brings Sierra snow today into this evening, with 2 to 6 inches near the crest around Mammoth (heaviest 5 to 8 PM), 6 to 10 inches possible on the Tahoe crest, ridgetop gusts up to 80 mph and icy roads tonight, before a dry weekend and a breezy Monday.",
+  "afd_id": "ff300474-defd-4709-ae52-740d0fc1d8f6",
+  "afd_issued": "2026-12-03T20:55:00Z",
+  "generated": "2026-12-03T22:25:33Z",
+  "headline": "Snow showers wrap up around midnight tonight — Mammoth Lakes sees a brief burst this evening — and then dry, mild weather settles in from Saturday through much of next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A cold front sweeps through today, with a brief rain-snow mix around Mammoth Lakes turning to snow showers by late morning to around noon. Snow levels start around 6,500 to 7,000 feet this morning and drop to 4,000 to 5,000 feet this evening; near the crest from Alpine County south into Mono County, expect 2 to 6 inches total, falling around half an inch per hour and up to an inch per hour between 5 and 8 PM, while the Tahoe Basin crest could see 6 to 10 inches, heaviest from 2 to 7 PM. The overall Sierra snow forecast is boom-or-bust (anywhere from 1 to 4 inches up to 9 to 12 inches on the crest and passes), so cross the Sierra before 11 AM to noon or wait until after 10 to 11 PM, or better yet Friday morning, and expect slick, icy roads overnight. Ridgetop gusts reach 40 to 60 mph today and up to 80 mph on the highest peaks, with 15 to 30 mph gusts elsewhere, including 20 to 30 mph on Lake Tahoe; in Reno and other western Nevada and northeast California valleys, there is a 20 to 40% chance of rain this afternoon and evening and a 40% chance of a rain-snow mix this evening, with most of it over before snow levels reach the valley floors between 6 and 10 PM."
+      "text": "Snow showers continue across the Sierra, with snow levels near 6,000 feet now and dropping toward valley floors tonight; around Mammoth Lakes and the rest of the Eastern Sierra, the best window for snow showers is roughly 7 to 10 PM, adding 1 to 4 inches in the mountains and around half an inch to an inch at the Mammoth airport. Around Lake Tahoe, a Winter Weather Advisory runs until 4 AM Friday, with 3 to 6 inches at pass level (locally up to 8 inches on the highest peaks), snowfall up to 1 to 1.5 inches per hour from about 3 to 9 PM, chain controls and a slow evening commute. Reno has a 40 to 50% chance of rain showers through 4 PM, possibly mixing with snow from 4 to 9 PM, and foothill communities above 6,000 feet could get light snow; US-50 east of Fallon may turn slick. The storm wraps up around midnight, with winds switching to the north behind the cold front and gusting to 50 mph on the Sierra crests and 25 mph in western Nevada."
     },
     {
       "title": "Short Term",
-      "text": "The storm lingers through Friday, but only scattered showers remain, with a 5 to 20% chance of light snow and little or no accumulation through Friday afternoon; areas above 5,000 feet have a 5 to 15% chance of an inch by Friday morning. In Churchill, Pershing and Mineral counties, snow showers Friday look lighter, with a 10 to 30% chance of 2 inches or more, and eastbound US-50 travelers face Winter Weather Advisories east of New Pass toward Austin. A strong area of high pressure settles over the West from Friday evening through the weekend, bringing dry weather, with overnight freezing fog possible around Truckee."
+      "text": "Friday turns cooler and drier, with winds returning to the usual westerly direction Friday night and gusting locally to 30 mph. There's a chance of light snow along the Sierra Front Friday evening, but less than a 10% chance of any accumulation. Saturday and Sunday are dry and mild, though freezing fog may form overnight around Truckee."
     },
     {
       "title": "Long Term",
-      "text": "A weak, fast-moving system dropping in from the north on Monday brings very low (under 5%) chances of rain and snow, but its main effect will be gusty north winds, especially on mountain ridges. Otherwise the period looks dry."
+      "text": "Dry, mild weather continues through much of next week. A dry storm sliding down from the north Monday brings gusty winds, with less than a 5% chance of rain or snow. Longer-range forecasts hint at snow returning to the Sierra late next week."
     }
   ],
   "watch_for": [
-    "Sierra snow totals today, which could end up well above or below forecast",
-    "Icy roads tonight and Friday morning on Sierra passes",
-    "Gusty north winds on ridges Monday"
+    "Snow and slick roads this evening, especially Tahoe passes and Mammoth Lakes 7 to 10 PM",
+    "Gusty winds Monday",
+    "Possible Sierra snow late next week"
   ],
-  "confidence": "Confidence is high in the storm's fast timing today and a dry weekend, but low on exact Sierra snow amounts, which forecasters call boom-or-bust, and moderate for Monday's winds."
+  "confidence": "Forecasters are confident in tonight's snow ending around midnight and the dry stretch afterward; any Friday evening snow along the Sierra Front is low-confidence, and late next week's snow is only a hint in long-range forecasts."
 }
