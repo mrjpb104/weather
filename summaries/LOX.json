@@ -1,29 +1,29 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "203cbc9b-f858-45d0-9a90-f07d318ea16e",
-  "afd_issued": "2026-12-03T07:13:00Z",
-  "generated": "2026-12-03T08:25:41Z",
-  "headline": "A weak front brings clouds and only a few light showers Thursday, followed by gusty north winds and clear, cooler weather in the 60s Friday and Saturday.",
+  "afd_id": "c8bb310b-aef0-4d7a-847b-68510d796e15",
+  "afd_issued": "2026-12-03T11:13:00Z",
+  "generated": "2026-12-03T13:26:13Z",
+  "headline": "A weak front brings clouds and a few light showers today (mostly under a tenth of an inch), followed by gusty north winds Friday night into Saturday morning and dry, slightly cool weather with highs in the 60s into early next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Thursday starts dry but mostly cloudy as a weak cold front arrives; light rain could begin on the Central Coast by mid to late morning and reach Ventura and Los Angeles Counties, including the Glendale and San Fernando Valley areas, in the afternoon and evening. Mountains to the north will weaken the storm, so most places get under a tenth of an inch, with very localized totals up to a quarter inch, and many areas, especially from southeastern Santa Barbara County to eastern Ventura County, may see little or no measurable rain. The clouds make highs a bit cooler than Wednesday, with the most cooling (about 6 degrees) in far northwestern San Luis Obispo County. Thursday night, temperatures drop to near or below freezing in the Lockwood Valley and nearby mountains, where flurries or light snow could fall above about 5,000 feet (possibly down to 4,500 feet on north-facing slopes); snow on the Grapevine looks unlikely, and gusty north winds develop in the western Santa Ynez Range."
+      "text": "A weak cold front crosses the area today, with mostly cloudy skies and a chance of light rain from late morning through early evening. Most places, including the Los Angeles valleys around Glendale, get little to no measurable rain, with totals mostly under 0.10 inch; northwestern San Luis Obispo County and the north-facing mountain slopes could see up to 0.25 inch, while the stretch from Santa Barbara to southern Ventura County may stay completely dry. Highs run 3 to 6 degrees cooler than Wednesday. Tonight snow levels drop to near 5,000 feet with some accumulation likely above that, and temperatures fall to near or below freezing in the Lockwood Valley and nearby mountains; accumulating snow is unlikely on the Grapevine, though a few flurries are possible."
     },
     {
       "title": "Short Term",
-      "text": "Friday and Saturday turn clear and cooler, with lower-elevation highs mostly in the 60s. Gusty north winds develop across the interior mountains, possibly reaching advisory level, including the eastern Santa Ynez Range Friday night, and there is a chance advisory-level winds reach down into some Los Angeles and Ventura County valleys."
+      "text": "Friday and Saturday are mostly clear. Strong north winds develop behind the front, with gusty northerly winds from late Friday evening to Saturday morning: advisory-level gusts are likely in the mountains and possible in the valleys and below passes and canyons along the Santa Barbara south coast. Friday turns another 2 to 4 degrees cooler, with highs in the 60s, and Saturday warms back up by 1 to 3 degrees."
     },
     {
       "title": "Long Term",
-      "text": "Through at least the middle of next week, a series of weak storms drops south through interior California and the Great Basin, so the chance of any impactful rain is basically zero. The first arrives Sunday night, followed by a colder one Monday night; each could bring very light rain or snow, mainly to the north-facing mountains, and gusty north winds afterward, especially in the mountains. Highs and lows stay on the cool side, with some below-freezing overnight lows in the interior."
+      "text": "Sunday stays dry, with temperatures still below normal. A series of fast-moving, mostly dry storm systems passes through Monday and Tuesday; computer models keep trending drier, so the chance of rain is under 15 percent everywhere except the north mountain slopes, which may see light rain or even snow. These systems bring periods of gusty north winds, likely reaching advisory levels at times, with highs staying in the 60s on the coast and in the valleys. High pressure and offshore (land-to-sea) winds bring 3 to 4 degrees of warming Wednesday, to slightly above normal with highs near 70."
     }
   ],
-  "coast": "The High Surf Advisory (Central Coast and Ventura County beaches) and Beach Hazards Statement run until 3 AM Thursday and are on track to end as waves drop, though the advisory may be extended through Thursday afternoon on the Central Coast if the swell is slow to fall. More high surf advisories are likely as soon as late Thursday night, with elevated to high surf continuing into next week, most likely on the Central Coast and Ventura County beaches. High tides rise to around 7.0 to 7.6 feet from Friday into next week, so coastal flooding could be a concern where peak tides and big surf overlap, though less than during Thanksgiving week; beaches already hit by flooding and erosion are more vulnerable. Offshore, small craft advisory winds and seas return Thursday afternoon through at least Friday, with a 30% chance of gale-force winds from Point Conception south to San Nicolas Island Thursday night; nearshore waters south of Point Conception get strong winds and steep, choppy seas Thursday afternoon through Friday night, then calmer conditions Saturday through Monday night, while seas farther out stay near advisory levels over the weekend before building quickly early Monday.",
+  "coast": "Surf is easing and the earlier high surf advisory and beach hazards statement are no longer in effect, but new high surf advisories are likely as soon as late Thursday night, with periods of elevated to high surf continuing into next week; confidence is highest for the Central Coast and Ventura County. High tides climb to around 7.0 to 7.6 feet from Friday into next week, so coastal flooding is possible where peak tides and big surf overlap, though the concern is lower than during Thanksgiving week; beaches already hit by flooding and erosion are more vulnerable. Offshore, winds and seas reach Small Craft Advisory levels again late this afternoon or evening and last through at least Friday, with a 30% chance of gale-force winds around Point Conception and south to San Nicolas Island tonight. In the inner waters south of Point Conception (off Ventura and Los Angeles counties), expect advisory-level winds and steep, choppy seas this evening through Friday night, then calmer conditions Saturday through Monday night; elsewhere seas stay near advisory levels over the weekend before rising rapidly early Monday.",
   "watch_for": [
-    "Possible advisory-level north winds Friday and Saturday, including some LA and Ventura County valleys",
-    "Light snow above about 5,000 feet near the Lockwood Valley Thursday night",
-    "High surf returning late Thursday night with 7-foot-plus high tides from Friday on"
+    "Gusty north winds late Friday evening to Saturday morning, possibly reaching advisory levels in the valleys",
+    "Snow above about 5,000 feet tonight and possible Grapevine flurries",
+    "High surf returning late Thursday night with high tides around 7 to 7.6 feet raising coastal flooding risk"
   ],
-  "confidence": "Forecasters are confident Thursday's front brings only light rain and minimal impacts, less sure how much snow falls Thursday night as moisture and falling snow levels may barely overlap, and confident next week's weak systems bring no impactful rain."
+  "confidence": "Forecasters are fairly confident today's rain stays light and spotty and that Friday night's winds will be strong in the mountains, and they note models keep trending drier for Monday and Tuesday."
 }
