@@ -1,27 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "289cc628-73f5-4b08-97c0-86e77e1c9b5e",
-  "afd_issued": "2026-12-02T18:25:00Z",
-  "generated": "2026-12-02T19:26:06Z",
-  "headline": "A mild, quiet Thursday gives way to an unsettled stretch, with widespread showers Friday and a potentially heavier, more impactful rain on Sunday before cooler air arrives Tuesday.",
+  "afd_id": "bf4eb124-b922-4ce4-b659-62eecf3c4b90",
+  "afd_issued": "2026-12-02T23:26:00Z",
+  "generated": "2026-12-03T01:25:40Z",
+  "headline": "A mild, quiet Thursday gives way to an unsettled stretch, with widespread showers Friday and a potentially heavier, more impactful rain Sunday into Monday before cooler air arrives Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Quiet weather continues around Charlotte and across the region, with lows near normal tonight. High clouds thicken overnight; patchy fog or low clouds are possible but now look less likely, even in the usual mountain valleys."
+      "text": "Quiet, dry weather continues tonight around Charlotte and across the region, with lows near normal. Mostly high, thin clouds increase overnight; fog looks unlikely, and if any forms it should stay in the Little Tennessee Valley in the mountains."
     },
     {
       "title": "Short Term",
-      "text": "Thursday stays dry and mild, with highs up to 10 degrees above normal, and rain could begin as early as Thursday night. Widespread showers develop Friday, but amounts have been lowered: maybe an inch west of the French Broad Valley and along the Blue Ridge Escarpment near the Georgia–North Carolina–South Carolina border, and a quarter inch or less along and east of the I-26 corridor, including Charlotte. A few rumbles of thunder are possible with locally heavier rain, and showers taper off Friday night, though a few spotty showers could linger Saturday as highs turn warmer."
+      "text": "Thursday stays dry and mild, with highs up to 10 degrees above normal and light southwest winds, and rain could arrive as early as Thursday night. Widespread showers develop Friday, but amounts look modest: perhaps an inch west of the French Broad Valley and along the Blue Ridge Escarpment near the Georgia–North Carolina–South Carolina border, and a quarter inch or less along and east of the I-26 corridor, which includes Charlotte. A few rumbles of thunder are possible with locally heavier rain; showers taper off Friday night, though spotty showers could linger Saturday as highs turn warmer."
     },
     {
       "title": "Long Term",
-      "text": "Sunday's storm has more potential for impacts, though forecast models differ: widespread rain is expected, some heavy rain is possible with more moisture in the air than Friday, and the atmosphere could be unstable enough for thunderstorms. Rain continues Sunday night and tapers off Monday. Temperatures stay above normal through Monday, then cooler air brings seasonable temperatures Tuesday and Wednesday."
+      "text": "Sunday's storm has more potential for impacts, though forecast models differ on how much: widespread rain is expected, some heavy rain is possible with more moisture in the air than Friday, and there could be enough instability for thunderstorms. Rain continues Sunday night and tapers off Monday. Temperatures stay above normal through Monday, then cooler air brings seasonable temperatures Tuesday and Wednesday."
     }
   ],
   "watch_for": [
     "Sunday's storm: possible heavy rain and thunderstorms, with impacts still uncertain",
     "Friday's rain totals, highest in the mountains west of the French Broad Valley and lightest east of I-26"
   ],
-  "confidence": "Forecasters have moderate confidence in widespread rain on Sunday but low confidence in its exact impacts, and they have trimmed Friday's rain totals."
+  "confidence": "Forecasters are confident in quiet weather through Thursday, have moderate confidence in widespread rain Sunday, but low confidence in that storm's exact impacts."
 }
