@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": null,
-  "afd_issued": "2026-12-02T22:27:00Z",
-  "generated": "2026-12-02T23:25:46Z",
-  "headline": "A colder storm brings rain and mountain snow Thursday through Friday, with 1 to 4 inches on Sierra passes, slick roads for the Thursday evening commute and ridgetop gusts of 60 to 80 mph, before a dry weekend.",
+  "afd_id": "cab69427-557b-493d-b402-bb2161946a27",
+  "afd_issued": "2026-12-03T10:11:00Z",
+  "generated": "2026-12-03T11:25:26Z",
+  "headline": "A fast-moving cold storm brings rain and Sierra snow today, with 3 to 6 inches most likely on the crest and passes (possibly up to a foot), ridgetop gusts to 60 to 80 mph and icy roads tonight, before a dry weekend and a breezy Monday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "High pressure keeps today dry and mild across Mono County, including Mammoth Lakes, and the rest of the region, though it is gloomy for most. Tonight, clouds thin enough for areas of freezing fog to form in northeastern California and the Sierra valleys, including around Truckee from about midnight to 8 AM."
+      "text": "A cold front sweeps through today, with a brief mix of rain and snow around Mammoth Lakes quickly turning to snow showers by late morning to around noon and lasting into early evening, lowering visibility at times. Along the Sierra crest and passes, the forecast is 3 to 6 inches of snow, though amounts could range anywhere from 1 to 4 inches up to 9 to 12 inches; travelers should cross before 11 AM to noon or wait until after 10 to 11 PM, or better yet Friday morning, and expect slick, icy roads overnight. Ridgetop gusts reach 40 to 60 mph today and 60 to 80 mph on the Sierra crest, with 15 to 30 mph gusts elsewhere, including 20 to 30 mph on Lake Tahoe this afternoon and evening. In western Nevada and northeast California valleys, including Reno, the rain mostly ends before snow levels drop to the valley floors between 6 and 10 PM, with a 20 to 40% chance of rain this afternoon and evening in Reno and a 40% chance of a rain-snow mix this evening."
     },
     {
       "title": "Short Term",
-      "text": "A band of rain and mountain snow ahead of a Pacific front reaches northeastern California and the Tahoe Basin mid-morning Thursday and spreads into Mono County and western Nevada in the late morning and afternoon, turning showery Thursday night and tapering off early Friday; the Sierra blocks most spillover into Reno and the Sierra Front until the front sweeps through Thursday afternoon and evening. A second front brings more showers Friday morning and afternoon before the storm leaves by Saturday. Expect 1 to 4 inches on Sierra passes and 3 to 6 inches along the Sierra crest (up to 8 on the highest peaks), with a 10% or lower chance of 6 to 12 inches, so plan for slick roads and poor visibility on mountain passes, especially during the Thursday evening commute; up to 2 inches is possible along US-50 in eastern Churchill County, and light snow may reach western Nevada valley floors Thursday night with little or no accumulation. Ridgetop winds gust 60 to 80 mph Thursday, affecting backcountry recreation and making flights bumpy."
+      "text": "The storm lingers through Friday, but only scattered showers remain, with a 5 to 20% chance of light snow and little or no accumulation through Friday afternoon; areas above 5,000 feet have a 5 to 15% chance of an inch by Friday morning. In Churchill, Pershing and Mineral counties, snow showers Friday look lighter, with a 10 to 30% chance of 2 inches or more, and eastbound US-50 travelers face Winter Weather Advisories east of New Pass toward Austin. A strong area of high pressure settles over the West from Friday evening through the weekend, bringing dry weather, with overnight freezing fog possible around Truckee."
     },
     {
       "title": "Long Term",
-      "text": "Dry weather is favored after Friday through the weekend and early next week, with freezing fog possible again some nights around Truckee. The only rain or snow chance is a low chance of showers in Mono County on Monday. Storms may return late next week, though confidence is low that far out."
+      "text": "A weak, fast-moving system dropping in from the north on Monday brings very low (under 5%) chances of rain and snow, but its main effect will be gusty north winds, especially on mountain ridges. Otherwise the period looks dry."
     }
   ],
   "watch_for": [
-    "Slick roads and reduced visibility on Sierra passes Thursday into Friday, especially the Thursday evening commute",
-    "Ridgetop gusts of 60 to 80 mph Thursday for backcountry travelers",
-    "A low-chance outlier of 6 to 12 inches at pass level and on the crest"
+    "Sierra snow totals today, which could end up much higher (9 to 12 inches) than forecast",
+    "Icy roads tonight and Friday morning on Sierra passes",
+    "Gusty north winds on ridges Monday"
   ],
-  "confidence": "Forecasters are confident in Thursday-Friday's storm being a modest snow producer and in a dry weekend, but have low confidence in storms returning late next week."
+  "confidence": "Confidence is high in the storm's fast timing today and a dry weekend, but low on exact Sierra snow amounts, which could be well below or above the forecast, and moderate for Monday's winds."
 }
