@@ -1,22 +1,22 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "bba15c96-3d48-4685-ba19-127bb043620e",
-  "afd_issued": "2026-12-03T14:17:00Z",
-  "generated": "2026-12-03T16:25:16Z",
+  "afd_id": "d5c30eb2-903e-4d76-a5f4-907a26eb35cf",
+  "afd_issued": "2026-12-03T17:23:00Z",
+  "generated": "2026-12-03T18:25:08Z",
   "headline": "Mild and dry through Friday afternoon, a quick quarter- to half-inch of rain Friday night, possible record warmth in the low to mid 60s Saturday, then a stronger, windier storm Sunday night into Monday with up to an inch of rain.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Thursday stays dry under high pressure, with highs in the 50s, above normal for early December, and southwest breezes around 10 knots (about 10 to 15 mph) this afternoon. A weak cold front slips through from the north tonight, turning winds to the west and then northwest after about 9 PM to midnight. Lows fall into the 30s and 40s, not as cold as Wednesday night."
+      "text": "Thursday stays dry under high pressure, with highs in the 50s, above normal for early December, and southwest breezes around 10 knots (about 10 to 15 mph) this afternoon and early evening. A weak cold front slips through from the north tonight; winds drop off after about 7 PM and turn west, then northwest overnight. Lows fall into the 30s and 40s, not as cold as Wednesday night."
     },
     {
       "title": "Short Term",
-      "text": "Friday stays dry through the afternoon with highs still in the 50s despite the front, as a bump of higher pressure aloft passes over; clouds may lower in the evening. Rain moves in Friday night with a warm front, light to moderate and totaling 1/4 to 1/2 inch, ending by early Saturday morning, though low clouds may hang on into the afternoon. Saturday is unseasonably mild ahead of a cold front late in the day, with highs in the lower to mid 60s and possible daily record highs (records for December 5, all set in 2001: 70 in Central Park, 69 at LaGuardia, 65 at JFK, 72 at Newark, 70 at Islip and 62 at Bridgeport). Sunday starts dry, with clouds lowering and east-southeast winds gusting 20 to 25 knots (about 25 to 30 mph) in the afternoon."
+      "text": "Friday stays dry through the afternoon with light winds and highs still in the 50s despite the front, as a bump of higher pressure aloft passes over. Rain moves in Friday night with a warm front, light to moderate and totaling 1/4 to 1/2 inch, ending early Saturday morning with skies improving by late morning. Saturday is unseasonably mild ahead of a cold front late in the day, with highs in the lower to mid 60s and possible daily record highs (records for December 5, all set in 2001: 70 in Central Park, 69 at LaGuardia, 65 at JFK, 72 at Newark, 70 at Islip and 62 at Bridgeport). Sunday starts dry, with some low clouds possible and east winds gusting 15 to 20 knots (about 15 to 25 mph) in the afternoon."
     },
     {
       "title": "Long Term",
-      "text": "A stronger storm arrives Sunday night into Monday as low pressure tracks through the Great Lakes toward upstate New York, bringing about 1/2 to 3/4 inch of rain with local amounts up to an inch. It will be windy both before and after its cold front: southeast gusts of 25 to 30 knots (about 30 to 35 mph) possible Sunday night and northwest gusts of 25 to 30 knots Monday afternoon. Highs reach the 60s again Monday before the front, with rain ending and skies improving Monday afternoon. Tuesday and Wednesday turn cooler, closer to normal but still a few degrees above."
+      "text": "A stronger storm arrives Sunday night into Monday as low pressure tracks through the Great Lakes toward upstate New York, bringing about 1/2 to 3/4 inch of rain with local amounts up to an inch. It will be windy both before and after its cold front: southeast gusts of 25 to 30 knots (about 30 to 35 mph) possible Sunday night into Monday morning and west-to-northwest gusts of 25 to 30 knots Monday afternoon. Highs reach the 60s again Monday before the front, with rain ending and skies improving Monday afternoon. Tuesday and Wednesday turn cooler, closer to normal but still a few degrees above."
     }
   ],
   "coast": "Quiet on the water through Sunday afternoon, with no marine advisories in effect. Small Craft Advisory conditions should develop on all waters late Sunday night ahead of the next storm, and gales are possible before and after it, especially on the ocean waters and the far eastern Long Island Sound on Monday.",
@@ -24,5 +24,5 @@
     "Possible record highs Saturday (Central Park's Dec 5 record is 70)",
     "Sunday night–Monday storm: up to an inch of rain and gusts around 30 to 35 mph"
   ],
-  "confidence": "Forecasters made no significant changes this morning and are confident in the dry, mild days and Friday night's rain; the Sunday night–Monday storm 'could' bring heavier rain and wind, so its details are less certain."
+  "confidence": "This update changed only the aviation forecast; forecasters are confident in the dry, mild days and Friday night's rain, while the Sunday night–Monday storm 'could' bring heavier rain and wind, so its details are less certain."
 }

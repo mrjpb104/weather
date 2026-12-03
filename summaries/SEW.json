@@ -1,14 +1,14 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "02a35908-77ce-4cde-a123-0d4f335e2bbc",
-  "afd_issued": "2026-12-03T10:33:00Z",
-  "generated": "2026-12-03T11:25:26Z",
-  "headline": "Light rain and Cascade pass snow wind down this evening, Friday through Saturday turns dry and seasonable, and a much stormier pattern with possible heavy rain, mountain snow and strong winds is on track to start Tuesday.",
+  "afd_id": "75199c2a-0b04-48f0-8216-7c713f1df8cf",
+  "afd_issued": "2026-12-03T17:13:00Z",
+  "generated": "2026-12-03T18:25:08Z",
+  "headline": "This morning's light rain tapers to scattered showers and ends this evening, Friday and Saturday turn dry and seasonable, and a much stormier pattern with possible heavy rain, mountain snow and strong winds is still on track to start Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Light rain moves across western Washington this morning, including Sequim, Port Angeles and the Puget Sound lowlands, with scattered showers continuing this afternoon and early evening before ending tonight as the storm system slides southeast and down the West Coast. Most places get less than a quarter inch, with locally more along the coast and in southwest Washington. With snow levels around 3,000 to 3,500 feet, the Cascade passes pick up a light 1 to 2 inches of snow, mostly late this morning into the afternoon."
+      "text": "Most of today's light rain falls this morning across western Washington, including Sequim, Port Angeles and the Puget Sound lowlands, with scattered showers continuing this afternoon and evening before ending tonight as the storm slides southeast and down the West Coast. Most places get less than a quarter inch, with locally more along the coast and in southwest Washington. With snow levels around 3,000 to 3,500 feet, the Cascade passes pick up a light 1 to 2 inches of snow, mostly late this morning into the afternoon."
     },
     {
       "title": "Short Term",
@@ -16,14 +16,14 @@
     },
     {
       "title": "Long Term",
-      "text": "A weakening storm approaches Sunday, with the best chance of light rain along the coast during the day and chances spreading inland across the whole area Sunday night; Monday looks mostly dry. A more active pattern is expected from Tuesday, with one system Tuesday into early Wednesday aimed mostly at British Columbia and another Thursday into Friday that favors Washington, and more could follow. These could bring heavy lowland rain, heavy mountain snow, strong winds and localized river flooding, especially on the Skokomish River, with a 30 to 70% chance of at least 3 inches of rain over parts of the Olympic Mountains through next week, though timing and track are still uncertain."
+      "text": "A weakening storm approaches Sunday, with the best chance of light rain along the coast during the day and chances spreading inland across the whole area Sunday night; Monday looks mostly dry. A more active pattern is expected from Tuesday, with one system Tuesday into early Wednesday aimed mostly at British Columbia and another Thursday into Friday that favors Washington, and more could follow. These could bring heavy lowland rain, heavy mountain snow, strong winds and localized river flooding, especially on the Skokomish River, with a 30 to 70% chance of at least 3 inches of rain over parts of the Olympic Mountains through next week (highest late in the week), though timing and storm tracks are still uncertain."
     }
   ],
-  "coast": "A Coastal Flood Advisory is in effect for San Juan County from 9 AM to 3 PM today, when wind and low pressure may push the afternoon high tide over low spots along the shoreline; elsewhere coastal flooding should be limited as tides keep getting lower. Southeasterly winds strong enough for small boats affect the eastern Strait of Juan de Fuca until 1 PM today and the coastal waters from Cape Flattery to Cape Shoalwater until 1 PM Friday, with a Small Craft Advisory for the Grays Harbor Bar from 1 PM today to 10 AM Friday. Seas build to 10 to 13 feet this evening, ease Friday morning, then build again to 10 to 14 feet Friday night through much of the weekend even though winds stay light. Rougher conditions with several rounds of strong winds and waves over 15 feet are likely (better than 50 to 70% chance) from Tuesday through much of next week, and rising tides around the Salish Sea could bring more minor coastal flooding late next week.",
+  "coast": "A Coastal Flood Advisory is in effect for San Juan County until 3 PM today, when wind and low pressure may push the afternoon high tide over low spots along the shoreline; elsewhere coastal flooding should be limited as tides keep getting lower. Southeasterly winds strong enough for small boats affect the eastern Strait of Juan de Fuca until 1 PM today and the coastal waters from Cape Flattery to Cape Shoalwater until 1 PM Friday, with a Small Craft Advisory for the Grays Harbor Bar from 1 PM today to 10 AM Friday; winds ease everywhere tonight. Seas build to 10 to 13 feet this evening, ease Friday morning, then build again to 10 to 14 feet Friday night through much of the weekend even though winds stay light. Rougher conditions with several rounds of strong winds and waves over 15 feet are likely (better than 50 to 70% chance) from Tuesday through much of next week, and rising tides around the Salish Sea could bring more minor coastal flooding late next week.",
   "watch_for": [
     "Stormy pattern from Tuesday: heavy rain, heavy mountain snow, strong winds and possible river flooding, depending on storm tracks",
     "Patchy fog and freezing fog Friday and Saturday mornings",
     "Minor tidal flooding along San Juan County shorelines at this afternoon's high tide"
   ],
-  "confidence": "Confidence is high in light rain ending tonight and a dry Friday and Saturday, moderate for light rain Sunday into Sunday night, and lower for the timing and track of next week's stronger storms."
+  "confidence": "Forecasters made no changes this morning and are confident in rain ending tonight and a dry Friday and Saturday, moderately confident in light rain Sunday into Sunday night, and less sure about the timing and track of next week's stronger storms."
 }
