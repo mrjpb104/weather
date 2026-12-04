@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "146fc0c0-7423-43a3-9ffd-10eb45daf256",
-  "afd_issued": "2026-12-03T23:50:00Z",
-  "generated": "2026-12-04T01:25:26Z",
-  "headline": "Rain and a few thunderstorms Friday (mostly a half inch or less), record-challenging warmth Saturday and Sunday, then a stronger storm Sunday and Sunday night that could bring severe thunderstorms and heavy rain.",
+  "afd_id": "7f086e4c-800c-45a1-add7-f17c4b9fea51",
+  "afd_issued": "2026-12-04T06:03:00Z",
+  "generated": "2026-12-04T07:25:02Z",
+  "headline": "Friday's rain and a few storms look low-impact, but after a near-record-warm Saturday in the upper 70s, a stronger storm Sunday and Sunday night brings a possible threat of damaging winds and heavy rain, especially along the Blue Ridge Escarpment.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "High pressure keeps tonight dry around Charlotte and across the region, though clouds steadily thicken and low clouds may develop, mainly over the Upstate of South Carolina. Winds stay light and variable. Showers could start developing before daybreak Friday over northeast Georgia and the Upstate as moisture streams in ahead of a cold front."
+      "text": "Around Charlotte, Friday starts mostly cloudy with clouds lowering through the morning, and light rain or showers move in by late morning and continue on and off through the evening with a light south-southwest breeze. The heaviest rain falls in the mountains, where a band of rain and a few storms arrives Friday and a second round of storms reaches the mountains this evening before weakening; east of the mountains it mostly fizzles into drizzle or spotty showers. A stray storm tonight could produce damaging wind, but severe weather and flooding are unlikely. Low clouds and fog, with visibility of a mile or less, settle in at Charlotte tonight and last into Saturday morning."
     },
     {
       "title": "Short Term",
-      "text": "Rain chances climb quickly from west to east Friday morning into the afternoon, mostly as showers with some thunderstorms possible; most of the area should get no more than a half inch, and the risk of severe storms or flooding is low and trending lower. Rain-cooled air may get trapped east of the mountains, making it noticeably cooler north and west of I-85 than to the southeast, likely a sharper difference than forecast. Rain continues Friday night, with any lingering threat ending before daybreak Saturday. Saturday and Sunday turn unusually warm, with mild nights and highs more than 15 degrees above normal (more like early October), challenging records both days (Charlotte's December 5 record high is 75)."
+      "text": "Rain chances drop below 20% by Saturday morning, and Saturday turns very warm, with highs in the upper 70s across the Piedmont, including Charlotte, and the low 70s in mountain valleys, threatening daily records (Charlotte's December 5 record is 75). A stronger storm brings rain and possible thunderstorms Sunday, with temperatures again in the 70s and muggy air; a layer of warm air aloft should keep storms in check most of the day, but by late afternoon and Sunday night some southern areas could see a low but real chance of damaging winds. The air will be unusually moist, and 2 inches or more of rain is most likely along the south-facing Blue Ridge Escarpment near where North Carolina, South Carolina and Georgia meet; the northwest half of the region has a slight risk of flooding rain and the rest, including Charlotte, a lower marginal risk. The cold front passes Monday morning, rain ends from west to east, and gusty northwest winds help push highs near records again (Charlotte's December 7 record is 76)."
     },
     {
       "title": "Long Term",
-      "text": "A fast-moving storm arrives Sunday and Sunday night, with timing now trending later; there's a 30 to 50% chance the atmosphere becomes unstable enough for storms over northeast Georgia and the Upstate Sunday evening just as winds aloft peak, so severe thunderstorms are possible, and the threat could linger into Monday over the eastern part of the area, including Charlotte, if it keeps slowing. Heavy rain is also a concern, with a slight risk of flooding rain over most of the region and a growing area where more than 2 inches in 24 hours is likely over northeast Georgia, northwest South Carolina and the southern North Carolina mountains, though the flood risk depends on how much rain falls Friday. The warmth lasts into Monday, then cooler weather sets in behind the front Monday night and lasts the rest of the week. After a dry break Tuesday, another storm likely brings rain Wednesday and Thursday with chilly temperatures as cold air gets wedged against the mountains, plus a possible flooding risk depending on the storm's track, though confidence that far out is low."
+      "text": "Temperatures cool off behind the front Monday night and stay near normal for early December the rest of the week. Tuesday is dry as the front stalls near the Gulf Coast. Rain chances rise again Wednesday, peaking Wednesday night or early Thursday and tapering off Thursday night, as a new low pressure system forms along the stalled front. If that low tracks inland across the Carolinas, expect more rain over a longer period and possibly some storms; if it forms closer to the Atlantic coast, rain would be lighter and shorter. Wintry weather doesn't look likely for now."
     }
   ],
   "watch_for": [
-    "Sunday and Sunday night: possible severe thunderstorms and heavy rain (2+ inches in the southwest of the area), with timing trending later",
-    "Record highs possible Saturday and Sunday",
-    "More rain and a possible flood risk Wednesday–Thursday"
+    "Possible damaging winds Sunday afternoon and Sunday night, mainly in southern areas, especially if the front speeds up",
+    "Heavy rain and flooding risk Sunday into Sunday night, highest along the Blue Ridge Escarpment",
+    "Track of next week's Wednesday–Thursday storm, which decides how much rain falls and whether storms return"
   ],
-  "confidence": "Confidence is fairly good that Friday's rain stays light; it is modest for Sunday's storms and heavy rain, which depend on timing and how much rain falls Friday; and it is low for the midweek storm."
+  "confidence": "Confidence has increased that Friday's rain will be low-impact; confidence in Sunday's severe-storm and heavy-rain threat is only modest, and the midweek storm's track is uncertain, with computer models split between an inland and a coastal path."
 }
