@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "134cdd56-e8e3-4c5d-8529-d1ab70c8ad91",
-  "afd_issued": "2026-12-04T11:14:00Z",
-  "generated": "2026-12-04T12:25:59Z",
-  "headline": "Last night's light snow wraps up this morning, leading into a dry, mild stretch through most of next week, with very cold mornings in Mono County's low valleys this weekend and strong Sierra crest winds Monday into Tuesday.",
+  "afd_id": "caf7abb8-9c44-46d9-9641-bce523226f4d",
+  "afd_issued": "2026-12-04T20:38:00Z",
+  "generated": "2026-12-04T21:25:03Z",
+  "headline": "Light snow in Nevada wraps up this evening, leading into a dry, mild stretch through at least midweek with very cold mornings and freezing fog in Sierra valleys, gusty winds Monday into Tuesday, and a 30 to 50 percent chance of Sierra snow returning late next Thursday night.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Isolated light snow showers around Mammoth Lakes and the rest of the Sierra end this morning, with periods of low visibility at Mammoth's airport until about 6 AM and only light accumulation of around a half to one inch there. Additional Sierra snow is up to 2 inches above 7000 feet in the strongest showers, and 0 to 1 inch in the eastern Sierra; snow levels are below 4000 feet, and ridgetop gusts of 40 to 60 mph are shifting from west-southwest to north-northwest. The rest of the day is mostly dry after sunrise apart from a stray brief shower; Reno sees at most a dusting this morning and northwest gusts around 20 mph from noon to 6 PM. Far eastern Churchill and Pershing counties could get 1 to 3 inches in the mountains and up to 2 inches along US-50 near New Pass through 4 PM."
+      "text": "Around Mammoth Lakes it stays dry, with northwest gusts up to about 30 mph at Mammoth's airport, while ridgetop winds of 40 to 60 mph continue through tonight; combined with very cold overnight lows, wind chills on Mono County ridgetops drop to 5 to 20 below zero, so anyone heading into the backcountry early Saturday should bundle up. South Lake Tahoe got snow this morning from a band coming off the lake, and light snow may continue on and off this afternoon with little or no additional accumulation. Light rain and snow across central and northern Nevada ends by this evening: snow along I-80 past Winnemucca winds down this afternoon, and US-50 east of Middlegate and over New Pass has a 60 to 80 percent chance of at least 1 inch, so expect slick roads. Reno sees northwest gusts up to about 30 mph from noon to 6 PM, then light winds, and Pyramid Lake gusts near 30 mph could build waves to 3 to 4 feet by evening, just shy of advisory level."
     },
     {
       "title": "Short Term",
-      "text": "High pressure builds in Saturday with north winds, keeping temperatures cool through the weekend under dry skies. Mono County's low valleys should be ready for very cold mornings, especially around Bridgeport, which has a 40 to 60 percent chance of dropping below 0°F Saturday and Sunday mornings. Sierra valleys such as Truckee have a 20 to 40 percent chance of freezing fog each morning."
+      "text": "Saturday through Monday are dry with mild afternoon highs, but mornings are very cold in the Sierra valleys. Light winds allow freezing fog in the lower Sierra valleys each morning, such as around Truckee from about midnight to 8 AM, which can make roads slick and cut visibility enough to cause brief travel delays. On Monday a dry system slides down from the north across Nevada, bringing ridgetop gusts up to 60 mph and valley gusts of 20 to 30 mph, with less than a 5 percent chance of rain or snow."
     },
     {
       "title": "Long Term",
-      "text": "A quick, mostly dry system slides down from the north Monday into Tuesday, with less than a 5 percent chance of precipitation but likely north to northeast gusts of 40 to 60 mph along the Sierra crest. High pressure returns afterward with continued dry and mild weather. The next storm is tentatively expected toward the end of next week, with only a 20 to 40 percent chance of affecting the Sierra, northeast California and the Sierra Front."
+      "text": "The gusty winds continue into Tuesday before easing, and dry, mild weather holds through at least the middle of next week. Snow may return toward the end of the week, with a 30 to 50 percent chance of snow above 6000 feet in the Sierra, including the Mammoth area, by late Thursday night. It is still too far out to pin down any details."
     }
   ],
   "watch_for": [
-    "Sub-zero mornings around Bridgeport and other Mono County low valleys Saturday and Sunday",
-    "North-northeast gusts of 40 to 60 mph on the Sierra crest Monday into Tuesday",
-    "A possible storm toward the end of next week (20 to 40 percent chance)"
+    "Wind chills of 5 to 20 below zero on Mono County ridgetops tonight into early Saturday",
+    "Ridgetop gusts to 60 mph and valley gusts of 20 to 30 mph Monday into Tuesday",
+    "Possible Sierra snow above 6000 feet by late Thursday night (30 to 50 percent chance)"
   ],
-  "confidence": "Confidence is high in the dry, mild weather this weekend through midweek and in the Monday–Tuesday crest winds, but low for the possible storm late next week."
+  "confidence": "Forecasters are confident in the dry, mild weather from this weekend through midweek, but the chance of snow late next week is still too far out for details."
 }
