@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "56eda65d-eed2-4022-9c05-ef33f5aa216b",
-  "afd_issued": "2026-12-04T11:27:00Z",
-  "generated": "2026-12-04T12:25:59Z",
-  "headline": "After light rain today and a near-record warm Saturday in the upper 70s, a stronger storm Sunday and Sunday night could bring heavy rain and a few damaging-wind thunderstorms before cooler, seasonable air arrives Monday night.",
+  "afd_id": "abdb74e7-2787-4b05-a2cd-978c60915a2a",
+  "afd_issued": "2026-12-04T18:41:00Z",
+  "generated": "2026-12-04T20:25:25Z",
+  "headline": "After light rain tonight and near-record warmth Saturday, a stronger storm late Sunday into Sunday night brings a slightly increasing chance of isolated severe storms, including a brief tornado risk, and 2-plus inches of rain in spots, especially near the Blue Ridge.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around Charlotte, Friday brings low clouds with light rain and spotty showers off and on through the evening, as the main band of rain and any thunderstorms weakens after crossing the mountains; south-southwest winds run 5 to 10 mph. A second round of storms moves into the mountains this evening and weakens, though a brief damaging wind gust can't be ruled out in any stronger storm. Locally heavy rain is possible, mainly near the mountains, but flooding is unlikely. Clouds lower tonight and dense fog is likely in Charlotte, with visibility a mile or less, and in the Upstate around 2 to 6 AM."
+      "text": "Around Charlotte, widespread mostly light showers continue into the evening under low clouds and areas of fog, as a pool of cool air trapped near the ground keeps storms in check. An isolated thunderstorm can't be ruled out this evening, with storms already to the west over Georgia, but the severe storm and flooding threats are very low, with rain totals light to moderate and only isolated brief heavy downpours. Clouds get even lower overnight with showers continuing and very poor visibility possible, and winds stay light from the south or variable."
     },
     {
       "title": "Short Term",
-      "text": "Rain chances drop below 20 percent by Saturday morning, and Saturday turns unusually warm with highs in the upper 70s across the Piedmont and lower 70s in mountain valleys, putting daily records in jeopardy. Sunday starts unusually warm and humid, with highs again in the 70s and rain spreading in during the day; storms are held in check most of the day, but some of the southern part of the area could see enough instability by late afternoon for a few storms with damaging winds Sunday evening. Sunday night brings unusually high moisture and a heavy rain threat: the chance of 2 or more inches is consistently high along the south-facing Blue Ridge Escarpment near where North Carolina, South Carolina and Georgia meet, and the national forecast center has the northwest half of the area at a Slight Risk of excessive rainfall and the rest, including the Charlotte area, at Marginal."
+      "text": "A cold front crosses quickly Saturday, ending the rain; clouds linger through the morning before conditions improve in the afternoon with increasing west winds, and highs are near record values. The next storm arrives late Sunday into Sunday night: the ground-level air will be only modestly unstable, but strong, turning winds aloft make thunderstorms more likely, and short-range models show a solid line of storms, so isolated severe storms are possible along with a risk of brief tornadoes within the line. The chance of more than 2 inches in 6 hours is quite low, but there is a moderate to high chance that storm totals top 2 inches in some spots, especially along and near the Blue Ridge, bringing a threat of isolated flooding if storms repeatedly cross the same areas."
     },
     {
       "title": "Long Term",
-      "text": "The cold front arrives Monday morning, ending rain from west to east, and gusty northwest winds drying air as they come down the mountains push highs near daily records again (Charlotte's record for December 7 is 76). Temperatures cool off Monday night and stay near normal through the rest of the week, with dry weather Tuesday. Rain chances ramp up again Wednesday, peaking Wednesday night or early Thursday and tapering off Thursday night, as a new low pressure system forms along the stalled front; whether it tracks inland across the Carolinas (more rain and a possible severe storm threat) or stays near the coast (less rain, shorter duration) is still unclear, and there is not much sign of wintry weather for now."
+      "text": "Rain ends quickly Monday as the cold front passes, and gusty northwest winds warming as they come down off the mountains keep highs well above normal (Charlotte's record for December 7 is 76). Temperatures cool off Monday night and stay near normal for the rest of the week, with dry weather Tuesday. A new low pressure system forms along the Gulf Coast by Wednesday and moves up the Atlantic coast Thursday, bringing light to moderate rain back Wednesday night into Thursday, and a period of northwest-wind snow showers is possible on the higher mountain peaks Thursday night and Friday, with impacts looking low for now."
     }
   ],
   "watch_for": [
-    "Possible damaging-wind thunderstorms Sunday afternoon and evening, mainly in southern areas",
-    "Heavy rain and possible flooding Sunday night, especially along the Blue Ridge Escarpment",
-    "Near-record highs Saturday and Monday"
+    "Isolated severe storms and a brief tornado risk late Sunday into Sunday night",
+    "Storm totals over 2 inches and isolated flooding Sunday night, especially near the Blue Ridge",
+    "Near-record highs Saturday"
   ],
-  "confidence": "Forecasters are fairly confident today's rain stays tame, have only modest confidence in the Sunday severe storm and flooding threat, and are uncertain about the track of the midweek storm as computer models disagree."
+  "confidence": "Forecasters are confident tonight's showers stay tame and Saturday is near-record warm, have only modest (but slightly increasing) confidence in the Sunday night severe storm and heavy rain threat, and see low impacts from the midweek system for now."
 }
