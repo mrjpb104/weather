@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "d29ca71a-4400-4cab-ad5b-666a121454c1",
-  "afd_issued": "2026-12-03T23:41:00Z",
-  "generated": "2026-12-04T01:25:26Z",
+  "afd_id": "de2034ee-2c8c-4b7a-9812-2fb8b4deec9d",
+  "afd_issued": "2026-12-04T02:32:00Z",
+  "generated": "2026-12-04T03:25:01Z",
   "headline": "A quick quarter to half inch of rain Friday night gives way to an unusually warm Saturday in the mid 60s with records possible, followed by a stronger half to one inch of rain and gusty winds Sunday night into Monday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A weak front slips through New York City and the surrounding area tonight without rain. Southwest breezes this evening weaken to under about 10 mph, then shift to the west and northwest overnight. No watches or advisories are in effect."
+      "text": "Tonight stays quiet around New York City, with winds weakening to around 5 mph and shifting to the west and then northwest overnight. No watches or advisories are in effect anywhere in the region."
     },
     {
       "title": "Short Term",
-      "text": "Friday stays dry under weak high pressure, with light winds turning from the north-northeast in the morning to the east in the afternoon. A warm front brings 1/4 to 1/2 inch of light to moderate rain Friday night, starting around midnight and ending early Saturday morning with no problems expected. Saturday turns unusually mild ahead of a cold front late in the day, with highs averaging in the mid 60s and a couple of daily records possible (December 5 records are 70 in Central Park, 69 at LaGuardia, 65 at JFK and 72 at Newark). Sunday may be cloudy, with an east breeze gusting around 20 mph in the afternoon ahead of the next storm."
+      "text": "Friday stays dry under weak high pressure, with light winds under about 10 mph turning from the north-northeast in the morning to the east in the afternoon. A warm front brings 1/4 to 1/2 inch of light to moderate rain Friday night, starting late in the evening and ending early Saturday morning with no problems expected. Saturday turns unusually mild ahead of a cold front late in the day, with highs averaging in the mid 60s and a couple of daily records possible (December 5 records are 70 in Central Park, 69 at LaGuardia, 65 at JFK and 72 at Newark). Sunday may be cloudy, with an east breeze gusting around 20 mph in the afternoon ahead of the next storm."
     },
     {
       "title": "Long Term",
-      "text": "A stronger storm brings 1/2 to 1 inch of rain, mostly Sunday night and possibly lingering into Monday morning; it moves fast enough that flooding isn't expected. Southeast gusts of about 30 to 35 mph are possible Sunday night into Monday morning, and while a gust over 45 mph can't be ruled out, mainly east of the city, the threat on land is low. Monday is mild again, about 20 degrees above normal in the mid to upper 60s, until colder air arrives behind a cold front in the afternoon with northwest gusts around 30 to 35 mph; records for December 7 are in the 70s and should hold. Conditions look quieter by Tuesday."
+      "text": "A stronger storm brings 1/2 to 1 inch of rain, mostly Sunday night and possibly lingering into Monday; it moves fast enough that flooding isn't expected. Southeast gusts of about 30 to 35 mph are possible Sunday night into Monday morning, and while a gust over 45 mph can't be ruled out, mainly east of the city, the threat on land is low. Monday is mild again, about 20 degrees above normal in the mid to upper 60s, until colder air arrives behind a cold front in the afternoon with northwest gusts around 30 to 35 mph; records for December 7 are in the 70s and should hold. Tuesday looks dry."
     }
   ],
   "coast": "Winds and waves stay below advisory levels through Sunday afternoon. Small craft advisory conditions develop on all waters late Sunday night ahead of the approaching storm, and gale-force winds are possible on the ocean waters and some of the bays and sounds from around daybreak Monday through Monday evening.",
   "watch_for": [
     "Possible record highs Saturday (December 5)",
-    "Rain of 1/2 to 1 inch Sunday night into Monday morning",
+    "Rain of 1/2 to 1 inch Sunday night into Monday",
     "Gusty winds Sunday night into Monday — low chance of gusts over 45 mph, mainly east of the city"
   ],
-  "confidence": "Confidence is good in Friday night's light rain and the mild weekend; for Sunday night's storm, forecasters are fairly confident flooding won't be a problem but less certain how strong the gusts will get on land, which depends on how well a layer of warm air above the surface holds the strongest winds aloft."
+  "confidence": "The latest update made no changes; confidence is good in Friday night's light rain and the mild weekend, while for Sunday night's storm forecasters expect no flooding but are less certain how strong gusts get on land, which depends on how well a layer of warmer air above the surface keeps the strongest winds aloft."
 }
