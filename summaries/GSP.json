@@ -1,22 +1,22 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "d86e070b-f2d0-4ef8-b6f6-247df0961506",
-  "afd_issued": "2026-12-03T18:47:00Z",
-  "generated": "2026-12-03T20:25:45Z",
+  "afd_id": "146fc0c0-7423-43a3-9ffd-10eb45daf256",
+  "afd_issued": "2026-12-03T23:50:00Z",
+  "generated": "2026-12-04T01:25:26Z",
   "headline": "Rain and a few thunderstorms Friday (mostly a half inch or less), record-challenging warmth Saturday and Sunday, then a stronger storm Sunday and Sunday night that could bring severe thunderstorms and heavy rain.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "High pressure keeps this afternoon and tonight dry around Charlotte, with light south-southwest winds and thin high clouds. Showers could start developing before daybreak Friday over northeast Georgia and the Upstate of South Carolina as moisture streams in ahead of a cold front."
+      "text": "High pressure keeps tonight dry around Charlotte and across the region, though clouds steadily thicken and low clouds may develop, mainly over the Upstate of South Carolina. Winds stay light and variable. Showers could start developing before daybreak Friday over northeast Georgia and the Upstate as moisture streams in ahead of a cold front."
     },
     {
       "title": "Short Term",
-      "text": "Rain spreads in from the west Friday morning, reaching Charlotte by the afternoon, with some thunderstorms possible; most of the area should get no more than a half inch, and the risk of severe storms or flooding is low and trending lower. Rain-cooled air may get trapped east of the mountains, making it noticeably cooler north and west of I-85 than to the southeast. Any lingering threat ends before daybreak Saturday. Saturday and Sunday turn unusually warm, with mild nights and highs more than 15 degrees above normal (more like early October), challenging records both days (Charlotte's December 5 record high is 75). The next storm arrives Sunday and Sunday night: forecasters are watching for possible severe thunderstorms, especially in northeast Georgia and the Upstate Sunday evening when winds aloft peak, and for heavy rain: the latest computer-model blend shows a growing area where more than 2 inches in 24 hours is likely over northeast Georgia, northwest South Carolina and the southern North Carolina mountains, though the flood risk depends on how much rain falls Friday."
+      "text": "Rain chances climb quickly from west to east Friday morning into the afternoon, mostly as showers with some thunderstorms possible; most of the area should get no more than a half inch, and the risk of severe storms or flooding is low and trending lower. Rain-cooled air may get trapped east of the mountains, making it noticeably cooler north and west of I-85 than to the southeast, likely a sharper difference than forecast. Rain continues Friday night, with any lingering threat ending before daybreak Saturday. Saturday and Sunday turn unusually warm, with mild nights and highs more than 15 degrees above normal (more like early October), challenging records both days (Charlotte's December 5 record high is 75)."
     },
     {
       "title": "Long Term",
-      "text": "The warmth lasts into Monday, and if the storm keeps slowing down, the severe weather threat could linger into Monday over the eastern part of the area, which includes Charlotte. The cold front crosses Monday, and cooler weather sets in Monday night and lasts the rest of the week. Tuesday brings a dry break, then another storm likely brings rain Wednesday and Thursday with chilly temperatures as cold air gets wedged against the mountains, plus a possible flooding risk depending on the storm's track, though confidence that far out is low."
+      "text": "A fast-moving storm arrives Sunday and Sunday night, with timing now trending later; there's a 30 to 50% chance the atmosphere becomes unstable enough for storms over northeast Georgia and the Upstate Sunday evening just as winds aloft peak, so severe thunderstorms are possible, and the threat could linger into Monday over the eastern part of the area, including Charlotte, if it keeps slowing. Heavy rain is also a concern, with a slight risk of flooding rain over most of the region and a growing area where more than 2 inches in 24 hours is likely over northeast Georgia, northwest South Carolina and the southern North Carolina mountains, though the flood risk depends on how much rain falls Friday. The warmth lasts into Monday, then cooler weather sets in behind the front Monday night and lasts the rest of the week. After a dry break Tuesday, another storm likely brings rain Wednesday and Thursday with chilly temperatures as cold air gets wedged against the mountains, plus a possible flooding risk depending on the storm's track, though confidence that far out is low."
     }
   ],
   "watch_for": [
