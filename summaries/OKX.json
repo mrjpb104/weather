@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "54397598-9baf-4959-8f3b-e6332b308d26",
-  "afd_issued": "2026-12-04T05:56:00Z",
-  "generated": "2026-12-04T07:25:02Z",
-  "headline": "A quick quarter to half inch of rain Friday night gives way to an unusually warm Saturday in the mid 60s with records possible, then a stronger half to one inch of rain and gusty winds arrive Sunday night into Monday.",
+  "afd_id": "f554d31d-2505-4030-8ecb-697c4ab128e3",
+  "afd_issued": "2026-12-04T07:50:00Z",
+  "generated": "2026-12-04T08:25:14Z",
+  "headline": "A quick quarter to half inch of rain Friday night gives way to an unusually warm Saturday in the 60s with a couple of records possible, then a stronger half to one inch of rain and gusty winds arrive Sunday night into a mild Monday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Friday starts dry around New York City as weak high pressure slides through, with light winds turning from the northeast in the morning to the east in the afternoon and occasional gusts around 15 to 20 mph near the coast by the evening commute. Clouds thicken and lower toward evening, and light rain develops Friday evening ahead of a warm front. Rain and drizzle continue late tonight, totaling 1/4 to 1/2 inch with no problems expected, and some fog is possible toward daybreak Saturday."
+      "text": "Friday stays dry around New York City as weak high pressure slides through, with light winds turning from the northeast in the morning to the east in the afternoon, gusting to around 20 mph near the coast by the evening commute. Clouds thicken and lower toward evening, and light rain develops Friday evening as a warm front approaches. Rain and drizzle continue overnight, totaling 1/4 to 1/2 inch with no problems expected, and some fog is possible toward daybreak Saturday."
     },
     {
       "title": "Short Term",
-      "text": "Rain ends early Saturday morning and skies improve by early afternoon, with a light west breeze. Saturday turns unusually mild ahead of a cold front late in the day, with highs averaging in the mid 60s and a couple of daily records possible (December 5 records are 70 in Central Park, 69 at LaGuardia, 65 at JFK and 72 at Newark). Sunday may be cloudy, with an east breeze gusting around 20 mph in the afternoon ahead of the next storm."
+      "text": "Rain ends early Saturday morning and skies clear by early afternoon, with a light west breeze. Saturday turns unusually mild before a cold front passes toward evening, with highs in the 60s and a couple of daily records possible (December 5 records are 70 in Central Park, 69 at LaGuardia, 65 at JFK and 72 at Newark). Sunday may be cloudy, with an east breeze gusting around 20 mph in the afternoon ahead of the next storm."
     },
     {
       "title": "Long Term",
-      "text": "A stronger storm brings 1/2 to 1 inch of rain, mostly Sunday night and possibly lingering into Monday morning; it moves fast enough that flooding isn't expected. Southeast gusts of about 30 to 35 mph are possible Sunday night into Monday morning, and while a gust over 45 mph can't be ruled out, mainly east of the city, the threat on land is low. Monday is mild again, about 20 degrees above normal in the mid to upper 60s, until colder air arrives behind a cold front in the afternoon with northwest gusts around 30 to 35 mph; records for December 7 are in the 70s and should hold. Tuesday looks dry."
+      "text": "A stronger storm brings 1/2 to 1 inch of rain, mostly Sunday night with some lingering into Monday morning; it moves fast enough that only minor nuisance ponding is expected. Southeast gusts of about 30 to 35 mph are possible Sunday night into Monday morning (stronger on Long Island), and gusts over 45 mph can't be completely ruled out there, though the risk is low. Monday is mild again, about 20 degrees above normal at 65 to 70, until colder air arrives behind a second cold front in the afternoon with northwest gusts around 30 to 35 mph; December 7 records are in the mid 70s and should hold. Tuesday looks dry."
     }
   ],
-  "coast": "Winds and waves stay below advisory levels through Sunday afternoon. Small craft advisory conditions develop on all waters late Sunday night ahead of the approaching storm, and gale-force winds are possible on the ocean waters and some of the bays and sounds from around daybreak Monday through Monday evening.",
+  "coast": "Winds and seas stay mostly below advisory levels through the weekend, though borderline small craft conditions (winds near 20 knots, gusts near 25, seas near 5 feet) may briefly occur on the ocean waters south of Montauk Point Saturday morning and east of Fire Island Inlet late Saturday night into Sunday. Small craft advisory conditions develop on all waters late Sunday night, and south-southwest gales are likely on the ocean, the Long Island bays and the eastern Sound late Sunday night into early Monday morning, lasting into Monday afternoon on the outer ocean waters as winds turn westerly. Rough ocean seas linger Monday night into Tuesday morning.",
   "watch_for": [
     "Possible record highs Saturday (December 5)",
-    "Rain of 1/2 to 1 inch Sunday night into Monday",
-    "Gusty winds Sunday night into Monday — low chance of gusts over 45 mph, mainly east of the city"
+    "1/2 to 1 inch of rain Sunday night into Monday morning",
+    "Gusty winds Sunday night into Monday, with a low chance of gusts over 45 mph on Long Island"
   ],
-  "confidence": "The latest update made no significant changes; confidence is good in Friday night's light rain and the mild weekend, while for Sunday night's storm forecasters expect no flooding but are less certain how strong gusts get on land, which depends on how well a layer of warmer air above the surface keeps the strongest winds aloft."
+  "confidence": "The latest update made no significant changes; confidence is good in Friday night's light rain and the mild weekend, while for Sunday night's storm forecasters expect no flooding but are less sure how strong gusts get on land, which depends on whether a layer of warmer air near the ground keeps the strongest winds aloft."
 }
