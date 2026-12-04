@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "645ac270-ec08-406e-ab61-2170bf01236e",
-  "afd_issued": "2026-12-03T21:15:00Z",
-  "generated": "2026-12-03T22:25:33Z",
-  "headline": "Light showers end this evening and Friday and Saturday turn drier, but a much stormier pattern of atmospheric rivers looks set to bring heavy rain, heavy mountain snow, strong winds and possible flooding next Tuesday through Thursday.",
+  "afd_id": "c494fa12-599f-4c31-a54f-bfbf21041aa0",
+  "afd_issued": "2026-12-04T05:27:00Z",
+  "generated": "2026-12-04T06:25:24Z",
+  "headline": "A quiet, mostly dry stretch Friday and Saturday gives way to light showers Sunday and Monday, then a series of atmospheric rivers (long plumes of Pacific moisture) could bring heavy rain, the season's biggest mountain snow, strong winds and some flooding Tuesday through Thursday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Scattered showers continue across western Washington, including the Sequim/Port Angeles area and the Puget Sound lowlands, through this evening before tapering off as the storm drifts south down the coast. Any additional rain will be light. Snow levels sit around 3,000 to 3,500 feet, so the Cascade passes pick up an inch or two of snow. Winds turn light overnight, which could allow some fog to form by Friday morning."
+      "text": "Scattered showers around the Strait, the Olympic Peninsula and Puget Sound weaken tonight as a low-pressure system offshore drifts south, with only light additional rain in the lowlands. With snow levels around 3,000 to 3,500 feet, the Cascade passes pick up an inch or two of snow. Damp, calm air behind the showers means widespread low clouds and patchy fog across the interior overnight."
     },
     {
       "title": "Short Term",
-      "text": "High pressure builds in Friday and Saturday, bringing drier, slightly warmer but mostly cloudy weather, with just a few sprinkles possible along the coast and over the mountains. Where clouds break overnight, patchy fog and freezing fog may form Friday and Saturday mornings, mainly around the south Sound. Rain chances return along the Pacific coast Saturday night, though the incoming front may fall apart as it comes ashore, so timing and strength are uncertain."
+      "text": "High pressure builds in Friday and Saturday, bringing drier and slightly milder weather; low clouds linger through at least late Friday morning before some lifting in mid to late afternoon, and it stays mostly cloudy otherwise. A few sprinkles are possible along the coast and over the mountains. Breaks in the clouds Friday night and early Saturday could allow patchy fog and freezing fog, mainly around the south Sound. Rain chances return to the coast Saturday night, though the incoming front may fall apart as it comes ashore, so timing and strength are uncertain."
     },
     {
       "title": "Long Term",
-      "text": "Showers are possible Sunday, with more widespread light rain Sunday night into Monday and snow levels around 3,000 to 4,000 feet. A stormier pattern may begin as early as Monday night, with a series of atmospheric rivers (long plumes of deep tropical moisture) bringing heavy rain, heavy mountain snow and strong winds through much of next week; the exact track and strength are still uncertain. From Tuesday through Thursday the mountains may see their biggest snow of the season so far, at least a foot above 3,500 feet, and the Olympics and Cascades could get 3 to 5 inches of rain-equivalent, with rivers rising (the Skokomish River is currently forecast to reach flood stage late next week). Soggy soils are nearing the point where landslides become possible, and burn scars could see debris flows if snow levels run high."
+      "text": "Showers are possible Sunday, with a more widespread round of light rain Sunday night into Monday and snow levels around 3,000 to 4,000 feet. The pattern then turns stormy as early as Monday night, as a series of atmospheric rivers bring potential heavy rain, heavy mountain snow and strong winds across western Washington through much of next week; exactly where and how hard they hit is still uncertain and depends on the storms' track. The mountains could see the most snow of the season so far, at least a foot above 3,500 feet from Tuesday through Thursday, and the Olympics and Cascades could get 3 to 5 inches of rain (water equivalent) over that span. Rivers will likely rise, with the Skokomish currently the only one forecast to reach flood stage late next week; soggy soils are nearing the point where isolated landslides are possible, and burn scars could see localized debris flows if snow levels are high enough."
     }
   ],
-  "coast": "A Coastal Flood Advisory was in effect for San Juan County until 3 PM today. Seas on the outer coast build to 10 to 13 feet this evening, with a Small Craft Advisory for the coastal waters from Cape Flattery to Cape Shoalwater until 1 PM Friday and for the Grays Harbor Bar until 10 AM Friday. Winds ease Friday into the weekend, but seas stay around 11 to 14 feet. Strong winds and building seas return early next week, and rising tides make more coastal flooding likely toward the end of next week, mainly along the Salish Sea (including the Strait of Juan de Fuca shore) and Puget Sound shorelines.",
+  "coast": "The low offshore is pulling away, but waves are still 10 to 12 feet tonight and rough bar conditions continue through mid-Friday morning: a Small Craft Advisory runs until 10 AM Friday for the Grays Harbor Bar and until 1 PM Friday for the coastal waters from Cape Flattery to Cape Shoalwater. Winds calm Friday afternoon into the weekend, but seas stay around 11 to 14 feet as several swells arrive. Stormier marine weather with strong winds and building seas returns early next week. Higher seasonal tides plus the storms make coastal flooding likely toward the end of next week, mainly along Salish Sea and Puget Sound shorelines.",
   "watch_for": [
-    "Heavy rain, heavy mountain snow and strong winds Tuesday through Thursday — track and timing still uncertain",
-    "River rises (Skokomish River forecast to reach flood stage) and possible landslides late next week",
-    "Coastal flooding along Salish Sea and Puget Sound shorelines toward the end of next week"
+    "Patchy freezing fog Friday night and Saturday morning, mainly around the south Sound",
+    "Track and timing of the atmospheric rivers Tuesday through Thursday — heavy rain, a foot-plus of mountain snow, strong winds",
+    "River rises (Skokomish to flood stage), landslides and coastal flooding along Puget Sound late next week"
   ],
-  "confidence": "Forecasters are confident the weather turns drier Friday and Saturday and that next week will be active and impactful, but the timing of Saturday night's coastal rain and the exact placement and strength of next week's storms remain uncertain."
+  "confidence": "Forecasters expect the drier Friday and Saturday with fair confidence, but have low confidence in how quickly the low clouds lift Friday and some uncertainty about Saturday night's front; stormy weather next week is expected, though its placement and intensity remain uncertain."
 }
