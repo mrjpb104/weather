@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "e0cb2554-7e80-4ab4-b3b9-742ebbab88e2",
-  "afd_issued": "2026-12-04T09:48:00Z",
-  "generated": "2026-12-04T11:26:14Z",
-  "headline": "A quick quarter to half inch of rain tonight gives way to an unusually warm Saturday in the 60s with a couple of records possible, then a stronger half to one inch of rain and gusty winds arrive Sunday night ahead of a mild Monday, with some coastal flooding possible at Monday morning's high tide.",
+  "afd_id": "f2b5733c-0d71-458a-b8db-bb5f2b34ffa5",
+  "afd_issued": "2026-12-04T11:20:00Z",
+  "generated": "2026-12-04T12:25:59Z",
+  "headline": "A quick quarter to half inch of rain tonight is followed by an unusually warm Saturday in the 60s with a couple of records possible, then a stronger half to one inch of rain and gusty south winds Sunday night ahead of a mild Monday, when some coastal flooding is possible at the morning high tide.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Friday stays dry around New York City as weak high pressure slides through, with light winds turning from the northeast this morning to the east this afternoon, gusting to around 20 mph near the coast by the evening commute. Clouds thicken and lower toward evening as a warm front approaches, and light rain develops this evening. Rain and drizzle continue overnight, totaling 1/4 to 1/2 inch with no problems expected, and some fog is possible toward daybreak Saturday."
+      "text": "Friday stays dry around New York City under weak high pressure, with light winds turning northeast this morning and then east this afternoon, gusting to around 20 mph near the coast by the evening commute. Clouds thicken and lower toward evening as a warm front approaches, and light rain develops this evening. Rain, showers and drizzle total 1/4 to 1/2 inch overnight with no problems expected; low clouds and fog are likely by the Saturday morning commute, and there is a very slight chance of a rumble of thunder late tonight in southern areas."
     },
     {
       "title": "Short Term",
-      "text": "Rain ends early Saturday morning and skies clear by early afternoon, with a west breeze up to about 10 mph. Saturday is unusually mild before a cold front passes toward evening, with highs in the 60s and a couple of daily records possible (December 5 records are 70 in Central Park, 69 at LaGuardia, 65 at JFK and 72 at Newark). Sunday may be cloudy, with an east breeze gusting around 20 mph in the afternoon ahead of the next storm."
+      "text": "Rain ends early Saturday morning and skies brighten by mid to late morning, with west winds gusting to around 20 mph in the afternoon. Saturday is unusually mild ahead of a cold front that passes toward evening, with highs in the 60s and a couple of daily records possible (December 5 records are 70 in Central Park, 69 at LaGuardia, 65 at JFK and 72 at Newark). Sunday turns cloudier in the afternoon, with an east breeze gusting around 20 mph ahead of the next storm."
     },
     {
       "title": "Long Term",
-      "text": "A stronger storm brings 1/2 to 1 inch of rain, mostly Sunday night with some lingering into Monday morning; it moves fast enough that only minor nuisance ponding is expected. Southeast gusts of about 30 to 35 mph are possible late Sunday night into Monday morning (up to around 40 to 45 mph at Islip), and gusts over 45 mph can't be completely ruled out on Long Island, though the risk is low. Monday is mild again, about 20 degrees above normal at 65 to 70, until colder air arrives behind a second cold front in the afternoon with northwest gusts around 30 to 35 mph; December 7 records are in the mid 70s and should hold. Tuesday looks dry."
+      "text": "A stronger storm brings 1/2 to 1 inch of rain, mostly Sunday night; it moves fast enough that only minor nuisance ponding is expected. Southeast gusts of roughly 30 to 40 mph are likely late Sunday night into Monday morning, and gusts over 45 mph can't be completely ruled out, mainly on Long Island, though the risk is low. Monday is mild again, about 20 degrees above normal at 65 to 70, until colder air arrives behind a second cold front in the afternoon with west gusts around 30 to 35 mph; December 7 records are in the mid 70s and should hold. Tuesday looks dry."
     }
   ],
-  "coast": "Some coastal flooding is possible with the Monday morning high tide, as strong south winds push water ashore on top of rising new-moon tides: the middle-of-the-road forecast shows only minor flooding, mostly on the south shore of Long Island (the back bays of Nassau and along the oceanfront), while a more pessimistic blend shows more widespread minor flooding and locally moderate flooding along the south shores of Nassau and southwest Suffolk. Monday morning waves of 7 to 10 feet from the south could produce 6 to 8 foot breakers at high tide and further minor beach erosion. On the water, borderline small craft conditions (winds near 20 knots, gusts near 25, seas near 5 feet) may briefly occur south of Montauk Point Saturday morning and east of Fire Island Inlet late Saturday night into Sunday. Small craft conditions develop on all waters late Sunday night, with south-southwest gales likely on the ocean, the Long Island bays and the eastern Sound late Sunday night into early Monday morning, lasting into Monday afternoon on the outer ocean waters, and rough ocean seas linger into Tuesday morning.",
+  "coast": "Some coastal flooding is possible with the Monday morning high tide, as strong south winds push water ashore on top of rising new-moon tides. The middle-of-the-road forecast shows only minor flooding, mostly on the south shore of Long Island (the back bays of Nassau and along the oceanfront), while a more pessimistic blend, reasonable since surge forecasts tend to rise as an event nears, shows more widespread minor flooding and locally moderate flooding along the south shores of Nassau and southwest Suffolk. Monday morning waves of 7 to 10 feet from the south could produce 6 to 8 foot breakers at high tide and further minor beach erosion. On the water, borderline small craft conditions (winds near 20 knots, gusts near 25, seas near 5 feet) may briefly occur south of Montauk Point Saturday morning and east of Fire Island Inlet late Saturday night into Sunday. Small craft conditions develop on all waters late Sunday night, with south-southwest gales likely on the ocean, the Long Island bays and the eastern Sound late Sunday night into early Monday, lasting into Monday afternoon on the outer ocean waters, and rough ocean seas linger into Tuesday morning.",
   "watch_for": [
     "Possible record highs Saturday (December 5)",
     "Coastal flooding at Monday morning's high tide, mainly Long Island's south shore",
-    "Gusty winds Sunday night into Monday, with a low chance of gusts over 45 mph on Long Island"
+    "Gusty winds late Sunday night into Monday, with a low chance of gusts over 45 mph on Long Island"
   ],
-  "confidence": "Confidence is good in tonight's light rain and the mild weekend; for the Sunday night storm, forecasters expect no flooding from rain but are less sure how strong gusts get on land, and the coastal flood forecast is early and could trend higher as surge models often catch up closer to the event."
+  "confidence": "Forecasters are confident tonight's rain causes no problems and the weekend is mild; for the Sunday night storm they expect no flooding from rain, but how strong the gusts get at ground level depends on whether they can mix down through a layer of warm air, and the coastal flood forecast is a first look that could trend higher."
 }

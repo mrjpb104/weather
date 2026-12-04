@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "6edbfe27-cd99-438b-a0dc-737ded6dea42",
-  "afd_issued": "2026-12-04T09:53:00Z",
-  "generated": "2026-12-04T11:26:14Z",
-  "headline": "Light snow showers end this morning, and then dry weather settles in from the weekend through much of next week, with very cold mornings in Mono County's low valleys and gusty north winds on the Sierra crest Monday and Tuesday.",
+  "afd_id": "134cdd56-e8e3-4c5d-8529-d1ab70c8ad91",
+  "afd_issued": "2026-12-04T11:14:00Z",
+  "generated": "2026-12-04T12:25:59Z",
+  "headline": "Last night's light snow wraps up this morning, leading into a dry, mild stretch through most of next week, with very cold mornings in Mono County's low valleys this weekend and strong Sierra crest winds Monday into Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Isolated light snow showers linger this morning, with snow levels below 4,000 feet; around Mammoth Lakes and the rest of the Eastern Sierra, expect up to an inch more above 7,000 feet, and the Mammoth airport may see light snow and low visibility at times through about 6 AM with half an inch to an inch on the ground. Elsewhere in the Sierra the strongest showers could add up to 2 inches, the Sierra Front gets a dusting at most, and far eastern Churchill and Pershing counties could get 1 to 3 inches in the mountains and up to 2 inches on US-50 at New Pass through 4 PM. It turns mostly dry after sunrise, apart from a few brief showers, while ridgetop winds gusting 40 to 60 mph swing around to the north and northwest. In Reno, northwest winds gust to around 20 mph from about noon to 6 PM."
+      "text": "Isolated light snow showers around Mammoth Lakes and the rest of the Sierra end this morning, with periods of low visibility at Mammoth's airport until about 6 AM and only light accumulation of around a half to one inch there. Additional Sierra snow is up to 2 inches above 7000 feet in the strongest showers, and 0 to 1 inch in the eastern Sierra; snow levels are below 4000 feet, and ridgetop gusts of 40 to 60 mph are shifting from west-southwest to north-northwest. The rest of the day is mostly dry after sunrise apart from a stray brief shower; Reno sees at most a dusting this morning and northwest gusts around 20 mph from noon to 6 PM. Far eastern Churchill and Pershing counties could get 1 to 3 inches in the mountains and up to 2 inches along US-50 near New Pass through 4 PM."
     },
     {
       "title": "Short Term",
-      "text": "High pressure builds Saturday with northerly winds, keeping temperatures cool through the weekend under dry skies. Sierra valleys have a 20 to 40% chance of freezing fog each morning, most persistently around Truckee. Low valleys in Mono County could get very cold, especially around Bridgeport, which has a 25% chance of dropping below 5 below zero Saturday and Sunday mornings. A fast, mostly dry storm sliding down from the north Monday brings gusty north to northeast winds, with gusts of 40 to 60 mph likely on the Sierra crest Monday into Tuesday and less than a 5% chance of rain or snow."
+      "text": "High pressure builds in Saturday with north winds, keeping temperatures cool through the weekend under dry skies. Mono County's low valleys should be ready for very cold mornings, especially around Bridgeport, which has a 40 to 60 percent chance of dropping below 0°F Saturday and Sunday mornings. Sierra valleys such as Truckee have a 20 to 40 percent chance of freezing fog each morning."
     },
     {
       "title": "Long Term",
-      "text": "After Tuesday, high pressure returns with continued dry weather and mild temperatures through much of next week. The next storm is penciled in toward the end of next week, but there's only a 20 to 40% chance it reaches the Sierra, northeast California and the Sierra Front."
+      "text": "A quick, mostly dry system slides down from the north Monday into Tuesday, with less than a 5 percent chance of precipitation but likely north to northeast gusts of 40 to 60 mph along the Sierra crest. High pressure returns afterward with continued dry and mild weather. The next storm is tentatively expected toward the end of next week, with only a 20 to 40 percent chance of affecting the Sierra, northeast California and the Sierra Front."
     }
   ],
   "watch_for": [
-    "Very cold mornings Saturday and Sunday in Mono County's low valleys, especially Bridgeport",
-    "Gusty north winds on the Sierra crest Monday into Tuesday",
-    "Possible storm late next week (20 to 40% chance)"
+    "Sub-zero mornings around Bridgeport and other Mono County low valleys Saturday and Sunday",
+    "North-northeast gusts of 40 to 60 mph on the Sierra crest Monday into Tuesday",
+    "A possible storm toward the end of next week (20 to 40 percent chance)"
   ],
-  "confidence": "Forecasters are confident in the showers ending this morning and the dry weekend, and Monday's system is very unlikely to bring precipitation; the late-next-week storm is a low-confidence possibility."
+  "confidence": "Confidence is high in the dry, mild weather this weekend through midweek and in the Monday–Tuesday crest winds, but low for the possible storm late next week."
 }

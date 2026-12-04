@@ -1,29 +1,29 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "631e88f8-de18-453f-991d-82dfd01d28f6",
-  "afd_issued": "2026-12-04T07:04:00Z",
-  "generated": "2026-12-04T08:25:14Z",
-  "headline": "Thursday's light showers are ending and gusty north winds sweep through the mountains and into the LA and Ventura valleys Friday, followed by dry, sunny but cold weekend nights with a freeze watch for the Antelope Valley.",
+  "afd_id": "3814710a-f006-4470-9416-a714b31d6b8f",
+  "afd_issued": "2026-12-04T10:52:00Z",
+  "generated": "2026-12-04T12:25:59Z",
+  "headline": "A long dry, sunny stretch with chilly nights and periodic gusty north to northeast (Santa Ana) winds begins, with no significant storm expected for the next 10 days and the strongest offshore winds likely around Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Any leftover showers end overnight with little more than a few hundredths of an inch, though spots in the LA basin and San Gabriel Mountains could pick up a bit more; Thursday's storm mostly brought under a tenth of an inch. Friday turns dry but cool around Glendale and the LA area, with gusty north winds peaking in the mountains overnight and filtering into the LA and Ventura valleys, including moderate northwest to north winds at Burbank from about 8 AM to 2 PM; a wind advisory runs for the mountains until 3 AM Saturday. Flurries or a wintry mix are possible over Tejon Pass from 1 to 6 AM Friday (only a 10% chance of a dusting), and mountain communities above 5,000 feet could see up to an inch of snow. Friday night turns cold, with Antelope Valley lows in the low to mid 20s under a freeze watch through Saturday morning."
+      "text": "A few lingering showers over the interior and the ocean should die out this morning or early afternoon, leaving sunny skies around Glendale and the rest of LA County. Gusty north to northeast winds continue, with a Wind Advisory for the interior mountains through 3 AM Saturday and a 20 to 30 percent chance it expands today into the valleys near the LA/Ventura County line. Tonight turns noticeably colder because the dry offshore winds keep the unusually warm ocean from moderating temperatures: lows in the 30s or colder are likely across the far interior, with pockets of 30s in the valleys and mountains, and a Freeze Watch is out for one interior zone tonight into Saturday morning, so protect people sensitive to cold, pets and plants. Snow levels may dip to 4000 feet, with any light accumulation above 5000 feet near (but not on) the I-5 Grapevine route."
     },
     {
       "title": "Short Term",
-      "text": "Saturday and Sunday are dry and mostly clear, with highs mostly in the 60s. Nights are much colder than most areas have felt so far this fall: coast and valley lows drop to the low to mid 40s, with some 30s in the usual cold spots like Ojai, the western San Fernando Valley and much of the Central Coast. The Antelope Valley likely sees similar low to mid 20s lows again Sunday morning."
+      "text": "Saturday and Sunday stay mostly sunny with seasonably chilly mornings and little day-to-day change. Weak Santa Ana winds set up by Sunday but should stay below advisory strength. The chance of a passing shower Sunday late afternoon and night keeps shrinking and is now just 10 to 20 percent, mainly near the coast."
     },
     {
       "title": "Long Term",
-      "text": "Another very weak system passes Sunday night into Monday morning, with rain amounts likely even lighter than Thursday's. After Monday, high pressure builds over the eastern Pacific and steers storms well to the north, starting a warming trend that brings highs back to near normal. Overnight lows stay chilly, mostly in the 30s and 40s."
+      "text": "Dry weather continues all of next week with no sign of widespread rain. Offshore winds may peak again Monday through Wednesday, with a decent chance of advisory-level north to northeast Santa Ana winds, especially Tuesday. A warming trend brings near to slightly above normal highs back near the coast around Wednesday. Recent rains should greatly limit fire danger despite the long dry, windy spell."
     }
   ],
-  "coast": "A large, long-period west swell brings high surf and coastal flooding concerns through the weekend. On the Central Coast, surf of 8 to 12 feet with sets to 14 feet and morning high tides of 7.0 to 7.3 feet bring a risk of moderate coastal flooding, with high surf and coastal flood advisories until 3 PM Saturday. Ventura County beaches see 4 to 7 foot surf with sets to 9 feet and possible minor flooding at morning high tide (high surf advisory until 3 PM Saturday), while LA County and southern Santa Barbara County beaches get elevated surf and dangerous rip currents under a beach hazards statement until 3 PM Saturday; some of these may be extended into Sunday or Monday. Offshore, a gale warning covers the outer waters until 9 PM Friday and small craft advisories run into Saturday; winds and seas mostly ease below advisory levels Sunday through Tuesday, except a 50% chance of advisory-level north-northeast winds near shore from Point Mugu to Santa Monica on Tuesday morning.",
+  "coast": "A large, long-period west swell keeps surf elevated through the weekend. On the Central Coast, high surf of 8 to 12 feet with sets to 14 feet and morning high tides of 7.0 to 7.3 feet bring a risk of moderate coastal flooding, with High Surf and Coastal Flood Advisories through 3 PM Saturday. Ventura County beaches see 4 to 7 foot surf with sets to 9 feet and possible minor flooding near morning high tide (High Surf Advisory through 3 PM Saturday). LA County and southern Santa Barbara County beaches have elevated surf and dangerous rip currents under a Beach Hazards Statement through 3 PM Saturday. Some of these may be extended into Sunday or Monday. Offshore, gales continue over the outer waters through this evening with small craft conditions through Tuesday; inside the islands south of Point Conception, small craft winds last through Saturday morning, then calmer Sunday through Tuesday except a 50 percent chance of small craft-strength north-northeast winds from Point Mugu to Santa Monica Tuesday morning. Ocean temperatures are still near 70 south of Point Conception.",
   "watch_for": [
-    "Gusty north winds Friday in the mountains and LA/Ventura valleys",
-    "Freeze watch for the Antelope Valley Friday night into Saturday morning, with similar cold Sunday morning",
-    "High surf and coastal flood advisories that may be extended into Sunday or Monday"
+    "Freezing or near-freezing lows tonight and over the weekend in the interior and in valley cold spots",
+    "Possible advisory-level Santa Ana winds Monday through Wednesday, especially Tuesday",
+    "Whether today's Wind Advisory expands into valleys near the LA/Ventura County line"
   ],
-  "confidence": "Forecasters are confident in the dry, cold weekend and the light, short-lived Sunday night system, with moderate confidence in exact wind timing and strength on Friday (shifts could be off by a couple of hours)."
+  "confidence": "Forecasters have above-normal confidence that no significant storm arrives for at least the next 10 days, good confidence in next week's warming trend, and moderate confidence in exact wind timing and strength."
 }
