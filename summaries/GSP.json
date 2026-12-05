@@ -1,26 +1,26 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "b2a0d4e0-1e2a-4a75-8973-db408bca04db",
-  "afd_issued": "2026-12-05T05:29:00Z",
-  "generated": "2026-12-05T06:30:00Z",
+  "afd_id": "3cd216c7-4c4b-406f-81d3-99a615c2a3c8",
+  "afd_issued": "2026-12-05T11:27:00Z",
+  "generated": "2026-12-05T12:25:30Z",
   "headline": "Dense fog this morning gives way to a very warm Saturday in the lower 70s, then a line of strong storms late Sunday into Sunday night brings a growing threat of isolated damaging winds and possible localized flash flooding.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around Charlotte, a Dense Fog Advisory is in effect until 11 AM Saturday for all areas outside the mountains, with visibility already down to a half mile or less in many spots as cool, damp air stays trapped near the ground after Friday evening's heavy showers, and scattered showers and drizzle linger overnight. Slow improvement comes after sunrise, with fog gone by noon in all but the most sheltered spots. Afternoon sunshine and dry northwest winds coming down off the mountains should push highs far above normal, likely into the lower 70s in many populated areas, though the morning fog may keep temperatures shy of records (Charlotte's December 5 record is 75). Saturday night is dry with light southwest winds, but mist and fog return, especially after midnight."
+      "text": "Around Charlotte, a Dense Fog Advisory is in effect until 11 AM Saturday for all areas outside the mountains, with visibility down to a half mile or less in many spots (briefly a quarter mile at times) as cool, damp air stays trapped near the ground after Friday evening's heavy showers. Slow improvement comes after sunrise, with fog gone by noon in all but the most sheltered spots and winds picking up from the southwest. Afternoon sunshine and dry northwest winds coming down off the mountains should push highs far above normal, likely into the lower 70s in many populated areas, though the morning fog may keep temperatures shy of records (Charlotte's December 5 record is 75). Mist and fog return Saturday night, especially after midnight and lasting until about 9 AM Sunday in Charlotte."
     },
     {
       "title": "Short Term",
-      "text": "Sunday begins dry and mild, but a strengthening storm tracking from the Ozarks toward the Great Lakes sends a line of storms across the mountains late Sunday afternoon or evening, reaching the Smokies around 7 PM in the latest short-range models, though such lines often arrive earlier than forecast, which would raise the severe threat. The air will be only weakly unstable, but very strong, turning winds aloft support a threat of at least isolated damaging winds; the national Storm Prediction Center has a Slight Risk (level 2 of 5) for the western part of the area and a Marginal Risk (level 1 of 5) elsewhere, including Charlotte. Moisture is exceptionally high for the season, so downpours will be heavy, and as the line slows and pivots Sunday night, storms could repeatedly cross the same areas and cause localized flash flooding, though confidence in that is low. Winds turn northwest by daybreak Monday, and air warming as it comes down off the mountains keeps Monday highs in the Piedmont within a few degrees of records (Charlotte's December 7 record is 76), while the mountains turn cooler."
+      "text": "Sunday starts quiet and mild, but a strengthening storm tracking from the Ozarks toward the Great Lakes sends a line of storms across the mountains late Sunday afternoon or evening, reaching the Smokies around 7 PM in the latest short-range models, though such lines often arrive earlier than forecast, which would raise the severe threat. The air will be only weakly unstable, but very strong, turning winds aloft support a threat of at least isolated damaging winds; the national Storm Prediction Center has a Slight Risk (level 2 of 5) for the western part of the area and a Marginal Risk (level 1 of 5) elsewhere, including Charlotte. Moisture is exceptionally high for the season, so downpours will be heavy, and as the line slows and pivots Sunday night, storms could repeatedly cross the same areas and cause localized flash flooding, though confidence in that is low. Winds turn northwest by daybreak Monday, and air warming as it comes down off the mountains keeps Monday highs in the Piedmont within a few degrees of records (Charlotte's December 7 record is 76), while the mountains turn cooler."
     },
     {
       "title": "Long Term",
-      "text": "Temperatures cool Monday night and Tuesday but stay slightly above normal, with dry weather. A new low pressure system forms over the Gulf Coast region late Wednesday and is now more likely to develop off the Carolina coast rather than track inland; rain chances rise from south to north Wednesday and become likely Wednesday night in the southeastern part of the area, tapering off Thursday. It turns colder Thursday night, and a brief burst of snow showers near the North Carolina–Tennessee border is possible late Thursday into Friday, though most models keep it dry and significant impacts look unlikely."
+      "text": "Temperatures cool Monday night and Tuesday but stay slightly above normal, with dry weather. A new low pressure system forms late Wednesday as a disturbance swings across Texas, and models now increasingly favor a southern track that brings it up off the Carolina coast rather than inland; rain chances rise from south to north Wednesday, become likely Wednesday night in the southeastern part of the area, and taper off Thursday. It turns colder Thursday night, and a brief burst of snow showers near the North Carolina–Tennessee border is possible late Thursday into Friday, though most models keep it dry and significant impacts look unlikely."
     }
   ],
   "watch_for": [
-    "Dense fog until 11 AM Saturday outside the mountains",
+    "Dense fog until 11 AM Saturday outside the mountains, with more fog Saturday night",
     "Isolated damaging winds with a line of storms late Sunday into Sunday night, possibly arriving earlier than forecast",
     "Localized flash flooding Sunday night if storms repeatedly cross the same areas"
   ],

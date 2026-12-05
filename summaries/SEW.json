@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "624f8fc2-d2cc-4c6c-9425-595c7958535f",
-  "afd_issued": "2026-12-05T05:44:00Z",
-  "generated": "2026-12-05T07:24:39Z",
-  "headline": "A quiet, cloudy weekend gives way to a stormy stretch starting late Monday, with heavy rain, gusts of 40 to 60 mph in the windiest spots, heavy Cascade pass snow and coastal flooding risk along the Strait and Puget Sound shores through Thursday.",
+  "afd_id": "e9a64048-5c21-4c19-b3bc-fa2b04d27c34",
+  "afd_issued": "2026-12-05T11:45:00Z",
+  "generated": "2026-12-05T12:25:30Z",
+  "headline": "A quiet, cloudy weekend with a little light rain Sunday into Monday gives way to a much stormier pattern starting Monday evening, as a series of stronger storms brings breezy winds, heavy lowland rain, mountain snow, rising rivers and growing coastal flooding potential next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "High pressure keeps western Washington mostly dry through Saturday under cloudy skies, with light winds. Brief drizzle is possible along the coast and over higher terrain, with little or no accumulation. Fog, including freezing fog, may form early Saturday morning where the clouds break overnight, and low clouds should lift by Saturday afternoon."
+      "text": "High pressure keeps Saturday mostly dry under cloudy skies, with isolated morning fog (dense in spots such as Olympia) and a little brief drizzle possible along the coast and over higher terrain, amounting to only a trace. Low clouds should gradually lift by mid to late afternoon (after about 2 PM), and winds stay light. Highs reach the upper 40s to near 50 across the Puget Sound lowlands and north Olympic Peninsula, then more low clouds and patchy fog return Saturday night with lows in the mid to upper 30s."
     },
     {
       "title": "Short Term",
-      "text": "Fog and freezing fog are possible again early Sunday morning. A couple of weak disturbances arrive Sunday: light rain chances increase along the coast during the day, then a second disturbance brings more widespread chances of light rain across the Puget Sound lowlands and the rest of western Washington Sunday night. Snow levels around 2,000 to 3,000 feet should bring a dusting of snow to the Cascade passes Sunday night."
+      "text": "A couple of weak disturbances arrive Sunday: light rain chances increase along the coast during the day, then more widespread chances of light rain spread across western Washington, including the Sound and the north Olympic Peninsula, Sunday night. Snow levels of 2,000 to 3,000 feet should bring a dusting of snow to the Cascade passes Sunday night. Monday brings a brief lull but a few showers likely linger, with light amounts during the day increasing into the evening. Highs stay in the upper 40s to near 50 Sunday and Monday, with lows in the mid 30s to near 40; no flooding is expected through Monday, though rivers may rise slightly."
     },
     {
       "title": "Long Term",
-      "text": "Showers linger Monday before a pattern change: the first stronger storm brings wind and heavy rain late Monday into Tuesday, then after a possible brief lull early Wednesday an even stronger one arrives Wednesday into Thursday. Breezy to windy conditions come and go Tuesday through at least Thursday, strongest along the coast and across the northern interior, with peak gusts of roughly 40 to 60 mph in the windiest spots; heavy rain will soak the ground and raise the risk of isolated landslides and of debris flows on burn scars. Rivers will rise and localized flooding is possible, though widespread river flooding is not expected; the Skokomish River is forecast to reach flood stage by Thursday morning. In the mountains, snow levels of 4,000 to 5,000 feet early Tuesday drop to around 3,000 to 3,500 feet by late Tuesday, bringing periods of heavy snow to the Cascade passes with several inches possible per storm, the heaviest Wednesday into Thursday, and 1 to 2 feet possible on higher terrain, with several inches of total rain and melted snow possible over the Olympics and Cascades."
+      "text": "A pattern change arrives Monday evening as a series of stronger storms brings breezy winds, heavy rain in the lowlands and mountain snow through next week, with the first Monday night into Tuesday and another midweek. Timing and details are still somewhat uncertain, but computer models consistently show several inches of total rain and melted snow over the Olympics and Cascades; snow levels start fairly high Tuesday at 4,000 to 5,000 feet, then drop to around 3,000 to 3,500 feet midweek. Rivers will likely rise, and the Skokomish River is currently the only one forecast to reach flood stage, later in the week. Soils are nearly saturated and close to landslide thresholds, so isolated landslides can't be ruled out if the heavy rain materializes, and burn scars could see localized debris flows if snow levels run high enough."
     }
   ],
-  "coast": "Higher-than-usual high tides build next week and peak midweek, bringing possible tidal overflow (minor coastal flooding), most likely along the Strait of Juan de Fuca and other Salish Sea shorelines and also possible along Puget Sound; large waves and possible high surf Thursday could add to tidal overflow along the Pacific coast. On the water, a Small Craft Advisory is in effect from 1 AM to 4 PM Saturday for the coastal waters from Cape Flattery to Cape Shoalwater out to 10 miles and the Grays Harbor Bar, and until 4 PM Saturday for waters 10 to 60 miles out, for seas of 9 to 12 feet, while winds stay light through the weekend. Seas rise to 12 to 14 feet Sunday through Tuesday and 16 to 18 feet Wednesday through Friday; small-craft-strength winds return to the coastal waters Monday and to all waters, including the Strait, by Tuesday and again Wednesday into Thursday, with a 50 to 70% chance of gale-force gusts with each storm.",
+  "coast": "The potential for coastal flooding increases next week as the stronger storms arrive, though the discussion doesn't yet say where or when. On the water, a Small Craft Advisory runs until 4 PM Saturday for the coastal waters from Cape Flattery to Cape Shoalwater out to 60 miles and the Grays Harbor Bar, for seas of 9 to 12 feet, while winds stay generally light through the weekend. Seas build to 12 to 14 feet Sunday through Tuesday and 16 to 20 feet Wednesday through Thursday, then ease late in the week but stay above 10 feet. Small-craft-strength winds return to the coastal waters Monday and to all waters, including the Strait of Juan de Fuca, by Tuesday and again Wednesday into Thursday, with a 50 to 70% chance of gale-force gusts with each storm.",
   "watch_for": [
-    "Exact storm tracks next week, which decide rain totals and wind strength (gusts of 40–60 mph possible in the windiest spots)",
-    "Coastal flooding at midweek high tides along the Strait of Juan de Fuca and Puget Sound shores",
-    "Landslides, rising rivers (Skokomish to flood stage by Thursday) and heavy Cascade pass snow Tuesday–Thursday"
+    "Timing and strength of next week's storms, starting Monday evening, which decide rain totals and wind",
+    "Rising rivers (Skokomish forecast to reach flood stage later in the week) and isolated landslides on saturated soils",
+    "Growing coastal flooding potential next week"
   ],
-  "confidence": "Confidence is high in a quiet, cloudy weekend and light rain Sunday into Monday; forecasters are confident a stormy pattern arrives late Monday, but rain totals, wind strength and timing next week still vary with the storms' exact tracks."
+  "confidence": "Confidence is high in a quiet, cloudy weekend and light rain Sunday into Monday; forecasters are confident a stormier pattern arrives Monday evening, but the exact timing and evolution of next week's storms remain somewhat uncertain."
 }
