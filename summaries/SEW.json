@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "90402a64-2ec0-4aa6-900d-8fc1534dd9bf",
-  "afd_issued": "2026-12-04T22:07:00Z",
-  "generated": "2026-12-04T23:24:54Z",
-  "headline": "A calm, cloudy and mostly dry weekend with morning fog gives way to light rain Sunday night, then a series of stronger storms from late Monday through Thursday brings heavy rain, 40–60 mph gusts in the windiest spots, heavy Cascade pass snow and rising coastal and river flooding concerns.",
+  "afd_id": "624f8fc2-d2cc-4c6c-9425-595c7958535f",
+  "afd_issued": "2026-12-05T05:44:00Z",
+  "generated": "2026-12-05T07:24:39Z",
+  "headline": "A quiet, cloudy weekend gives way to a stormy stretch starting late Monday, with heavy rain, gusts of 40 to 60 mph in the windiest spots, heavy Cascade pass snow and coastal flooding risk along the Strait and Puget Sound shores through Thursday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "High pressure keeps Friday evening and tonight quiet across western Washington, including the north Olympic Peninsula and the Puget Sound lowlands, with mostly cloudy skies and light winds. It stays dry for most places, though the coast and higher terrain could see a little drizzle with hardly any accumulation. Clouds may thin briefly this evening in parts of the interior, and any clearing overnight raises the odds of fog and freezing fog by Saturday morning, most likely in the south and north interior."
+      "text": "High pressure keeps western Washington mostly dry through Saturday under cloudy skies, with light winds. Brief drizzle is possible along the coast and over higher terrain, with little or no accumulation. Fog, including freezing fog, may form early Saturday morning where the clouds break overnight, and low clouds should lift by Saturday afternoon."
     },
     {
       "title": "Short Term",
-      "text": "Saturday stays dry under mostly cloudy skies after the morning fog, and fog or freezing fog can form again early Sunday where the clouds break overnight. A couple of weak disturbances bring chances of light rain Sunday, first along the coast during the day, then more widespread across western Washington Sunday night. Snow levels around 2,000 to 3,000 feet mean a dusting of snow is likely at the Cascade passes Sunday night, and no flooding is expected through Monday."
+      "text": "Fog and freezing fog are possible again early Sunday morning. A couple of weak disturbances arrive Sunday: light rain chances increase along the coast during the day, then a second disturbance brings more widespread chances of light rain across the Puget Sound lowlands and the rest of western Washington Sunday night. Snow levels around 2,000 to 3,000 feet should bring a dusting of snow to the Cascade passes Sunday night."
     },
     {
       "title": "Long Term",
-      "text": "Showers linger Monday before the pattern turns stormy: the first wave of rain and wind arrives late Monday into Tuesday, there may be a brief lull early Wednesday, and an even stronger wave follows later Wednesday into Thursday, with the heaviest rain late Monday through Thursday and several inches of rain possible over the Olympics and Cascades. Breezy to windy conditions develop at times Tuesday through at least Thursday, strongest on the coast and in the northern interior, where midweek gusts could reach 40 to 60 mph in the windiest spots. Soils are nearly saturated, so isolated landslides are possible, burn scars could see debris flows, and rivers will rise — the Skokomish River is forecast to reach flood stage by Thursday morning, though widespread river flooding isn't expected. Snow levels start around 4,000 to 5,000 feet early Tuesday and drop to about 3,000 to 3,500 feet by late Tuesday, bringing several inches to the Cascade passes with each wave, the heaviest snowfall later Wednesday into Thursday, and 1 to 2 feet possible over the higher mountains."
+      "text": "Showers linger Monday before a pattern change: the first stronger storm brings wind and heavy rain late Monday into Tuesday, then after a possible brief lull early Wednesday an even stronger one arrives Wednesday into Thursday. Breezy to windy conditions come and go Tuesday through at least Thursday, strongest along the coast and across the northern interior, with peak gusts of roughly 40 to 60 mph in the windiest spots; heavy rain will soak the ground and raise the risk of isolated landslides and of debris flows on burn scars. Rivers will rise and localized flooding is possible, though widespread river flooding is not expected; the Skokomish River is forecast to reach flood stage by Thursday morning. In the mountains, snow levels of 4,000 to 5,000 feet early Tuesday drop to around 3,000 to 3,500 feet by late Tuesday, bringing periods of heavy snow to the Cascade passes with several inches possible per storm, the heaviest Wednesday into Thursday, and 1 to 2 feet possible on higher terrain, with several inches of total rain and melted snow possible over the Olympics and Cascades."
     }
   ],
-  "coast": "A Small Craft Advisory is in effect from 1 AM to 4 PM Saturday for coastal waters within 10 miles from Cape Flattery to Cape Shoalwater and the Grays Harbor Bar (seas 9 to 12 feet), and until 4 PM Saturday for waters 10 to 60 miles out. Seas rise to 12 to 14 feet Sunday through Tuesday and build to 16 to 18 feet Wednesday through Friday; small-craft-strength winds return to the coastal waters Monday, spread to all waters Tuesday, and come back Wednesday into Thursday, with a 50–70% chance of gale-force gusts with each storm. Tides climb next week and peak midweek, so tidal overflow (minor coastal flooding) is possible — the highest potential is along the Salish Sea shorelines, including the Strait of Juan de Fuca, with some also possible along Puget Sound, and large waves and possible high surf Thursday could add to the risk on the Pacific coast.",
+  "coast": "Higher-than-usual high tides build next week and peak midweek, bringing possible tidal overflow (minor coastal flooding), most likely along the Strait of Juan de Fuca and other Salish Sea shorelines and also possible along Puget Sound; large waves and possible high surf Thursday could add to tidal overflow along the Pacific coast. On the water, a Small Craft Advisory is in effect from 1 AM to 4 PM Saturday for the coastal waters from Cape Flattery to Cape Shoalwater out to 10 miles and the Grays Harbor Bar, and until 4 PM Saturday for waters 10 to 60 miles out, for seas of 9 to 12 feet, while winds stay light through the weekend. Seas rise to 12 to 14 feet Sunday through Tuesday and 16 to 18 feet Wednesday through Friday; small-craft-strength winds return to the coastal waters Monday and to all waters, including the Strait, by Tuesday and again Wednesday into Thursday, with a 50 to 70% chance of gale-force gusts with each storm.",
   "watch_for": [
-    "Heavy rain late Monday through Thursday, with landslide risk and the Skokomish River forecast to hit flood stage by Thursday morning",
-    "Midweek wind gusts of 40–60 mph on the coast and northern interior, plus 1–2 feet of mountain snow",
-    "Coastal flooding around the midweek high tides, especially along the Strait of Juan de Fuca and Salish Sea shores"
+    "Exact storm tracks next week, which decide rain totals and wind strength (gusts of 40–60 mph possible in the windiest spots)",
+    "Coastal flooding at midweek high tides along the Strait of Juan de Fuca and Puget Sound shores",
+    "Landslides, rising rivers (Skokomish to flood stage by Thursday) and heavy Cascade pass snow Tuesday–Thursday"
   ],
-  "confidence": "Forecasters are confident in a quiet weekend and light rain Sunday into Monday, and confident a stormy pattern arrives next week, but rain totals and impacts depend on the exact track of the storms, which still varies between computer models."
+  "confidence": "Confidence is high in a quiet, cloudy weekend and light rain Sunday into Monday; forecasters are confident a stormy pattern arrives late Monday, but rain totals, wind strength and timing next week still vary with the storms' exact tracks."
 }
