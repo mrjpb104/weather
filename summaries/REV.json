@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "be48d75d-5161-4b7b-8456-58e517be7c1e",
-  "afd_issued": "2026-12-05T10:43:00Z",
-  "generated": "2026-12-05T11:25:08Z",
-  "headline": "Dry and cool through midweek with very cold mornings in Sierra valleys, east ridgetop gusts of 50 to 60 mph and below-zero wind chills Monday, then a chance of light snow above about 6000 feet late Thursday into Friday.",
+  "afd_id": "45c676a4-352c-4789-a06d-c3ec94b47deb",
+  "afd_issued": "2026-12-05T20:20:00Z",
+  "generated": "2026-12-05T21:25:14Z",
+  "headline": "Dry and cool through at least Wednesday, with east ridgetop gusts of 50 to 60 mph and wind chills of 10 to 20 below zero in the Sierra Monday, then a slight chance of snow mainly near the Oregon border Thursday night into Friday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around Mammoth Lakes and the other Sierra communities, Saturday is dry with highs in the mid to upper 30s, below normal, and light west to northwest winds; western Nevada valleys reach the low to mid 40s. Clouds thin out in the afternoon and return Saturday night. Lows Saturday night fall into the teens in Sierra communities and single digits at higher elevations (low to mid 20s in western Nevada), and freezing fog may still form in the most fog-prone Sierra valleys such as around Truckee. Leftover north-northwest gusts of 30 to 40 mph are possible Saturday morning in eastern Mineral County along US-95 near Luning and Mina."
+      "text": "Around Mammoth Lakes and other Sierra communities, Saturday stays dry with highs in the 30s, while western Nevada valleys reach the 40s. Afternoon clouds clear this evening, then build back in overnight ahead of a storm approaching the California coast. Those returning clouds may limit fog in Sierra valleys, but if fog forms (about a 20% chance of freezing fog around Truckee late tonight), slow down in poor visibility."
     },
     {
       "title": "Short Term",
-      "text": "Sunday and Monday turn slightly cooler as a storm drops south along the California coast, with Sierra communities in the mid 30s and western Nevada valleys in the upper 30s to low 40s. It stays dry (about a 5% chance of precipitation in the Sierra Monday), but east winds on Sierra ridges gust to around 50 to 60 mph Monday, driving wind chills below zero on the ridgetops through Monday night. Overnight lows stay similar to Saturday night, with teens in Sierra communities and single digits up high."
+      "text": "Sunday stays dry with similar temperatures, 30s in Sierra communities and 40s in the valleys, as the storm breaks off from the main jet stream and drops south along the California coast Sunday afternoon. That sets up gusty east to northeast winds over Sierra ridgetops Monday, with speeds of 50 to 60 mph. Combined with very cold overnight lows, wind chills fall to 10 to 20 below zero across the Eastern Sierra, so limit time outdoors, wear plenty of layers and cover exposed skin."
     },
     {
       "title": "Long Term",
-      "text": "High pressure brings a warming trend Tuesday through Thursday, with Sierra communities reaching the mid to upper 40s and western Nevada valleys the 50s by Thursday, staying dry through Wednesday. A Pacific Northwest storm brings chances of rain and snow late Thursday into Friday, highest near the Oregon border (about 75%) and dropping to about 15 to 25% around Lake Tahoe, with snow levels mostly above 6000 feet. Moisture looks limited, so snow amounts should be light; Donner Pass has a 30 to 40% chance of at least 1 inch by Friday afternoon, when showers taper off."
+      "text": "Dry and mild weather continues areawide through at least Wednesday, with morning freezing fog still possible around Truckee. Another storm reaches the Pacific Northwest on Thursday, raising chances of rain and snow in northeastern California and along the Oregon border Thursday night into Friday, with snow levels around 6000 feet. Moisture is limited, so while snowflakes may fly, any accumulation is uncertain; the discussion gives no snow chances for the Mammoth area."
     }
   ],
   "watch_for": [
-    "East ridgetop gusts of 50–60 mph and below-zero wind chills on Sierra ridges Monday into Monday night",
-    "Very cold mornings and freezing fog in Sierra valleys",
-    "Light snow chances late Thursday into Friday, mainly north toward the Oregon border; amounts could trend up"
+    "East-northeast ridgetop gusts of 50–60 mph and wind chills of -10 to -20°F in the Sierra on Monday",
+    "Very cold mornings and possible freezing fog in Sierra valleys",
+    "Light snow chances Thursday night into Friday, mainly in northeastern California near the Oregon border"
   ],
-  "confidence": "Forecasters are confident in dry, cool weather through Wednesday, while the late-week storm still carries considerable uncertainty in timing and snow amounts."
+  "confidence": "Forecasters are confident in dry weather through at least Wednesday, but have low confidence in any snow accumulation from the Thursday night–Friday system."
 }
