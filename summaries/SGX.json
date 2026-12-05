@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "aa83940f-d7c1-40eb-9e3b-25ea05905ab1",
-  "afd_issued": "2026-12-05T10:29:00Z",
-  "generated": "2026-12-05T11:25:08Z",
-  "headline": "A dry, chilly weekend with frost in sheltered inland spots, only a slim chance of light coastal rain late Sunday into Monday, then Santa Ana winds gusting 45 to 50 mph in the foothills early Tuesday and warming to the mid to upper 70s inland by Thursday.",
+  "afd_id": "5be86d7a-ed46-4429-8902-09497ce1463c",
+  "afd_issued": "2026-12-05T17:34:00Z",
+  "generated": "2026-12-05T19:25:32Z",
+  "headline": "A dry, chilly weekend with frost in sheltered inland spots and only a slim chance of light coastal rain Monday, then Santa Ana gusts of 45 to 50 mph in the foothills early Tuesday and warming to the mid to upper 70s inland by Thursday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Saturday starts 10 to 15 degrees colder than Friday, with early-morning temperatures in the 40s and 50s along the coast and in the valleys and patchy frost in the high deserts, where it is in the low to mid 30s. Cold north winds behind a storm system over Utah keep it breezy Saturday along the coast and down the desert slopes of the mountains into the deserts, under mostly clear skies. Winds ease Saturday night as weak high pressure builds in, and clear, dry air lets temperatures drop sharply again overnight."
+      "text": "Saturday started 10 to 15 degrees colder than Friday, with morning temperatures in the 40s and 50s along the coast and in the valleys and patchy frost in the high deserts, where it dipped into the low to mid 30s. Skies stay mostly clear, but cold north winds behind a storm system over Utah keep it breezy Saturday along the coast and down the desert slopes of the mountains into the deserts. Winds ease Saturday night as weak high pressure builds in, and the clear, dry air lets temperatures drop sharply again overnight."
     },
     {
       "title": "Short Term",
-      "text": "Sunday morning is another cold one: frost is expected in the Apple and Lucerne Valleys and patchy frost in low-lying, wind-sheltered spots of the inland valleys and the Coachella Valley, with patches of ground fog possible in the inland valleys. A weak, moisture-starved disturbance arrives from the northwest late Sunday into Monday with only a small chance of light rain along the coast (10 to 15%, and 25% at best), and most computer model runs show nothing measurable; it will have little effect on temperatures. Offshore (Santa Ana) winds develop late Monday and peak Monday night into Tuesday morning, when northeast gusts of 45 to 50 mph are possible in the San Bernardino and Santa Ana Mountain foothills and nearby valleys."
+      "text": "Sunday morning is another cold one, with patches of ground fog possible in the inland valleys, frost in the Apple and Lucerne Valleys and patchy frost in low-lying, wind-sheltered spots of the inland valleys, Coachella Valley and high deserts (mid to low 30s). A weak, moisture-starved disturbance arrives from the northwest late Sunday into Monday with only a small chance of light rain along the coast (10 to 15%, and 25% at best on Monday); most computer model runs show nothing measurable, and it will barely affect temperatures. Offshore (Santa Ana) winds develop late Monday and peak Monday night into Tuesday morning, when northeast gusts of 45 to 50 mph are possible in the San Bernardino and Santa Ana Mountain foothills and nearby valleys."
     },
     {
       "title": "Long Term",
       "text": "The offshore winds weaken Wednesday and Thursday, but high pressure keeps things dry and warmer. Thursday looks like the warmest day, with highs in the mid to upper 70s in the inland valleys. Late next week a dip in the jet stream passing to the north brings ocean breezes back and noticeably cooler temperatures, but it should stay dry."
     }
   ],
-  "coast": "Surf of 3 to 5 feet with sets to 6 feet continues through Saturday afternoon, with a high rip current risk and hazardous swimming; a Beach Hazards Statement for Orange and San Diego County beaches runs through Wednesday morning. Steep seas and northwest winds gusting to 25 knots keep boating rough early Saturday, with a Small Craft Advisory until 8 AM Saturday for waters 10 to 60 miles out from San Mateo Point to the Mexican border, including San Clemente Island; conditions ease after that and no hazardous marine weather is expected through Wednesday. High tides rise through the weekend and peak Monday and Tuesday around 7.1 to 7.3 feet, with observed tides running 1.0 to 1.3 feet above predictions; with surf expected around 4 feet or less those days, impacts may be limited to minor tidal overflow, though details are still uncertain.",
+  "coast": "Surf has dropped to 2 to 4 feet with occasional sets to 5 feet as the ocean swell keeps fading Saturday. Offshore, waves in the outer waters have fallen below 8 feet and the Small Craft Advisory expired Saturday morning; no hazardous marine conditions are expected through Thursday. High tides rise through the weekend and peak Monday and Tuesday around 7.1 to 7.2 feet, with observed tides running 1.0 to 1.2 feet above predictions; with surf staying around 4 feet or less, impacts should be limited to minor tidal overflow at the morning high tides. A Beach Hazards Statement for Orange and San Diego County beaches remains in effect through 11 AM Wednesday.",
   "watch_for": [
     "Frost Sunday morning in the Apple and Lucerne Valleys and sheltered inland valleys",
-    "Santa Ana gusts of 45–50 mph early Tuesday in the San Bernardino and Santa Ana Mountain foothills and valleys",
-    "Minor coastal flooding at the Monday and Tuesday high tides"
+    "Santa Ana gusts of 45–50 mph Monday night into Tuesday morning in the San Bernardino and Santa Ana Mountain foothills and valleys",
+    "Minor tidal overflow at the Monday and Tuesday morning high tides"
   ],
-  "confidence": "Forecasters are confident in the dry, chilly weekend and see little chance of measurable rain Sunday night–Monday; the Tuesday Santa Ana winds and midweek warmth are expected, and the cooler late-week pattern looks dry."
+  "confidence": "Forecasters are confident in the dry, chilly weekend and see little chance of measurable rain Monday, since most model runs keep it dry; the Tuesday Santa Ana winds, midweek warmth and a dry but cooler end to the week are the expected path."
 }
