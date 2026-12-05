@@ -1,29 +1,29 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "fe2951c4-becf-41c8-9698-e732c11c2002",
-  "afd_issued": "2026-12-04T23:41:00Z",
-  "generated": "2026-12-05T00:25:01Z",
-  "headline": "Southern California stays dry through at least the middle of December, with chilly nights, gusty north to northeast winds at times, and daytime highs slowly warming from several degrees below normal to near normal by midweek.",
+  "afd_id": null,
+  "afd_issued": "2026-12-05T03:37:00Z",
+  "generated": "2026-12-05T04:25:00Z",
+  "headline": "Gusty north winds hit the mountains tonight and a freeze grips the Antelope Valley, but otherwise dry, cool-but-warming weather continues through next week with no rain expected through at least mid-December.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Clear, dry weather continues across the Los Angeles area, including Glendale and the surrounding valleys, with highs several degrees below normal and no marine layer. Gusty north to northeast winds return tonight, with a Wind Advisory until 3 AM Saturday for parts of the mountains, a 20% chance of north gusts to around 30 mph at LAX through 10 PM, and some bumpy air over the mountains. Overnight lows are much cooler than they've been in recent weeks, and a Freeze Warning runs from 10 PM tonight to 8 AM Saturday for the Antelope Valley, where temperatures drop several degrees below freezing; very low clouds or fog are likely around Paso Robles from about 2 to 9 AM."
+      "text": "Glendale and the LA basin stay dry tonight; a weak disturbance is bringing light, fast-moving showers only to the western Santa Barbara County coast and nearby waters, and those drift offshore and fade after about midnight. Gusty north winds strengthen overnight, with a Wind Advisory until 3 AM Saturday for the mountains from Santa Barbara County east into Los Angeles County, where gusts of 50 to 55 mph are expected (35 to 45 mph so far this evening). It will be another chilly night, especially well inland, with a Freeze Warning for the Antelope Valley until 8 AM Saturday."
     },
     {
       "title": "Short Term",
-      "text": "Quiet weather continues Saturday through Monday as storms pass mainly to the north or east of the area. Winds blowing from the north and east off the land bring a few degrees of warming this weekend into early next week, along with gusty north to northeast winds at times. Nights stay cold, with the Antelope Valley several degrees below freezing over the next few nights, and frost or freeze alerts may be added for other inland areas and the Central Coast. A weak disturbance passes Monday, but computer models have trended drier and no rain is expected, with highs still rising."
+      "text": "Benign, dry weather continues Saturday through Monday as storms stay north and east of Southern California. Daytime highs stay several degrees below normal but warm a few degrees through the weekend into early next week as dry north and northeast winds return, gusty at times. Nights are much cooler than the past several weeks, with lows several degrees below freezing in the Antelope Valley the next few nights, and frost or freeze alerts may be added for other inland areas and the Central Coast. A weak dip in the jet stream passes Monday, but it now looks dry."
     },
     {
       "title": "Long Term",
-      "text": "Low-impact weather continues Tuesday through Friday, with highs rising 1 to 3 degrees each day and most areas within a couple of degrees of normal by midweek. Gusty north to northeast winds are still possible at times, mainly in the mountains. No rain is expected all week, and longer-range outlooks keep the dry pattern going through at least the middle of the month."
+      "text": "Quiet weather continues Tuesday through Friday, with highs rising 1 to 3 degrees each day so that most areas are within a couple degrees of normal by midweek. Gusty north to northeast winds may still kick up at times, mainly in the mountains. No rain is expected all week, and longer-range outlooks keep it dry through at least the middle of the month."
     }
   ],
-  "coast": "A large, long-period west swell keeps surf up through the weekend. On the Central Coast, high surf of 8 to 12 feet with sets to 14 feet and morning high tides of 7.0 to 7.3 feet bring a risk of moderate coastal flooding, with a High Surf Advisory and Coastal Flood Advisory until 3 PM Saturday. Ventura County beaches see 4 to 7 foot surf with sets to 9 feet and possible minor, localized flooding at the morning high tide, under a High Surf Advisory until 3 PM Saturday; southern Santa Barbara County and Los Angeles County beaches have elevated surf and dangerous rip currents under a Beach Hazards Statement until 3 PM Saturday, and some of these alerts may be extended into Sunday or Monday. Offshore, a Gale Warning runs until 9 PM tonight for the outer waters, followed by small-craft-level winds and seas through Wednesday, and there's a 50–60% chance of small-craft-level northeast winds from Point Mugu to Santa Monica Sunday through Tuesday.",
+  "coast": "A large, long-period west swell keeps surf elevated to high through the weekend. On the Central Coast, surf of 8 to 12 feet with local sets to 14 feet plus morning high tides near 7 feet bring a risk of moderate coastal flooding, with High Surf and Coastal Flood Advisories until 3 PM Saturday. Ventura County beaches see 4 to 7 foot surf and possible minor flooding at the morning high tide (High Surf Advisory until 3 PM Saturday), while LA County and southern Santa Barbara County beaches have elevated surf and dangerous rip currents under a Beach Hazards Statement until 3 PM Saturday; some of these may be extended into Sunday or Monday. Offshore, a Gale Warning continues for part of the outer waters until 8 AM Saturday, with small craft conditions on the outer waters through at least Wednesday; inside the islands winds ease this weekend, but there is a 50 to 60% chance of advisory-level northeast winds from Point Mugu to Santa Monica (30 to 40% across the San Pedro Channel) Sunday through Tuesday.",
   "watch_for": [
-    "Freezing overnight lows in the Antelope Valley, with possible frost or freeze alerts for other inland areas and the Central Coast",
-    "High surf, rip currents and coastal flooding at morning high tides, with advisories possibly extended into Sunday or Monday",
-    "Gusty north to northeast winds at times, mainly in the mountains"
+    "Overnight mountain wind gusts of 50 to 55 mph (Wind Advisory until 3 AM Saturday)",
+    "Freezing nights in the Antelope Valley, with possible frost or freeze alerts for other inland valleys and the Central Coast",
+    "Beach advisories possibly extended into Sunday or Monday"
   ],
-  "confidence": "Confidence is high in dry weather through next week, with computer models trending drier for Monday's disturbance and longer-range outlooks staying dry through at least mid-December."
+  "confidence": "Forecasters are highly confident in dry weather through next week and into mid-December, and confident the overnight winds reach advisory levels in the mountains; the main open question is whether frost and freeze alerts expand beyond the Antelope Valley."
 }
