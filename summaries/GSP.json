@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": null,
-  "afd_issued": "2026-12-05T17:28:00Z",
-  "generated": "2026-12-05T18:25:12Z",
-  "headline": "Near-record warmth Saturday and dense fog again tonight, then a line of storms late Sunday into Sunday night brings an increasing threat of isolated damaging winds and possible localized flash flooding before it turns cooler and drier.",
+  "afd_id": "fd20aa20-a4ac-404b-b19b-268da2827a20",
+  "afd_issued": "2026-12-05T19:27:00Z",
+  "generated": "2026-12-05T20:24:52Z",
+  "headline": "After near-record warmth Saturday and another round of dense fog tonight, a storm system brings rain and thunderstorms late Sunday into early Monday, with a slowly rising threat of isolated damaging winds and some chance of localized flash flooding, mainly in southwest North Carolina.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A leftover patch of very low clouds over the Charlotte metro should clear out by around 1 PM, leaving a mostly sunny, very warm afternoon 15 to 20 degrees above normal with a light southwest breeze. Forecasters' confidence in record highs is rising again: northeast Georgia and the Upstate have a good shot, and the western Piedmont probably does too once it clears around the warmest part of the day (Charlotte's December 5 record is 75). Widespread dense fog is likely again Saturday night, especially in the western Piedmont and northern Upstate, setting in around Charlotte from about 11 PM and lasting through much of Sunday morning, so another Dense Fog Advisory is being considered."
+      "text": "Saturday afternoon feels more like October than December east of the mountains. A leftover patch of very low clouds over the Charlotte metro was slowly clearing from the west, and whether it breaks before the warmest part of the afternoon will decide if Charlotte reaches its record high (75 for December 5); northeast Georgia, the Upstate and the North Carolina foothills have no such problem and should be near records. Dry weather holds overnight, but widespread dense fog is likely again tonight, especially in the western Piedmont and northern Upstate, with very low visibility setting in around Charlotte by about 11 PM, and forecasters are increasingly confident another Dense Fog Advisory will be needed."
     },
     {
       "title": "Short Term",
-      "text": "Dense fog lingers until late Sunday morning, when mixing improves or showers start arriving from the west, possibly by early afternoon. A strengthening storm tracking from the Ozarks toward the Great Lakes sends a line of storms east of the Appalachians late Sunday afternoon or evening, reaching the Smokies around 7 PM in the latest short-range models (lines like this have often arrived earlier than shown, and an earlier line would be more likely to cross the mountains and stay severe). The air will be only weakly unstable, but very strong, turning winds just above the ground mean confidence is increasing in at least isolated damaging winds; the Storm Prediction Center has a Slight Risk (level 2 of 5) for the western part of the area and a Marginal Risk (level 1 of 5) elsewhere, including Charlotte. Moisture is exceptionally high for the season, so downpours will be heavy, and as the line pivots and slows Sunday night the severe threat may fade while storms repeat over the same spots, so localized flash flooding can't be ruled out, though confidence is low; winds turn northwest by daybreak Monday, the mountains cool, but air warming as it sinks down the slopes keeps Piedmont highs within a few degrees of records Monday (Charlotte's December 7 record is 76)."
+      "text": "Dense fog lingers through much of Sunday morning until the air mixes out late morning or showers arrive from the west, and rain then spreads northeast across the area through the day as very moist Gulf air streams in. Late Sunday afternoon into Sunday night, a strong wind current about a mile up (roughly 45–65 mph) crosses the region, so storms could bring isolated damaging gusts (hail unlikely, a brief tornado not ruled out), with the best instability along and south/east of I-85 and the risk possibly lingering into Monday morning southeast of Charlotte; much depends on whether stronger storms over north Alabama, Tennessee and northwest Georgia Sunday afternoon hold together into the western Carolinas. Moisture will be extremely high for the season Sunday evening, and the Weather Prediction Center expanded its Slight Risk (level 2 of 4) of flooding rain across more of the area, with an Enhanced Risk (level 3 of 4) around the Smokies, but models disagree and forecasters are holding off on a Flood Watch for now. The cold front ends the rain Monday morning, but temperatures are slow to fall, with cooler air not arriving until late in the day."
     },
     {
       "title": "Long Term",
-      "text": "Temperatures cool further Monday night and Tuesday but stay slightly above normal, with dry weather. A new low pressure system forms late Wednesday as a disturbance swings across Texas, and models increasingly favor a southern track with the low strengthening off the Carolina coast rather than moving inland; rain chances rise from south to north Wednesday, become likely Wednesday night in the southeastern part of the area, and taper off Thursday. It turns colder Thursday night, and a brief burst of snow showers near the North Carolina–Tennessee border is possible late Thursday into Friday, but most models keep it dry and significant impacts look unlikely."
+      "text": "It turns noticeably cooler Monday night, then Tuesday and Wednesday stay dry and about 3–5 degrees warmer than normal for early December. A weak low forming over the northwest Gulf of Mexico Wednesday brings rain back from the south late Wednesday into Thursday (timing has slipped a little later), and it should be too warm for anything but rain except possibly some snow above 6,000 feet. A colder disturbance Thursday night into Friday is likely to bring some snow to the mountains along the Tennessee border, and possibly elsewhere in the mountains, though whether any showers reach east of the Blue Ridge is uncertain; Friday night and Saturday should be dry and seasonably cool."
     }
   ],
   "watch_for": [
-    "Dense fog Saturday night into late Sunday morning, especially the western Piedmont and northern Upstate",
-    "Isolated damaging winds with the storm line late Sunday into Sunday night, possibly arriving earlier than forecast",
-    "Localized flash flooding Sunday night if storms keep repeating over the same areas"
+    "Dense fog tonight into Sunday morning, especially the western Piedmont and northern Upstate; another Dense Fog Advisory is likely",
+    "Isolated damaging wind gusts with storms late Sunday into Sunday night, possibly lingering into Monday morning southeast of Charlotte",
+    "Heavy rain and possible flash flooding Sunday night, mainly in Graham, Swain and Macon counties in southwest North Carolina and in poorly drained urban areas; a Flood Watch may still be issued"
   ],
-  "confidence": "Forecasters are increasingly confident in near-record warmth today and another foggy night, have increasing confidence in a damaging-wind threat late Sunday but low confidence in flash flooding and the line's exact timing, and moderate confidence that the midweek storm brings rain mainly to the southeastern part of the area."
+  "confidence": "Confidence is high for today's warmth and rising for tonight's dense fog, slowly increasing but still limited for damaging winds and flash flooding Sunday night, and moderate for the midweek rain, whose timing is slipping and whose late-week mountain snow details remain uncertain."
 }
