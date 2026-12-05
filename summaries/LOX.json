@@ -1,29 +1,29 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "d385fa67-6d61-4a8c-a82e-c8b84bbef0ae",
-  "afd_issued": "2026-12-05T17:50:00Z",
-  "generated": "2026-12-05T19:25:32Z",
-  "headline": "Sunny, cool and dry with gusty offshore winds at times, a 10 to 20 percent chance of coastal showers late Sunday into early Monday, Santa Ana gusts of 30 to 50 mph Monday into Tuesday, and near-normal temperatures by midweek.",
+  "afd_id": "3c91c2cd-040b-4f4f-a2a0-501c97019b3c",
+  "afd_issued": "2026-12-05T22:01:00Z",
+  "generated": "2026-12-05T23:24:51Z",
+  "headline": "Dry weather continues for at least the next ten days, with a warming trend and gusty north to northeast offshore winds from Monday through most of the week; only a less-than-20% chance of very light showers Sunday night into Monday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Saturday is another sunny but cool day around Glendale and across Los Angeles, with highs 5 to 10 degrees below normal. The overnight Wind Advisories have ended; locally breezy north winds continue in the mountains and some valleys but mostly stay below advisory strength. Clouds increase Saturday evening and overnight as a storm passes well to the north, but no rain is expected."
+      "text": "Saturday afternoon stays clear and dry around Glendale and across Los Angeles, with temperatures still on the cool side. Saturday night will be cold, with some valleys dropping into the 30s or colder, and a Freeze Warning is in effect for part of the forecast area from 10 PM Saturday to 8 AM Sunday."
     },
     {
       "title": "Short Term",
-      "text": "Sunday and Monday stay mostly sunny with gusty offshore winds at times. Dry weather is the most likely outcome (more than 80% chance) and nearly certain away from the coast, but there is a 10 to 20 percent chance that a compact, slow-moving cold storm, fed by unusually warm ocean water, brings moderate showers and an outside chance of a thunderstorm to the Central Coast as early as Sunday afternoon and near the coast of southern Los Angeles County Sunday evening into early Monday. Offshore winds peak again Monday into Tuesday, typically enough for near-advisory gusts of 30 to 50 mph in the Santa Ana wind corridor."
+      "text": "Sunday stays mostly clear and cool with chilly nights. A weak upper-level storm passes through Sunday night into Monday and could bring some very light showers, mainly to the Central Coast and Los Angeles County, but the chance is less than 20% and there would be no significant impacts. Starting Monday, gusty north to northeast offshore winds develop and last most of the week; they will be strongest in the mountains but at times reach the Los Angeles and Ventura valleys and the coast, and temperatures warm up through Tuesday."
     },
     {
       "title": "Long Term",
-      "text": "Computer models stay bone dry Tuesday through Friday and through at least December 15, with sunny skies and occasional gusty offshore winds. Temperatures climb to near or slightly above normal by midweek, warmest near the coast where some spots return to the 70s. A stronger push of north to Santa Ana winds is possible as early as next weekend, though recent rains and greener vegetation greatly reduce fire danger even with dry, windy weather."
+      "text": "Warming peaks around Wednesday, with highs mostly in the 70s for the coast and valleys and in the 50s and 60s in the interior and mountains, while the gusty offshore winds continue at times. High pressure over California keeps storms to the north, so dry weather continues through next weekend and likely well into the following week. A little cooling is expected next weekend as a storm moves into the Pacific Northwest and winds briefly turn onshore; the next chance of any meaningful rain is not until around December 18 or 19."
     }
   ],
-  "coast": "A Beach Hazards Statement, a Coastal Flood Advisory and a High Surf Advisory remain in effect for parts of the coast until 3 PM Saturday. On the outer waters, advisory-level winds and seas are expected Saturday through Wednesday, with Small Craft Advisories there until 9 AM Sunday. North of Point Sal, near-shore waters see advisory-level winds and seas through Saturday afternoon (Small Craft Advisory until 3 PM), calmer conditions Sunday, then offshore winds that could reach advisory strength near shore Monday through Wednesday with seas approaching 10 feet farther out. South of Point Conception, most waters stay below advisory levels through Wednesday, except a 50 to 60% chance of advisory-level northeast winds from Point Mugu to Santa Monica and a 30 to 40% chance across the San Pedro Channel Sunday through Tuesday.",
+  "coast": "A Beach Hazards Statement and a Coastal Flood Advisory are in effect for parts of the coast until 3 PM Saturday, and a High Surf Advisory continues for parts of the coast until 3 PM Sunday. On the outer waters, advisory-level winds and seas are expected through Wednesday, with a Small Craft Advisory there until 9 AM Sunday. North of Point Sal, near-shore waters see advisory-level winds and seas through Saturday afternoon (Small Craft Advisory until 3 PM), calmer conditions Sunday, then offshore winds that could reach advisory strength near shore Monday through Wednesday with seas approaching 10 feet farther out. South of Point Conception, most waters stay below advisory levels through Wednesday, except a 50 to 60% chance of advisory-level northeast winds from Point Mugu to Santa Monica and a 30 to 40% chance across the San Pedro Channel Sunday through Tuesday.",
   "watch_for": [
-    "A 10–20% chance of showers or a thunderstorm near the coast Sunday afternoon into early Monday, focused on the Central Coast and southern LA County",
-    "Santa Ana gusts of 30–50 mph Monday into Tuesday",
-    "A possibly stronger Santa Ana wind event next weekend"
+    "Freezing temperatures in some areas late Saturday night into Sunday morning, with valleys dropping into the 30s or colder",
+    "Gusty north to northeast winds Monday through most of the week, strongest in the mountains but at times reaching LA/Ventura valleys and the coast",
+    "Next chance of meaningful rain around December 18–19"
   ],
-  "confidence": "Forecasters are highly confident in dry, sunny weather through mid-December; the main uncertainties are the small chance of coastal showers late Sunday into early Monday and a possible stronger Santa Ana event next weekend."
+  "confidence": "Forecasters are confident in dry, warming weather through next weekend and likely beyond; the only small uncertainty is a less-than-20% chance of very light showers Sunday night into Monday."
 }
