@@ -1,29 +1,29 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "b805128c-1064-4123-852d-22caa040745a",
-  "afd_issued": "2026-12-05T23:54:00Z",
-  "generated": "2026-12-06T00:25:10Z",
-  "headline": "Dry, mostly clear weather continues for at least the next ten days, with gusty north to northeast winds starting Monday warming coast and valleys into the 70s by midweek; the next chance of meaningful rain isn't until around December 18th or 19th.",
+  "afd_id": "c1bafd63-ad77-410b-a332-8513eb55dacf",
+  "afd_issued": "2026-12-06T04:50:00Z",
+  "generated": "2026-12-06T06:25:03Z",
+  "headline": "Dry weather holds for at least the next ten days apart from a 20–30% chance of coastal showers Sunday evening into Monday, then gusty north to northeast winds warm the coast and valleys into the 70s by midweek; the next chance of meaningful rain isn't until around December 18th or 19th.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Skies stay clear around Glendale and the rest of the area, but it's still on the cool side, especially at night, with some valleys dropping into the 30s or colder tonight. A Freeze Warning is in effect from 10 PM tonight to 8 AM Sunday for part of the forecast area."
+      "text": "High clouds drift over the area tonight, and it turns quite chilly overnight into Sunday morning across the interior, with some valleys dropping into the 30s or colder. A Freeze Warning is in effect for the Antelope Valley until 8 AM Sunday, and a Frost Advisory covers interior San Luis Obispo County from midnight to 8 AM Sunday; the Salinas Valley could also see lows of 33 to 35. Dense fog is likely again late tonight around Paso Robles, while Glendale and the LA basin stay dry."
     },
     {
       "title": "Short Term",
-      "text": "A weak upper-level storm passes Sunday night into Monday, and a few computer models still show some very light showers, mainly for the Central Coast and LA County, but chances are under 20% and there would be no significant impacts. Starting Monday, light to moderate offshore (land-to-sea) winds blow from the north and northeast for at least three to four days, strongest in the mountains but at times reaching the LA and Ventura valleys and the coast. Temperatures warm steadily with the offshore winds, heading for highs mostly in the 70s for the coast and valleys, and 50s and 60s for the interior and mountains."
+      "text": "A weak, cold upper-level low passes Sunday evening into Monday; most of its showers should stay over the ocean, but there is a 20–30% chance of rain right along the coast from San Luis Obispo to Los Angeles, with little rain expected inland around Glendale. Starting Monday, light to moderate offshore (land-to-sea) winds blow from the north and northeast for at least three to four days, strongest in the mountains but at times reaching the LA and Ventura valleys and the coast. Temperatures warm steadily with the offshore winds, with highs heading mostly into the 70s for the coast and valleys and the 50s and 60s for the interior and mountains."
     },
     {
       "title": "Long Term",
-      "text": "Warmth peaks around Wednesday, and the dry pattern holds through next weekend and likely well into the following week as high pressure over California steers storms to the north. A storm moving into the Pacific Northwest next weekend brings a little cooling and briefly turns winds back onshore. The next chance of any impactful rain is around December 18th or 19th."
+      "text": "Warmth peaks around Wednesday, and the dry pattern holds through next weekend and likely well into the following week as high pressure over California steers storms to the north. A storm moving into the Pacific Northwest next weekend brings a little cooling as winds briefly turn back onshore. The next chance of any impactful rain is around December 18th or 19th."
     }
   ],
-  "coast": "A High Surf Advisory is in effect until 3 PM Sunday for parts of the coast. Offshore, a Small Craft Advisory runs until 9 AM Sunday for parts of the outer and northern waters, and the outer waters see advisory-level winds and seas on and off through Wednesday. North of Point Sal, conditions ease below advisory levels Sunday, but Monday through Wednesday offshore winds could reach advisory strength near shore with seas approaching 10 feet in the western part. Most of the waters south of Point Conception stay calm through Wednesday, except near shore from Point Mugu to Santa Monica, which has a 50–60% chance of advisory-level northeast winds Sunday through Tuesday, and a 30–40% chance in the San Pedro Channel.",
+  "coast": "A large west-northwest swell keeps high surf on the Central Coast through much of next week, with a High Surf Advisory there until 3 PM Thursday: breakers of 8 to 13 feet through Tuesday, building to 10 to 15 feet Wednesday into Thursday as a longer-period swell arrives. Combined with morning high tides near 7 feet at Port San Luis, this will likely bring minor to moderate coastal flooding, and a Coastal Flood Advisory may be needed, especially Wednesday and Thursday. Ventura County beaches have 4 to 7 foot surf and a High Surf Advisory until 3 PM Sunday, with possible localized minor flooding at the morning high tide; southern Santa Barbara County and LA County beaches see elevated surf and strong rip currents into Sunday. On the water, a Small Craft Advisory runs until 9 AM Sunday for parts of the outer waters, which see advisory-level winds and seas through Wednesday. North of Point Sal, Sunday stays below advisory levels, but Monday through Wednesday offshore winds could reach advisory strength near shore with seas approaching 10 feet in the western part. Most waters south of Point Conception stay below advisory levels through Wednesday, except near shore from Point Mugu to Santa Monica (50–60% chance of advisory-level northeast winds Sunday through Tuesday) and the San Pedro Channel (30–40%). Scattered showers are likely over the coastal waters Sunday afternoon into early Monday, with a 10% chance of thunderstorms south of Point Conception.",
   "watch_for": [
-    "A small (under 20%) chance of very light showers in LA County and the Central Coast Sunday night into Monday",
-    "Gusty north to northeast winds Monday through most of the week, occasionally reaching the LA and Ventura valleys",
-    "Freeze Warning tonight into Sunday morning"
+    "A 20–30% chance of showers right along the coast from San Luis Obispo to LA Sunday evening into Monday",
+    "Freeze and frost overnight in the Antelope Valley and interior San Luis Obispo County, plus dense fog near Paso Robles",
+    "Gusty north to northeast winds Monday through most of the week, occasionally reaching the LA and Ventura valleys"
   ],
-  "confidence": "Forecasters are highly confident in a dry, warming pattern through next weekend and likely beyond, with only a slim chance of light showers early Monday."
+  "confidence": "Forecasters are highly confident in a dry, warming pattern through next weekend and likely beyond, with the main uncertainty being how far onshore Sunday night's showers reach and how widespread the Salinas Valley frost will be."
 }
