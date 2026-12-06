@@ -1,18 +1,18 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "924bb615-b772-4bc2-b67f-bb77626dbe7c",
-  "afd_issued": "2026-12-06T15:02:00Z",
-  "generated": "2026-12-06T16:24:54Z",
-  "headline": "Dense fog over metro Charlotte clears by late Sunday morning, then rain with embedded thunderstorms Sunday evening into Sunday night brings a threat of isolated damaging winds, a possible isolated tornado and localized flash flooding before cooler, seasonable air settles in Monday night.",
+  "afd_id": "585c2b95-0dc9-4b43-9922-c320b2026192",
+  "afd_issued": "2026-12-06T18:06:00Z",
+  "generated": "2026-12-06T19:25:00Z",
+  "headline": "Rain with embedded thunderstorms moves through the Charlotte area Sunday evening into the night, bringing a threat of isolated damaging winds, a marginal isolated-tornado risk and localized flash flooding, before cooler, seasonable air settles in Monday night.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A Dense Fog Advisory for metro Charlotte, the North Carolina foothills and the northern Upstate has been extended until 11 AM Sunday, while fog is already lifting farther west; once it clears, warm southerly breezes take over under mostly cloudy skies. Models have backed off on afternoon showers, but at least scattered showers should still pop up before sunset, mainly in the western half of the area, and more widespread rain with embedded thunderstorms reaches the North Carolina mountains by late afternoon or early evening and spreads into the Piedmont during the evening. Some storms could rotate, bringing a threat of isolated damaging winds and a marginal chance of an isolated tornado mainly Sunday evening into the overnight, with south-southwest gusts of roughly 15–35 mph developing after 7 PM. Forecast rain totals have trended down, but some models still show streaks of 2–3 inches or more, so isolated flash flooding is possible where storms repeatedly pass over the same spot, especially in southwest North Carolina and poorly drained urban areas."
+      "text": "The morning fog has lifted and the Dense Fog Advisory has expired; low clouds linger around Charlotte this afternoon under warm, southwest breezes, and a Tornado Watch is in effect until 6 PM for parts of southwest North Carolina and northeast Georgia. At least scattered showers should pop up before sunset, mainly in the western half of the area, then the main band of rain with embedded thunderstorms moves slowly east across the region from roughly 5 PM to midnight, with thunder most likely in the Upstate and the Charlotte area. Some storms could rotate, bringing a threat of isolated damaging winds and a marginal chance of an isolated tornado, mainly this evening into tonight. Forecast rain totals have trended down, but some models still show streaks of 2–3 inches or more, so isolated flash flooding is possible where storms repeatedly pass over the same spot, especially in southwest North Carolina and poorly drained urban areas."
     },
     {
       "title": "Short Term",
-      "text": "The storms move out faster than earlier expected, so rain chances drop off quickly early Monday morning, with some lingering mist and low clouds before skies brighten around Charlotte Monday morning. Cooler air filters in during the day Monday, but highs across the Piedmont, including Charlotte, will again be well above normal thanks to the warm start and downslope winds off the mountains, while the mountains turn noticeably cooler but still above normal. Skies clear Monday night and lows return to near normal, with seasonable, dry weather Tuesday."
+      "text": "The storms move out faster than earlier expected, so rain chances drop off quickly early Monday morning, with a few lingering showers possible. The cold front passes Monday mid-to-late morning with a sharp wind shift to the west and northwest and skies brightening from late morning. Cooler air filters in during the day, but highs across the Piedmont, including Charlotte, will again be well above normal thanks to the warm start and downslope winds off the mountains, while the mountains turn noticeably cooler but still above normal. Skies clear Monday night and lows return to near normal, with seasonable, dry weather Tuesday."
     },
     {
       "title": "Long Term",
@@ -20,9 +20,9 @@
     }
   ],
   "watch_for": [
-    "Isolated damaging winds and a possible isolated tornado Sunday evening into Sunday night",
+    "Isolated damaging winds and a possible isolated tornado Sunday evening into tonight",
     "Localized flash flooding where storms repeat over the same areas, especially southwest North Carolina and urban spots",
     "Whether the midweek system brings rain Wednesday night–Thursday and mountain snow Thursday night"
   ],
-  "confidence": "Forecasters are confident in the fog clearing and the Sunday night storm system's arrival, but confidence in the flash-flood threat remains limited and the tornado setup is only marginal; confidence is low for the Wednesday–Thursday system and how cold the late-week air gets."
+  "confidence": "Forecasters are confident the storm system moves through Sunday evening and night and clears out faster Monday morning, but confidence in the flash-flood threat remains limited and the tornado setup is only marginal; confidence is low for the Wednesday–Thursday system and how cold the late-week air gets."
 }
