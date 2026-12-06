@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "8253e266-9890-44d5-ad44-529c8d5603a4",
-  "afd_issued": "2026-12-06T10:19:00Z",
-  "generated": "2026-12-06T11:24:55Z",
-  "headline": "Dry and colder than normal into Tuesday, with east-northeast Sierra ridgetop gusts of 50 to 60 mph driving wind chills to 10 to 20 below zero in the Eastern Sierra, coldest Monday morning.",
+  "afd_id": "422885ae-dc16-4b7e-b912-ef4126b96372",
+  "afd_issued": "2026-12-06T20:03:00Z",
+  "generated": "2026-12-06T20:25:00Z",
+  "headline": "Dry weather and a gradual warming trend lead the week, but strong east winds of 50–70 mph along the Sierra crest Monday into Tuesday will push wind chills on exposed High Sierra peaks to 5 to 20 below zero tonight and Monday night.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around Mammoth Lakes and other Sierra communities, Sunday stays dry and colder than normal with highs in the 30s, while western Nevada valleys reach the 40s. Clouds thin out tonight, and gusty east-northeast winds pick up over Sierra ridgetops late tonight, gusting to around 50 to 60 mph. Sierra valleys drop to lows from the single digits to the mid teens, and freezing fog may form in the Martis Valley near Truckee, so slow down if you hit fog."
+      "text": "Seasonably cold weather continues across the Eastern Sierra, including the Mammoth Lakes area, with dry conditions and light winds in the valleys today. East winds pick up along the Sierra crest tonight, with ridge gusts of about 45–60 mph, and wind chills on exposed High Sierra peaks drop to 5 to 20 below zero, cold enough for frostbite on bare skin for anyone in the backcountry; winds and wind chills are much less harsh below the summits. Clouds banked up against the eastern side of the Sierra will keep lows a bit milder where they linger, but clear spots will be quite chilly again. There is a 20% chance of freezing fog around Truckee late tonight into Monday morning."
     },
     {
       "title": "Short Term",
-      "text": "Monday stays dry and cold, with ridgetop gusts of 50 to 60 mph Monday morning and again Monday night into Tuesday morning; combined with the cold, wind chills fall to 10 to 20 below zero across the Eastern Sierra, coldest Monday morning, so dress for bitter cold if you'll be outdoors up high. Very cold mornings in Sierra valleys continue through Tuesday. From Tuesday into Wednesday high pressure builds back in, bringing dry weather and a warming trend."
+      "text": "East winds are strongest Monday into Tuesday, with gusts of 50–70 mph possible along the Sierra crest and wind chills again 5 to 20 below zero on exposed peaks Monday night. High pressure then builds in Tuesday through Thursday, bringing dry weather and gradually warming temperatures across the region, along with strengthening temperature inversions that trap cold air in the valleys. Freezing fog is likely (60% chance) on nights in the Martis Valley near Truckee."
     },
     {
       "title": "Long Term",
-      "text": "Temperatures keep climbing into Thursday, with Sierra communities in the mid to upper 40s and western Nevada valleys back in the 50s. A storm system dropping into the Pacific Northwest late Thursday into Friday brings rain and snow chances of 45 to 75% to northeastern California and along the Oregon border, and 15 to 25% as far south as the Tahoe Basin, with snow levels around 6000 feet; the discussion gives no chances for the Mammoth area. Moisture looks limited, so snow amounts are uncertain. Skies dry out again by midday Friday and stay dry into the weekend, though it turns cooler."
+      "text": "West winds increase late Thursday into Friday as a weak storm brushes by, with most of its moisture going to the Pacific Northwest, so any rain and snow Friday is mainly in northeast California and far northern Nevada near the Oregon border, where there's a 20–40% chance of a tenth of an inch or more. There's a 15–25% chance of at least a little rain as far south as I-80, and Donner Pass has about a 1-in-3 chance of measurable snow but only a 15% chance of an inch or more, which could still make the pass slick Friday. Dry but colder weather follows next weekend. After the early-season November storms, the Eastern Sierra snowpack is ahead of the median and could go until about December 18 without new snow before falling to normal, and longer-range forecasts hint at a more active pattern returning around December 18–21."
     }
   ],
   "watch_for": [
-    "Ridgetop gusts of 50–60 mph and wind chills of -10 to -20°F in the Eastern Sierra, worst Monday morning",
-    "Single-digit to mid-teen morning lows in Sierra valleys through Tuesday, with possible freezing fog near Truckee",
-    "Rain and snow chances late Thursday into Friday, mainly northeastern California and near the Oregon border"
+    "Dangerous wind chills of 5 to 20 below zero on exposed High Sierra peaks tonight and Monday night",
+    "East wind gusts of 50–70 mph along the Sierra crest Monday into Tuesday",
+    "Friday's weak storm: slick travel possible on Donner Pass even with light snow"
   ],
-  "confidence": "Forecasters are confident in dry weather through Wednesday and in the cold and wind early in the week, but confidence in snow amounts from the late Thursday–Friday system is low."
+  "confidence": "Forecasters are confident in the cold east winds early in the week and the dry, warming midweek stretch; Friday's weak storm carries only low-end chances of rain and snow, and a more active pattern around December 18–21 is a longer-range signal."
 }

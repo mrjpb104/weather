@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "585c2b95-0dc9-4b43-9922-c320b2026192",
-  "afd_issued": "2026-12-06T18:06:00Z",
-  "generated": "2026-12-06T19:25:00Z",
-  "headline": "Rain with embedded thunderstorms moves through the Charlotte area Sunday evening into the night, bringing a threat of isolated damaging winds, a marginal isolated-tornado risk and localized flash flooding, before cooler, seasonable air settles in Monday night.",
+  "afd_id": "5145d547-4ff8-4d97-8a03-f6f57ad87352",
+  "afd_issued": "2026-12-06T19:06:00Z",
+  "generated": "2026-12-06T20:25:00Z",
+  "headline": "A line of strong to severe thunderstorms could bring isolated damaging winds and an isolated tornado this evening into early Monday, with metro Charlotte, the Upstate and northeast Georgia at the best risk for damaging winds through late evening.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "The morning fog has lifted and the Dense Fog Advisory has expired; low clouds linger around Charlotte this afternoon under warm, southwest breezes, and a Tornado Watch is in effect until 6 PM for parts of southwest North Carolina and northeast Georgia. At least scattered showers should pop up before sunset, mainly in the western half of the area, then the main band of rain with embedded thunderstorms moves slowly east across the region from roughly 5 PM to midnight, with thunder most likely in the Upstate and the Charlotte area. Some storms could rotate, bringing a threat of isolated damaging winds and a marginal chance of an isolated tornado, mainly this evening into tonight. Forecast rain totals have trended down, but some models still show streaks of 2–3 inches or more, so isolated flash flooding is possible where storms repeatedly pass over the same spot, especially in southwest North Carolina and poorly drained urban areas."
+      "text": "A Tornado Watch is in effect for parts of southwest North Carolina and extreme northeast Georgia until 6 PM as a line of strong to severe storms moves in from the west. Strong winds aloft favor damaging wind gusts and an isolated tornado, but the atmosphere is only weakly unstable (especially north of I-85), so the line may weaken in the mountains, and the best chance of damaging storms through late evening is across northeast Georgia, the Upstate and metro Charlotte. Around Charlotte, expect low clouds and rain mainly between about 5 PM and midnight, with the main band likely east of the area by 3 AM at the latest. Rain totals were raised for southwest North Carolina, where winds pushing up the mountain slopes boost rainfall, but stay fairly modest elsewhere; no Flood Watch is planned, though forecasters will watch for isolated flooding where storms repeat over the same spots."
     },
     {
       "title": "Short Term",
-      "text": "The storms move out faster than earlier expected, so rain chances drop off quickly early Monday morning, with a few lingering showers possible. The cold front passes Monday mid-to-late morning with a sharp wind shift to the west and northwest and skies brightening from late morning. Cooler air filters in during the day, but highs across the Piedmont, including Charlotte, will again be well above normal thanks to the warm start and downslope winds off the mountains, while the mountains turn noticeably cooler but still above normal. Skies clear Monday night and lows return to near normal, with seasonable, dry weather Tuesday."
+      "text": "The cold front moves through Monday morning, with winds shifting to the west and northwest by mid to late morning and skies clearing, aside from a small chance of lingering showers along the Tennessee border. Monday stays warm thanks to sunshine and winds warming as they come down off the mountains, but cooler air arrives Monday night and high pressure keeps Tuesday dry with temperatures much closer to normal. Another low-pressure system brings a chance of rain Wednesday afternoon into early Thursday, mainly Wednesday night; computer models keep shifting its track farther south and east, leaving the western Carolinas on its northern edge with rain totals likely under half an inch."
     },
     {
       "title": "Long Term",
-      "text": "Another low-pressure system may bring brief rain chances late Wednesday through early Thursday, but models disagree sharply (the American model is on the wet side, the European model basically dry), and the blended forecast has trended lower on rain chances. Anything that falls looks like all rain except perhaps very light snow on the highest peaks. Colder air follows late Thursday into Friday, possibly dropping temperatures below normal, with a potential round of mountain snow on northwest winds Thursday night, and dry weather returns late Friday through Saturday."
+      "text": "A strong disturbance swinging through Thursday night could bring snow showers along the Tennessee border, with some light snow accumulation possible there by Friday morning. The snow chances end Friday afternoon, and the rest of the period looks dry with seasonable temperatures."
     }
   ],
   "watch_for": [
-    "Isolated damaging winds and a possible isolated tornado Sunday evening into tonight",
-    "Localized flash flooding where storms repeat over the same areas, especially southwest North Carolina and urban spots",
-    "Whether the midweek system brings rain Wednesday night–Thursday and mountain snow Thursday night"
+    "Damaging wind gusts and an isolated tornado this evening, especially northeast Georgia, the Upstate and metro Charlotte",
+    "Isolated flooding where storms repeat, mainly in southwest North Carolina",
+    "Light snow possible along the Tennessee border late Thursday night into Friday morning"
   ],
-  "confidence": "Forecasters are confident the storm system moves through Sunday evening and night and clears out faster Monday morning, but confidence in the flash-flood threat remains limited and the tornado setup is only marginal; confidence is low for the Wednesday–Thursday system and how cold the late-week air gets."
+  "confidence": "Confidence in tonight's storms is limited by weak instability, with the line's evolution over the next few hours deciding whether watches expand east; forecasters have higher confidence in the cooler, dry stretch early this week and moderate confidence in a light, mostly suppressed midweek rain."
 }
