@@ -1,14 +1,14 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "e0ae3088-1e91-420d-87ef-1c36137e1534",
-  "afd_issued": "2026-12-06T11:22:00Z",
-  "generated": "2026-12-06T12:26:11Z",
-  "headline": "Sunday stays sunny and dry around Glendale and most of the region while a cold little storm spins offshore with a 10–30% chance of showers right at the coast into early Monday, then Santa Ana winds gusting 30–50 mph arrive Monday or Tuesday and the dry pattern likely lasts until at least mid-month.",
+  "afd_id": "070bdebe-6a7b-4a2d-bc96-1e8b625a2263",
+  "afd_issued": "2026-12-06T15:52:00Z",
+  "generated": "2026-12-06T17:24:53Z",
+  "headline": "Sunday is clear and seasonable around Glendale with only a slim chance of a passing coastal shower as a cold little storm slides by offshore, then Santa Ana winds gusting 30–50 mph likely arrive Monday or Tuesday, and the dry pattern looks set to last until at least mid-month.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Sunday is sunny after another cold morning (a Frost Advisory and a Freeze Warning ran until 8 AM in parts of the area). A cold, compact low-pressure system drifts southeast over the ocean Sunday afternoon through early Monday; tall showers are likely offshore, but little if any rain should reach land, with a 10–30% chance of showers right along the coast, highest on the Central Coast with far southern LA County next. Forecast confidence is below normal near the coast because these cut-off storms are hard to predict, especially over record-warm ocean water. The light offshore (Santa Ana-type) winds ease Sunday evening without reversing, and nights stay colder than normal."
+      "text": "Sunday started with clear skies after a cold morning (a Frost Advisory and a Freeze Warning ran until 8 AM in parts of the area), and north to northeast winds were already gusting 20–35 mph in the usual wind-prone spots. Highs reach the 50s and 60s, about normal for early December. A cold, compact low-pressure system drops south and east off the Southern California coast this afternoon and evening; with limited moisture, most of the rain stays offshore, though there is a 20–35% chance of showers Sunday afternoon on the Central Coast and a 10–30% chance right along the coast elsewhere, with far southern LA County the next most likely spot. Any rain would total only a few hundredths of an inch, and the offshore winds ease Sunday evening without reversing."
     },
     {
       "title": "Short Term",
@@ -19,11 +19,11 @@
       "text": "High pressure over California keeps storms to the north, so dry weather continues Wednesday through next weekend and likely well into the following week. Stronger north-to-northeast winds Friday into the weekend could reach advisory levels, first in the interior mountains and southern Santa Barbara County (evening 'Sundowner' winds) and possibly spreading to Santa Ana-prone valleys and coasts next weekend, again with no significant fire concerns. Unsettled weather may return around December 18–22."
     }
   ],
-  "coast": "A large west-northwest swell keeps high surf on the Central Coast through much of the week: breakers of 8–13 feet through Tuesday, building to 10–15 feet Wednesday into Thursday with a longer-period swell, under a High Surf Advisory until 3 PM Thursday. With morning high tides near 7.0 feet at Port San Luis, minor to moderate coastal flooding is likely and a Coastal Flood Advisory may be needed, especially Wednesday–Thursday. Ventura County beaches see 4–7 foot surf through Wednesday (a relative lull possible Monday–Tuesday) with possible localized minor flooding at morning high tide, under a High Surf Advisory until 3 PM Wednesday that may be extended. Southern Santa Barbara County and LA County beaches have elevated surf, strong rip currents and minor flooding near high tide through Wednesday (Beach Hazards Statement). Offshore, small-craft-level winds and seas continue on the outer waters through Wednesday; nearshore from Point Mugu to Santa Monica there's a 50–70% chance of small-craft-level northeast winds Sunday through Tuesday (30–40% in the San Pedro Channel), and scattered showers with a 10% chance of thunderstorms are expected over the coastal waters Sunday afternoon into early Monday.",
+  "coast": "A large west-northwest swell keeps high surf on the Central Coast through much of the week: breakers of 8–13 feet through Tuesday, building to 10–15 feet Wednesday into Thursday as a longer-period (18-second) swell arrives, under a High Surf Advisory until 3 PM Thursday. With morning high tides near 7.0 feet at Port San Luis, minor to moderate coastal flooding is likely and a Coastal Flood Advisory may be needed, especially Wednesday–Thursday. Ventura County beaches see 4–7 foot surf through Wednesday (a relative lull possible Monday–Tuesday) with possible localized minor flooding at morning high tide, under a High Surf Advisory until 3 PM Wednesday that may be extended into Thursday or Friday. Southern Santa Barbara County and LA County beaches have elevated surf, strong rip currents and minor flooding near high tide through Wednesday afternoon (Beach Hazards Statement). Offshore, small-craft-level winds and seas come and go on the outer waters through Wednesday (a lull possible Sunday, building again Sunday night into early Monday); nearshore from Point Mugu to Santa Monica there's a 50–70% chance of small-craft-level northeast winds during the mornings through Tuesday (30–40% in the San Pedro Channel). Scattered showers are likely over the coastal waters Sunday afternoon into early Monday (15–25% chance Sunday evening over the waters off LA and Orange County), with a 10% chance of thunderstorms.",
   "watch_for": [
     "Santa Ana gusts of 30–50 mph Monday or Tuesday from western LA County to southern Ventura County, with likely Wind Advisories",
-    "A 10–30% chance that offshore showers brush the immediate coast Sunday afternoon into early Monday",
+    "The track of the offshore storm Sunday afternoon and evening, in case showers reach farther onto land than expected",
     "Possible advisory-level winds again Friday into next weekend"
   ],
-  "confidence": "Confidence is below normal for the offshore storm's showers near the coast through early Monday, higher for the Santa Ana winds Monday–Tuesday, and high for a dry pattern lasting through next weekend and likely into mid-month."
+  "confidence": "Forecasters say they have a good handle on Sunday, though the offshore storm's exact track still bears watching through early Monday; confidence is higher for the Santa Ana winds Monday–Tuesday and high for a dry pattern lasting through next weekend and likely into mid-month."
 }
