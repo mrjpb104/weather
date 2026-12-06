@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "add07012-13ca-42a7-9956-c64929ce91e1",
-  "afd_issued": "2026-12-06T05:43:00Z",
-  "generated": "2026-12-06T07:25:02Z",
-  "headline": "Dense fog blankets Charlotte and the rest of the Piedmont until about 10 AM Sunday, then a strong storm system brings rain and thunderstorms Sunday evening into Sunday night with a risk of isolated damaging winds, a possible brief tornado and localized flash flooding before cooler, seasonable air returns Monday night.",
+  "afd_id": "65191174-bcfd-4166-a00d-165308aa12ab",
+  "afd_issued": "2026-12-06T11:27:00Z",
+  "generated": "2026-12-06T12:26:11Z",
+  "headline": "Dense fog around Charlotte and the rest of the Piedmont lifts by midday Sunday, then rain and thunderstorms Sunday evening into Sunday night bring a threat of isolated damaging winds, a possible brief tornado and localized flash flooding before cooler, seasonable air settles in Monday night.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A Dense Fog Advisory covers Charlotte and everywhere east of the mountains until 10 AM Sunday, with visibility down to around a quarter mile at the Charlotte airport through at least 8 AM; the fog should lift by midday, giving way to warm southerly breezes under mostly cloudy skies. Scattered showers may break out before sunset, mainly in the western half of the area, and then more widespread rain with embedded thunderstorms moves in from the North Carolina mountains by late afternoon or early evening and sweeps across the Piedmont Sunday evening and night. The main threat is isolated damaging wind gusts, and enough storm energy and low-level wind turning could allow an isolated tornado, mainly late evening across the Piedmont, Upstate South Carolina and northeast Georgia. Expected rain totals have come down because the storms are moving through faster, but some high-resolution models still show local streaks of 2 to 3 inches or more, so isolated flash flooding is possible where storms repeat over the same spots, especially in southwest North Carolina and poorly drained urban areas."
+      "text": "A Dense Fog Advisory covers Charlotte and everywhere east of the mountains until 10 AM Sunday, with visibility down to a quarter to half mile in spots; the fog should start lifting by midday, giving way to warm southerly breezes under mostly cloudy skies. Scattered showers may break out before sunset, mainly in the western half of the area, and more widespread rain with embedded thunderstorms reaches the North Carolina mountains by late afternoon or early evening and moves into the Piedmont during the evening. A few storms could rotate, bringing a threat of isolated damaging winds and a marginal chance of an isolated tornado mainly Sunday evening into the overnight, and south-southwest gusts of roughly 15–35 mph develop after 7 PM. Forecast rain totals have trended down, but some models still show streaks of 2–3 inches or more, so isolated flash flooding is possible where storms repeatedly pass over the same spot, especially in southwest North Carolina and poorly drained urban areas."
     },
     {
       "title": "Short Term",
-      "text": "Rain chances drop off quickly early Monday morning as the storms exit, with more fog and low clouds possible behind them before skies improve. Cooler air starts to flow in on Monday, but downslope winds and a warm start keep Charlotte and the rest of the Piedmont well above normal for highs, while the mountains are noticeably cooler but still above normal. Under clearing skies, lows return to near normal Monday night, and temperatures stay near seasonable levels Tuesday."
+      "text": "Rain chances drop off quickly early Monday morning as the storms move out faster than expected. Cooler air filters in during the day Monday, though highs across the Piedmont, including Charlotte, will again be well above normal thanks to the warm start and downslope winds off the mountains, while the mountains turn noticeably cooler but still above normal. Skies clear Monday night and lows return to near normal, with seasonable, mainly dry weather Tuesday."
     },
     {
       "title": "Long Term",
-      "text": "Another low pressure system may bring a brief round of rain late Wednesday into early Thursday, but computer models disagree on how strong it will be, ranging from fairly wet to basically dry, and rain chances have trended lower. Anything that falls should be rain, except perhaps very light snow on the highest peaks. Colder air arrives late Thursday into Friday as a deep dip in the jet stream drops into the eastern U.S., likely pushing temperatures below normal and possibly bringing snow showers to the slopes along the Tennessee border Thursday night. Dry weather returns late Friday through Saturday."
+      "text": "Another low-pressure system may bring brief rain chances late Wednesday through early Thursday, but models disagree sharply (one main model is wet, the other basically dry), and the blended forecast has trended lower on rain chances. Anything that falls looks like all rain except perhaps very light snow on the highest peaks. Colder air follows late Thursday into Friday, possibly pushing temperatures below normal, with a potential round of mountain snow on northwest winds Thursday night, and dry weather returns late Friday through Saturday."
     }
   ],
   "watch_for": [
-    "Isolated damaging winds and a possible brief tornado Sunday evening into Sunday night, especially across the Piedmont",
-    "Localized flash flooding where storms repeat, especially in southwest North Carolina and poorly drained urban areas",
-    "Possible snow showers along the Tennessee border Thursday night"
+    "Isolated damaging winds and a possible brief tornado Sunday evening into Sunday night",
+    "Localized flash flooding where storms repeat over the same areas, especially southwest North Carolina and urban spots",
+    "Whether the midweek system brings rain Wednesday night–Thursday and mountain snow Thursday night"
   ],
-  "confidence": "Forecasters are confident in the morning fog and in storms moving through Sunday evening and night, but have only limited confidence in the flash flood threat and low confidence in the strength of the Wednesday–Thursday system and the Thursday-night cold blast."
+  "confidence": "Forecasters are confident in the morning fog and the evening storm system but have limited confidence in the flash-flood threat and only a marginal setup for tornadoes; confidence is low for the Wednesday–Thursday system and the depth of the late-week cold air."
 }
