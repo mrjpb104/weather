@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "4aae0575-71e1-4de5-8109-f8c4daa2a3fa",
-  "afd_issued": "2026-12-06T16:39:00Z",
-  "generated": "2026-12-06T18:24:57Z",
-  "headline": "Sunday and most of Monday stay mostly dry after a foggy, chilly start, but rain returns Monday afternoon and builds into an atmospheric river (a long plume of Pacific moisture) Wednesday afternoon through Thursday, bringing about 1 to 1.25 inches to the Olympic Peninsula, gusty winds, and likely flooding on the Skokomish River.",
+  "afd_id": "385c22b2-a3a0-4bf0-95cd-10a307fe135c",
+  "afd_issued": "2026-12-06T22:06:00Z",
+  "generated": "2026-12-06T22:24:57Z",
+  "headline": "After a quiet Sunday night and Monday, an atmospheric river (a long plume of moisture streaming in from the Pacific) brings two rounds of heavy rain, mountain snow and gusty winds Tuesday and again Wednesday night through Thursday, with Thursday's storm the stronger and windier of the two.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "High pressure keeps western Washington mostly dry Sunday under high clouds; it was a brisk morning, with lows in the low to mid 30s in the lowlands but milder low to mid 40s along the Strait of Juan de Fuca and the coast. Dense fog in the south Sound is slowly improving and should clear by late morning, with sunnier skies inland this afternoon. A weak disturbance brings only a slight chance of showers to the north coast and the northern Cascades, while Sequim, Port Angeles and the Puget Sound lowlands stay generally dry. Tonight a weak front pushes inland with winds turning onshore, bringing lower clouds, isolated to scattered showers, and milder lows in the low to mid 40s."
+      "text": "Morning fog has mostly cleared, with the last patch slowly fading around Kitsap County and Shelton, and parts of the interior, including the Puget Sound lowlands, got some afternoon sunshine as high pressure moves off to the east. Highs reach the upper 40s to low 50s. A weak front offshore brings clouds to the coast this afternoon and a slight chance of showers tonight along the Pacific coast and in the Olympics and Cascades, while lows drop to around 40."
     },
     {
       "title": "Short Term",
-      "text": "A front arrives right behind the high pressure, bringing better rain chances Monday afternoon that continue through Tuesday as the system lingers. Lowland rain amounts look typical for this time of year, while the Cascades get more, with the heaviest rain of this first round in the mountains Tuesday into early Wednesday; snow levels stay above 5,000 feet, so no snow headlines are expected. Highs hold in the upper 40s to low 50s in the lowlands, and clouds keep nights mild, with lows in the mid 40s to around 50 Monday and Tuesday nights."
+      "text": "Monday is a brief lull, with just a few mountain showers, under low clouds and a south wind picking up in the afternoon. Steady rain arrives early Tuesday morning and lasts into Tuesday night as the first round of the atmospheric river moves in: about 0.25–0.75 inch for the interior lowlands, 0.75–1.25 inches on the Pacific coast, and 1–3 inches in the north Cascades and on the west side of the Olympics. South to southwest winds gust 30–40 mph Tuesday, strongest in the mountains and along the Strait of Juan de Fuca shoreline, and a lightning strike or two can't be ruled out, mainly in the mountains. Snow levels sit around 4,000–5,000 feet, and a Winter Storm Watch covers the Cascades of Whatcom and Skagit Counties above 4,000 feet from Monday afternoon through late Tuesday night; highs climb to the mid 50s with lows in the mid 40s."
     },
     {
       "title": "Long Term",
-      "text": "Wednesday morning may bring a brief break, but forecasters don't expect much of a lull before rain returns Wednesday afternoon, and winds ramp up Wednesday night ahead of an atmospheric river, with breezy conditions and possible wind advisories. From Wednesday afternoon through Thursday the Olympic Peninsula looks to get about 1 to 1.25 inches of rain and the eastern lowlands (east side of Puget Sound) about 1/2 to 3/4 inch; snow levels start above 5,000 feet but fall to around pass level Thursday evening. The Skokomish River near Potlatch in Mason County is forecast to flood Wednesday into Saturday, the Skagit and Skykomish are expected to rise to action stage (just below flood stage), and heavy rain, especially with any thunderstorms, raises the risk of debris flows on burn scars, flash flooding and isolated landslides. Rain tapers Friday into Saturday without fully ending, lows fall from the mid to upper 40s into the mid to upper 30s, and a weaker front reaches the coast Saturday night."
+      "text": "Wednesday likely brings a short break before the second, stronger storm reaches the coast late Wednesday and moves inland Thursday morning, lasting into early Friday, with the heaviest rain during the day Thursday. The interior lowlands could get 0.75–1.25 inches, while the Cascades, Olympics and Pacific coast could see 2–4 inches (more in the mountains or under thunderstorms), and snow levels fall to around 2,000 feet Thursday, adding mountain snow including at the passes. Winds are stronger with this storm: the northwest coast and northwest interior have a 70–80% chance of gusts over 50 mph. The Skokomish River near Potlatch is forecast to reach moderate flood stage, the Skagit and Skykomish may rise to action stage (just below flood stage), and heavy rain raises the risk of debris flows on burn scars and isolated landslides; the atmospheric river winds down Friday, and while showers stay possible into next weekend, significant weather then looks unlikely."
     }
   ],
-  "coast": "Seas run 10–12 feet on the coastal waters Sunday, with a Small Craft Advisory for the Washington coastal waters from Cape Flattery to Cape Shoalwater until 10 AM Monday and for the Grays Harbor Bar until 4 PM Monday. Stronger systems arrive Monday evening into Tuesday and again midweek, building seas to 15–20 feet Monday night through Thursday, with Small Craft Advisories and gales likely across marine zones. Winds and seas ease Friday into the weekend.",
+  "coast": "Tides peak midweek, which may push water over the shoreline in spots, especially around Puget Sound and the north interior waters. A Small Craft Advisory covers the Washington coastal waters from Cape Flattery to Cape Shoalwater and the Grays Harbor Bar until 4 PM Monday. South winds increase late Monday, a strong westerly wind surge pushes down the Strait of Juan de Fuca on Tuesday, and the second storm Wednesday night and Thursday brings stronger winds, seas building to 20 feet, and possible high surf on the Pacific coast Thursday. Winds and seas ease Friday into the weekend.",
   "watch_for": [
-    "Skokomish River flooding near Potlatch Wednesday into Saturday, plus rises on the Skagit and Skykomish",
-    "Possible wind advisories Wednesday night as the atmospheric river arrives",
-    "Debris flows, flash flooding and landslides on burn scars and steep slopes during the heaviest rain"
+    "Thursday's stronger storm: 2–4 inches in the mountains and coast, 50+ mph gusts likely on the northwest coast and northwest interior",
+    "Moderate flooding on the Skokomish River near Potlatch, plus possible tidal overflow around Puget Sound midweek",
+    "Mountain snow: Winter Storm Watch for the north Cascades Monday–Tuesday, then pass-level snow as snow levels drop Thursday"
   ],
-  "confidence": "Forecasters say the forecast is on track: confident in the dry start and rain returning Monday afternoon, less sure whether Wednesday morning gets a real break, and confident in the broader atmospheric-river setup Wednesday–Thursday, with wind details still to be evaluated as midweek nears."
+  "confidence": "Forecasters say the atmospheric river remains on track, with good confidence in a quiet Monday and the two rounds of rain Tuesday and Thursday; Wednesday's break is likely but brief, and the outlook for next weekend is less certain, with showers possible but no significant weather expected."
 }
