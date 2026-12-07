@@ -1,28 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "33ad01cd-9434-48b9-a84b-d50b6f8847e0",
-  "afd_issued": "2026-12-07T17:50:00Z",
-  "generated": "2026-12-07T19:25:00Z",
-  "headline": "The rain is done, but a Wind Advisory runs until 7 PM Monday for the whole area, with west to northwest gusts of 45–50 mph this afternoon behind a cold front; after that comes dry, seasonable weather midweek and a possible coastal storm Thursday into Friday.",
+  "afd_id": "4cbae831-d847-4ce9-a3c1-3babc49f4e7d",
+  "afd_issued": "2026-12-07T19:16:00Z",
+  "generated": "2026-12-07T20:25:00Z",
+  "headline": "Strong west-northwest winds behind Monday's cold front, with gusts of 35–45 mph and a few near 55 mph, ease tonight, leading to dry weather through midweek; a storm Thursday into Friday now looks likely to pass far enough east to bring mostly wind rather than rain.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "The cold front has moved through New York City early Monday afternoon, and the meaningful rain is over, with only a few scattered showers possible, mainly north and northwest of the city. A Wind Advisory covers New York City, Long Island, northeast New Jersey, the Lower Hudson Valley and southern Connecticut until 7 PM, with west to northwest winds of about 15–30 mph and gusts of 45–50 mph this afternoon; a few isolated gusts could be higher (forecasters set gusts well above typical model guidance, which tends to underdo winds in this setup). Winds gradually ease Monday evening, and gusts should die down at most spots by around 1 AM, with a lighter breeze for the Tuesday morning commute."
+      "text": "A cold front passed early Monday afternoon, and strong west-northwest winds of 15–30 mph with gusts of 35–45 mph continue through about 4 PM around New York City, with a few gusts possibly reaching about 55 mph. A Wind Advisory runs until 7 PM for much of the area, including New York City, Long Island, northeast New Jersey, the Lower Hudson Valley and southern Connecticut. Skies stay dry, and winds gradually ease Monday evening, with gusts dying down at most spots by around 1 AM and winds near 10 mph or less for the Tuesday morning commute."
     },
     {
       "title": "Short Term",
-      "text": "High pressure builds in for dry weather Tuesday and Wednesday with temperatures near normal for the season. Tuesday stays breezy from the west-northwest, with occasional gusts up to about 20–25 mph, and winds turn more southwesterly late in the day."
+      "text": "High pressure brings dry weather Tuesday and Wednesday, with temperatures near to slightly above normal for early December. Tuesday stays breezy from the west-northwest with occasional gusts up to about 25 mph, and winds turn southwesterly late in the day."
     },
     {
       "title": "Long Term",
-      "text": "A storm forming over the Gulf of Mexico on Wednesday is expected to strengthen into a coastal storm as it tracks off the southern Mid-Atlantic coast and passes southeast of the region Thursday into early Friday. Its track, strength and timing are still uncertain, ranging from a near miss with dry weather to a track close to the coast bringing a wind-driven, chilly rain. Rain chances rise later Thursday and into Friday, with northwest gusts of about 25–35 mph possible Friday, and winds lighten through Saturday as drier weather returns."
+      "text": "A low-pressure system Thursday into Friday morning has trended farther east and faster, putting the region on its cooler western side with most of its rain offshore; no rain impacts are expected for now, though a chance of rain remains later Thursday into Friday. On the back side of the storm, strong, gusty north to northwest winds are possible Friday, with gusts of roughly 25–35 mph, depending on how much the storm strengthens over the warm Gulf Stream waters offshore. Cooler air follows but not below normal, with dry weather Saturday likely lasting through Sunday, then another front could bring a chance of rain Sunday night into Monday, though that is still uncertain."
     }
   ],
-  "coast": "With a new moon approaching and strong south winds having piled up water, the most problematic high tide is late Monday morning into very early Monday afternoon, mainly along the eastern coastline, with minor to locally moderate flooding; a Coastal Flood Advisory runs until 1 PM for Suffolk County, and the discussion notes advisories for coastal Connecticut into early afternoon too. Water sloshing around in the bays can keep minor flooding going a bit longer even after winds turn west. Ocean seas of about 8–13 feet and 4–7 feet on Long Island Sound, with similar breaking waves at the shore, cause scattered ocean beach erosion and some erosion along the Sound; widespread overwash isn't expected, though localized overwash is possible. Water levels drop quickly late Monday as gusty winds blow offshore, and no more tidal flooding is expected through midweek. Gale Warnings run until 7 PM for Long Island Sound, the bays and harbors, until 10 PM for the western ocean waters and until 1 AM Tuesday for the eastern ocean waters, with peak gusts of about 45–50 mph over the ocean and 40–45 mph elsewhere; a Small Craft Advisory may follow for lingering 5-foot ocean seas into Tuesday morning, then conditions stay calmer until the possible coastal storm late in the week.",
+  "coast": "A Gale Warning runs until midnight Monday night for all coastal waters, including New York Harbor, Long Island Sound, the bays and the ocean waters; conditions ease to small-craft levels late Monday night, then calmer weather Tuesday as seas keep subsiding. Apart from a few hours of borderline small-craft seas on the eastern ocean waters early Wednesday, conditions stay below advisory levels through Thursday. Small-craft conditions become increasingly likely Friday as a storm strengthens northeast of the waters, with gale-force gusts possible on the easternmost waters late Friday and Friday night, before calmer conditions return Saturday afternoon through Sunday.",
   "watch_for": [
-    "West to northwest gusts of 45–50 mph (isolated higher) Monday afternoon until about 7 PM",
-    "The track of a possible coastal storm Thursday into Friday — near miss or chilly, windy rain"
+    "Gusts of 35–45 mph, a few near 55 mph, until the Wind Advisory ends at 7 PM Monday",
+    "How close the Thursday–Friday storm tracks — and how strong Friday's northwest winds get behind it",
+    "A possible rain chance Sunday night into Monday"
   ],
-  "confidence": "Forecasters are confident in Monday afternoon's strong winds and a dry, seasonable midweek, but the late-week coastal storm's track, strength and timing remain uncertain."
+  "confidence": "Forecasters are confident in Monday's strong winds and the dry stretch through Wednesday, increasingly confident the late-week storm stays mostly offshore though its track and wind strength are still in question, and least sure about early next week."
 }

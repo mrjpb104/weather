@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "1e1c8e30-a908-4671-8336-a12a5a4ba1eb",
-  "afd_issued": "2026-12-07T17:38:00Z",
-  "generated": "2026-12-07T18:24:55Z",
-  "headline": "Offshore (northeast) winds strengthen each day through Wednesday, when gusts reach 40–50 mph below the mountains, and the coast and valleys warm into the 70s by Thursday before cooler onshore breezes return Friday.",
+  "afd_id": "a1358404-6f44-4595-a07d-cd5beaecb1c5",
+  "afd_issued": "2026-12-07T19:47:00Z",
+  "generated": "2026-12-07T20:25:00Z",
+  "headline": "Santa Ana winds keep blowing through Wednesday, with gusts of 35–55 mph along and below the mountain slopes and passes, while the coast and valleys warm to 7–15 degrees above average by Thursday before cooler onshore breezes return Friday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A small, fast-moving low-pressure system slides along the Baja border Monday, and its showers and thunderstorms over San Clemente Island and the far offshore waters fade after sunrise; skies are clear across the region. Northeast winds strengthen Monday morning, gusting 30–40 mph along and below the coastal mountain slopes and about 25–40 mph in the foothills and valleys around Santa Ana, San Bernardino and Ontario; expect occasional lulls between about 3 PM and 8 PM before winds pick up again Monday night. Wind Advisories run through 4 PM Wednesday for inland Orange County, the Inland Empire, the San Gorgonio Pass, the Santa Ana Mountains and the San Bernardino Mountains, and from 5 PM Monday to 4 PM Wednesday for the Riverside and San Diego County mountains. Patchy frost was possible early Monday in the Apple and Lucerne Valleys and wind-sheltered parts of the Inland Empire, with overnight lows slowly moderating through the week."
+      "text": "Skies are clear Monday as dry northeast (Santa Ana) winds blow, with peak gusts so far of 35–57 mph, mostly in the foothills and below the Cajon Pass (the strongest) and San Gorgonio Pass; gusts to 35 mph have reached as far as Corona. Expect occasional lulls from about 3 PM to 8 PM, then winds pick back up Monday night into Tuesday morning. Wind Advisories run until 4 PM Wednesday for inland Orange County, the Inland Empire, the San Bernardino Mountains, the San Gorgonio Pass and the Santa Ana Mountains and foothills, and from 5 PM Monday to 4 PM Wednesday for the Riverside and San Diego County mountains. Wind-sheltered valley spots, especially in the Inland Empire and High Desert, may see patchy frost the next couple of mornings."
     },
     {
       "title": "Short Term",
-      "text": "Offshore winds keep strengthening, with gusts of 35–45 mph on Tuesday and 40–50 mph on Wednesday along and below the coastal slopes of the mountains. Temperatures climb Tuesday and Wednesday: by Wednesday, highs reach the lower to mid 70s from the coast into the western valleys (5–10 degrees above average) and the mid 60s to lower 70s in the inland valleys, while farther inland highs run near to a few degrees above average."
+      "text": "Santa Ana winds continue Tuesday and Wednesday with gusts of 35–55 mph, spreading south into the foothills and passes of the Riverside and San Diego County mountains; a few gusts near 35 mph are possible in parts of coastal Orange County and the eastern San Diego County valleys. With no marine layer (the usual coastal low clouds), temperatures climb a few degrees each day and overnight lows turn milder. By Thursday, coast and valley highs run 7–15 degrees above average and desert highs 3–7 degrees above average, as winds begin turning back onshore."
     },
     {
       "title": "Long Term",
-      "text": "Thursday is the warmest day, with coast and valley highs mostly in the 70s, 5–10 degrees above average and locally 8–12 degrees above average just inland from the coast; the warmest spots, in the upper 70s, are inland Orange County and the western valleys of San Diego County. A low-pressure system passing to the north turns the winds back onshore Friday and Saturday, spreading cooling inland: Saturday highs drop to the upper 50s and lower 60s in the inland valleys and the mid 60s to around 70 from the coast into the western valleys. The onshore breeze weakens Sunday, bringing slightly warmer highs, a few degrees above average for the coast and valleys."
+      "text": "A low-pressure system moving across the Northwest brings stronger onshore (ocean-to-land) flow Friday and Saturday, with cooler temperatures, more low clouds near the coast, and stronger westerly winds over the mountains and into the deserts; it stays dry. The onshore breeze weakens Sunday, bringing slightly warmer highs for the coast and valleys, and Santa Ana winds may return early next week."
     }
   ],
-  "coast": "Morning high tides peak at about 7.0–7.1 feet each day through Wednesday, causing minor tidal overflow onto low-lying spots; a Beach Hazards Statement covers Orange and San Diego County beaches through Wednesday morning. Northeast winds strengthen Monday night, making boating hazardous in the northern outer waters, mainly between Camp Pendleton and San Clemente Island, through Tuesday morning; a Small Craft Advisory runs from 6 PM Monday to 11 AM Tuesday for waters 10–60 miles out from San Mateo Point to the Mexican border, including San Clemente Island. Onshore winds return and strengthen Friday, possibly enough for hazardous boating again.",
+  "coast": "Morning high tides peak at 7.0–7.1 feet each day through Wednesday, causing minor tidal overflow onto low-lying spots; a Beach Hazards Statement covers Orange and San Diego County beaches through Wednesday morning. Northeast winds strengthen Monday evening, with gusts up to about 35 mph making boating hazardous in the northern outer waters, mainly between Camp Pendleton and San Clemente Island, through Tuesday morning; a Small Craft Advisory runs from 6 PM Monday to 11 AM Tuesday for waters 10–60 miles out from San Mateo Point to the Mexican border, including San Clemente Island. Onshore winds return and strengthen Friday, possibly enough for hazardous boating again.",
   "watch_for": [
-    "Wednesday's peak offshore gusts of 40–50 mph below the mountains",
+    "Santa Ana gusts of 35–55 mph below the mountains and passes through Wednesday afternoon",
     "Minor tidal overflow at morning high tides through Wednesday",
-    "Possible hazardous boating conditions when onshore winds strengthen Friday"
+    "Possible return of Santa Ana winds early next week"
   ],
-  "confidence": "Forecasters present a steady, consistent trend — offshore winds and warming building through Thursday, then a clear turn to cooler onshore flow Friday and Saturday — without flagging any major uncertainty."
+  "confidence": "Forecasters describe a steady, consistent pattern — Santa Ana winds and warming through Thursday, then cooler, dry onshore flow Friday and Saturday — and hedge only on whether Santa Ana winds return early next week."
 }
