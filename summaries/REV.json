@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "87c4909e-50b3-4aa5-b32e-a52f49fed243",
-  "afd_issued": "2026-12-07T10:33:00Z",
-  "generated": "2026-12-07T11:24:59Z",
-  "headline": "Dry, gradually warming weather lasts through Thursday, but east-northeast gusts of 50–70 mph along the Sierra crest early this morning and again tonight into Tuesday morning will push wind chills there to 5 to 20 below zero.",
+  "afd_id": "4bc60ba5-2ce2-4ba0-8942-a90bda57426c",
+  "afd_issued": "2026-12-07T20:28:00Z",
+  "generated": "2026-12-07T21:24:46Z",
+  "headline": "Quiet, gradually warming weather lasts through Wednesday, then a fast-moving storm Thursday brings strong winds — gusts of 40–50 mph in Mono County and the Tahoe Basin and over 80 mph on Sierra ridges — with only light rain and snow, mostly north of US-50.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Monday stays seasonably cold and dry, with light winds in the towns and valleys of the Eastern Sierra, including around Mammoth Lakes, where wind chills sit in the teens and 20s. Up on the Sierra crest, east to northeast winds gust to around 50–70 mph through about 7 AM this morning and again from about 7 PM tonight to 7 AM Tuesday; with overnight lows in the single digits up high, wind chills could drop to 5 to 20 below zero, so anyone heading into the backcountry should bundle up. These strong winds are not expected to reach down below the crest. There is a 10–20% chance of freezing fog in the Martis Valley near Truckee over the next few mornings."
+      "text": "Monday stays dry with light winds in towns and valleys, including around Mammoth Lakes, but cold air trapped in the valleys keeps a layer of haze around populated areas, especially in the early morning. Up on the Sierra crest, east-northeast winds gusting to about 50–65 mph continue through about 7 AM Tuesday, producing wind chills near zero for anyone in the high country. There is a small 5–10% chance of freezing fog near Truckee through about 8 AM Tuesday."
     },
     {
       "title": "Short Term",
-      "text": "From Tuesday through early Thursday, high pressure builds over the region, keeping things dry and bringing a steady warming trend. Sierra communities such as Mammoth Lakes should see highs in the upper 40s to lower 50s on Wednesday and Thursday. Western Nevada valleys warm to the upper 40s to lower 50s by Wednesday and the mid to upper 50s by Thursday."
+      "text": "Tuesday and Wednesday stay dry with light winds, and temperatures warm into the 40s and low 50s; morning haze lingers in the valleys and will limit smoke from any controlled burns from clearing out. On Thursday the next storm arrives with winds strong enough to break up the valley haze for a couple of days: gusts of 40–50 mph are expected in the lower elevations of Mono County, including the Mammoth Lakes area, and the Tahoe Basin, with gusts over 80 mph on Sierra ridges. In western Nevada, gusts of 40–50 mph will hit wind-prone spots along Highway 395 from Susanville to Reno, Carson City, Storey County and Carson Valley."
     },
     {
       "title": "Long Term",
-      "text": "A weak storm dropping into the Pacific Northwest brings cooler air and light rain and snow chances Thursday night into Friday morning, mainly in the north: 40–80% near the Oregon border, 15–30% elsewhere north of I-80 and in the Tahoe Basin, and under 10% for Reno-Sparks and areas south of I-80, which should stay dry. Snow levels could drop to the valley floor, with a 40–60% chance of an inch or more of snow along the Oregon border and a 10–20% chance in the higher Sierra around Tahoe, including Donner Pass, by Friday afternoon. Sierra ridge gusts from the west could reach around 70 mph late Thursday into Friday, and there's a 40–50% chance of gusts to 40 mph at Lake Tahoe's lake level, which could make the lake choppy. Dry weather returns by midday Friday and lasts into the weekend, but with cooler temperatures."
+      "text": "Rain and snow chances begin after 4 PM Thursday in Lassen County and Surprise Valley into northern Washoe County, then spread south with a cold front into the Tahoe Basin, the I-80 corridor and western Nevada late Thursday evening or early Friday morning. Snow levels start no higher than 6,000 feet and fall to below 4,000–4,500 feet by sunrise Friday, but the storm is fast and fairly dry, so snow totals should stay under 2 inches in the mountains and an inch or less in the valleys, with little to no snow south of US-50, including the Mammoth Lakes area. Saturday turns colder with light winds, with any lingering precipitation limited to northeast Nevada, and temperatures warm again Sunday and Monday as high pressure rebuilds, bringing calm winds and the return of valley haze."
     }
   ],
   "watch_for": [
-    "Wind chills of 5 to 20 below zero on the Sierra crest early this morning and again tonight into Tuesday morning",
-    "Friday's storm could bring more moisture if it takes a more southerly track than expected",
-    "West ridge gusts near 70 mph and choppy Lake Tahoe late Thursday into Friday; wind advisories are possible"
+    "Near-zero wind chills on the Sierra crest through Tuesday morning",
+    "Thursday's strong winds: 40–50 mph gusts in Mono County, the Tahoe Basin and along Highway 395, and over 80 mph on Sierra ridges",
+    "Light snow Thursday night into Friday down to 4,000–4,500 feet north of US-50"
   ],
-  "confidence": "Forecasters are confident in the cold crest winds and the dry, warming stretch through Thursday; the late-week storm's rain and snow chances are lower confidence and could shift if its track moves farther south."
+  "confidence": "Forecasters are confident in the quiet, warming stretch through Wednesday and in strong winds with Thursday's storm, and expect only light rain and snow from it; the weekend pattern relies on blended computer-model guidance and is less certain."
 }
