@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "adc98a30-7a1e-4ea1-9b0f-2c22367ed8de",
-  "afd_issued": "2026-12-06T23:35:00Z",
-  "generated": "2026-12-07T00:24:56Z",
-  "headline": "Dry Santa Ana winds build Monday and peak late Tuesday into Wednesday, warming the coast into the mid to upper 70s Tuesday through Thursday, while tonight's showers should stay almost entirely over the ocean.",
+  "afd_id": "f1f87c0b-d05e-41ec-a1b7-80cbb3ad404f",
+  "afd_issued": "2026-12-07T05:30:00Z",
+  "generated": "2026-12-07T06:25:23Z",
+  "headline": "Dry Santa Ana winds pick up Monday and peak late Tuesday into Wednesday, warming the coast into the mid to upper 70s Tuesday through Thursday, while tonight's showers should stay over the ocean.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Sunday ends clear, quiet and cool, with highs about 5–10 degrees below average; mornings have been near or below freezing in the inland valleys and High Desert, though frost chances keep dropping as the air dries out. A small disturbance passing overhead tonight sets off scattered showers over the ocean starting around 9 PM, but drier offshore winds should keep them off land; there is only about a 10% chance a light shower briefly reaches the coast near San Diego's airport around 4 AM Monday. Patchy low clouds based around 4,000–6,000 feet may develop along the coast and west of the mountains after midnight."
+      "text": "Scattered showers develop over the ocean tonight from about 10 PM to 7 AM, but drier offshore winds should keep them off land; there's only about a 10% chance a light shower briefly reaches the coast near San Diego's airport around 4 AM Monday. Patchy low clouds based around 4,000–6,000 feet may form along the coast and west of the mountains after midnight, then Monday turns mostly clear. Northeast to east winds pick up around 6–8 AM Monday and build through the afternoon, with gusts of 20–30 mph in the inland valleys, 35–45 mph in the mountain foothills, and locally up to 55 mph near the Cajon Pass, then strengthen further Monday night. Sunday's highs ran 5–10 degrees below average, and early mornings stay near or below freezing in the inland valleys and High Desert, though frost chances keep dropping as the air dries out."
     },
     {
       "title": "Short Term",
-      "text": "Dry, mainly northerly Santa Ana winds ramp up Monday, with gusts of 20–30 mph across the inland valleys, 35–45 mph in the mountain foothills, and locally up to 55 mph near the Cajon Pass; valleys next to the foothills, such as around Ontario and San Bernardino, see Monday's strongest gusts from mid-morning into the afternoon. The strongest push comes late Tuesday into Wednesday, when gusts will be more widespread and about 5–10 mph stronger in the mountains and foothills; Wind Advisories may be needed for Tuesday–Wednesday, but it's a borderline call that depends on how the short-range models trend over the next day. The offshore winds bring a big warming and drying trend, with highs near the coast climbing into the mid to upper 70s Tuesday through Wednesday."
+      "text": "The strongest offshore push comes late Tuesday into Wednesday, with mostly northerly Santa Ana winds gusting hardest through north–south passes such as the Cajon Pass and Fremont Canyon; gusts will be more widespread and about 5–10 mph stronger in the mountains and foothills than on Monday. Wind Advisories may be needed for Tuesday–Wednesday, but it's a borderline call that depends on how the short-range models trend over the next day. The dry offshore winds bring a big warming trend, with highs near the coast climbing into the mid to upper 70s Tuesday and Wednesday."
     },
     {
       "title": "Long Term",
-      "text": "Thursday is the warmest day, about 5–15 degrees above normal with coastal highs still in the mid to upper 70s, before the offshore winds ease; they stay weakly offshore into the weekend, so temperatures trend back down while skies stay dry and mostly clear. Computer models show another dip in the jet stream dropping from the Pacific Northwest into the Great Basin next Saturday and Sunday, which could set up another round of notable Santa Ana winds, possibly a touch stronger than this week's."
+      "text": "Thursday is the warmest day, about 5–15 degrees above normal with coastal highs still in the mid to upper 70s, as the offshore winds ease; they stay weakly offshore into the weekend, so temperatures trend back down while skies stay dry and mostly clear. Computer models show another dip in the jet stream dropping from the Pacific Northwest into the Great Basin next Saturday and Sunday, which could set up another round of notable Santa Ana winds, possibly a touch stronger than this week's."
     }
   ],
-  "coast": "High tides keep rising, peaking Monday and Tuesday mornings around 7.1–7.2 feet, and observed tides are running 1.0–1.2 feet above predictions. With surf only about 2–4 feet through Tuesday, impacts should be limited to minor tidal overflow onto low spots at the morning high tides; a Beach Hazards Statement covers Orange and San Diego County beaches through 11 AM Wednesday. Offshore, scattered showers move over the coastal waters, mostly the outer waters, tonight through Monday morning, locally bringing reduced visibility and gusty, erratic winds. East to northeast winds pick up tonight and strengthen late Monday into Tuesday morning, reaching 20–30 knots at times, mostly over the northern outer waters; a Small Craft Advisory runs from 6 PM Monday to 11 AM Tuesday for waters 10–60 miles out from San Mateo Point to the Mexican border, including San Clemente Island. Winds ease Tuesday afternoon but stay breezier than usual from the east and northeast through Thursday morning.",
+  "coast": "Morning high tides peak Monday and Tuesday at about 7.1–7.2 feet, and observed tides are running 1.0–1.2 feet above predictions. With surf only about 2–4 feet or less through Tuesday, impacts should be limited to minor tidal overflow onto low spots at the morning high tides; a Beach Hazards Statement covers Orange and San Diego County beaches through 11 AM Wednesday. Offshore, scattered showers over the coastal waters tonight through Monday morning could locally reduce visibility. Gusty northeast to east winds develop Monday evening, gusting 20–30 knots at times, mainly over the northern outer waters; a Small Craft Advisory runs from 6 PM Monday to 11 AM Tuesday for waters 10–60 miles out from San Mateo Point to the Mexican border, including San Clemente Island. Winds ease Tuesday afternoon.",
   "watch_for": [
     "Whether Wind Advisories are issued for Tuesday–Wednesday's stronger Santa Ana gusts, especially near the Cajon Pass and foothills",
     "Minor tidal overflow at morning high tides through Wednesday",
     "Another possible, slightly stronger Santa Ana wind event next weekend"
   ],
-  "confidence": "Forecasters are fairly confident showers stay over the ocean tonight and that Monday turns windy and Tuesday–Thursday warm, call the need for Tuesday–Wednesday Wind Advisories borderline, and treat next weekend's possible wind event as an early model signal."
+  "confidence": "Forecasters are confident showers stay over the ocean tonight and that the week turns windy and warm, call the need for Tuesday–Wednesday Wind Advisories borderline, and treat next weekend's possible wind event as an early model signal."
 }

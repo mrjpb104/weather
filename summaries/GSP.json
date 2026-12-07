@@ -1,28 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "5145d547-4ff8-4d97-8a03-f6f57ad87352",
-  "afd_issued": "2026-12-06T19:06:00Z",
-  "generated": "2026-12-06T20:25:00Z",
-  "headline": "A line of strong to severe thunderstorms could bring isolated damaging winds and an isolated tornado this evening into early Monday, with metro Charlotte, the Upstate and northeast Georgia at the best risk for damaging winds through late evening.",
+  "afd_id": "1cb75834-42b5-47f7-9b87-8210094563be",
+  "afd_issued": "2026-12-07T05:40:00Z",
+  "generated": "2026-12-07T06:25:23Z",
+  "headline": "Overnight storms are gone and a cold front brings drier, cooler air today, with dry weather through Wednesday before rain chances return Wednesday night and a brief shot of mountain snow is possible Thursday night.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A Tornado Watch is in effect for parts of southwest North Carolina and extreme northeast Georgia until 6 PM as a line of strong to severe storms moves in from the west. Strong winds aloft favor damaging wind gusts and an isolated tornado, but the atmosphere is only weakly unstable (especially north of I-85), so the line may weaken in the mountains, and the best chance of damaging storms through late evening is across northeast Georgia, the Upstate and metro Charlotte. Around Charlotte, expect low clouds and rain mainly between about 5 PM and midnight, with the main band likely east of the area by 3 AM at the latest. Rain totals were raised for southwest North Carolina, where winds pushing up the mountain slopes boost rainfall, but stay fairly modest elsewhere; no Flood Watch is planned, though forecasters will watch for isolated flooding where storms repeat over the same spots."
+      "text": "The line of storms that crossed overnight should be well east by early this morning, and the Tornado Watch has expired. Around Charlotte, a few lingering showers and patchy mist fade by daybreak, clouds lift by about 6–8 AM, and the rest of Monday turns drier as a cold front pushes in, with gusty winds of roughly 15–30 mph through the day; temperatures peak earlier than usual because of the front. Tonight turns chilly as dry air settles in, with lows in the 30s across the Piedmont and upper 20s in the mountains, where a few showers may linger early today."
     },
     {
       "title": "Short Term",
-      "text": "The cold front moves through Monday morning, with winds shifting to the west and northwest by mid to late morning and skies clearing, aside from a small chance of lingering showers along the Tennessee border. Monday stays warm thanks to sunshine and winds warming as they come down off the mountains, but cooler air arrives Monday night and high pressure keeps Tuesday dry with temperatures much closer to normal. Another low-pressure system brings a chance of rain Wednesday afternoon into early Thursday, mainly Wednesday night; computer models keep shifting its track farther south and east, leaving the western Carolinas on its northern edge with rain totals likely under half an inch."
+      "text": "High pressure keeps Tuesday and Wednesday dry. Rain chances rise Wednesday night as a low-pressure system forms to the south and develops off the Carolina coast, but amounts look light, with less than a 15% chance of an inch or more."
     },
     {
       "title": "Long Term",
-      "text": "A strong disturbance swinging through Thursday night could bring snow showers along the Tennessee border, with some light snow accumulation possible there by Friday morning. The snow chances end Friday afternoon, and the rest of the period looks dry with seasonable temperatures."
+      "text": "A cold front moves through Thursday and brings colder air. If enough moisture lingers, a brief shot of snow is possible along the North Carolina–Tennessee border Thursday night as northwest winds push moisture up the mountains, though it's too early for amounts and the system leaves quickly by Friday. Dry weather returns for at least the start of the weekend, with highs mild and near normal, trending slightly cooler than earlier forecasts."
     }
   ],
   "watch_for": [
-    "Damaging wind gusts and an isolated tornado this evening, especially northeast Georgia, the Upstate and metro Charlotte",
-    "Isolated flooding where storms repeat, mainly in southwest North Carolina",
-    "Light snow possible along the Tennessee border late Thursday night into Friday morning"
+    "How much rain falls Wednesday night (currently looking light)",
+    "A brief chance of snow at the higher elevations along the NC–TN border Thursday night"
   ],
-  "confidence": "Confidence in tonight's storms is limited by weak instability, with the line's evolution over the next few hours deciding whether watches expand east; forecasters have higher confidence in the cooler, dry stretch early this week and moderate confidence in a light, mostly suppressed midweek rain."
+  "confidence": "Forecasters are confident in drying and cooling today and a dry Tuesday–Wednesday, with less certainty about midweek rain amounts and the short-lived mountain snow chance Thursday night."
 }
