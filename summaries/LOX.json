@@ -1,29 +1,29 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "415fc8d7-d149-4f4d-8a25-dc55d8400bc5",
-  "afd_issued": "2026-12-07T11:51:00Z",
-  "generated": "2026-12-07T12:26:16Z",
-  "headline": "Santa Ana winds continue Monday and peak Tuesday in the LA and Ventura County mountains and valleys, temperatures climb daily to the mid to upper 70s by Thursday, and the region stays dry for at least ten days.",
+  "afd_id": "5f7a46c1-5cdf-4a2e-99ea-baef9acf306e",
+  "afd_issued": "2026-12-07T16:03:00Z",
+  "generated": "2026-12-07T17:25:18Z",
+  "headline": "Santa Ana winds are spreading into the valleys of western LA and Ventura counties and the Oxnard Plain Monday, with Wind Advisories likely extended through at least Tuesday afternoon, while temperatures climb toward the mid to upper 70s by Thursday and the region stays dry for at least ten days.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Another day of Santa Ana winds hits the LA and Ventura County mountains and valleys and the Ventura coast, with Wind Advisories for the windiest valleys and mountains until 3 PM Monday; around Burbank there's about a 20% chance of north gusts near 30 mph. Highs Monday finally reach a few degrees above normal along the coast but stay below normal inland. Showers and thunderstorms that produced 74 lightning strikes over the coastal waters overnight could still drift toward the coast south of Catalina early Monday. Tonight stays cool, especially in wind-sheltered spots, because the air is so dry."
+      "text": "Santa Ana winds are coming down into the valleys of western Los Angeles and Ventura counties Monday morning, with gusty north winds around Burbank and the nearby valleys strongest in the late morning and early afternoon. Wind Advisories, now expanded to the interior Oxnard Plain including parts of Oxnard, Ventura and Camarillo, run until 3 PM Monday but will likely be extended; with soil soaked from recent rains, trees can blow over more easily, so avoid parking under trees over the next few days. Highs Monday reach a few degrees above normal along the coast but stay below normal inland, under clear skies. Overnight's thunderstorms have moved south out of the area, with only a slight chance of a stray shower or storm over the western coastal waters, and tonight stays cool in wind-sheltered spots because the air is so dry."
     },
     {
       "title": "Short Term",
-      "text": "Tuesday should be the windiest day, and Wind Advisories may be expanded to a few more areas. Highs keep climbing a couple of degrees each day, while overnight lows stay cool in wind-protected areas. Skies remain dry."
+      "text": "Tuesday should be the windiest day, and Wind Advisories will likely run through at least Tuesday afternoon, possibly into Wednesday, with some areas possibly added. Highs keep climbing a couple of degrees each day, while overnight lows stay cool in wind-protected areas. Skies remain dry and clear."
     },
     {
       "title": "Long Term",
       "text": "Thursday is the warmest day, with coast and valley highs in the mid to upper 70s and a 10–15% chance of an isolated 80, while winds drop off in most areas. A system moving into the Pacific Northwest on Friday quickly flips the winds onshore, bringing significantly cooler temperatures at lower elevations (far interior areas may still warm a bit). Cooling continues Saturday and Sunday, with interior highs dropping about 10 degrees and coast and valley highs back in the 60s; the next chance of rain is no sooner than December 18."
     }
   ],
-  "coast": "A large west-northwest swell keeps High Surf Advisories on the Central Coast through 3 PM Thursday, with 8–12 foot breakers through Tuesday building to 10–15 feet Wednesday into Thursday; combined with morning high tides near 7 feet at Port San Luis, minor to moderate coastal flooding is likely, and a Coastal Flood Advisory may be needed for Wednesday–Thursday. Ventura County beaches see marginal high surf of 3–6 feet with sets to 7 feet (a lull is possible Monday and Tuesday) and possible localized minor flooding at morning high tide, under a High Surf Advisory until 3 PM Wednesday that may be extended. Southern Santa Barbara County and LA County beaches have a Beach Hazards Statement through Wednesday afternoon for elevated surf, strong rip currents and minor flooding near high tide. Offshore, Small Craft Advisories run until 3 PM Monday, 9 AM Tuesday or 3 PM Tuesday depending on zone, outer-water seas stay above 10 feet through Wednesday night or longer, and there's a 50–70% chance of advisory-level northeast winds from Point Mugu to Santa Monica and out past Anacapa Island through Tuesday, with gale-force gusts possible near canyons and passes there through Tuesday morning.",
+  "coast": "High Surf Advisories remain in effect for the Central Coast until 3 PM Thursday and for the Ventura County coast until 3 PM Wednesday, and a Beach Hazards Statement covers southern Santa Barbara County and Los Angeles County beaches through Wednesday afternoon. Offshore, Small Craft Advisories run until 3 PM Monday, 9 AM Tuesday or 3 PM Tuesday depending on zone, and advisory-level winds and seas continue in the outer waters through Friday. Near shore there's a 50–70% chance of advisory-level northeast winds from Ventura to Santa Monica through Wednesday and a 20–30% chance of gale-force winds from Point Mugu to Santa Monica Monday night into Tuesday morning; on Friday, west to northwest winds pick up with a 30–50% chance of gales, especially in the western Santa Barbara Channel and south of Point Conception.",
   "watch_for": [
-    "Possible expansion of Wind Advisories for Tuesday, the windiest day",
-    "Central Coast high surf and possible Coastal Flood Advisory Wednesday–Thursday",
+    "Wind Advisory extensions through Tuesday afternoon or Wednesday, and trees falling on soaked ground",
+    "Tuesday as the windiest day of the Santa Ana stretch",
     "A small chance of an 80-degree reading Thursday"
   ],
-  "confidence": "Forecasters are confident in dry, warming weather with gusty Santa Ana winds through Thursday and in cooling over the weekend, with no rain expected before December 18."
+  "confidence": "Forecasters are confident in dry, sunny weather with gusty Santa Ana winds and warming through Thursday and in cooling over the weekend, with no rain expected before December 18."
 }
