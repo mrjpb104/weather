@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "f3ce7d60-2f42-406e-88e6-4d4613ec57d2",
-  "afd_issued": "2026-12-07T08:51:00Z",
-  "generated": "2026-12-07T10:25:04Z",
-  "headline": "Heavy rain ends early Monday morning, but strong west-northwest winds gusting 45–50 mph follow Monday afternoon along with minor coastal flooding at the morning high tide, before a dry, seasonable midweek.",
+  "afd_id": "aa3aaa19-787d-43c5-b5af-10eca7d0757a",
+  "afd_issued": "2026-12-07T11:36:00Z",
+  "generated": "2026-12-07T12:26:16Z",
+  "headline": "A strong cold front brings a burst of heavy rain early Monday, minor to locally moderate coastal flooding at the morning high tide, and gusts of 45–50 mph Monday afternoon, followed by dry, seasonable weather midweek and a possible coastal storm late in the week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Moderate to locally heavy rain early Monday falls at about a quarter to half an inch per hour around New York City and the New Jersey urban area (with near 1 inch per hour possible in southern Connecticut, likely causing no more than minor poor-drainage flooding); it may push east of the city before sunrise, with a stray shower possible through mid-morning and skies largely clearing by afternoon. A warm front passes around daybreak, bringing unusually humid air with dew points in the low 60s, and a slight chance of thunder exists for most of the area except well inland, more likely farther east as the rain leaves New York City before conditions turn favorable. A cold front late Monday morning brings west-northwest winds gusting 45–50 mph, with isolated higher gusts possible, under a Wind Advisory from 11 AM to 7 PM for the whole area; eastern Suffolk County and southern New London County are already under the advisory for 45–50 mph south winds early this morning, with a lull of a few hours before the afternoon winds. Gusts gradually ease Monday evening."
+      "text": "Rain falling at about a quarter to half an inch per hour around New York City and the New Jersey urban area moves east of the city around sunrise Monday, with a stray shower possible through mid-morning; southern Connecticut could briefly see close to an inch per hour, causing minor street and poor-drainage flooding, and there's a slight chance of thunder, mainly east of the city. The cold front passes late Monday morning, and a Wind Advisory for New York City, Long Island, northeast New Jersey, the Lower Hudson Valley and southern Connecticut runs until 7 PM, with west to northwest gusts of 45–50 mph Monday afternoon and isolated higher gusts possible (eastern Suffolk and southern New London counties also gust 45–50 mph around daybreak ahead of the front, then get a lull). Winds gradually ease Monday night."
     },
     {
       "title": "Short Term",
-      "text": "High pressure builds in for dry weather with seasonable temperatures Tuesday and Wednesday. Winds stay out of the west and northwest but gradually lighten into midweek."
+      "text": "High pressure builds in for dry weather Tuesday and Wednesday with temperatures near normal for the season. Winds settle to a steadier 10–20 mph breeze on Tuesday."
     },
     {
       "title": "Long Term",
-      "text": "A storm forming over the Gulf on Wednesday is expected to strengthen into a coastal low tracking off the southern Mid-Atlantic coast and passing southeast of the area Thursday into early Friday. Its exact path, strength and timing are still uncertain, ranging from a near miss with dry weather to a track close to the coast bringing a windswept, chilly rain; rain chances start later Thursday and continue Friday, with northwest gusts of roughly 25–35 mph Friday. The storm could affect the area into the start of the weekend."
+      "text": "A storm forming over the Gulf of Mexico on Wednesday is expected to strengthen into a coastal storm as it tracks off the southern Mid-Atlantic coast and passes southeast of the region Thursday into early Friday. Its track, strength and timing are still uncertain, ranging from a near miss with dry weather to a track close to the coast bringing a wind-driven, chilly rain; rain chances rise later Thursday and Friday, with northwest gusts of about 25–35 mph possible Friday."
     }
   ],
-  "coast": "Monday morning's high tide is the worst of this event, with new-moon tides plus strong south winds piling up water. Coastal Flood Advisories run until 10 AM for Lower New York Harbor (Staten Island, Brooklyn, southern Queens), 11 AM for southern Nassau, noon for southern Westchester and the Connecticut shoreline, and 1 PM for Suffolk County shorelines; mostly minor flooding is expected, though a few South Shore bay spots could reach moderate levels, while Upper New York Harbor and the Hudson and Hackensack rivers see only isolated minor flooding. Breaking waves of about 10–13 feet on the ocean and 5–6 feet on Long Island Sound will cause scattered ocean beach erosion and some erosion along the Sound, with localized overwash possible; water levels drop quickly late Monday, and no more tidal flooding is expected through midweek. On the water, Gale Warnings run until 7 PM Monday for the Sound, harbor and bays, 10 PM for the western ocean waters and 1 AM Tuesday for the ocean from Moriches Inlet to Montauk Point, with gusts of 40–45 knots on the ocean and 35–40 knots elsewhere and seas of 8–13 feet on the ocean and 4–7 feet on the Sound; a Small Craft Advisory may follow on the ocean through Tuesday morning for lingering 5-foot seas, then conditions stay calmer until the possible coastal storm late in the week.",
+  "coast": "With a new moon approaching and strong south winds, Monday morning's high tide is the most problematic: minor coastal flooding is widespread along Lower New York Harbor, the South Shore Bays of Long Island, all Suffolk shorelines, the Connecticut shoreline and southern Westchester, where Coastal Flood Advisories run until between 10 AM and 1 PM Monday, and a few South Shore Bay locations could reach moderate flooding; Upper New York Harbor and the Hackensack and Hudson rivers see more isolated minor flooding. Ocean seas build to 10–13 feet and Long Island Sound to 5–6 feet, causing scattered ocean beach erosion and some erosion along the Sound, with localized overwash possible. Water levels drop quickly late Monday as winds turn offshore, and no more tidal flooding is expected through midweek. Gale Warnings cover all waters (until 7 PM, 10 PM or 1 AM depending on zone) with gusts of about 45–50 mph over the ocean; a Small Craft Advisory may follow for lingering 5-foot ocean seas into Tuesday morning, then conditions stay calmer until the possible coastal storm late in the week.",
   "watch_for": [
-    "Monday afternoon's 45–50 mph gusts, with isolated higher gusts possible",
-    "Minor coastal flooding around Monday morning's high tide, possibly moderate in a few South Shore bay spots",
-    "The track of a possible coastal storm Thursday into Friday: near miss or chilly, windy rain"
+    "Moderate coastal flooding in a few South Shore Bay spots at Monday morning's high tide",
+    "Wind gusts of 45–50 mph (isolated higher) Monday afternoon",
+    "The track of a possible coastal storm Thursday into Friday"
   ],
-  "confidence": "Forecasters are confident in Monday's rain and strong winds (deliberately forecasting gusts above standard guidance, which tends to underdo them in this setup) and in a dry midweek, but uncertainty is high about the late-week coastal storm."
+  "confidence": "Forecasters are confident in Monday's heavy rain, strong winds and coastal flooding (they raised wind gusts above typical model guidance), confident in a dry midweek, and uncertain about whether the late-week coastal storm brings rain or misses."
 }
