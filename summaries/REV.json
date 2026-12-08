@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "1e03d786-7b5c-4eb1-9b29-1d22171a7dbd",
-  "afd_issued": "2026-12-08T09:13:00Z",
-  "generated": "2026-12-08T10:25:19Z",
-  "headline": "Calm, slowly warming weather lasts through Wednesday, then a fast, fairly dry storm Thursday night into Friday morning brings 40–50 mph gusts from Tahoe south to Mono County (80+ mph on Sierra ridges) and light snow mainly in far northeast California and northwest Nevada.",
+  "afd_id": "b197a979-f1d2-4950-afed-7bdf4bd1b453",
+  "afd_issued": "2026-12-08T22:08:00Z",
+  "generated": "2026-12-08T23:25:40Z",
+  "headline": "Mild, dry weather with cold, hazy valley nights lasts through Wednesday, then a strong cold front Thursday into Friday morning brings gusty winds (40–50 mph in the Tahoe Basin and far northern Mono County, near 100 mph on Sierra ridgetops) and light snow mainly north of I-80, followed by a chilly Saturday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Northeast winds over the Sierra ridges die down Tuesday morning; until then, wind chills can drop to -15°F on exposed high ridges along the Sierra crest and the White Mountains. Otherwise Tuesday is dry with light winds, and cold air trapped in the valleys keeps haze around towns, especially in the morning, and limits how well smoke from controlled burns clears out. Temperatures warm about 5 degrees a day in most areas through midweek. Freezing fog near Truckee becomes more likely (30–50% chance) early Wednesday morning."
+      "text": "High pressure keeps the Eastern Sierra, including the Mammoth Lakes area, dry and mild for the season, with light east breezes and temperatures 5–10 degrees above average. Cold air trapped in the valleys (an inversion) keeps nights cold, with lows in the 20s and teens in the colder Sierra valleys and below freezing across western Nevada. Poor mixing can leave morning haze and reduced air quality in the lower valleys."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday stays dry and calm, with highs topping 50 degrees in many areas, though the lower valleys of west-central Nevada warm less because of the trapped cold air. On Thursday southwest winds pick up in the higher elevations and the valley haze mixes out by mid to late afternoon west of US-95, where highs could reach 60. The strongest gusts come Thursday night into Friday morning: 40–50 mph from the Tahoe Basin and far western Nevada south to Mono County, including the Mammoth Lakes area, 50–60 mph in wind-prone spots, and over 80 mph on Sierra ridges. A cold front brings snow or a rain-snow mix to far northeast California and northwest Nevada late Thursday evening and overnight — a 30–60% chance of at least 1 inch in Surprise Valley, nearby far northwest Nevada and northeast Lassen County, with similar odds of about 2 inches over Cedar Pass — while farther south the chance of 1 inch drops below 20%, though a few snow-shower bands could bring patchy slick roads and brief low visibility as far south as I-80 in western Nevada and parts of the Tahoe Basin around the Friday morning commute (only a 10–20% chance of measurable snow at Reno and Truckee). The rest of Friday turns drier and cooler with brisk north-northwest winds."
+      "text": "Wednesday stays dry and mild, and by Thursday highs reach near 50 in Sierra valleys and near 60 in western Nevada valleys. A cold front brings southwest winds that pick up late Thursday afternoon and peak Thursday night: gusts of 40–50 mph in the Tahoe Basin and far northern Mono County, a 10–20% chance of gusts near 60 mph in wind-prone spots along US-395, 30–40 mph across most of western Nevada north of US-50, and near 100 mph on Sierra ridgetops, with a Lake Wind Advisory for hazardous boating on Lake Tahoe from 1 PM Thursday to 4 AM Friday. The front carries little moisture: snow levels drop from 5,000–5,500 feet Thursday afternoon to below 4,000 feet Thursday night, Surprise Valley and northeast Lassen County north of Eagle Lake have a 30–60% chance of at least 1 inch, and western Nevada north of I-80 has a 15–30% chance of light snow showers before dawn Friday (30–50% chance of up to a tenth of an inch from Lovelock northeast, only 5–10% elsewhere), enough to cause patchy slick spots."
     },
     {
       "title": "Long Term",
-      "text": "Saturday looks like the coolest day of the week, with light north-northeast winds and cold air trapped in the valleys holding highs near 40 in the lower elevations and in the 30s for Sierra communities such as Mammoth Lakes. High pressure then builds inland Sunday and Monday, bringing a slow warmup and dry weather."
+      "text": "Colder, drier air settles in behind the front, making Saturday the coldest day of the week, with light north-northeast winds and highs near 40 in lower elevations and in the 30s in Sierra communities. High pressure then builds back in Sunday through Monday for a slow warmup and continued dry weather."
     }
   ],
   "watch_for": [
-    "Thursday night–Friday morning winds: 40–50 mph gusts from Tahoe to Mono County, 50–60 mph in wind-prone spots, 80+ mph on Sierra ridges",
-    "Light snow Thursday night in far northeast California and northwest Nevada, and possible slick spots near I-80 and Tahoe for the Friday morning commute",
-    "Freezing fog near Truckee early Wednesday morning (30–50% chance)"
+    "Strong wind gusts Thursday afternoon and night, especially in the Tahoe Basin, far northern Mono County and along US-395",
+    "Light snow and slick spots late Thursday night into Friday morning, mainly north of I-80",
+    "Poor valley air quality during the calm, mild stretch through Wednesday"
   ],
-  "confidence": "Forecasters are confident in the calm warmup through Wednesday and strong winds Thursday night, while snow amounts are given only as odds from blended computer-model guidance and the weekend is described as still 'shaping up'."
+  "confidence": "Forecasters are confident in the dry, mild weather through Wednesday and the windy front Thursday night, while snow amounts with the front are small and uncertain, and the dry, cold weekend followed by a warmup looks fairly settled."
 }
