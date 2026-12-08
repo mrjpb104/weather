@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "bf9424bf-a112-4752-a881-af3724f8a57d",
-  "afd_issued": "2026-12-08T08:12:00Z",
-  "generated": "2026-12-08T09:24:46Z",
-  "headline": "Dry weather with temperatures slightly above normal continues through Wednesday, and a fast-moving storm late Thursday into Friday morning now looks likely to track far enough offshore to bring only light rain at most, though gusty north-to-northwest winds are possible Friday.",
+  "afd_id": "f2d50207-8346-4996-adac-7e50aceb3434",
+  "afd_issued": "2026-12-08T11:32:00Z",
+  "generated": "2026-12-08T12:25:21Z",
+  "headline": "Dry weather with slightly above-normal temperatures lasts through Wednesday, and a fast-moving storm late Thursday into Friday morning now looks likely to pass far enough offshore to bring only light rain, mainly to eastern areas, though gusty north-to-northwest winds are possible Friday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Monday's strong west-northwest winds have eased overnight, so Tuesday will be much less windy, with winds around 10 mph or less for the morning commute and occasional gusts up to about 20 mph later in the day as winds shift from west-northwest to west-southwest. Skies stay dry with seasonable, slightly above-normal temperatures as high pressure builds in from the west. Tuesday night turns calm, with winds under 10 mph and nearly still at some spots."
+      "text": "Around New York City, Tuesday is dry with seasonable to slightly above-normal temperatures as high pressure builds in from the west. Winds are much lighter than Monday, from the west-northwest with occasional gusts up to about 20 mph, turning west-southwest by late day. Winds die down this evening and are light tonight. No land advisories are in effect."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday stays dry and slightly milder than normal. Computer models keep shifting the late-week storm farther east and faster, so it now looks like a late Thursday through Friday morning event, with a chance of rain starting later Thursday and continuing into Friday. Because the storm passes well offshore and moves quickly, most of the rain should fall over eastern parts of the region and no significant rain impacts are expected around New York City; with no truly cold air around, anything that falls will be rain, apart from a possible rain/snow mix in higher interior elevations. The bigger story may be wind on the back side of the storm Friday, with north-to-northwest gusts of roughly 23–35 mph possible, and stronger if the storm deepens more over the warm Gulf Stream waters."
+      "text": "Wednesday stays dry and slightly milder than normal. A low-pressure system is now expected to move through faster and farther east, from late Thursday through Friday morning, so the region will be on its cooler western side; any light precipitation falls mostly as rain, with a rain-snow mix possible in parts of the higher interior elevations, and the bulk of it stays over eastern areas, so no significant impacts are expected around the city. Rain chances begin later Thursday. On the back side of the storm, north-to-northwest winds could turn strong Friday depending on how much it strengthens offshore, with airport forecasts calling for gusts of roughly 25–35 mph."
     },
     {
       "title": "Long Term",
-      "text": "Cooler air moves in behind the storm for the weekend, but temperatures should not fall below normal since the air feeding in is mild Pacific air rather than Arctic air. Saturday is dry with northwest winds easing through the day, and the dry stretch may last through Sunday. Another front may approach Sunday night, bringing a chance of rain to start next week, though that system is still several days out and uncertain."
+      "text": "Cooler air follows the storm for the weekend, but temperatures aren't expected to drop below normal, with no real arctic air in the pattern. Saturday starts a second dry stretch that may last through Sunday, with northwest winds easing Saturday. Another front may bring precipitation Sunday night into early next week, but that system is still several days away and uncertain."
     }
   ],
-  "coast": "Gale warnings over the coastal waters were downgraded to Small Craft Advisories overnight; advisories for New York Harbor, the south shore bays and the western Long Island Sound have already been cancelled, the remaining Sound, bay and western ocean advisories run until 7 AM Tuesday, and the other ocean zones stay under advisory until 10 AM Tuesday, mainly for rough seas. Conditions then stay below advisory levels through Thursday as seas slowly subside, apart from a few hours of borderline small-craft seas on the eastern ocean waters late Tuesday night into early Wednesday. Small-craft conditions become increasingly likely from around daybreak Friday as the storm strengthens to the northeast, with gale-force gusts possible on the easternmost ocean waters late Friday and Friday night; calmer conditions return Saturday afternoon through Sunday.",
+  "coast": "Gale Warnings over the coastal waters were downgraded to Small Craft Advisories overnight; the advisories for New York Harbor, the south shore bays and the western Long Island Sound have already been cancelled. Remaining advisories for the rest of the Sound, the bays and the western ocean waters out to 20 miles run until 7 AM, and the other two ocean zones stay under advisory until 10 AM, mainly for rough seas. Conditions then stay below advisory levels through Thursday as seas slowly subside, apart from a few hours of borderline small-craft seas on the eastern ocean waters late tonight into early Wednesday. Small-craft conditions become increasingly likely from around daybreak Friday as the storm strengthens to the northeast, with gale-force gusts possible on the easternmost ocean waters late Friday and Friday night; calmer conditions return Saturday afternoon through Sunday.",
   "watch_for": [
-    "How far offshore the late Thursday–Friday storm tracks — a closer track would bring more rain to the city",
-    "Gusty north-to-northwest winds Friday, which could be stronger if the storm deepens quickly",
-    "A possible rain-bearing front Sunday night into early next week"
+    "The track of the late-Thursday-to-Friday storm; a shift back west would bring more rain",
+    "Strong north-to-northwest winds on Friday",
+    "A possible front with rain Sunday night into early next week"
   ],
-  "confidence": "Forecasters are confident in dry weather through Wednesday, fairly confident the late-week storm stays mostly offshore though wind strength is uncertain, and have low confidence in the system early next week."
+  "confidence": "Forecasters are confident in dry weather through Wednesday, increasingly confident the late-week storm stays mostly offshore with minimal impacts, and uncertain about early next week."
 }
