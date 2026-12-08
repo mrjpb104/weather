@@ -1,25 +1,25 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "7d99f15c-0b44-4c5f-9dae-074efaf86621",
-  "afd_issued": "2026-12-08T12:16:00Z",
-  "generated": "2026-12-08T13:25:00Z",
+  "afd_id": "362a07f3-2515-4ed4-bff8-61d394b1ac7f",
+  "afd_issued": "2026-12-08T17:59:00Z",
+  "generated": "2026-12-08T19:24:39Z",
   "headline": "Santa Ana winds are strongest Tuesday and Wednesday, gusting 35–45 mph (isolated gusts to 65 mph) along and below the mountain slopes, and the San Diego County coast and valleys warm to the mid 70s to around 80 by Thursday — 10 to 15 degrees above average — before cooling Friday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Tuesday is clear and warming, with Santa Ana (dry northeast) winds strongest along and below the coastal slopes of the mountains, gusting 35–45 mph with isolated gusts to 65 mph; foothill and valley spots around Santa Ana, San Bernardino and Ontario are gustiest this morning. Winds ease somewhat between about 1 and 4 PM, but less widespread gusts of roughly 15–35 mph continue through tonight into early Wednesday. A Wind Advisory runs until 4 PM Wednesday for inland Orange County, the Inland Empire, the San Bernardino and Riverside County valleys, the Santa Ana Mountains and foothills, the San Gorgonio Pass, and the Riverside, San Bernardino and San Diego County mountains; the immediate coast, including Carlsbad, is not in the advisory."
+      "text": "Tuesday is clear and warming, with Santa Ana (dry northeast) winds along and below the coastal slopes of the mountains gusting 35–45 mph and isolated gusts to 65 mph, gustiest in the foothills and inland valleys this morning. Winds ease between about 1 and 4 PM, but less widespread gusts of roughly 15–35 mph continue through tonight into early Wednesday, with clear skies throughout. A Wind Advisory runs until 4 PM Wednesday for inland Orange County, the Inland Empire, the San Bernardino and Riverside County valleys, the Santa Ana Mountains and foothills, the San Gorgonio Pass, and the Riverside, San Bernardino and San Diego County mountains; the immediate coast, including Carlsbad, is not in the advisory."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday is another of the windiest days, with 35–45 mph gusts and isolated gusts to 65 mph below the mountain slopes. On Thursday the winds turn more easterly and start to ease, with the strongest gusts (35–45 mph, isolated to 60 mph) in San Diego County along and below the mountain slopes, dying down Thursday afternoon. Thursday is the warmest day, 10 to 15 degrees above average for the San Diego County coast and valleys: lower to mid 70s in the inland valleys and upper 70s to around 80 from the inland coastal areas into the San Diego County valleys."
+      "text": "Wednesday is another of the windiest days, with 35–45 mph gusts and isolated gusts to 65 mph below the mountain slopes, spreading back into the valleys after about 11 AM. On Thursday the winds turn more easterly and start to ease, with the strongest gusts (35–45 mph, isolated to 60 mph) in San Diego County along and below the mountain slopes, dying down Thursday afternoon. Thursday is the warmest day, 10 to 15 degrees above average for the San Diego County coast and valleys: lower to mid 70s in the inland valleys and upper 70s to around 80 from the inland coastal areas into the San Diego County valleys."
     },
     {
       "title": "Long Term",
       "text": "A low-pressure system moving inland along the West Coast Thursday night brings stronger ocean-to-land winds Friday, so the coast and valleys cool the most on Friday, and the mountains and deserts on Saturday, when winds turn northerly (offshore) again. Saturday highs are within a few degrees of average: lower to mid 60s in the inland valleys and upper 60s to around 70 from the coast into the western valleys. Sunday changes little, then Monday and next Tuesday warm as high pressure builds, with coast and valley highs mostly in the upper 60s to mid 70s (4 to 8 degrees above average) and the mountains and deserts a few degrees above average. The discussion mentions no rain through the period."
     }
   ],
-  "coast": "Morning high tides peak at 7.0–7.1 feet (above the average low-tide mark) each day through Wednesday, causing minor tidal overflow in low-lying beach spots; a Beach Hazards Statement covers Orange and San Diego County coastal areas through Wednesday morning. Northeast winds keep boating hazardous this morning in the northern outer waters, mainly between Camp Pendleton and San Clemente Island, with a Small Craft Advisory until 11 AM Tuesday for waters 10–60 miles out from San Mateo Point to the Mexican border, including San Clemente Island. Ocean breezes return late Thursday and strengthen Friday, possibly enough to make boating hazardous again Friday and Friday night.",
+  "coast": "Morning high tides peak at 7.0–7.1 feet (above the average low-tide mark) each day through Wednesday, causing minor tidal overflow in low-lying beach spots; a Beach Hazards Statement covers Orange and San Diego County coastal areas through Wednesday morning. Northeast winds keep boating hazardous this morning in the northern outer waters, mainly between Camp Pendleton and San Clemente Island, with a Small Craft Advisory until 11 AM Tuesday for waters 10–60 miles out from San Mateo Point to the Mexican border, including San Clemente Island. Ocean breezes return late Thursday and strengthen Friday, possibly enough to make boating hazardous again Friday and Friday night, with northwest gusts around 23–29 mph over the outer coastal waters.",
   "watch_for": [
     "Santa Ana gusts of 35–45 mph, isolated to 65 mph, below the mountain slopes through Wednesday (Wind Advisory until 4 PM Wednesday)",
     "Minor tidal overflow at morning high tides through Wednesday",
