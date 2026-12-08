@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "38e15dc0-6ef9-4bdf-9084-276cc7ab6e70",
-  "afd_issued": "2026-12-07T18:08:00Z",
-  "generated": "2026-12-07T19:25:00Z",
-  "headline": "Monday afternoon's sunny warmth is the last for a while: seasonable, dry weather follows through Tuesday, a light rain comes Wednesday into Wednesday night, and a light snow accumulation is possible in the mountains near the Tennessee border Thursday night into Friday.",
+  "afd_id": "a706b3c5-b3c1-4d67-b1d6-84bf7f4bc650",
+  "afd_issued": "2026-12-07T23:36:00Z",
+  "generated": "2026-12-08T01:25:00Z",
+  "headline": "After a cold, sunny Tuesday, light rain arrives Wednesday afternoon into Wednesday night with amounts trending lower — under a quarter inch everywhere and under a tenth outside the lower Piedmont — followed by a chance of light mountain snow near the Tennessee border Thursday night into Friday morning.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around Charlotte, Monday afternoon is bright and sunny and the warmest it will be for a while, as drier air settles in behind the cold front that passed early in the day. Northwest to north winds bring occasional gusts this afternoon that die down by sunset, and the air is too dry for fog tonight. Colder air returns Monday night as high pressure builds in from the west, with winds gradually turning northeast."
+      "text": "Monday afternoon's warmth is over: behind a cold front, high pressure from the west brings colder, more December-like air tonight with clear skies. Winds turn light out of the north to northeast overnight around Charlotte after some lingering evening gusts near Concord and Asheville."
     },
     {
       "title": "Short Term",
-      "text": "High pressure keeps Tuesday and Tuesday night dry and sunny, with temperatures back to normal for December. The next storm forms well to the south over the northern Gulf, bringing rain Wednesday afternoon and Wednesday night, but amounts keep trending down: likely less than a quarter inch anywhere, and probably under a tenth of an inch everywhere except the lower Piedmont (the lower-elevation areas toward the south and east of the region). It is too warm for anything but rain except perhaps on mountain peaks above 6,000 feet, and the rain moves off to the east by midday Thursday."
+      "text": "Tuesday and Tuesday night stay dry and sunny under high pressure, with temperatures back to normal. A low-pressure system tracking well to the south brings rain starting Wednesday afternoon and peaking Wednesday night, but amounts keep trending down: under a quarter inch across the whole area and probably under a tenth of an inch everywhere except the lower Piedmont, falling as rain except perhaps on mountain peaks above 6,000 feet. After a brief break by midday Thursday, a strong upper-level disturbance may bring new showers over the mountains Thursday afternoon that could spread east along the I-40 corridor late in the day as rain; snow east of the mountains looks highly doubtful, but mountain showers should turn to light snow Thursday evening as colder air arrives."
     },
     {
       "title": "Long Term",
-      "text": "A strong upper-level disturbance crosses the region late Thursday, so after a brief break, rain is expected to redevelop over the mountains Thursday afternoon and spread east along the I-40 corridor late in the day. Colder air arriving Thursday evening turns lingering mountain precipitation to light snow, and northwest winds pushing moisture up the slopes keep snow going near the Tennessee border Thursday night into midday Friday; a light accumulation there looks like a decent bet, but snow east of the mountains is highly doubtful. Saturday looks quiet with near-normal temperatures, and another round of rain and possibly thunderstorms may arrive Sunday into Monday, though confidence is low."
+      "text": "Snow showers on north-to-northwest winds continue near the Tennessee border Thursday night and linger into midday Friday, where a light accumulation looks likely, though it's uncertain whether amounts will reach Winter Weather Advisory levels; gusty west-to-northwest winds are possible across the region Friday. Saturday looks quiet with near-normal temperatures as high pressure passes over. Another system may bring rain and thunderstorms Sunday into Monday, but confidence is low."
     }
   ],
   "watch_for": [
-    "How much snow falls in the high elevations along the NC–TN border Thursday night into Friday — forecasters are unsure whether it reaches advisory level",
-    "Rain amounts Wednesday into Wednesday night, which keep trending lower",
-    "A possible round of rain and thunderstorms Sunday into Monday"
+    "Wednesday-night rain totals, which keep trending lower",
+    "Light snow near the NC–Tennessee border Thursday night into Friday morning and whether it reaches advisory levels",
+    "Possible rain and thunderstorms Sunday into Monday"
   ],
-  "confidence": "Forecasters are confident in dry weather through Tuesday night and a light rain Wednesday, fairly confident in some light mountain snow Thursday night into Friday though not in the amounts, and low on the timing and details of the Sunday–Monday system."
+  "confidence": "Forecasters are confident in dry weather through Tuesday night and in light Wednesday rain, fairly consistent about Thursday's disturbance, but have low confidence on mountain snow amounts and on the Sunday–Monday system."
 }

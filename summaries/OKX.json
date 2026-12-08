@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "54980d1f-8475-4116-a319-40a884e8004a",
-  "afd_issued": "2026-12-07T20:37:00Z",
-  "generated": "2026-12-07T21:24:46Z",
-  "headline": "Monday's strong west-northwest winds ease this evening, leading to dry weather through Wednesday; a fast-moving storm Thursday into Friday looks likely to stay mostly offshore, bringing more wind than rain.",
+  "afd_id": "60a8a354-f16c-4ea8-bf71-769a8aeff0a2",
+  "afd_issued": "2026-12-07T23:29:00Z",
+  "generated": "2026-12-08T01:25:00Z",
+  "headline": "Dry weather with near- to slightly-above-normal temperatures lasts through Wednesday, and a fast-moving storm Thursday into Friday now looks likely to stay mostly offshore, bringing little rain but possibly strong northwest winds on Friday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Behind a cold front that came through earlier Monday, west-northwest winds of about 15–30 mph with gusts of 35–45 mph continue around New York City late this afternoon, but they have largely peaked and will slowly ease through the evening. A Wind Advisory runs until 7 PM for New York City, Long Island, the Lower Hudson Valley, northeast New Jersey and southern Connecticut. It stays dry, with gusts dying down at most spots by around 1 AM and winds near 10 mph or less for the Tuesday morning commute."
+      "text": "Monday's Wind Advisory for parts of New York, New Jersey and Connecticut expired at 7 PM, and the gusty northwest winds keep easing tonight: gusts drop to about 25–30 mph by 10 PM and fade out by 1–2 AM, with winds of 10 mph or less. Skies stay dry as high pressure builds in from the west."
     },
     {
       "title": "Short Term",
-      "text": "High pressure building in from the west keeps Tuesday and Wednesday dry, with temperatures running close to normal for early December. Tuesday stays breezy at times from the west-northwest, with occasional gusts up to about 25 mph, and winds turn southwesterly late in the day."
+      "text": "Tuesday stays dry and breezy at times, with west-northwest winds gusting up to about 25 mph, more on and off than steady, turning southwest late in the day. Wednesday is dry as well, with temperatures running near seasonal normals through Wednesday night. A low-pressure system arrives Thursday into Friday morning, but computer models have shifted it farther east and faster, so most of its rain should fall offshore and no rain impacts are expected right now, though some rain is possible later Thursday."
     },
     {
       "title": "Long Term",
-      "text": "A low-pressure system Thursday into Friday morning has trended farther east and faster, putting the region on its cooler western side with most of its rain offshore; no rain impacts are expected for now, though a chance of rain remains later Thursday into Friday. On the storm's back side, strong, gusty north to northwest winds are possible Friday, with gusts of roughly 25–35 mph, depending on how much the storm strengthens over the warm Gulf Stream waters offshore. Somewhat cooler air follows, but not below normal, with dry weather Saturday likely lasting through Sunday; another front could bring a chance of rain Sunday night into Monday, though that is still uncertain."
+      "text": "Friday brings a chance of rain early, then strong north-to-northwest winds may develop behind the departing storm, with gusts of roughly 25–35 mph, depending on how much the storm strengthens offshore. Cooler air follows for the weekend, but not below normal; Saturday starts dry with winds easing through the day, and the dry stretch may last through Sunday. Another frontal system could bring a chance of rain Sunday night into Monday, but that is still uncertain."
     }
   ],
-  "coast": "A Gale Warning runs until midnight Monday night for all coastal waters, including New York Harbor, Long Island Sound, the bays and the ocean waters; conditions ease to small-craft levels late tonight, then calmer conditions Tuesday as seas keep subsiding. Apart from a few hours of borderline small-craft seas on the eastern ocean waters early Wednesday morning, conditions stay below advisory levels through Thursday. Small-craft conditions become increasingly likely Friday as a storm strengthens northeast of the waters, with gale-force gusts possible on the easternmost waters late Friday and Friday night, before calmer conditions return Saturday afternoon through Sunday.",
+  "coast": "Gale Warnings on all waters run until midnight tonight, then ease to small-craft conditions late tonight; waves keep subsiding and conditions stay below advisory levels Tuesday through Thursday, apart from a few hours of marginal small-craft seas on the eastern ocean waters early Wednesday. Small-craft conditions become increasingly likely Friday as the storm strengthens to the northeast, with gale-force gusts possible on the easternmost waters late Friday and Friday night. Calmer conditions return Saturday afternoon through Sunday.",
   "watch_for": [
-    "Gusts of 35–45 mph until the Wind Advisory ends at 7 PM Monday",
-    "How far offshore the Thursday–Friday storm tracks, and how strong Friday's northwest winds get behind it",
-    "A possible rain chance Sunday night into Monday"
+    "How far offshore the Thursday–Friday storm tracks, which decides whether any rain reaches the area",
+    "Strong north-to-northwest wind gusts Friday behind the storm",
+    "A possible frontal system with rain Sunday night into Monday"
   ],
-  "confidence": "Forecasters are confident in tonight's easing winds and the dry stretch through Wednesday, fairly confident the late-week storm stays mostly offshore though its exact track and wind strength remain in question, and least sure about early next week."
+  "confidence": "Forecasters are confident in dry weather through Wednesday, moderately confident the late-week storm stays mostly offshore though its exact track and the strength of Friday's winds are still uncertain, and least confident about rain early next week."
 }
