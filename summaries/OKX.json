@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "5037361c-36fb-42cd-b534-dd7da1ddcc01",
-  "afd_issued": "2026-12-08T15:15:00Z",
-  "generated": "2026-12-08T16:25:01Z",
-  "headline": "Dry weather with slightly above-normal temperatures lasts through Wednesday, and a fast-moving storm late Thursday into Friday morning looks likely to track far enough east to bring only light rain, mainly to eastern areas, though strong north-to-northwest winds are possible Friday.",
+  "afd_id": "86976db9-0418-4c75-b3c1-bdaae5bbedac",
+  "afd_issued": "2026-12-08T17:32:00Z",
+  "generated": "2026-12-08T18:24:53Z",
+  "headline": "Dry weather with slightly above-normal temperatures continues through Wednesday; a fast-moving storm late Thursday into Friday morning should track far enough east to bring only light rain, mostly to eastern areas, though strong north-to-northwest winds are possible Friday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around New York City, Tuesday is dry with seasonable to slightly above-normal temperatures as high pressure builds in from the west. Winds are much lighter than Monday, mainly from the west with gusts up to about 20 mph this afternoon (an occasional stronger gust can't be ruled out at the city airports), turning west-southwest late in the day. Gusts fade this evening, and winds drop below about 10 mph tonight. No land advisories are in effect."
+      "text": "Around New York City, Tuesday afternoon stays dry with seasonable to slightly above-normal temperatures as high pressure builds in from the west. Winds are much lighter than Monday, mainly from the west with gusts up to about 20 mph this afternoon (an occasional stronger gust is possible at the city airports), turning west-southwest late in the day. Gusts fade early this evening and winds drop to around 10 mph or less tonight, lighter in outlying spots. No land advisories are in effect."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday stays dry and slightly milder than normal. Low pressure is expected to move through faster and farther east, from late Thursday through Friday morning, putting the region on its cooler western side; with no arctic air around, any light precipitation falls mostly as rain, with a rain-snow mix possible in parts of the higher interior elevations. The bulk of the precipitation stays over eastern areas and no precipitation impacts are expected, with rain chances beginning later Thursday and continuing into Friday. On the back side of the storm, north-to-northwest winds could turn strong Friday depending on how much it strengthens offshore, with airport forecasts calling for gusts of roughly 25–35 mph."
+      "text": "Wednesday stays dry and slightly milder than normal. Computer models keep shifting the late-week low pressure system farther east and faster, now pointing to late Thursday through Friday morning, which would put the region on its cooler western side; with no arctic air around, any light precipitation would fall mostly as rain, with a rain-snow mix possible in parts of the higher interior elevations. Most of the precipitation should stay over eastern areas and no precipitation impacts are expected, with a chance of rain starting later Thursday and lingering into Friday. On the back side of the storm, north-to-northwest winds could turn strong Friday depending on how much it strengthens offshore over the warm Gulf Stream waters, with airport forecasts calling for gusts of roughly 25–35 mph."
     },
     {
       "title": "Long Term",
-      "text": "Cooler air follows the storm for the weekend, but temperatures aren't expected to drop below normal, with no real arctic air in the pattern. Saturday starts a second dry stretch that may last through Sunday, with northwest winds easing during Saturday. Another front may bring precipitation Sunday night into early next week, but that system is still several days away and uncertain."
+      "text": "Reinforcing cooler air follows the storm for the weekend, but temperatures aren't expected to fall below normal, since the pattern stays Pacific-influenced with little cold Canadian air. Saturday begins a second dry stretch that may last through Sunday, with northwest winds easing during Saturday and light south-southwest winds Sunday. Another front may bring precipitation Sunday night into early next week, but that system is still several days away and uncertain."
     }
   ],
-  "coast": "All Small Craft Advisories have expired as seas have come down, and conditions stay below advisory levels through Thursday as seas keep slowly subsiding, apart from a few hours of borderline small-craft seas on the eastern ocean waters late tonight into early Wednesday. Small-craft conditions become increasingly likely from around daybreak Friday as the storm strengthens to the northeast, with gale-force gusts possible on the easternmost ocean waters late Friday and Friday night. Calmer conditions return Saturday afternoon through Sunday as high pressure moves offshore.",
+  "coast": "Small Craft Advisories have expired as seas have come down, and conditions stay below advisory levels through Thursday as seas keep slowly subsiding, apart from a few hours of borderline small-craft seas on the eastern ocean waters late tonight into early Wednesday. Small-craft conditions become increasingly likely from around daybreak Friday as the storm strengthens to the northeast, with gale-force gusts possible on the easternmost ocean waters late Friday and Friday night. Calmer conditions return Saturday afternoon through Sunday as high pressure moves offshore.",
   "watch_for": [
     "The track of the late-Thursday-to-Friday storm; a shift back west would bring more rain",
     "Strong north-to-northwest winds on Friday",
     "A possible front with rain Sunday night into early next week"
   ],
-  "confidence": "Forecasters are confident in dry weather through Wednesday, increasingly confident the late-week storm stays mostly to the east with minimal impacts, and uncertain about the system early next week."
+  "confidence": "Forecasters reported no significant changes: they are confident in dry weather through Wednesday, increasingly confident the late-week storm stays mostly to the east with minimal impacts, and uncertain about the system early next week."
 }
