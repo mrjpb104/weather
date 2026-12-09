@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "b197a979-f1d2-4950-afed-7bdf4bd1b453",
-  "afd_issued": "2026-12-08T22:08:00Z",
-  "generated": "2026-12-08T23:25:40Z",
-  "headline": "Mild, dry weather with cold, hazy valley nights lasts through Wednesday, then a strong cold front Thursday into Friday morning brings gusty winds (40–50 mph in the Tahoe Basin and far northern Mono County, near 100 mph on Sierra ridgetops) and light snow mainly north of I-80, followed by a chilly Saturday.",
+  "afd_id": "c97d8476-3b5d-4c6c-a528-3764bf956843",
+  "afd_issued": "2026-12-09T09:51:00Z",
+  "generated": "2026-12-09T11:25:30Z",
+  "headline": "Mild, dry weather with light winds lasts into Thursday, then a strong cold front Thursday night into Friday morning brings gusts of 40–50 mph from the Tahoe Basin south to northern and central Mono County (near 100 mph on Sierra ridgetops), followed by a chilly, dry weekend.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "High pressure keeps the Eastern Sierra, including the Mammoth Lakes area, dry and mild for the season, with light east breezes and temperatures 5–10 degrees above average. Cold air trapped in the valleys (an inversion) keeps nights cold, with lows in the 20s and teens in the colder Sierra valleys and below freezing across western Nevada. Poor mixing can leave morning haze and reduced air quality in the lower valleys."
+      "text": "High pressure keeps Wednesday dry with light winds across the Eastern Sierra, including the Mammoth Lakes area, and highs edge up into the lower 50s in many valley and Sierra communities. Cold air trapped in the valleys (an inversion) means poor mixing and ventilation, with highs only in the mid 40s in the lower valleys of northwest and west-central Nevada. Wednesday night is another cool, dry night."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday stays dry and mild, and by Thursday highs reach near 50 in Sierra valleys and near 60 in western Nevada valleys. A cold front brings southwest winds that pick up late Thursday afternoon and peak Thursday night: gusts of 40–50 mph in the Tahoe Basin and far northern Mono County, a 10–20% chance of gusts near 60 mph in wind-prone spots along US-395, 30–40 mph across most of western Nevada north of US-50, and near 100 mph on Sierra ridgetops, with a Lake Wind Advisory for hazardous boating on Lake Tahoe from 1 PM Thursday to 4 AM Friday. The front carries little moisture: snow levels drop from 5,000–5,500 feet Thursday afternoon to below 4,000 feet Thursday night, Surprise Valley and northeast Lassen County north of Eagle Lake have a 30–60% chance of at least 1 inch, and western Nevada north of I-80 has a 15–30% chance of light snow showers before dawn Friday (30–50% chance of up to a tenth of an inch from Lovelock northeast, only 5–10% elsewhere), enough to cause patchy slick spots."
+      "text": "Winds pick up over Sierra ridges Thursday morning, and afternoon mixing pushes highs close to 60 in far western Nevada south to Lyon and Mineral counties. Ahead of a cold front early Friday, winds strengthen further Thursday night, with peak gusts of 40–50 mph from the Tahoe Basin south to northern and central Mono County, a few gusts to 60 mph at wind-prone spots there, and gusts possibly near 100 mph on Sierra ridges Thursday evening and night; western Nevada has a 30–60% chance of 35–40 mph gusts, near 50 mph at wind-prone and foothill spots, and a Lake Wind Advisory runs from 1 PM Thursday to 4 AM Friday. The front brings only light snow showers, mainly in far northeast California and northwest Nevada: Surprise Valley east into far northern Washoe County and northeast Lassen County north of Eagle Lake have a 25–50% chance of at least 1 inch (locally 2 inches near Cedar Pass), I-80 northeast of Lovelock could see patchy slick spots for the Friday morning commute, and the Reno–Truckee area has less than a 10% chance of more than a trace. Behind the front, Friday highs reach only the lower to mid 40s in lower elevations and the mid to upper 30s in Sierra communities, and Saturday is colder still, near 40 in lower elevations and in the 30s in Sierra communities."
     },
     {
       "title": "Long Term",
-      "text": "Colder, drier air settles in behind the front, making Saturday the coldest day of the week, with light north-northeast winds and highs near 40 in lower elevations and in the 30s in Sierra communities. High pressure then builds back in Sunday through Monday for a slow warmup and continued dry weather."
+      "text": "High pressure slowly builds inland Sunday through Monday, bringing a gradual warmup and continued dry weather. A weak storm brushing the Pacific Northwest could stall the warming after Monday, but any rain or snow with it looks to stay north of the Oregon border."
     }
   ],
   "watch_for": [
-    "Strong wind gusts Thursday afternoon and night, especially in the Tahoe Basin, far northern Mono County and along US-395",
-    "Light snow and slick spots late Thursday night into Friday morning, mainly north of I-80",
-    "Poor valley air quality during the calm, mild stretch through Wednesday"
+    "Strong wind gusts Thursday night, especially from the Tahoe Basin south to northern and central Mono County and on Sierra ridges (Lake Wind Advisory 1 PM Thursday to 4 AM Friday)",
+    "Light snow and patchy slick roads early Friday, mainly in northeast California, northwest Nevada and on I-80 northeast of Lovelock",
+    "Poor valley air mixing during the calm stretch through Thursday morning"
   ],
-  "confidence": "Forecasters are confident in the dry, mild weather through Wednesday and the windy front Thursday night, while snow amounts with the front are small and uncertain, and the dry, cold weekend followed by a warmup looks fairly settled."
+  "confidence": "Forecasters are confident in the dry, calm weather into Thursday and the windy front Thursday night, less sure how strong the gusts get in western Nevada because of a stable layer near the ground, and fairly settled on a dry, cold weekend followed by a slow warmup."
 }
