@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "f2344234-16a4-4cff-b8d1-0b4cfa861084",
-  "afd_issued": "2026-12-09T11:24:00Z",
-  "generated": "2026-12-09T13:25:07Z",
-  "headline": "Santa Ana winds fade after Wednesday morning while the coast and valleys warm to the mid 70s to lower 80s on Thursday, as much as 10–15 degrees above average, before ocean breezes bring a cooler Friday and Saturday.",
+  "afd_id": "9a823dc5-1bf5-4d89-9111-87225633c40a",
+  "afd_issued": "2026-12-09T18:14:00Z",
+  "generated": "2026-12-09T19:24:50Z",
+  "headline": "Santa Ana winds ease after Wednesday morning while the coast and valleys warm to the mid 70s to lower 80s on Thursday, as much as 10–15 degrees above average, before ocean breezes bring a cooler Friday and Saturday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Wednesday stays clear and dry. Northeast Santa Ana winds gust 30–40 mph this morning along and below the coastal mountain slopes, locally to 55 mph in the San Diego County mountains, then turn more easterly, weaken and become more localized by late afternoon and tonight. A Wind Advisory runs until 4 PM Wednesday for inland Orange County, the Inland Empire, the San Bernardino and Riverside County valleys, the Santa Ana Mountains and foothills, the San Gorgonio Pass, and the San Diego, Riverside and San Bernardino County mountains; the coastal strip, including Carlsbad, is not in it. Temperatures keep climbing toward Thursday's peak."
+      "text": "Wednesday stays sunny and dry. Northeast Santa Ana winds gusting 30–40 mph this morning along and below the coastal mountain slopes, locally to 55 mph in the San Diego County mountains, turn more easterly and weaken this afternoon, becoming lighter and more patchy after about 4 PM, though gusts can still reach into the foothills and some valleys overnight. A Wind Advisory runs until 4 PM Wednesday for inland Orange County, the Inland Empire, the San Bernardino and Riverside County valleys, the Santa Ana Mountains and foothills, the San Gorgonio Pass, and the San Diego, Riverside and San Bernardino County mountains; the coastal strip, including Carlsbad, is not in it. Temperatures keep climbing toward Thursday's peak."
     },
     {
       "title": "Short Term",
-      "text": "Thursday is the warmest day, with coast and valley highs mostly in the mid 70s to lower 80s, as much as 10 to 15 degrees above average for the San Diego County coast and valleys and warmest in inland Orange County and the western San Diego County valleys; the mountains reach the 50s and 60s and the lower deserts the mid 70s. The easterly winds keep fading through Thursday. Ocean breezes return Friday, cooling the coast and valleys by 5 to 10 degrees."
+      "text": "Thursday is the warmest day, with coast and valley highs mostly in the mid 70s to lower 80s, as much as 10 to 15 degrees above average for the San Diego County coast and valleys and warmest in inland Orange County and the western San Diego County valleys; the mountains reach the 50s and 60s and the lower deserts the mid 70s. Skies stay clear and the easterly winds keep fading through Thursday. Ocean breezes return Friday, cooling the coast and valleys by 5 to 10 degrees."
     },
     {
       "title": "Long Term",
       "text": "Cooling continues Saturday, with the biggest drop in the mountains and deserts, and gusty north winds develop. The offshore winds ease Sunday, and temperatures warm gradually Monday through Wednesday of next week, reaching 5 to 10 degrees above average for the coast and valleys and a few degrees above average for the mountains and deserts by Wednesday. No rain is mentioned anywhere in the forecast."
     }
   ],
-  "coast": "Wednesday morning's high tide pushes water levels close to 7.0 feet (measured from the average lower-low-tide mark), causing minor tidal overflow in low-lying beach spots; a Beach Hazards Statement covers the Orange and San Diego County coasts until 11 AM Wednesday. Ocean breezes on Friday afternoon and evening could be strong enough to briefly create hazardous boating conditions; otherwise no hazardous marine conditions are expected through Sunday.",
+  "coast": "Wednesday morning's high tide peaked around 6.7 feet at La Jolla and is now receding; the Beach Hazards Statement for minor tidal flooding on the Orange and San Diego County coasts runs until 11 AM Wednesday, and coastal flooding is expected to return in the second half of December. Ocean breezes Friday afternoon and evening could be strong enough to briefly create hazardous boating conditions; otherwise no hazardous marine conditions are expected through Sunday.",
   "watch_for": [
-    "Santa Ana gusts of 30–40 mph, locally 55 mph in the San Diego County mountains, Wednesday morning (Wind Advisory until 4 PM)",
-    "Minor tidal overflow at Wednesday morning's high tide (Beach Hazards Statement until 11 AM)",
-    "Gusty north winds Saturday as cooler air arrives"
+    "Lingering Santa Ana gusts in the foothills and inland valleys Wednesday (Wind Advisory until 4 PM)",
+    "Gusty north winds Saturday as cooler air arrives",
+    "Coastal flooding at high tides returning in the second half of December"
   ],
   "confidence": "The discussion sounds confident in the fading winds, Thursday's warm peak and the cooler weekend, and raises no major uncertainty through next Wednesday."
 }
