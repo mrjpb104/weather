@@ -1,27 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "fef88cdc-d39a-43a6-b9b3-b9888979a86f",
-  "afd_issued": "2026-12-08T18:35:00Z",
-  "generated": "2026-12-08T20:25:35Z",
-  "headline": "Light rain moves through Wednesday and Wednesday night (generally under a quarter inch), then strong, gusty northwest winds and snow showers hit the mountains near the Tennessee border Thursday night into Friday, with another, potentially wetter storm late Sunday into Monday.",
+  "afd_id": "9a8109f3-cbf5-49b7-9b45-05fec869e1d9",
+  "afd_issued": "2026-12-08T23:49:00Z",
+  "generated": "2026-12-09T01:25:28Z",
+  "headline": "A quick shot of light rain Wednesday and Wednesday night (under a quarter inch), then snow showers and strong, gusty northwest winds in the mountains along the Tennessee border Thursday night into Friday, and another storm late Sunday into Monday that could bring thunderstorms and heavy rain.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around Charlotte and across the region, Tuesday and Tuesday night stay dry, with high, thin clouds increasing this afternoon and becoming widespread and thick overnight. Winds are light from the northeast, becoming light and variable this evening. No advisories are in effect."
+      "text": "Around Charlotte and across the region, Tuesday evening and tonight stay dry with good visibility. Winds go calm to light and variable this evening and overnight into Wednesday morning. No watches, warnings or advisories are in effect."
     },
     {
       "title": "Short Term",
-      "text": "Clouds thicken and lower Wednesday, with low clouds reaching Charlotte by around 7 PM and a quick shot of light rain Wednesday into Wednesday night; amounts are highest in the far southern parts of the area but still under a quarter inch, and only a few hundredths in the far north, with temperatures near to a little below normal (all rain). The rain exits Thursday morning, but a strong upper-level disturbance brings a quick round of showers Thursday that could reach the I-40 corridor of the northwest Piedmont, then rain turns to snow showers along the Tennessee border Thursday evening, peaking through Friday morning with light accumulations mainly at the usual high-elevation spots (not enough coverage for an advisory yet). Strong northwest gusts at advisory levels are possible Thursday night above 3,500 feet and in northwest-facing valleys like the French Broad, and it will be breezy elsewhere, including Charlotte; snow showers taper off late Friday morning into early afternoon and winds gradually ease."
+      "text": "A fast-moving, fairly weak low-pressure system tracking along the Gulf Coast brings a quick shot of light rain Wednesday into Wednesday night: rain chances reach the South Carolina Upstate mid-to-late Wednesday morning and western North Carolina in the early to mid afternoon, with light rain likely lingering at Charlotte into the evening, while Hickory may stay dry until about 7 PM. Amounts are highest in the far southern parts of the area but still under a quarter inch, with only a few hundredths in the far north; temperatures run near to a little below normal, so it falls as rain, and low clouds settle over Charlotte around 7 PM Wednesday. Drier air arrives by daybreak Thursday, but a strong upper-level disturbance may bring a quick round of showers Thursday that could reach the I-40 corridor of the northwest Piedmont, then rain changes to snow showers along the Tennessee border Thursday evening, peaking through Friday morning with light accumulations mainly at the usual high-elevation spots (too little coverage for an advisory so far, but people there should prepare for accumulating snow). Gusty winds develop Thursday afternoon into Friday, with advisory-level northwest gusts possible Thursday night above 3,500 feet and in northwest-facing valleys like the French Broad, breezy elsewhere; snow showers taper off late Friday morning into early afternoon and winds gradually ease."
     },
     {
       "title": "Long Term",
-      "text": "Saturday is dry. Another storm system moves in late Sunday into Monday with widespread showers and above-normal temperatures; a second low forming near the southern part of the area could bring thunderstorms and heavy rain there. Strong winds aloft may bring gusty winds to the higher elevations, though details remain uncertain this far out."
+      "text": "Saturday is dry. Another storm system moves in late Sunday into Monday with widespread showers and above-normal temperatures, and a second low forming near the southern part of the area could bring enough energy for thunderstorms and heavy rain. Strong winds a few thousand feet up may bring gusty winds to the higher elevations, though the details remain uncertain this far out."
     }
   ],
   "watch_for": [
-    "Snow accumulation and advisory-level wind gusts near the Tennessee border Thursday night into Friday morning — amounts have been trending up",
-    "Possible thunderstorms, heavy rain and gusty mountain winds late Sunday into Monday"
+    "Snow accumulation near the Tennessee border Thursday night into Friday morning — chances and amounts have been trending up",
+    "Advisory-level northwest wind gusts Thursday night above 3,500 feet and in valleys like the French Broad",
+    "Possible thunderstorms, heavy rain and gusty mountain winds late Sunday into Monday (chances increasing)"
   ],
-  "confidence": "Forecasters are fairly confident in the light rain Wednesday and increasingly confident in mountain snow showers and strong winds Thursday night, but the Sunday–Monday storm carries the usual uncertainty this far out."
+  "confidence": "Forecasters are confident in light rain Wednesday and increasingly confident in mountain snow showers and strong winds Thursday night, while the Sunday–Monday storm carries the usual uncertainty this far out."
 }

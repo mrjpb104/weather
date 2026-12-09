@@ -1,29 +1,29 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "7852cd8e-36c7-4014-9ab9-8492a3d6c6ba",
-  "afd_issued": "2026-12-08T22:05:00Z",
-  "generated": "2026-12-08T23:25:40Z",
-  "headline": "Dry and warming with gusty offshore (northeast) winds through Wednesday, highs reaching up to 10 degrees above average by Thursday, then 5–10 degrees cooler Friday into the weekend with the dry weather continuing.",
+  "afd_id": "202c1a87-c469-41f4-8cd0-bbc98ac7d16a",
+  "afd_issued": "2026-12-08T23:43:00Z",
+  "generated": "2026-12-09T01:25:28Z",
+  "headline": "Dry, clear and breezy with gusty northeast offshore winds through Wednesday and highs peaking 5–10 degrees above normal Wednesday and Thursday, then gusty north winds and cooler weather this weekend, with no rain expected until at least later next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Offshore winds blowing from the northeast continue as high pressure builds off the coast, with the strongest gusts of 35–50 mph over the San Gabriel and Santa Susana Mountains, just above Glendale and the San Fernando Valley, under a Wind Advisory until 4 PM Wednesday; nearby Burbank has only a small (15%) chance of gusts near 20 mph this afternoon and evening. Skies stay clear and dry, and it turns warmer. After this morning's 20s in some mountain and desert spots, tonight won't be as cold, with the coldest areas near freezing."
+      "text": "Tuesday evening and tonight stay clear and dry around Glendale and across the area, with gusty north to northeast offshore winds, especially in the Los Angeles mountains and valleys; a Wind Advisory is in effect until 4 PM Wednesday for parts of the area. At nearby Burbank, north-northeast winds may occasionally reach about 17 mph between about 1 and 7 AM Wednesday, with bumpy air over the foothills and mountains. Because the offshore winds keep the air very dry, overnight lows stay quite chilly, especially inland."
     },
     {
       "title": "Short Term",
-      "text": "Gusty offshore winds continue Wednesday before easing, with northeast winds of 20–30 mph along the Malibu coast toward Point Mugu. The warming trend peaks Thursday, when temperatures run up to 10 degrees above average and the western LA basin and lower elevations of Santa Barbara County are warmest. It stays dry throughout."
+      "text": "The gusty offshore winds continue Wednesday, and highs peak Wednesday and Thursday at 5–10 degrees above normal while nights stay chilly inland. A cooling trend starts Thursday for the coast and valleys as the offshore winds weaken, with inland and interior areas cooling about a day later. It stays dry throughout."
     },
     {
       "title": "Long Term",
-      "text": "A low-pressure system moving into the Pacific Northwest late Thursday into Friday cools things down, with highs dropping about 5–10 degrees in most lower elevations and colder nights: lows in the 20s in the mountains and deserts, 30s in the far inland valleys and 40s in some coastal valleys. Winds start alternating between offshore in the mornings and stronger onshore (sea) breezes in the afternoons, and some models show a follow-up system to the north and east that could bring another round of warming and offshore winds. Confidence is high that it stays dry through the weekend; early next week is uncertain, with some models showing a cooler pattern settling over the West Coast and others keeping the quiet, warmer pattern going."
+      "text": "A weak dip in the jet stream settles over most of the West Coast Friday through Sunday, but any rain or snow stays well north of Southern California. Gusty north winds return as early as Friday and last through at least the weekend, affecting travel into the mountains, southern Santa Barbara County and parts of the LA valleys, and more Wind Advisories are likely. Highs in most areas drop back into the 60s over the weekend, then warm gradually early next week, with no rain expected locally until at least later next week."
     }
   ],
-  "coast": "Large west-northwest swell keeps high surf on the Central Coast, with breakers of 8–12 feet through tonight growing to 10–15 feet Wednesday into Thursday as a longer-period swell arrives (High Surf Advisory until 3 PM Thursday); combined with morning high tides near 7 feet at Port San Luis, minor to moderate coastal flooding is likely, and a Coastal Flood Advisory may be needed Wednesday–Thursday. Ventura County beaches see 3–6 foot surf with sets to 7 feet through Wednesday and possible localized minor flooding at morning high tide (High Surf Advisory until 3 PM Wednesday, which could be extended into Thursday or Friday). A Beach Hazards Statement runs through Wednesday afternoon for southern Santa Barbara County and LA County beaches for elevated surf, strong rip currents and minor flooding near high tide. Offshore, small-craft advisory-level winds and seas continue in the outer waters through Saturday with a 50–60% chance of gales Friday and Saturday, especially south of Point Conception; nearshore waters from Santa Monica to Point Mugu stay fairly light (gusts to about 20–25 knots) through Wednesday, have a 30–40% chance of advisory-level northeast winds Thursday, and a 60–80% chance of advisory-level winds across all southern nearshore waters Friday and Saturday.",
+  "coast": "High Surf Advisories run until 3 PM Wednesday and until 3 PM Thursday for parts of the coast, and a Beach Hazards Statement covers several beach areas through Wednesday afternoon. A Small Craft Advisory is in effect until 3 PM Wednesday for parts of the coastal waters. In the outer waters, small-craft-advisory-level winds and seas are highly likely through Saturday, with a 40–50% chance of gale-force winds (39 mph or more) Friday and Saturday, especially south of Point Conception. Closer to shore, there is a 60–80% chance of advisory-level northeast winds from Point Mugu to Santa Monica through Wednesday (50–60% in the Santa Barbara Channel, with some lulls), 30–40% from Point Mugu to Santa Monica on Thursday, and 60–80% across all the southern nearshore waters Friday and Saturday; north of Point Sal the chance of advisory-level winds is 30–40% through Wednesday and 60–80% Thursday through Saturday.",
   "watch_for": [
-    "Gusty northeast winds of 35–50 mph in the San Gabriel and Santa Susana Mountains through Wednesday afternoon",
-    "Possible coastal flooding on the Central Coast Wednesday–Thursday from high surf and high tides",
-    "Whether early next week turns cooler or stays warm and quiet"
+    "Gusty northeast winds in the LA mountains and valleys through Wednesday afternoon (Wind Advisory until 4 PM Wednesday)",
+    "Return of gusty north winds Friday through the weekend, with more Wind Advisories likely",
+    "Possible gale-force winds over the outer waters Friday and Saturday (40–50% chance)"
   ],
-  "confidence": "Forecasters are confident in the dry, warm, breezy pattern through Thursday and in dry weather through the weekend, but less certain about how warm the weekend gets and what pattern sets up early next week."
+  "confidence": "Forecasters are highly confident in clear, dry weather for at least the next week, and moderately to highly confident in the marine wind forecast."
 }
