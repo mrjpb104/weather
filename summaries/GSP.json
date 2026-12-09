@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "13efa013-cb59-4ea9-b1ea-55df2e4c9627",
-  "afd_issued": "2026-12-09T05:49:00Z",
-  "generated": "2026-12-09T07:25:51Z",
-  "headline": "A cloudy day with spotty light rain today and tonight (amounts very light), then snow showers and strong, gusty northwest winds in the mountains along the Tennessee border Thursday night into Friday, and another storm late Sunday into Monday that could bring heavy rain.",
+  "afd_id": "f9c331a2-6f79-41d3-955a-d77c9226b248",
+  "afd_issued": "2026-12-09T11:22:00Z",
+  "generated": "2026-12-09T13:25:07Z",
+  "headline": "A cloudy Wednesday with spotty light rain into tonight (amounts very light), then snow showers and strong, gusty northwest winds in the mountains along the Tennessee border Thursday night into Friday, and another storm late Sunday into Monday that could bring heavy rain.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around Charlotte and across the region, Wednesday turns cloudy, with spotty light rain and sprinkles starting around midday across at least the southern half of the area and reaching most places, including Charlotte, in the afternoon; rain chances are now 30–50% higher than earlier forecasts, but amounts stay very light. Temperatures run near or slightly below normal, and winds are calm through late morning, then light from the southwest. Low clouds settle over Charlotte after midnight, and the rain moves out to the east by daybreak Thursday; only the highest peaks above 6,000 feet might see a little wintry mix this evening, with little or no accumulation. No watches, warnings or advisories are in effect."
+      "text": "Around Charlotte and across the region, Wednesday turns cloudy, with spotty light rain and sprinkles starting around midday across at least the southern half of the area and spreading to most places, including Charlotte, by afternoon; rain chances have gone up, but amounts stay very light. Temperatures run near or slightly below normal, and winds are calm through late morning, then light from the southwest. Low clouds settle over Charlotte after about midnight and linger until about 11 AM Thursday, while the rain moves out to the east by daybreak. Only peaks above 6,000 feet might see a little wintry mix this evening, with little or no accumulation, and no watches, warnings or advisories are in effect."
     },
     {
       "title": "Short Term",
-      "text": "Thursday starts drier than earlier forecasts, with clearing skies and temperatures rebounding to slightly above normal before a strong upper-level disturbance arrives; it may set off showers east of the mountains, mainly along the I-40 corridor in the North Carolina Piedmont, in the late afternoon and early evening, and they will be rain. Snow showers along the North Carolina–Tennessee border peak Thursday evening through Friday morning, with 1.5–3 inches in the northern mountains and above 3,500 feet from Madison County west through the Smokies, and 4–6 inches or more possible on the higher peaks along the Tennessee border if the snow is fluffier than expected; a brief change to snow in some valleys early Thursday evening is uncertain and not expected to cause significant problems. Northwest gusts of 45–55 mph are possible above 3,500 feet Thursday night, and it will be breezy elsewhere from Thursday afternoon through Friday afternoon; the snow showers taper off during the day Friday as drier air moves in."
+      "text": "Thursday starts drier than earlier forecasts, with clearing skies and temperatures rebounding to slightly above normal before a strong upper-level disturbance arrives; it may set off showers east of the mountains, mainly along the I-40 corridor in the North Carolina Piedmont, in the late afternoon and early evening, and those will be rain. Snow showers along the North Carolina–Tennessee border peak Thursday evening through Friday morning, with 1.5–3 inches in the northern mountains and above 3,500 feet from Madison County west through the Smokies, and 4–6 inches or more possible on the higher peaks along the Tennessee border if the snow is fluffier than expected; a brief change to snow in some valleys early Thursday evening is uncertain and not expected to cause significant problems. Northwest gusts of 45–55 mph are possible above 3,500 feet mainly overnight Thursday night, it will be breezy elsewhere, including Charlotte, from Thursday afternoon through Friday afternoon, and the snow showers taper off during the day Friday as drier air moves in."
     },
     {
       "title": "Long Term",
-      "text": "The weekend looks mostly quiet. Another low-pressure system arrives late Sunday into Monday, drawing in warm, moist air with a chance of heavy rain, though computer models disagree on where it would set up. There is a small but non-zero chance of severe thunderstorms, and strong winds a few thousand feet up could bring gusty winds to the higher elevations, but the details remain very uncertain."
+      "text": "Most of the weekend looks free of rain and low clouds, with clouds and rain possibly returning late Sunday. Another low-pressure system arrives late Sunday into Monday, drawing in warm, moist air; a band of heavy rain may set up, but computer models disagree on where. There is a small but non-zero chance of severe thunderstorms, and strong winds a few thousand feet up could bring gusty winds to the higher elevations, though the details remain very uncertain."
     }
   ],
   "watch_for": [
-    "Snow totals near the Tennessee border Thursday night into Friday morning, now approaching advisory levels (1.5–3 inches, more on the highest peaks)",
+    "Snow totals near the Tennessee border Thursday night into Friday morning, near advisory levels (1.5–3 inches, 4–6 inches or more on the highest peaks)",
     "Northwest gusts of 45–55 mph Thursday night above 3,500 feet",
-    "Heavy rain and possible thunderstorms late Sunday into Monday (confidence in the storm increasing, details uncertain)"
+    "Where heavy rain sets up late Sunday into Monday, plus a small chance of severe storms"
   ],
-  "confidence": "Forecasters are confident in light rain today and mountain snow showers and strong winds Thursday night into Friday, and increasingly confident that another storm arrives late Sunday into Monday, though its rain and storm details are still uncertain."
+  "confidence": "Forecasters are confident in light rain today and mountain snow showers and strong winds Thursday night into Friday, but uncertain about the details of the late Sunday–Monday storm."
 }
