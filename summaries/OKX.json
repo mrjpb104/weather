@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "05d94049-b538-4d0a-9302-e3c5d31b7d52",
-  "afd_issued": "2026-12-09T02:36:00Z",
-  "generated": "2026-12-09T03:24:43Z",
+  "afd_id": "660fce28-be4d-41a5-a207-01f67f069509",
+  "afd_issued": "2026-12-09T05:28:00Z",
+  "generated": "2026-12-09T07:25:51Z",
   "headline": "Dry, seasonable weather continues through Thursday; a storm passing well offshore late Thursday into Friday morning looks likely to bring only light rain, mainly to eastern areas, with gusty northwest winds on Friday the bigger effect.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around New York City, the rest of Tuesday night stays dry and clear as high pressure builds in from the west. Winds are light, from the west to west-southwest at around 10 mph or less. Lows are seasonable, generally in the upper 20s to 30s, and no advisories are in effect."
+      "text": "Around New York City, Wednesday stays dry under high pressure, with highs in the upper 40s to low 50s. A weak cold front turns the wind from the west to the northwest at around 10 mph from late morning through the afternoon, a little breezier at times. Wednesday night is clear and calm with light northeast or variable winds and lows in the upper 20s to 30s; no advisories are in effect."
     },
     {
       "title": "Short Term",
-      "text": "A weak cold front Wednesday turns the wind to the northwest at around 10 mph from late morning, a bit breezier at times, before winds go light again Wednesday night; it stays dry with highs in the upper 40s to low 50s. A low-pressure system continues to trend farther offshore and a bit faster, now most likely late Thursday through Friday morning, with a chance of rain Thursday night into Friday. Any precipitation should be light and mostly rain, favoring eastern areas, with a rain/snow mix possible in the higher interior elevations, and some places may see little or none. The bigger effect may be strong north to northwest winds Friday after the storm passes, with gusts around 23–35 mph, depending on how much it strengthens offshore."
+      "text": "Thursday is mainly dry and seasonable before a low-pressure system, which keeps trending farther offshore and a bit faster, passes east of the region late Thursday through Friday morning, with a chance of rain Thursday night into Friday. Any precipitation should be light and mostly rain, since no truly cold air is around, favoring eastern areas, with a rain/snow mix possible in the higher interior elevations; if the eastward trend continues, even eastern areas may see little or none. The bigger effect may be strong north to northwest winds Friday after the storm passes, with gusts around 23–35 mph, depending on how much it strengthens offshore."
     },
     {
       "title": "Long Term",
       "text": "Behind the storm, somewhat cooler air arrives for the weekend, but temperatures stay near normal rather than below, since no truly cold Canadian or Arctic air is in the pattern. Saturday is dry with northwest winds easing through the day, and the dry stretch may last through Sunday with light south-southwest winds. Another frontal system may bring precipitation Monday or Tuesday, but the details are still uncertain."
     }
   ],
-  "coast": "Seas stay below advisory levels through Thursday, apart from a few hours of borderline small-craft seas on the eastern ocean waters late tonight into early Wednesday morning. Small-craft conditions become increasingly likely from around daybreak Friday as the storm strengthens northeast of the waters, with gale-force gusts (39 mph or more) possible on the easternmost and outer ocean waters late Friday and Friday night. Calmer conditions return Saturday afternoon and last through Sunday as high pressure moves offshore.",
+  "coast": "Seas stay below advisory levels through Thursday, apart from a few hours of borderline small-craft seas on the eastern ocean waters overnight into early Wednesday morning. Small-craft conditions become increasingly likely from around daybreak Friday as the storm strengthens northeast of the waters, with gale-force gusts (39 mph or more) possible on the easternmost and outer ocean waters late Friday and Friday night. Calmer conditions return Saturday afternoon and last through Sunday as high pressure moves offshore.",
   "watch_for": [
     "How close the late Thursday–Friday storm tracks: if the eastward trend continues, even eastern areas may see little or no rain",
     "Gusty north-northwest winds Friday, possibly strong if the storm deepens quickly over the warm Gulf Stream waters",
     "Another frontal system possibly bringing precipitation Monday or Tuesday"
   ],
-  "confidence": "Confidence is high in dry, seasonable weather through Thursday, moderate for the offshore storm's track, rain amounts and wind strength late Thursday into Friday, and low for the details of the system early next week."
+  "confidence": "Forecasters see no significant changes: dry, seasonable weather through Thursday is well established, the offshore storm's track, rain and wind strength late Thursday into Friday still depend on how far east it passes, and the system early next week remains uncertain."
 }

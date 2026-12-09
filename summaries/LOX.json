@@ -1,28 +1,28 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "202c1a87-c469-41f4-8cd0-bbc98ac7d16a",
-  "afd_issued": "2026-12-08T23:43:00Z",
-  "generated": "2026-12-09T01:25:28Z",
-  "headline": "Dry, clear and breezy with gusty northeast offshore winds through Wednesday and highs peaking 5–10 degrees above normal Wednesday and Thursday, then gusty north winds and cooler weather this weekend, with no rain expected until at least later next week.",
+  "afd_id": "d0f8544e-8469-4cf6-bfaf-4427ac8ad11c",
+  "afd_issued": "2026-12-09T05:05:00Z",
+  "generated": "2026-12-09T07:25:51Z",
+  "headline": "Dry, clear and warm with gusty northeast offshore winds through Wednesday (Wind Advisory until 4 PM, possibly extended) and highs peaking 5–10 degrees above normal Wednesday and Thursday, then gusty north winds and cooler weather this weekend, with no rain expected for the next week and a half.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Tuesday evening and tonight stay clear and dry around Glendale and across the area, with gusty north to northeast offshore winds, especially in the Los Angeles mountains and valleys; a Wind Advisory is in effect until 4 PM Wednesday for parts of the area. At nearby Burbank, north-northeast winds may occasionally reach about 17 mph between about 1 and 7 AM Wednesday, with bumpy air over the foothills and mountains. Because the offshore winds keep the air very dry, overnight lows stay quite chilly, especially inland."
+      "text": "Tonight and Wednesday stay clear and dry around Glendale and across the area, with gusty north to northeast offshore winds, especially in the Los Angeles mountains and valleys; a Wind Advisory is in effect until 4 PM Wednesday for parts of the area, and forecasters give it a 60–80% chance of needing to be extended. At nearby Burbank, north-northeast winds may occasionally reach about 17 mph between about 1 and 7 AM Wednesday, with bumpy air over the foothills and mountains. The very dry air keeps overnight lows quite chilly, especially inland, with a Frost Advisory until 8 AM Wednesday for parts of the area. High pressure peaks Wednesday, pushing highs 5–10 degrees above normal."
     },
     {
       "title": "Short Term",
-      "text": "The gusty offshore winds continue Wednesday, and highs peak Wednesday and Thursday at 5–10 degrees above normal while nights stay chilly inland. A cooling trend starts Thursday for the coast and valleys as the offshore winds weaken, with inland and interior areas cooling about a day later. It stays dry throughout."
+      "text": "Highs stay 5–10 degrees above normal Thursday while nights stay chilly inland. The offshore winds finally weaken Thursday morning, starting a cooling trend Thursday for the coast and valleys, with interior areas cooling about a day later. Winds turn more northerly Friday, with advisory-level winds likely in the Santa Ynez Range starting Thursday night and possible in the Santa Lucia Mountains. It stays dry throughout."
     },
     {
       "title": "Long Term",
       "text": "A weak dip in the jet stream settles over most of the West Coast Friday through Sunday, but any rain or snow stays well north of Southern California. Gusty north winds return as early as Friday and last through at least the weekend, affecting travel into the mountains, southern Santa Barbara County and parts of the LA valleys, and more Wind Advisories are likely. Highs in most areas drop back into the 60s over the weekend, then warm gradually early next week, with no rain expected locally until at least later next week."
     }
   ],
-  "coast": "High Surf Advisories run until 3 PM Wednesday and until 3 PM Thursday for parts of the coast, and a Beach Hazards Statement covers several beach areas through Wednesday afternoon. A Small Craft Advisory is in effect until 3 PM Wednesday for parts of the coastal waters. In the outer waters, small-craft-advisory-level winds and seas are highly likely through Saturday, with a 40–50% chance of gale-force winds (39 mph or more) Friday and Saturday, especially south of Point Conception. Closer to shore, there is a 60–80% chance of advisory-level northeast winds from Point Mugu to Santa Monica through Wednesday (50–60% in the Santa Barbara Channel, with some lulls), 30–40% from Point Mugu to Santa Monica on Thursday, and 60–80% across all the southern nearshore waters Friday and Saturday; north of Point Sal the chance of advisory-level winds is 30–40% through Wednesday and 60–80% Thursday through Saturday.",
+  "coast": "A Coastal Flood Advisory runs from 5 AM to noon Wednesday for part of the coast, where a High Surf Advisory also continues until 3 PM Thursday; another High Surf Advisory runs until 3 PM Wednesday, and a Beach Hazards Statement covers several beach areas through Wednesday afternoon. Small Craft Advisories are in effect until 3 AM Thursday and 9 AM Thursday for parts of the coastal waters. In the outer waters, small-craft-advisory-level winds and seas are highly likely through Saturday, with a 40–50% chance of gale-force winds (39 mph or more) Friday and Saturday, especially south of Point Conception. Closer to shore, there is a 60–80% chance of advisory-level northeast winds from Point Mugu to Santa Monica, and at times as far west as Channel Islands Harbor, through Wednesday (with lulls), 30–40% on Thursday, and 60–80% Friday through Sunday, most likely in the western Santa Barbara Channel Friday and from Point Mugu to Santa Monica Saturday and Sunday; north of Point Sal the chance of advisory-level winds is 30–40% through Wednesday and 60–80% Thursday through Saturday.",
   "watch_for": [
-    "Gusty northeast winds in the LA mountains and valleys through Wednesday afternoon (Wind Advisory until 4 PM Wednesday)",
-    "Return of gusty north winds Friday through the weekend, with more Wind Advisories likely",
+    "Gusty northeast winds in the LA mountains and valleys through Wednesday (Wind Advisory until 4 PM, 60–80% chance of an extension)",
+    "Return of gusty north winds Thursday night into the weekend, starting in the Santa Ynez Range, with more Wind Advisories likely",
     "Possible gale-force winds over the outer waters Friday and Saturday (40–50% chance)"
   ],
   "confidence": "Forecasters are highly confident in clear, dry weather for at least the next week, and moderately to highly confident in the marine wind forecast."
