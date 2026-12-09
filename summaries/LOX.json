@@ -1,14 +1,14 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "d0f8544e-8469-4cf6-bfaf-4427ac8ad11c",
-  "afd_issued": "2026-12-09T05:05:00Z",
-  "generated": "2026-12-09T07:25:51Z",
-  "headline": "Dry, clear and warm with gusty northeast offshore winds through Wednesday (Wind Advisory until 4 PM, possibly extended) and highs peaking 5–10 degrees above normal Wednesday and Thursday, then gusty north winds and cooler weather this weekend, with no rain expected for the next week and a half.",
+  "afd_id": "387f5331-3b4e-468c-8538-2e55395a799b",
+  "afd_issued": "2026-12-09T08:13:00Z",
+  "generated": "2026-12-09T09:25:11Z",
+  "headline": "Dry, clear and warm with gusty northeast offshore winds Wednesday (Wind Advisory until 4 PM) and highs 5–10 degrees above normal Wednesday and Thursday, then gusty north winds and cooler weather this weekend, with no rain expected for the next week and a half.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Tonight and Wednesday stay clear and dry around Glendale and across the area, with gusty north to northeast offshore winds, especially in the Los Angeles mountains and valleys; a Wind Advisory is in effect until 4 PM Wednesday for parts of the area, and forecasters give it a 60–80% chance of needing to be extended. At nearby Burbank, north-northeast winds may occasionally reach about 17 mph between about 1 and 7 AM Wednesday, with bumpy air over the foothills and mountains. The very dry air keeps overnight lows quite chilly, especially inland, with a Frost Advisory until 8 AM Wednesday for parts of the area. High pressure peaks Wednesday, pushing highs 5–10 degrees above normal."
+      "text": "Wednesday stays clear and dry around Glendale and across the area as high pressure peaks overhead, pushing highs 5–10 degrees above normal. Gusty north to northeast offshore winds continue, especially in the Los Angeles mountains and valleys, with a Wind Advisory in effect until 4 PM Wednesday for parts of the area; at nearby Burbank, north-northeast winds may occasionally reach about 17 mph between about 1 and 7 AM, with bumpy air over the foothills and mountains. The very dry air keeps overnight lows quite chilly, especially inland, and a Frost Advisory is in effect until 8 AM Wednesday for parts of the area."
     },
     {
       "title": "Short Term",
@@ -21,7 +21,7 @@
   ],
   "coast": "A Coastal Flood Advisory runs from 5 AM to noon Wednesday for part of the coast, where a High Surf Advisory also continues until 3 PM Thursday; another High Surf Advisory runs until 3 PM Wednesday, and a Beach Hazards Statement covers several beach areas through Wednesday afternoon. Small Craft Advisories are in effect until 3 AM Thursday and 9 AM Thursday for parts of the coastal waters. In the outer waters, small-craft-advisory-level winds and seas are highly likely through Saturday, with a 40–50% chance of gale-force winds (39 mph or more) Friday and Saturday, especially south of Point Conception. Closer to shore, there is a 60–80% chance of advisory-level northeast winds from Point Mugu to Santa Monica, and at times as far west as Channel Islands Harbor, through Wednesday (with lulls), 30–40% on Thursday, and 60–80% Friday through Sunday, most likely in the western Santa Barbara Channel Friday and from Point Mugu to Santa Monica Saturday and Sunday; north of Point Sal the chance of advisory-level winds is 30–40% through Wednesday and 60–80% Thursday through Saturday.",
   "watch_for": [
-    "Gusty northeast winds in the LA mountains and valleys through Wednesday (Wind Advisory until 4 PM, 60–80% chance of an extension)",
+    "Gusty northeast winds in the LA mountains and valleys through Wednesday afternoon (Wind Advisory until 4 PM)",
     "Return of gusty north winds Thursday night into the weekend, starting in the Santa Ynez Range, with more Wind Advisories likely",
     "Possible gale-force winds over the outer waters Friday and Saturday (40–50% chance)"
   ],

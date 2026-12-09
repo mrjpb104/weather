@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "660fce28-be4d-41a5-a207-01f67f069509",
-  "afd_issued": "2026-12-09T05:28:00Z",
-  "generated": "2026-12-09T07:25:51Z",
-  "headline": "Dry, seasonable weather continues through Thursday; a storm passing well offshore late Thursday into Friday morning looks likely to bring only light rain, mainly to eastern areas, with gusty northwest winds on Friday the bigger effect.",
+  "afd_id": "dbd493fd-1915-493f-891a-728b4aaa1b9d",
+  "afd_issued": "2026-12-09T08:38:00Z",
+  "generated": "2026-12-09T09:25:11Z",
+  "headline": "Dry, seasonable weather lasts through Thursday; a weak storm passing well offshore brings only light rain late Thursday into Friday morning, mainly to eastern Long Island and southeastern Connecticut, followed by gusty northwest winds Friday, a dry weekend, and a stronger storm with possible heavy rain and strong winds around Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around New York City, Wednesday stays dry under high pressure, with highs in the upper 40s to low 50s. A weak cold front turns the wind from the west to the northwest at around 10 mph from late morning through the afternoon, a little breezier at times. Wednesday night is clear and calm with light northeast or variable winds and lows in the upper 20s to 30s; no advisories are in effect."
+      "text": "Around New York City, Wednesday stays dry and seasonable under high pressure. West to west-southwest winds of around 12 mph or less this morning turn west-northwest to northwest at about 12 mph from late morning through the afternoon. Wednesday night stays dry with light northeast or variable winds, and no advisories are in effect."
     },
     {
       "title": "Short Term",
-      "text": "Thursday is mainly dry and seasonable before a low-pressure system, which keeps trending farther offshore and a bit faster, passes east of the region late Thursday through Friday morning, with a chance of rain Thursday night into Friday. Any precipitation should be light and mostly rain, since no truly cold air is around, favoring eastern areas, with a rain/snow mix possible in the higher interior elevations; if the eastward trend continues, even eastern areas may see little or none. The bigger effect may be strong north to northwest winds Friday after the storm passes, with gusts around 23–35 mph, depending on how much it strengthens offshore."
+      "text": "Thursday starts dry and seasonable before a weak low-pressure system forms off the Southeast coast and passes south and east of the region Thursday evening into Friday, with a chance of rain Thursday night into Friday morning. Computer models increasingly keep the storm well offshore, so rain should be light and focused on eastern areas: around a tenth of an inch for eastern Long Island and southeastern Connecticut, with inland areas possibly getting none, and the chance of more than a quarter inch below 20% everywhere. There is no cold air around, so snow or ice is not a concern, though one high-resolution model hints at a narrow band of heavier rain over Long Island early Friday morning. Behind the storm, northwest winds gust around 23–35 mph late Friday into Saturday, well short of advisory levels."
     },
     {
       "title": "Long Term",
-      "text": "Behind the storm, somewhat cooler air arrives for the weekend, but temperatures stay near normal rather than below, since no truly cold Canadian or Arctic air is in the pattern. Saturday is dry with northwest winds easing through the day, and the dry stretch may last through Sunday with light south-southwest winds. Another frontal system may bring precipitation Monday or Tuesday, but the details are still uncertain."
+      "text": "High pressure keeps Saturday and Sunday dry, with northwest winds easing through Saturday and light south-southwest winds Sunday. Attention then turns to a stronger, more complex storm from late Monday into Wednesday, with low pressure passing north of the area and sending a cold front through on Tuesday. Unusually moist air from the south ahead of it, near the highest levels on record for mid-December, means heavy rain and a period of strong winds both look possible, though details will be worked out over the coming days."
     }
   ],
-  "coast": "Seas stay below advisory levels through Thursday, apart from a few hours of borderline small-craft seas on the eastern ocean waters overnight into early Wednesday morning. Small-craft conditions become increasingly likely from around daybreak Friday as the storm strengthens northeast of the waters, with gale-force gusts (39 mph or more) possible on the easternmost and outer ocean waters late Friday and Friday night. Calmer conditions return Saturday afternoon and last through Sunday as high pressure moves offshore.",
+  "coast": "Gusts to around 29 mph are possible over the ocean waters early this morning, until about 7 AM Wednesday, but otherwise conditions stay below advisory levels on all waters through Thursday. Small-craft conditions become increasingly likely from around daybreak Friday as the storm strengthens northeast of the waters, and occasional gale-force gusts (39 mph or more) are possible on the easternmost and outer ocean waters late Friday and Friday night. Calmer conditions return Saturday afternoon and last through Sunday as high pressure moves offshore.",
   "watch_for": [
-    "How close the late Thursday–Friday storm tracks: if the eastward trend continues, even eastern areas may see little or no rain",
-    "Gusty north-northwest winds Friday, possibly strong if the storm deepens quickly over the warm Gulf Stream waters",
-    "Another frontal system possibly bringing precipitation Monday or Tuesday"
+    "Whether a narrow band of heavier rain sets up over Long Island early Friday morning",
+    "Gusty northwest winds of 23–35 mph late Friday into Saturday",
+    "A stronger storm around Tuesday that could bring heavy rain and strong winds"
   ],
-  "confidence": "Forecasters see no significant changes: dry, seasonable weather through Thursday is well established, the offshore storm's track, rain and wind strength late Thursday into Friday still depend on how far east it passes, and the system early next week remains uncertain."
+  "confidence": "Forecasters made no significant changes and are increasingly confident the late-week storm stays offshore with only light rain, while the details of next week's stronger storm are still uncertain."
 }
