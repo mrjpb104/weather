@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "e157ef15-8262-4805-9c44-9aa620c71414",
-  "afd_issued": "2026-12-10T00:14:00Z",
-  "generated": "2026-12-10T01:24:57Z",
-  "headline": "Light rain tonight clears out Thursday, then snow showers and strong, gusty northwest winds hit the mountains along the Tennessee border Thursday night into Friday, with another storm likely late Sunday into Monday whose impacts are still uncertain.",
+  "afd_id": "24b70667-59fb-494f-bf0f-6c374b9a1a36",
+  "afd_issued": "2026-12-10T06:15:00Z",
+  "generated": "2026-12-10T07:25:24Z",
+  "headline": "Light rain tapers off by daybreak Thursday, then snow showers and strong, gusty northwest winds hit the mountains along the Tennessee border Thursday night into Friday morning, with another rain-producing storm likely Sunday into Monday whose impacts are still uncertain.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around Charlotte and across the region, widespread light rain continues tonight as a low-pressure system moves east along the Gulf Coast, but amounts will be very light, especially along the I-40 corridor. It is too warm for any significant wintry weather. Clouds lower overnight to very low levels, and visibility may drop, with pockets of fog or mist possible around Charlotte, Hickory and Anderson. Winds are calm to light, and no watches, warnings or advisories are in effect."
+      "text": "Around Charlotte, light rain and patchy drizzle taper off overnight and should be gone by daybreak Thursday, with only hundredths of an inch to a couple tenths at most. Low clouds linger Thursday morning, then break up by around noon in Charlotte as southwest winds pick up with gusts of about 17 to 29 mph. A brief 1-to-3-hour window of heavier showers, possibly with a rumble of thunder, could develop early to mid afternoon Thursday over the North Carolina Piedmont, mainly along and north of I-40, but only if enough moisture is present; the severe risk looks low. Winds turn northwest Thursday night and stay breezy in the lower elevations, while snow showers begin in the mountains along the Tennessee border as early as sunset."
     },
     {
       "title": "Short Term",
-      "text": "Rain ends by daybreak Thursday; low clouds and poor visibility around Charlotte improve slowly, with visibility recovering by mid to late morning and clouds lifting by late morning to mid-afternoon, and temperatures rebound to slightly above normal as southwest winds pick up. A strong upper-level disturbance may set off showers Thursday late afternoon into early evening, mainly along the I-40 corridor in the North Carolina Piedmont; these will be rain, though small soft ice pellets or a rumble of thunder can't be ruled out. Snow showers along the North Carolina–Tennessee border peak Thursday evening through Friday morning, averaging around 2 inches above 3,500 feet in the border counties, with more in the Smokies, around Sams Gap and Roan Mountain, and above 5,000 feet, but no significant accumulation in the lower elevations; gusts of 45–55 mph are possible above 3,500 feet Thursday night into Friday, and it will be breezy to windy elsewhere, including Charlotte, from Thursday afternoon through Friday afternoon. Snow showers taper off Friday afternoon as drier air moves in, gusts ease during Friday afternoon, and Saturday brings lighter winds."
+      "text": "Snow showers along the North Carolina–Tennessee border, starting in the Smokies and Balsams and spreading north, continue through Friday morning before winding down by mid-morning; some brief sleet or rain in the valleys may change to snow overnight. Totals look like 2 to 4 inches in the higher parts of the Smokies and Roan Highlands, less than an inch elsewhere in the mountains, and little to none in the valleys. There is an 80–90% chance of 30–35 mph winds at the higher elevations Thursday night, and a Wind Advisory may be issued for the mountains. Friday and Saturday are otherwise dry around Charlotte and most of the region, with some lingering clouds and spotty light rain or snow showers near Asheville on Friday."
     },
     {
       "title": "Long Term",
-      "text": "Confidence is high that another low-pressure system arrives late Sunday into Monday, bringing rain back to Charlotte and the region. Heavy rain is possible, but thunderstorms developing near the coast could cut off the flow of moisture and limit rain totals here; some computer models instead show the low tracking inland, which, with some unstable air, could bring a low-end chance of severe thunderstorms along with heavy rain. Strong winds a few thousand feet up could bring gusty winds to the higher elevations, but forecasters have low confidence in the exact impacts."
+      "text": "Drizzle could reach the southern edge of the area as early as Saturday night, but the better rain chances come later Sunday into Monday as a new low-pressure system forms somewhere between the Gulf Coast and the Tennessee Valley, bringing widespread rain. The computer models disagree on its track: most bring the low along the Gulf Coast across the Florida Panhandle or southern Georgia, while others take it inland up the Ohio Valley through Monday night. Thunderstorms look unlikely either way, and it should be all rain given the mild conditions, but rain totals and impacts depend heavily on the track and are still very unclear."
     }
   ],
   "watch_for": [
-    "Whether a high-elevation Winter Weather Advisory is issued for around 2 inches of snow above 3,500 feet near the Tennessee border Thursday night into Friday",
-    "Northwest gusts of 45–55 mph above 3,500 feet Thursday night into Friday",
-    "Heavy rain and a possible low-end severe thunderstorm threat late Sunday into Monday"
+    "A possible Wind Advisory for the mountains, with 30–35 mph winds likely at higher elevations Thursday night",
+    "2 to 4 inches of snow in the high Smokies and Roan Highlands Thursday night into Friday morning",
+    "Rain totals and track of the Sunday–Monday storm"
   ],
-  "confidence": "Forecasters are confident in light rain tonight and in mountain snow showers and wind Thursday night into Friday (with snow amounts nudged up in the high elevations and down in the valleys), highly confident another storm arrives late Sunday into Monday, but have low confidence in that storm's exact impacts."
+  "confidence": "Forecasters are confident in mountain snow showers and wind Thursday night into Friday (with snow amounts nudged up in the high elevations and down in the valleys) and highly confident another storm brings rain Sunday into Monday, but have low confidence in that storm's track and impacts; Thursday afternoon showers are highly uncertain."
 }
