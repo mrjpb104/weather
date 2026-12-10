@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "52118eb9-bb5c-46a7-a539-8b7e8860a4cc",
-  "afd_issued": "2026-12-10T03:47:00Z",
-  "generated": "2026-12-10T05:25:08Z",
-  "headline": "Santa Ana winds wind down Thursday, which is the warmest day at 7 to 15 degrees above average along the coast and valleys, before a cooler, cloudier Friday and a likely stronger round of Santa Ana winds this weekend.",
+  "afd_id": "80d94886-b932-4fb1-8b77-e773394ed434",
+  "afd_issued": "2026-12-10T10:16:00Z",
+  "generated": "2026-12-10T11:25:07Z",
+  "headline": "Santa Ana winds ease Thursday afternoon after a gusty morning, Thursday is the warm day at 10 to 15 degrees above average along the coast and valleys, then Friday and Saturday turn cooler before northeast winds return Saturday night into Sunday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Wednesday night stays clear and dry around Carlsbad and the rest of the coast and valleys, with no low clouds or fog. Santa Ana winds, which gusted 35 to 55 mph Wednesday morning (up to 65 mph in the windiest spots), turn more easterly tonight, putting the strongest gusts in the foothills of the San Diego and Riverside County mountains, with occasional gusts near or just above 35 mph in the eastern San Diego County valleys and the Inland Empire near the San Gorgonio Pass. More isolated gusts of 35 to 45 mph are possible below the Cajon Pass and the Santa Ana Mountain canyons into Thursday morning, and a Wind Advisory for the San Diego and Riverside County mountains runs until 1 PM Thursday. Lows stay milder where it stays breezy, but patchy frost is possible in wind-sheltered valleys."
+      "text": "Easterly to northeasterly Santa Ana winds continue Thursday morning along and below the coastal slopes of the mountains, gusting 30 to 40 mph and locally 45 mph, with local gusts to 55 mph in the San Diego and Riverside County mountains, where a Wind Advisory runs until 1 PM; winds elsewhere, including near the coast, are more localized. The offshore winds die down Thursday afternoon and evening. Thursday is the warmest day, with coast and valley highs 10 to 15 degrees above average, mostly mid 70s to lower 80s and warmest in inland Orange County and the western San Diego County valleys. Mountain highs reach the 50s and 60s, the high desert the 60s, and the lower deserts the mid to upper 70s."
     },
     {
       "title": "Short Term",
-      "text": "Thursday is the warmest day, with coast and valley highs 7 to 15 degrees above average and desert highs 3 to 7 degrees above average; the offshore winds slowly weaken after about 10 AM and fade through the evening as the flow turns onshore. Ocean breezes briefly return Friday as a low-pressure system moves across the Pacific Northwest, bringing cooler temperatures and more low clouds, while west winds gust 40 to 50 mph over the mountains and 30 to 40 mph in the deserts Friday into Saturday morning. Winds swing back offshore Saturday as high pressure builds over the Great Basin, and it stays dry throughout."
+      "text": "Stronger ocean breezes bring cooling Friday, felt most along the coast and in the valleys, while southwest to west winds gust 35 to 45 mph along the desert side of the mountains and across the high desert Friday and Friday night. Saturday's cooling is greatest in the mountains and deserts, and winds turn offshore again Saturday, with gusty north to northeast winds developing along and below the coastal slopes. Saturday highs reach the 60s to around 70 at the coast and in the valleys, the 40s and 50s in the mountains, the upper 40s to mid 50s in the high desert, and around 70 in the lower deserts."
     },
     {
       "title": "Long Term",
-      "text": "Santa Ana winds look strongest over the weekend: places prone to north winds have a near 100 percent chance of at least weak Santa Anas Saturday and Sunday and a 60 to 80 percent chance of weak to moderate winds Sunday, while places prone to northeast or east winds have about an 80 percent chance of weak Santa Anas Sunday and a 60 percent chance of weak to moderate ones. Periods of offshore wind continue into next week. Under mostly clear skies, highs warm early to mid-next week to 5 to 10 degrees above average, and no rain is expected."
+      "text": "Northeast winds continue Saturday night into Sunday, gusting 35 to 45 mph along and below the coastal slopes of the mountains. Sunday's coast and valley highs warm slightly while the deserts cool slightly. A gradual warming trend follows Monday through Wednesday, reaching 5 to 10 degrees above average by Wednesday: upper 60s to mid 70s for the coast and valleys, 50s and 60s in the mountains, upper 50s to mid 60s in the high desert, and lower to mid 70s in the lower deserts."
     }
   ],
-  "coast": "A long-period northwest swell (3 feet at 17 to 18 seconds) keeps surf elevated at 3 to 5 feet with sets to 6 feet through Friday. Offshore, northwest winds gusting about 23 to 29 mph Friday afternoon and evening, along with steep, choppy seas, make for hazardous small-boat conditions through Saturday morning; a Small Craft Advisory runs 7 AM to midnight Friday for the waters 10 to 60 miles out from San Mateo Point to the Mexican border, including San Clemente Island. Otherwise no hazardous marine conditions are expected through Monday.",
+  "coast": "A long-period northwest swell (3 feet at 17 to 18 seconds) keeps surf elevated at 3 to 5 feet with sets to 6 feet through Friday. Offshore, northwest winds gusting about 23 to 29 mph over the outer coastal waters Friday afternoon and evening, along with steep, choppy seas, make for hazardous small-boat conditions through Saturday morning; a Small Craft Advisory runs from 7 AM to midnight Friday for the waters 10 to 60 nautical miles out from San Mateo Point to the Mexican border, including San Clemente Island. Otherwise no hazardous marine conditions are expected through next Monday.",
   "watch_for": [
-    "Lingering Santa Ana gusts in the foothills and inland valleys into Thursday morning (mountain Wind Advisory until 1 PM Thursday)",
-    "Gusty west winds of 40 to 50 mph in the mountains and 30 to 40 mph in the deserts Friday into Saturday morning",
-    "Another round of Santa Ana winds this weekend, likely strongest Sunday"
+    "Santa Ana gusts to 30 to 45 mph below the mountains through Thursday morning (mountain Wind Advisory until 1 PM Thursday)",
+    "Gusty southwest to west winds of 35 to 45 mph in the high desert and on the desert slopes Friday and Friday night",
+    "Northeast winds gusting 35 to 45 mph below the coastal slopes Saturday night into Sunday"
   ],
-  "confidence": "Forecasters are confident in the easing winds and warm Thursday and the brief Friday cool-down, and give high odds of weekend Santa Ana winds, with less certainty about how strong they get Sunday."
+  "confidence": "The discussion lays out the windy, warm Thursday, the cooler Friday and Saturday, the weekend northeast winds and next week's warm-up without flagging any major uncertainty for any period."
 }

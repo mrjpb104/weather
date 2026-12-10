@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "ddac1253-0984-48fb-ae44-6e73dc63b80b",
-  "afd_issued": "2026-12-09T23:05:00Z",
-  "generated": "2026-12-10T00:25:52Z",
-  "headline": "Dry, mild weather lasts into Thursday, then strong southwest winds Thursday afternoon into early Friday (gusts 40–50 mph from northeast California to the Tahoe Basin and northern Mono County, 100+ mph on ridgetops) ahead of a cold front, followed by a dry but very cold weekend.",
+  "afd_id": "6639132d-16ed-4dba-9f5d-56793f93da22",
+  "afd_issued": "2026-12-10T09:14:00Z",
+  "generated": "2026-12-10T11:25:07Z",
+  "headline": "Strong southwest winds peak Thursday evening into early Friday, especially from the Tahoe Basin south to northern Mono County with ridgetop gusts near 100 mph, followed by a dry, very cold weekend and a warming trend early next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Wednesday stays dry and mild across the Eastern Sierra, including the Mammoth Lakes area, and western Nevada, with afternoon highs in the 40s and 50s and light winds. Cold air trapped in the valleys returns overnight, so Thursday morning will again be hazy with reduced air quality in valley communities, especially near any prescribed burns."
+      "text": "Thursday starts with haze and cold air trapped in the valleys again, but rising southwest winds should stir things up by mid to late afternoon, clearing the haze and warming some valleys well into the 50s to near 60. The worst of the wind comes Thursday evening into early Friday (about 7 PM to 1 AM), with ridgetop gusts near 100 mph and the best odds of 50+ mph gusts from the Tahoe Basin south to northern Mono County; around Mammoth Lakes the surface winds pick up a bit later, after about 8 PM, and Wind Advisories run from 1 PM or 4 PM Thursday (depending on area) until 4 AM Friday for eastern California, Tahoe and far western Nevada. In lower valleys from northeast California to Reno and Carson City, the after-dark timing may keep strong gusts from being widespread, though foothills and spots near mountain gaps could still see them, and Reno could gust to around 45 mph. A cold front brings light snow showers to northeast California and far northwest Nevada overnight, with a 25 to 55% chance of at least 1 inch only in the Warner Mountains, Cedar Pass and the western Surprise Valley, a 10 to 30% chance of a dusting to half an inch in Lassen and Plumas Counties, along the Sierra crest west of Truckee and in western Nevada north of Pyramid Lake and Lovelock, and under a 10% chance of measurable snow elsewhere."
     },
     {
       "title": "Short Term",
-      "text": "Winds increase along ridges Thursday morning and spread into the valleys in the afternoon, peaking Thursday evening and overnight: southwest to west gusts reach 40 to 50 mph from northeast California into the Tahoe Basin and northern Mono County, up to 60 mph on and around Lake Tahoe and in wind-prone spots along US-395, and 100+ mph at times on ridgetops, making for rough backcountry and lake conditions and bumpy flights. Wind Advisories run from 1 PM or 4 PM Thursday (depending on the area) until 4 AM Friday; gusts in lower valleys, including Reno, Carson City and Minden, are less certain but could top 45 mph overnight if the air near the ground stays stirred up. A cold front Thursday evening into Friday morning brings light snow showers mainly along and north of I-80 with little or no accumulation, except in the southern Warner Mountains, which have a 70% or better chance of 1 inch or more by Friday; winds shift to the northeast Friday morning (about 4 to 10 AM) and gradually ease through the day. Saturday is dry but chilly, with highs only in the 30s and 40s, and some places may not even reach 40."
+      "text": "Lingering snow showers and flurries in west-central Nevada fade Friday morning, and colder, drier air settles in, with highs only in the lower to mid 40s at lower elevations and the mid to upper 30s in Sierra communities, plus enough northwest to north breeze to add to the chill. Friday night through Saturday night bring the coldest air of the week, with lows in the teens and lower 20s and the typically colder valleys dropping to single digits or even below zero. Saturday's highs stay well below average, mainly in the 30s for western Nevada valleys and Sierra communities, and wind chills below zero are likely at higher Sierra elevations, especially Saturday night when northeast to east ridgetop winds pick up again with gusts around 40 to 50 mph over the Sierra crest."
     },
     {
       "title": "Long Term",
-      "text": "The weekend stays dry under high pressure, with frigid nights dropping into the teens and 20s, and single digits possible in the colder Sierra valleys. A warming trend begins early next week, and dry weather is likely through the middle of the week, though storms may return late next week."
+      "text": "From Sunday through the middle of next week, a weak, flat area of high pressure brings some warming, with highs back in the 40s to lower 50s. Patches of high clouds are most likely north of I-80, but the chance of rain or snow stays under 10%. A weak storm may bring light showers to parts of eastern California and western Nevada late next Wednesday or Thursday, but computer models show a wide range of possible storm tracks, so confidence in that is low."
     }
   ],
   "watch_for": [
-    "Strong winds Thursday afternoon into early Friday, especially around Lake Tahoe, along US-395 and on ridgetops (Wind Advisories through 4 AM Friday)",
-    "Whether stronger gusts reach the Reno-Carson-Minden valleys Thursday night",
-    "Very cold weekend nights, with single digits possible in colder Sierra valleys"
+    "Strong winds Thursday evening into early Friday, peaking about 7 PM to 1 AM, especially from Tahoe to northern Mono County and on ridgetops (Wind Advisories until 4 AM Friday)",
+    "Very cold Friday through Saturday nights, with single digits or below zero in colder valleys and sub-zero wind chills on higher Sierra peaks",
+    "A possible weak storm late next Wednesday or Thursday, with low confidence in its track"
   ],
-  "confidence": "Forecasters are confident in the windy Thursday night and the dry, cold weekend, less certain how strong gusts get in lower valleys and foothills, and expect dry weather through midweek with storms possibly returning late next week."
+  "confidence": "Forecasters are most confident in strong gusts from Tahoe to northern Mono County Thursday night and in the cold, dry weekend, less sure how widespread strong gusts get in lower valleys after dark, and have low confidence in rain or snow chances late next week."
 }
