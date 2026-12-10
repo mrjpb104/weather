@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "c97d8476-3b5d-4c6c-a528-3764bf956843",
-  "afd_issued": "2026-12-09T09:51:00Z",
-  "generated": "2026-12-09T11:25:30Z",
-  "headline": "Mild, dry weather with light winds lasts into Thursday, then a strong cold front Thursday night into Friday morning brings gusts of 40–50 mph from the Tahoe Basin south to northern and central Mono County (near 100 mph on Sierra ridgetops), followed by a chilly, dry weekend.",
+  "afd_id": "ddac1253-0984-48fb-ae44-6e73dc63b80b",
+  "afd_issued": "2026-12-09T23:05:00Z",
+  "generated": "2026-12-10T00:25:52Z",
+  "headline": "Dry, mild weather lasts into Thursday, then strong southwest winds Thursday afternoon into early Friday (gusts 40–50 mph from northeast California to the Tahoe Basin and northern Mono County, 100+ mph on ridgetops) ahead of a cold front, followed by a dry but very cold weekend.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "High pressure keeps Wednesday dry with light winds across the Eastern Sierra, including the Mammoth Lakes area, and highs edge up into the lower 50s in many valley and Sierra communities. Cold air trapped in the valleys (an inversion) means poor mixing and ventilation, with highs only in the mid 40s in the lower valleys of northwest and west-central Nevada. Wednesday night is another cool, dry night."
+      "text": "Wednesday stays dry and mild across the Eastern Sierra, including the Mammoth Lakes area, and western Nevada, with afternoon highs in the 40s and 50s and light winds. Cold air trapped in the valleys returns overnight, so Thursday morning will again be hazy with reduced air quality in valley communities, especially near any prescribed burns."
     },
     {
       "title": "Short Term",
-      "text": "Winds pick up over Sierra ridges Thursday morning, and afternoon mixing pushes highs close to 60 in far western Nevada south to Lyon and Mineral counties. Ahead of a cold front early Friday, winds strengthen further Thursday night, with peak gusts of 40–50 mph from the Tahoe Basin south to northern and central Mono County, a few gusts to 60 mph at wind-prone spots there, and gusts possibly near 100 mph on Sierra ridges Thursday evening and night; western Nevada has a 30–60% chance of 35–40 mph gusts, near 50 mph at wind-prone and foothill spots, and a Lake Wind Advisory runs from 1 PM Thursday to 4 AM Friday. The front brings only light snow showers, mainly in far northeast California and northwest Nevada: Surprise Valley east into far northern Washoe County and northeast Lassen County north of Eagle Lake have a 25–50% chance of at least 1 inch (locally 2 inches near Cedar Pass), I-80 northeast of Lovelock could see patchy slick spots for the Friday morning commute, and the Reno–Truckee area has less than a 10% chance of more than a trace. Behind the front, Friday highs reach only the lower to mid 40s in lower elevations and the mid to upper 30s in Sierra communities, and Saturday is colder still, near 40 in lower elevations and in the 30s in Sierra communities."
+      "text": "Winds increase along ridges Thursday morning and spread into the valleys in the afternoon, peaking Thursday evening and overnight: southwest to west gusts reach 40 to 50 mph from northeast California into the Tahoe Basin and northern Mono County, up to 60 mph on and around Lake Tahoe and in wind-prone spots along US-395, and 100+ mph at times on ridgetops, making for rough backcountry and lake conditions and bumpy flights. Wind Advisories run from 1 PM or 4 PM Thursday (depending on the area) until 4 AM Friday; gusts in lower valleys, including Reno, Carson City and Minden, are less certain but could top 45 mph overnight if the air near the ground stays stirred up. A cold front Thursday evening into Friday morning brings light snow showers mainly along and north of I-80 with little or no accumulation, except in the southern Warner Mountains, which have a 70% or better chance of 1 inch or more by Friday; winds shift to the northeast Friday morning (about 4 to 10 AM) and gradually ease through the day. Saturday is dry but chilly, with highs only in the 30s and 40s, and some places may not even reach 40."
     },
     {
       "title": "Long Term",
-      "text": "High pressure slowly builds inland Sunday through Monday, bringing a gradual warmup and continued dry weather. A weak storm brushing the Pacific Northwest could stall the warming after Monday, but any rain or snow with it looks to stay north of the Oregon border."
+      "text": "The weekend stays dry under high pressure, with frigid nights dropping into the teens and 20s, and single digits possible in the colder Sierra valleys. A warming trend begins early next week, and dry weather is likely through the middle of the week, though storms may return late next week."
     }
   ],
   "watch_for": [
-    "Strong wind gusts Thursday night, especially from the Tahoe Basin south to northern and central Mono County and on Sierra ridges (Lake Wind Advisory 1 PM Thursday to 4 AM Friday)",
-    "Light snow and patchy slick roads early Friday, mainly in northeast California, northwest Nevada and on I-80 northeast of Lovelock",
-    "Poor valley air mixing during the calm stretch through Thursday morning"
+    "Strong winds Thursday afternoon into early Friday, especially around Lake Tahoe, along US-395 and on ridgetops (Wind Advisories through 4 AM Friday)",
+    "Whether stronger gusts reach the Reno-Carson-Minden valleys Thursday night",
+    "Very cold weekend nights, with single digits possible in colder Sierra valleys"
   ],
-  "confidence": "Forecasters are confident in the dry, calm weather into Thursday and the windy front Thursday night, less sure how strong the gusts get in western Nevada because of a stable layer near the ground, and fairly settled on a dry, cold weekend followed by a slow warmup."
+  "confidence": "Forecasters are confident in the windy Thursday night and the dry, cold weekend, less certain how strong gusts get in lower valleys and foothills, and expect dry weather through midweek with storms possibly returning late next week."
 }

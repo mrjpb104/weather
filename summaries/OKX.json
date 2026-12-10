@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "295542b2-6b18-4314-993e-2ab32ea78cea",
-  "afd_issued": "2026-12-09T20:57:00Z",
-  "generated": "2026-12-09T22:25:02Z",
-  "headline": "A storm passing well offshore brings only a few brief showers Thursday night into Friday, mostly to eastern Long Island and southeastern Connecticut; after gusty winds Friday and a dry, mild weekend, a stronger rain and wind storm late Monday into Wednesday could drop an inch or more of rain.",
+  "afd_id": "3d784370-b89e-46ac-a5f0-b5c83b8e0c82",
+  "afd_issued": "2026-12-09T23:33:00Z",
+  "generated": "2026-12-10T00:25:52Z",
+  "headline": "A storm passing well offshore brings only a few brief showers Thursday night into Friday and gusty winds Friday night, then after a dry, mild weekend a stronger rain and wind storm late Monday into Wednesday could bring an inch or more of rain.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Wednesday evening is dry and seasonable around New York City under high pressure, with west-northwest winds near 12 mph and occasional gusts of 17–23 mph around the city until about 7 PM. Winds turn light and variable overnight. No watches, warnings or advisories are in effect."
+      "text": "Wednesday night stays dry and seasonable in New York City and across the region, with light winds out of the northeast. High pressure holds overnight, and clouds increase into Thursday ahead of the next storm."
     },
     {
       "title": "Short Term",
-      "text": "Clouds increase Thursday as low pressure forms well south and east of Long Island, with northeast winds of 6–12 mph. The storm tracks far enough offshore to limit both wind and rain here: a few brief, scattered showers are possible Thursday night into early Friday, with about a tenth of an inch on eastern Long Island and in southeastern Connecticut and possibly nothing at all inland; it is too mild for any snow or ice. Gusty northwest winds follow Friday afternoon into Saturday, with gusts of 17–23 mph and peaks of 29–35 mph possible Friday, but well short of advisory levels; Saturday is dry with gusts mainly early in the day."
+      "text": "Thursday turns cloudier as low pressure strengthens well south and east of Long Island, far enough offshore to keep local wind and rain impacts minimal. A few brief, scattered showers are possible Thursday night into Friday morning, including around New York City and New Jersey; rain totals look to be only about a tenth of an inch in eastern Long Island and southeastern Connecticut, and some inland spots may stay dry. There is no cold air with this system, so snow or ice is not a concern. As the storm departs, northwest winds pick up Friday with gusts around 17 to 23 mph during the day and 23 to 29 mph Friday night (peaks near 30 to 35 mph), easing Saturday and staying well short of advisory levels."
     },
     {
       "title": "Long Term",
-      "text": "The weekend stays dry and mild, with south wind gusts of 17–23 mph Sunday and a chance of rain late Sunday night, mainly west of New York City. A stronger, more complex rain and wind storm is expected late Monday into Wednesday as very moist air streams in from the south; moisture levels Tuesday could be near the highest observed for the date, unstable air could briefly boost rainfall rates Monday night, and early estimates point to an inch or more of rain across the area. Southeast winds Monday of 17–23 mph with gusts of 29–35 mph could peak near 40 mph Monday night, though the storm's exact timing and speed are still uncertain."
+      "text": "The weekend is dry and mild, with south winds gusting 17 to 23 mph Sunday and a chance of rain late Sunday night, mainly west of the city. A more significant rain and wind storm follows from late Monday into Wednesday as a stream of very moist air (near the most moisture on record for the date) surges in on strong south to southwest winds; early estimates point to an inch or more of rain across the area, with a brief period of heavier downpours possible Monday night. Southeast winds Monday gust 29 to 35 mph, with peak gusts near 40 mph possible Monday night, though the exact timing and speed of the storm are still uncertain."
     }
   ],
-  "coast": "Conditions stay below advisory levels on all waters through Thursday. Small-craft-advisory conditions become increasingly likely starting around daybreak Friday as the storm strengthens northeast of the waters, with occasional gale-force gusts (39 mph or more) possible on the easternmost and outer ocean waters late Friday and Friday night. Winds and seas ease Saturday and stay below advisory levels into Sunday, then build quickly again early next week as the next storm arrives.",
+  "coast": "Winds and seas stay below advisory levels on all waters through Thursday. Small craft conditions become increasingly likely starting around daybreak Friday as the offshore storm strengthens to the northeast, and occasional gale-force winds (39 mph or more) are possible on the easternmost and outer ocean waters late Friday and Friday night. Winds and seas ease Saturday, with a brief lull lasting into Sunday, then build quickly again early next week with the next storm.",
   "watch_for": [
-    "Rain totals and timing for the late Monday–Wednesday storm (an inch or more possible, heaviest bursts possibly Monday night)",
-    "Southeast wind gusts near 40 mph Monday night",
-    "Gusty northwest winds Friday, with peaks of 29–35 mph"
+    "A few brief showers Thursday night into Friday morning, with gusty northwest winds Friday night",
+    "Timing and rain totals for the late Monday to Wednesday storm (an inch or more possible)",
+    "Gusty southeast winds Monday, possibly near 40 mph Monday night"
   ],
-  "confidence": "Forecasters are fairly confident the late-week storm stays offshore with minimal local impacts and the weekend stays dry, while the early-next-week storm looks likely but its timing and rain totals are still being refined."
+  "confidence": "Forecasters are increasingly confident the late-week storm stays far enough offshore to have minimal local impact, and fairly confident in a significant rain and wind storm early next week, though its timing and exact rain totals are still uncertain."
 }

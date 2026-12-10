@@ -1,14 +1,14 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "d5258fb3-30a5-45e7-a665-ea0f25b11966",
-  "afd_issued": "2026-12-09T21:36:00Z",
-  "generated": "2026-12-09T23:25:14Z",
-  "headline": "Sunny, warm and dry with breezy Santa Ana winds through Thursday and highs 5–10 degrees above normal, then cooler, near-normal temperatures and widespread gusty north winds Friday afternoon and night, with dry weather lasting through at least December 16.",
+  "afd_id": "c1e6aac2-25a5-434a-8b1e-43694f98febc",
+  "afd_issued": "2026-12-09T23:33:00Z",
+  "generated": "2026-12-10T00:25:52Z",
+  "headline": "Sunny, warm and dry with breezy offshore winds through Thursday and highs 5–10 degrees above normal, then cooler, near-normal temperatures and widespread gusty north winds Friday afternoon and night, with dry weather lasting through at least December 16.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Wednesday stays sunny, warm, dry and breezy around Glendale and across the area as weak to locally moderate northeast Santa Ana winds continue, with coast and valley highs mostly in the low to mid 70s, about 5 to 10 degrees above normal. A Wind Advisory remains in effect until 4 PM Wednesday for parts of the area. At nearby Burbank, north-northeast winds may occasionally reach about 17 mph after 7 PM Wednesday, with bumpy air and sudden wind shifts over the foothills and mountains. Skies stay clear tonight."
+      "text": "Wednesday evening stays clear and dry around Glendale and across the coasts and valleys after highs mostly in the low to mid 70s, about 5 to 10 degrees above normal, with weak to locally moderate Santa Ana winds; the Wind Advisory ends at 4 PM Wednesday. At nearby Burbank, north-northeast winds may occasionally reach about 17 mph after 7 PM, and gusty north to northeast winds with bumpy air continue over the foothills and mountains until about 7 AM Thursday. There is no marine layer, so skies stay clear tonight."
     },
     {
       "title": "Short Term",
@@ -19,9 +19,9 @@
       "text": "Sunday through Wednesday stays dry with clear skies, cool nights and temperatures near normal, as high pressure quickly rebuilds through at least next Tuesday. Offshore winds are favored to return at times into early next week, though some afternoon ocean breezes are possible. Dry weather is expected through at least Wednesday, December 16; after that the computer models disagree, with many bringing periods of rain between December 18 and 21 (the forecast leans toward the European model, which shows a little rain in the northwest part of the area at the end of the period), but nothing is specific enough to pin down yet."
     }
   ],
-  "coast": "High Surf Advisories run until 9 PM Saturday for part of the coast and until 9 AM Saturday for a separate stretch, and a Beach Hazards Statement covers several beach areas until 3 PM Wednesday. Offshore, advisory-level winds and seas are highly likely through Saturday, with a 50–70% chance of gale-force winds (39 mph or more) early Friday through Saturday morning, especially south of Point Conception; Small Craft Advisories run until 3 AM Friday for the outer waters, followed by Gale Watches from late Thursday night through late Friday night or Saturday morning, plus advisories until 9 PM Saturday and from 3 AM Friday to midnight Friday night for other zones. North of Point Sal, advisory-level conditions continue tonight, with a 60–80% chance Thursday through Saturday and a 20% chance of gales Friday and Saturday. Closer to shore south of Point Conception, conditions stay below advisory levels through Thursday aside from locally gusty north-northeast winds from Point Mugu to Santa Monica; gusty northwest to northeast winds and steep, choppy seas are likely early Friday through late Friday night, with localized gale-force gusts possible in the far western Santa Barbara Channel Friday. Gusty north-northeast winds will be common from Santa Monica to Point Mugu over the weekend (possibly reaching Santa Monica Bay late Friday), and there is a 20–40% chance of northeast winds of about 23–29 mph reaching Catalina Island, including Avalon Harbor and Two Harbors, Saturday night into Sunday.",
+  "coast": "High Surf Advisories run until 9 PM Saturday for part of the coast and until 9 AM Saturday for a separate stretch. Offshore, advisory-level winds and seas are highly likely through Saturday, with a 50–70% chance of gale-force winds (39 mph or more) early Friday through Saturday morning, especially south of Point Conception; Small Craft Advisories run until 3 AM Friday for the outer waters, followed by Gale Watches from late Thursday night through late Friday night or Saturday morning, plus advisories until 9 PM Saturday and from 3 AM Friday to midnight Friday night for other zones. North of Point Sal, advisory-level conditions continue tonight, with a 60–80% chance Thursday through Saturday and a 20% chance of gales Friday and Saturday. Closer to shore south of Point Conception, conditions stay below advisory levels through Thursday aside from locally gusty north-northeast winds from Point Mugu to Santa Monica; gusty northwest to northeast winds and steep, choppy seas are likely early Friday through late Friday night, with localized gale-force gusts possible in the far western Santa Barbara Channel Friday. Gusty north-northeast winds will be common from Santa Monica to Point Mugu over the weekend (possibly reaching Santa Monica Bay late Friday), and there is a 20–40% chance of northeast winds of about 23–29 mph reaching Catalina Island, including Avalon Harbor and Two Harbors, Saturday night into Sunday.",
   "watch_for": [
-    "Gusty northeast winds through Wednesday afternoon (Wind Advisory until 4 PM)",
+    "Gusty north to northeast winds in the foothills and mountains overnight into Thursday morning",
     "Widespread gusty north winds Friday afternoon and night, possibly starting in the Santa Ynez Range Thursday night",
     "Possible rain sometime December 18–21, still very uncertain"
   ],

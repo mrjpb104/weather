@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "ce064098-b45e-4fb3-b223-26416596e146",
-  "afd_issued": "2026-12-09T19:05:00Z",
-  "generated": "2026-12-09T20:24:58Z",
-  "headline": "Santa Ana winds linger through Thursday morning and Thursday turns 7 to 15 degrees warmer than average at the coast and valleys, followed by a cooler, cloudier Friday and another round of Santa Ana winds this weekend.",
+  "afd_id": "d122923f-3890-438e-9698-fc919b0ec8ba",
+  "afd_issued": "2026-12-09T23:30:00Z",
+  "generated": "2026-12-10T00:25:52Z",
+  "headline": "Santa Ana winds ease through Thursday morning and Thursday is the warmest day at 7 to 15 degrees above average along the coast and valleys, before a cooler, cloudier Friday and another, likely stronger round of Santa Ana winds this weekend.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Wednesday stays sunny and dry with no morning low clouds or fog. Santa Ana winds gusted 35 to 55 mph this morning, up to 65 mph in the windiest spots; this evening they turn more easterly, so the strongest gusts shift to the foothills of the San Diego and Riverside County mountains, with occasional gusts near 35 mph in the eastern San Diego County valleys and the Inland Empire near the San Gorgonio Pass, and isolated 35 to 45 mph gusts below the Cajon Pass and the Santa Ana Mountain canyons into Thursday morning. A Wind Advisory runs until 4 PM Wednesday for inland Orange County, the Inland Empire and valleys, the Santa Ana Mountains and foothills, the San Gorgonio Pass and the San Bernardino County mountains, and until 1 PM Thursday for the San Diego and Riverside County mountains; the coast is not included. Overnight lows stay milder where the wind keeps blowing, but patchy frost is possible in sheltered valleys."
+      "text": "Wednesday evening stays clear and dry around Carlsbad and the rest of the coast and valleys, with no low clouds or fog. Santa Ana winds, which gusted 35 to 55 mph this morning (up to 65 mph in the windiest spots), turn more easterly tonight, so the strongest gusts shift to the foothills of the San Diego and Riverside County mountains, with occasional gusts near 35 mph in the eastern San Diego County valleys and the Inland Empire near the San Gorgonio Pass and isolated 35 to 45 mph gusts below the Cajon Pass and Santa Ana Mountain canyons into Thursday morning. The Wind Advisory for inland Orange County, the Inland Empire and nearby valleys and mountains ends at 4 PM Wednesday, while the one for the San Diego and Riverside County mountains runs until 1 PM Thursday. Overnight lows stay milder where it stays windy, but patchy frost is possible in wind-sheltered valleys."
     },
     {
       "title": "Short Term",
-      "text": "Thursday is the warmest day, with coast and valley highs 7 to 15 degrees above average and the deserts 3 to 7 degrees above average, as the winds weaken and begin shifting to onshore by afternoon. Ocean breezes return Friday, bringing cooler temperatures and more low clouds, while westerly winds gust 40 to 50 mph over the mountains and 30 to 40 mph in the deserts Friday into Saturday morning. Winds swing back offshore Saturday as high pressure builds over the Great Basin, and it stays dry throughout."
+      "text": "Thursday is the warmest day, with coast and valley highs 7 to 15 degrees above average and the deserts 3 to 7 degrees above average; the offshore winds slowly weaken after about 10 AM and fade through the evening as the flow turns onshore. Ocean breezes return Friday as a low-pressure system moves across the Pacific Northwest, bringing cooler temperatures and more low clouds, while west winds gust 40 to 50 mph over the mountains and 30 to 40 mph in the deserts Friday into Saturday morning. Winds swing back offshore Saturday as high pressure builds over the Great Basin, and it stays dry throughout."
     },
     {
       "title": "Long Term",
-      "text": "Santa Ana winds are likely to peak over the weekend: places that get north winds have a near 100 percent chance of at least weak Santa Anas Saturday and Sunday and a 60 to 80 percent chance of weak to moderate winds Sunday, while places that get northeast to east winds have about an 80 percent chance of weak Santa Anas Sunday and a 60 percent chance of weak to moderate ones. Periods of offshore wind continue into next week. Under mostly clear skies, highs warm early to mid-next week to 5 to 10 degrees above average, and no rain is in the forecast."
+      "text": "Santa Ana winds look strongest over the weekend: places that get north winds have a near 100 percent chance of at least weak Santa Anas Saturday and Sunday and a 60 to 80 percent chance of weak to moderate winds Sunday, while places that get northeast to east winds have about an 80 percent chance of weak Santa Anas Sunday and a 60 percent chance of weak to moderate ones. Periods of offshore wind continue into next week. Under mostly clear skies, highs warm early to mid-next week to 5 to 10 degrees above average, and no rain is expected."
     }
   ],
-  "coast": "Minor coastal flooding is possible at high tides near 6.5 feet through Thursday morning; Wednesday morning's tide peaked around 6.73 feet at La Jolla, and the Beach Hazards Statement for the Orange and San Diego County coasts ran until 11 AM Wednesday. Coastal flooding is expected to return in the second half of December. Onshore winds Friday afternoon and evening could briefly create hazardous boating conditions; otherwise no hazardous marine conditions are expected through Sunday.",
+  "coast": "Minor coastal flooding is possible around the high tides, near 6.5 feet, through Thursday morning. A reinforcing long-period northwest swell keeps surf at 3 to 5 feet with sets to 6 feet through Friday. Offshore, northwest winds gusting 23 to 29 mph Friday afternoon and evening, plus steep, choppy seas, make for hazardous small-boat conditions through Saturday morning; a Small Craft Advisory runs 7 AM to midnight Friday for the waters 10 to 60 miles out from San Mateo Point to the Mexican border, including San Clemente Island. Otherwise no hazardous marine conditions are expected through Monday.",
   "watch_for": [
     "Lingering Santa Ana gusts in the foothills and inland valleys into Thursday morning (mountain Wind Advisory until 1 PM Thursday)",
     "Gusty west winds in the mountains and deserts Friday into Saturday morning",
-    "Another, possibly stronger round of Santa Ana winds this weekend, especially Sunday"
+    "Another round of Santa Ana winds this weekend, likely strongest Sunday"
   ],
-  "confidence": "The discussion is confident in the Santa Ana winds through Thursday and the brief Friday cool-down, and gives high odds of weekend Santa Ana winds, with somewhat less certainty about how strong they get on Sunday."
+  "confidence": "Forecasters are confident in the easing Santa Ana winds and warm Thursday, the brief Friday cool-down, and give high odds of weekend Santa Ana winds, with somewhat less certainty about how strong they get on Sunday."
 }
