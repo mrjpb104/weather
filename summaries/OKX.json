@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "7fa13fd6-9b12-4f01-82fe-b07ac08fe256",
-  "afd_issued": "2026-12-10T08:44:00Z",
-  "generated": "2026-12-10T09:24:57Z",
-  "headline": "A storm passing well offshore tonight into Friday should leave New York dry with gusty northwest winds late Friday into Saturday, and after a dry, mild weekend a more significant rain and wind storm Monday into Tuesday could bring an inch or more of rain.",
+  "afd_id": "6c76391b-9881-4212-8ca2-e8387252a4dc",
+  "afd_issued": "2026-12-10T11:14:00Z",
+  "generated": "2026-12-10T12:25:47Z",
+  "headline": "A storm stays well offshore, keeping the area dry and leading to a gusty Friday and a dry, mild weekend, before a stronger rain and wind storm likely brings an inch or more of rain Monday into Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Thursday brings increasing clouds over New York City and the region, with light northeast winds turning east-northeast at about 6 to 12 mph. Low pressure strengthens well south and east of the area tonight, far enough offshore that forecasters have dropped the rain chances and expect a dry night; at most, some lower clouds are possible around the city late tonight. Northeast winds pick up to around 12 mph tonight."
+      "text": "Thursday brings increasing clouds around New York City, with light northeast to east-northeast winds. Low pressure passes well south and east of the area tonight, far enough offshore that the forecast is now dry. There is a low chance of a few hours of low clouds over the city after about 10 PM."
     },
     {
       "title": "Short Term",
-      "text": "Friday stays dry as the storm pulls away and high pressure builds in behind it, with some lower clouds possible early in New Jersey. Northwest winds turn gusty, about 17 to 23 mph during the day Friday and 23 to 29 mph Friday night, with peak gusts possibly 30 to 35 mph, staying below advisory levels. Gusts of 17 to 23 mph linger Saturday, mainly early, under dry skies."
+      "text": "Friday turns breezy as the offshore storm strengthens and departs, with northwest gusts around 17–23 mph during the day and 23–29 mph Friday night, possibly peaking near 30–35 mph, though gusts should stay below advisory levels. Gusts ease Saturday, mainly blowing early in the day. The weekend stays dry and mild under brief high pressure, with south wind gusts around 17–23 mph Sunday and a chance of rain arriving late Sunday night, mainly west of the city."
     },
     {
       "title": "Long Term",
-      "text": "The weekend stays dry and mild, with south winds gusting 17 to 23 mph Sunday and a chance of rain late Sunday night, mainly west of the city. A more significant rain and wind storm moves through Monday into Tuesday as very moist air (near the most moisture on record for this time of year) surges in on strong south to southwest winds; early estimates point to an inch or more of rain across the area, with a brief period of heavier downpours possible Monday night. Southeast winds Monday of 17 to 23 mph gust to 29 to 35 mph, with peak gusts near 40 mph possible Monday night, though the storm's exact timing and speed are still somewhat uncertain."
+      "text": "A more significant rain and wind storm is likely Monday into Tuesday as strong southerly flow pulls in moisture levels near the highest on record for the date. Rain is expected Monday with southeast winds of 17–23 mph gusting to 29–35 mph, and gusts possibly near 40 mph Monday night, when brief heavier downpours are also possible. Early estimates point to an inch or more of rain across the area, though timing and totals will become clearer over the next few days."
     }
   ],
-  "coast": "Winds and seas stay below advisory levels on all waters through Thursday. Small craft advisory conditions become increasingly likely late Friday into Friday night as the storm strengthens northeast of the waters. Winds and seas gradually ease Saturday, with a brief lull lasting into Sunday, then build quickly again early next week with the next storm.",
+  "coast": "Winds and seas on the coastal waters stay below advisory levels through Thursday. Small Craft Advisory conditions become increasingly likely late Friday into Friday night as the storm strengthens to the northeast, then winds and seas gradually ease Saturday and stay below advisory levels into Sunday before quickly building again early next week with the next storm.",
   "watch_for": [
-    "Gusty northwest winds late Friday into Saturday, with peak gusts possibly 30 to 35 mph",
+    "Gusty northwest winds Friday night, possibly peaking near 30–35 mph",
     "Timing and rain totals for the Monday–Tuesday storm (an inch or more possible)",
-    "Gusty southeast winds Monday, possibly near 40 mph Monday night"
+    "Strong gusts near 40 mph possible Monday night"
   ],
-  "confidence": "Forecasters have good agreement that the offshore storm will stay away and keep things dry through Friday, and are fairly confident in a significant rain and wind storm Monday into Tuesday, though its timing and exact rain totals will become clearer over the next few days."
+  "confidence": "Forecasters are confident in a dry end to the week and a dry weekend, with somewhat lower confidence in the exact timing and strength of the Monday–Tuesday storm."
 }
