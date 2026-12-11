@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "7322fb9b-a55d-4da2-a8df-f6d8a1f01002",
-  "afd_issued": "2026-12-11T11:48:00Z",
-  "generated": "2026-12-11T13:25:23Z",
-  "headline": "Charlotte stays dry and a bit breezy through Saturday while mountain snow and high-elevation winds wind down Friday, then widespread rain arrives Sunday into Monday with a chance of strong thunderstorms Monday evening.",
+  "afd_id": "ce53770e-ceaf-451b-9c17-e2d15eafb554",
+  "afd_issued": "2026-12-11T18:25:00Z",
+  "generated": "2026-12-11T20:25:00Z",
+  "headline": "Charlotte stays sunny and dry through Saturday after a cold Friday night, then widespread rain moves in Sunday afternoon into Monday with a chance of a few thunderstorms Monday afternoon and evening, followed by a cool, dry week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around Charlotte and the rest of the area east of the mountains, Friday is dry with mostly clear skies, and light gusty northwest winds from late morning into the afternoon that ease by evening. In the mountains, snow showers along the North Carolina–Tennessee border linger this morning and end from south to north, with no more than isolated flurries by early afternoon; storm totals reach 1 to 3 inches on lower peaks and ridges south of the French Broad Valley, 4 to 6 inches at the highest elevations of the Smokies, and 2 to 4 inches farther north, with only minor impacts below about 3,500 feet. A Winter Weather Advisory covers the higher elevations of Graham and Swain counties until 1 PM, and a Wind Advisory covers the high elevations of the northern Blue Ridge until 7 PM, where winds of 35 to 45 mph just above the peaks can mix down. Drier air moves in tonight."
+      "text": "Around Charlotte, the rest of Friday afternoon is dry and clear with west-northwest winds around 10 mph and gusts near 20 mph, which go light to calm tonight. Mountain winds have been weaker than expected and will keep easing, so the high-elevation Wind Advisory that was set to run until 7 PM has been cancelled. Under clear skies and calm air, Friday night will be cold, with lows almost 10 degrees below normal across the area."
     },
     {
       "title": "Short Term",
-      "text": "Saturday and Saturday night are dry, and Sunday morning may be as well. A storm forming near the Gulf Coast brings steady rain that starts sometime Sunday, likely Sunday afternoon around Charlotte, and continues through the day. Cool air trapped east of the mountains by the rain will keep Sunday's highs below normal."
+      "text": "Saturday brings full sun, a few high clouds in the afternoon, and highs back near normal. Saturday night and at least Sunday morning stay dry, but moisture from the Gulf of Mexico streams in ahead of a strong storm system, and rain becomes likely to near-certain across most of the area by Sunday evening (around 7 PM) and continues into Monday. Cool air trapped east of the mountains should keep the rain from falling very hard Sunday night into Monday morning, and the odds of storm totals above 2 inches are low, essentially limited to the southern Blue Ridge escarpment and southeast-facing mountain slopes. On Monday that trapped cool air should break up during the day, and as a cold front sweeps through Monday afternoon and evening, scattered thunderstorms are possible, with strong winds aloft allowing a low-end chance of a severe storm."
     },
     {
       "title": "Long Term",
-      "text": "On Monday, a second storm moving northeast from the Ozarks keeps rain going while the first low, by then near the Carolina coast, speeds off to the northeast. If the trapped cool air breaks up Monday afternoon, as most models suggest, a narrow band of modest instability could form ahead of a cold front that crosses late Monday evening or Monday night; strong winds aloft could then support an organized line of storms Monday evening, the kind that can be impactful even with little instability, though there is a lot of uncertainty and it is too soon to say. Some models show a stripe of about 2 inches of rain somewhere in the area, but totals depend on the coastal storm's track and any flooding threat looks low-end at most. The discussion does not detail the weather beyond Monday night."
+      "text": "Behind the front, another round of snow showers is likely in the mountains Monday night through Tuesday, though conditions do not favor significant accumulation. Elsewhere, including Charlotte, skies dry out and improve Monday night and especially Tuesday. A large dip in the jet stream settles over the East for the rest of next week, bringing cool, dry high pressure and mostly below-normal temperatures from Tuesday onward."
     }
   ],
   "watch_for": [
-    "Possible strong thunderstorms Monday evening as a cold front crosses the area",
-    "Rain totals Sunday into Monday, with a stripe of around 2 inches possible depending on the coastal storm's track",
-    "High-elevation mountain snow ending this afternoon and gusty Blue Ridge winds through this evening"
+    "Rain timing and totals Sunday afternoon into Monday; heavy rain is unlikely except near the southern Blue Ridge escarpment",
+    "A few thunderstorms, possibly one severe, Monday afternoon and evening as the cold front crosses",
+    "Mountain snow showers Monday night into Tuesday, though significant accumulation looks unlikely"
   ],
-  "confidence": "Confidence is good for the mountain snow and winds ending Friday and for a dry Saturday; models now agree much better on the Sunday–Monday storm, but confidence in its impacts, especially thunderstorms and rain totals, remains limited."
+  "confidence": "Forecasters are confident in the dry, cold weather through Saturday and the cool, dry pattern from Tuesday on, but confidence in the impacts of the Sunday–Monday storm, including rain amounts and thunderstorm strength, remains limited."
 }
