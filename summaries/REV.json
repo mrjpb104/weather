@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "76db89f8-0120-4843-9f5e-31135cc311f5",
-  "afd_issued": "2026-12-11T10:33:00Z",
-  "generated": "2026-12-11T11:24:35Z",
-  "headline": "Winds die down Friday behind the departing front, leaving a cold, dry weekend (Sierra highs near freezing Saturday, lows in the single digits and teens) before a gradual warm-up and a small chance of showers around midweek.",
+  "afd_id": "14e8144c-700c-4eec-9437-52d6e32c96ac",
+  "afd_issued": "2026-12-11T21:19:00Z",
+  "generated": "2026-12-11T22:24:42Z",
+  "headline": "A short cold snap peaks Saturday, with highs about 10 degrees below average, single-digit to below-zero lows in Sierra valleys and ridgetop wind chills as low as -15°F, before dry weather and above-average temperatures settle in next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Gusty winds keep tapering Friday morning as the front moves east (Wind Advisories for parts of eastern California and western Nevada ended at 4 AM), with bumpy air over the Sierra until about 7 AM and less than a 5% chance of a shower through 10 AM. Colder air holds Friday's highs to the 30s and 40s in the Sierra, including the Mammoth Lakes area, and the low to mid 40s in the lower valleys around Reno and Carson City. Friday night is cold, with lows in the single digits and teens in the Sierra by Saturday morning and the 20s in western Nevada valleys."
+      "text": "Colder, blustery weather has arrived behind a cold front, with north wind gusts around 20 to 35 mph this Friday afternoon. Friday night turns very cold: single digits in Sierra valleys like the Mammoth Lakes area, below zero in the coldest Sierra valleys, and teens in the western Nevada valleys around Reno and Carson City. Exposed ridgetops above 9,000 feet see wind chills of 0 to -10°F overnight into Saturday morning. No warnings or advisories are in effect."
     },
     {
       "title": "Short Term",
-      "text": "Saturday is the chilliest day, with Sierra communities at or near freezing and western Nevada valleys struggling to reach the upper 30s. Winds stay light, turning easterly Saturday and southerly Sunday, under dry skies. A gradual warming trend begins after Saturday and carries into the start of the work week."
+      "text": "Saturday is the coldest day of the week, with highs only in the 30s across the eastern Sierra and western Nevada, about 10 degrees below average, and another frigid night follows with ridgetop wind chills as low as -15°F by Sunday morning. Temperatures rebound to near seasonal averages Sunday and keep climbing to about 5 to 10 degrees above average by Monday, with highs in the upper 40s in the eastern Sierra and low 50s in western Nevada. Skies stay dry with light winds."
     },
     {
       "title": "Long Term",
-      "text": "Temperatures settle into a steady pattern next week, with highs in the 50s for most communities. Around midweek a dip in the jet stream aimed at the Pacific Northwest could bring showers back, with 10 to 30% chances mostly north of US-50 (the Lake Tahoe area and northward); snow levels look lowest in northeast California and higher in the Sierra, and snow could reach Lake Tahoe's shoreline, though amounts currently look to be at most 1 to 2 inches on the highest peaks. Another round of showers is possible into next weekend, and there are signs of a more active pattern in the latter part of December, but confidence is low."
+      "text": "Dry, mild weather continues Tuesday through Friday as high pressure strengthens over the region, with temperatures holding above average. Cold air trapped in the valleys under warmer air above (inversions) will strengthen, so air will stagnate and air quality could worsen in the lower valleys. The only rain or snow chance is a brief 10 to 20% chance of light precipitation Thursday; meaningful amounts (a quarter inch or more) look unlikely until after about December 20–21."
     }
   ],
   "watch_for": [
-    "Cold nights: single digits and teens in the Sierra Friday night into Saturday morning",
-    "Midweek showers (10–30%, mainly north of US-50) and how low snow levels drop, with snow possible down to Lake Tahoe level",
-    "Possible additional storms next weekend and into late December, with low confidence"
+    "Bitter cold Friday and Saturday nights, with below-zero lows in the coldest Sierra valleys and ridgetop wind chills to -15°F",
+    "Worsening air quality in lower valleys next week as air stagnates under strong inversions",
+    "Wetter pattern possible after about December 20–21"
   ],
-  "confidence": "Forecasters are confident in the cold weekend and gradual warm-up, keep details of the midweek showers and snow levels loose because computer guidance has been shifting, and have low confidence in storms later in December."
+  "confidence": "Forecasters sound confident in the brief weekend cold snap followed by a dry, warmer week, and expect any meaningful precipitation to hold off until after about December 20–21."
 }
