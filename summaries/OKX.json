@@ -1,25 +1,25 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "716eae0e-8c16-4f19-ab37-ea557921d4da",
-  "afd_issued": "2026-12-11T02:45:00Z",
-  "generated": "2026-12-11T04:25:12Z",
-  "headline": "Dry, quiet weather holds through Sunday, then a strong storm Monday into Tuesday could bring 1 to 2.5 inches of rain and damaging wind gusts to New York City and the surrounding area.",
+  "afd_id": "6a28b7a6-0b09-451b-bd9f-586f7651c232",
+  "afd_issued": "2026-12-11T05:42:00Z",
+  "generated": "2026-12-11T06:25:15Z",
+  "headline": "Dry and quiet through a sunny weekend, then a strong storm Monday into Tuesday could bring 1 to 2.5 inches of rain and damaging wind gusts to New York City and the surrounding area.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "An ocean storm strengthening well southeast of Long Island tonight has kept trending farther out to sea, so it won't bring any meaningful weather to New York City or the rest of the area. Skies stay dry, though a few sprinkles can't be ruled out tonight, most likely over eastern Long Island and southeastern Connecticut. Northeast winds this evening turn northerly overnight and pick up to around 10 to 15 mph late tonight."
+      "text": "The ocean storm deepening southeast of the region has kept trending farther out to sea and will track toward Atlantic Canada on Friday, so it won't bring any meaningful weather to New York City or the rest of the area. Friday stays dry apart from a stray sprinkle or light shower possible through mid-morning, with a few low clouds early. Winds turn northwest at 10 to 15 mph, with occasional gusts to around 20 mph Friday afternoon into Friday night."
     },
     {
       "title": "Short Term",
-      "text": "Friday stays mostly dry, with only a very small chance of a passing shower or sprinkle; north to northwest winds of 10 to 15 mph gust to around 20 mph at times Friday afternoon, Friday night and early Saturday. High pressure then takes over Saturday and Sunday with sunny, dry weather: Saturday near normal temperatures and Sunday slightly above normal. Saturday night could turn quite chilly in outlying spots under clear, calm skies, and southerly breezes may gust to around 20 mph Sunday afternoon into early evening."
+      "text": "High pressure takes over Saturday and Sunday with sunny, dry weather: temperatures near normal Saturday and slightly above normal Sunday. Northwest breezes gust 15 to 20 mph Saturday, mainly early in the day. Saturday night could turn quite chilly in outlying spots under clear, calm skies, and southerly breezes may gust 15 to 20 mph Sunday afternoon into early evening."
     },
     {
       "title": "Long Term",
-      "text": "A stronger storm arrives Monday, fed by a fast stream of moisture from the south and southwest, with air unusually moist for mid-December. Rain is expected Monday into Tuesday, with a possible embedded thunderstorm Monday; some guidance shows about 1 to 1.5 inches, but the main blended forecast has risen to a widespread 1.5 to 2.5 inches, falling as a long-lasting rain with heavier pockets. Southeast winds strengthen Monday to around 20 to 30 mph with gusts of 35 to 45 mph, possibly near 50 mph along the coast, and wind advisories or warnings look possible; on Tuesday winds turn westerly and ease, with a few lingering showers possible."
+      "text": "A stronger storm arrives Monday, fed by a fast, deep stream of moisture from the south and southwest, with moisture levels above the highest normally seen on record for this date. Rain is expected Monday into Tuesday, possibly with an embedded thunderstorm Monday; some guidance shows about 1 to 1.5 inches, but the main blended forecast has risen to a widespread 1.5 to 2.5 inches, falling as a long-lasting rain with heavier pockets. Southeast winds strengthen Monday to around 25 to 30 mph with gusts of 35 to 45 mph, locally near 50 mph along the coast, and wind advisories or warnings look possible; on Tuesday winds turn westerly and ease, with lingering rain chances."
     }
   ],
-  "coast": "Water levels could approach minor coastal flood levels along the south shore of Long Island (Nassau and Suffolk counties) during Friday's late-morning to early-afternoon high tide, helped by the recent new moon and the offshore storm; a Coastal Flood Statement is in effect for that one tide cycle. A Small Craft Advisory covers the ocean waters out to 20 nautical miles from 6 PM Friday to 6 AM Saturday for marginal gusts around 25 knots (about 30 mph) and seas near 5 feet. Monday night's storm could bring storm-force gusts on the ocean waters and gale- to storm-force gusts on bays and the Sound, with ocean seas potentially reaching 20 feet.",
+  "coast": "Helped by the recent new moon and the offshore storm, water levels could approach minor coastal flood levels along the south shore of Long Island during Friday's late-morning to early-afternoon high tide; a Coastal Flood Statement is in effect for that single tide cycle. A Small Craft Advisory covers the ocean waters out to 20 nautical miles from 6 PM Friday to 6 AM Saturday for marginal gusts around 25 knots (about 30 mph) and seas near 5 feet. Monday night's storm could bring storm-force gusts on the ocean waters and gale- to storm-force gusts on the bays, harbor and Sound, with ocean seas potentially reaching 20 feet.",
   "watch_for": [
     "Monday's storm: rain totals ranging from about 1 inch to as much as 2.5 inches, depending on how slowly it moves",
     "Strong southeast winds Monday into Monday night, with wind advisories or warnings possible and gale- to storm-force gusts over the water",
