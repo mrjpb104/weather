@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "c16e56df-ac1b-4480-8d9f-f4db830fbe7a",
-  "afd_issued": "2026-12-10T20:58:00Z",
-  "generated": "2026-12-10T22:25:10Z",
-  "headline": "Strong southwest winds peak Thursday evening into early Friday, with gusts to 60–65 mph on windier stretches of US-395 in Mono County and 100+ mph on ridgetops, followed by a dry, cold weekend and a warming trend early next week.",
+  "afd_id": "76db89f8-0120-4843-9f5e-31135cc311f5",
+  "afd_issued": "2026-12-11T10:33:00Z",
+  "generated": "2026-12-11T11:24:35Z",
+  "headline": "Winds die down Friday behind the departing front, leaving a cold, dry weekend (Sierra highs near freezing Saturday, lows in the single digits and teens) before a gradual warm-up and a small chance of showers around midweek.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A Pacific storm and its cold front bring strong winds to the eastern Sierra, northeast California and far western Nevada Thursday afternoon into early Friday, strongest in the evening and overnight. From the Tahoe Basin into northern Mono County, southwest to west gusts reach 40 to 50 mph, up to 60 to 65 mph along western Tahoe shores and windier stretches of US-395 in Mono County, while ridgetop gusts hit 100 mph or more; Mammoth-area travel, backcountry and lake recreation, and flights will be affected, with rough air near Mammoth's airport through about 4 AM Friday. Reno, Carson City and Minden should see gusts of 30 to 40 mph this afternoon, and winds may ease after dark, though there's about a 25% chance of 45+ mph gusts this evening, especially on US-395 near Honey Lake and Washoe Lake. Wind Advisories run until 4 AM Friday for parts of eastern California and western Nevada, and light snow showers with the front fall north of I-80 with little or no accumulation, except a 60 to 90% chance of 1 inch or more in the southern Warner Mountains and Cedar Pass by Friday morning."
+      "text": "Gusty winds keep tapering Friday morning as the front moves east (Wind Advisories for parts of eastern California and western Nevada ended at 4 AM), with bumpy air over the Sierra until about 7 AM and less than a 5% chance of a shower through 10 AM. Colder air holds Friday's highs to the 30s and 40s in the Sierra, including the Mammoth Lakes area, and the low to mid 40s in the lower valleys around Reno and Carson City. Friday night is cold, with lows in the single digits and teens in the Sierra by Saturday morning and the 20s in western Nevada valleys."
     },
     {
       "title": "Short Term",
-      "text": "Winds calm by Friday afternoon as colder, dry air settles in for the weekend. Saturday is the coldest day, with highs in the mid to upper 30s in the valleys (possibly not topping 40) and only the 20s to low 30s in Sierra communities like Mammoth Lakes. Sunday warms slightly to the mid 40s in the valleys and mid to upper 30s in the Sierra. Nights are cold, with lows in the teens and 20s and the colder Sierra valleys likely dropping into the single digits."
+      "text": "Saturday is the chilliest day, with Sierra communities at or near freezing and western Nevada valleys struggling to reach the upper 30s. Winds stay light, turning easterly Saturday and southerly Sunday, under dry skies. A gradual warming trend begins after Saturday and carries into the start of the work week."
     },
     {
       "title": "Long Term",
-      "text": "High pressure brings a warming trend, with near to above normal temperatures for the first half of next week. Cold air trapped in the valleys returns too, bringing hazy mornings and poorer air quality to valley communities. A more unsettled pattern could raise the chances of rain and mountain snow late next week and beyond, but confidence is low."
+      "text": "Temperatures settle into a steady pattern next week, with highs in the 50s for most communities. Around midweek a dip in the jet stream aimed at the Pacific Northwest could bring showers back, with 10 to 30% chances mostly north of US-50 (the Lake Tahoe area and northward); snow levels look lowest in northeast California and higher in the Sierra, and snow could reach Lake Tahoe's shoreline, though amounts currently look to be at most 1 to 2 inches on the highest peaks. Another round of showers is possible into next weekend, and there are signs of a more active pattern in the latter part of December, but confidence is low."
     }
   ],
   "watch_for": [
-    "Strong winds Thursday evening into early Friday, especially from Tahoe to northern Mono County along US-395 and on ridgetops (Wind Advisories until 4 AM Friday)",
-    "Whether stronger gusts reach the Reno-Carson-Minden valleys this evening (about a 25% chance of 45+ mph)",
-    "Possible rain and mountain snow late next week, with low confidence"
+    "Cold nights: single digits and teens in the Sierra Friday night into Saturday morning",
+    "Midweek showers (10–30%, mainly north of US-50) and how low snow levels drop, with snow possible down to Lake Tahoe level",
+    "Possible additional storms next weekend and into late December, with low confidence"
   ],
-  "confidence": "Forecasters are confident in strong winds from Tahoe to Mono County tonight and a cold, dry weekend, less sure how strong valley winds get after dark, and have low confidence in storm chances late next week."
+  "confidence": "Forecasters are confident in the cold weekend and gradual warm-up, keep details of the midweek showers and snow levels loose because computer guidance has been shifting, and have low confidence in storms later in December."
 }
