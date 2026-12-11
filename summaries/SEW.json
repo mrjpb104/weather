@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "524697cf-a199-4b67-becd-4fd1fd29f46b",
-  "afd_issued": "2026-12-11T09:13:00Z",
-  "generated": "2026-12-11T10:25:00Z",
-  "headline": "Showers taper off Friday and Saturday is cool and briefly drier, but an atmospheric river (a long plume of Pacific moisture) brings milder, wetter weather Sunday through Tuesday with renewed flooding and landslide concerns, followed by more storms later next week.",
+  "afd_id": "968835b3-90de-4695-bb3e-34dbb30d2130",
+  "afd_issued": "2026-12-11T17:52:00Z",
+  "generated": "2026-12-11T18:24:40Z",
+  "headline": "Showers wind down Friday and Saturday is cool and briefly drier, but an atmospheric river (a long plume of Pacific moisture) brings milder, wetter weather Sunday through early Tuesday with rising rivers and landslide concerns, followed by a parade of more storms next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Scattered showers keep moving inland across Western Washington Friday morning behind Thursday's front, tapering off by late morning in the lowlands, with breezy winds easing; around Seattle skies should brighten Friday afternoon. Snow keeps piling up in the mountains through the day, with a Winter Storm Warning until 10 PM Friday for the Cascades of Whatcom, Skagit, Snohomish, northern King, Pierce and Lewis Counties and a Winter Weather Advisory until 10 PM for the southern King County Cascades (the Olympics advisory ends at 7 AM). Showers wind down Friday evening, and low clouds and possibly fog may develop overnight into Saturday morning."
+      "text": "Scattered showers keep moving in off the Pacific across Western Washington, including the north Olympic Peninsula and Puget Sound lowlands, on Friday as the cool storm system behind Thursday's front shifts east; showers and lingering breezes taper off from late morning, and around Seattle low clouds should lift Friday afternoon. A band of converging winds over southern Snohomish and northern King Counties is dumping heavy snow near Stevens Pass and will slowly drift south before fading Friday evening. A Winter Storm Warning runs until 10 PM Friday for the Cascades of Snohomish, northern King, Pierce and Lewis Counties, with a Winter Weather Advisory until 10 PM for the southern King County Cascades; the North Cascades warning was cancelled as snow has largely ended there. Showers wind down Friday evening, and lower clouds (about a 30–35% chance around Seattle) and possibly fog may develop overnight into Saturday morning."
     },
     {
       "title": "Short Term",
-      "text": "Saturday is cool and briefly drier with calm conditions under a weak bump of high pressure. Rain returns Saturday night into Sunday as a warm front lifts north across the area, bringing milder temperatures and rising snow levels, though westerly winds aloft will likely leave parts of the Puget Sound lowlands in a rain shadow (staying mostly dry) for much of Sunday. Gusty winds also arrive with the front late Saturday night into Sunday."
+      "text": "Saturday is cool, calmer and briefly drier as a weak bump of high pressure noses in, with clouds generally lifting. Rain returns Saturday night into Sunday as a warm front offshore lifts north across the area, bringing milder temperatures, rising snow levels and gusty winds. Westerly to northwesterly winds aloft will likely leave parts of the Puget Sound lowlands in a rain shadow, staying mostly dry for much of Sunday."
     },
     {
       "title": "Long Term",
-      "text": "Snow levels rise above all the passes Sunday night, reaching around 5,000 feet through Monday, as the area sits on the southern edge of an atmospheric river aimed at Vancouver Island. That moisture sags south into Western Washington later Monday into Tuesday with a potent front bringing locally heavy rain, windy conditions and snow levels falling back to around 3,000 feet (near pass level) on Tuesday. A brief break is expected Tuesday night into early Wednesday before another system arrives Wednesday night and Thursday. Rivers may rise again with the Sunday and late Monday rounds of rain: the Skokomish, now receding into minor flood, is expected to return to flood stage next week, and landslides become increasingly likely on saturated soils."
+      "text": "The air keeps warming Sunday night, pushing snow levels above all the passes (around 5,000 feet through Monday) as Western Washington sits on the southern edge of an atmospheric river aimed at Vancouver Island. That moisture sags south into the area later Monday into Tuesday as a potent front brings another round of locally heavy rain, windy conditions, and snow levels dropping back to the passes (around 3,000 feet) on Tuesday. Forecasters expect only a brief break Tuesday night into early Wednesday before another system arrives Wednesday night and Thursday. The Skokomish River, now receding into minor flood, is expected to rise back into flood stage next week, other rivers may rise, and landslides become increasingly likely on saturated soils."
     }
   ],
-  "coast": "Gale-force winds in the Strait of Juan de Fuca are easing early Friday (the Gale Warning for the central and eastern Strait ends at 4 AM). Small Craft Advisories continue for the Grays Harbor Bar until 4 PM Friday and until 10 PM Friday for the coastal waters from Cape Flattery to Cape Shoalwater and the western entrance of the Strait; on the coast the hazard shifts from wind to seas Friday afternoon, with seas of 10 to 12 feet (12-second period) into late Friday night and around 10 feet through the weekend. Winds increase again Saturday night into Sunday with the next front, and additional, stronger systems are likely through early next week.",
+  "coast": "Gale-force winds in the Strait of Juan de Fuca were easing Friday morning. Small Craft Advisories continue until 4 PM Friday for the Grays Harbor Bar and until 10 PM Friday for the coastal waters from Cape Flattery to Cape Shoalwater and the western entrance of the Strait; on the coast the hazard shifts from wind to seas Friday afternoon, with seas of 10 to 12 feet (12-second period) into late Friday night and around 10 feet through the weekend. Winds increase again Saturday night into Sunday with the next front, and additional, stronger systems are likely through early next week.",
   "watch_for": [
-    "Heavy mountain snow through 10 PM Friday in the Cascades (Winter Storm Warning) and pass travel impacts",
+    "Heavy snow near Stevens Pass and the central Cascades through 10 PM Friday (Winter Storm Warning)",
     "Atmospheric river Sunday through early Tuesday: rising rivers, renewed Skokomish flooding and increasing landslide risk",
     "Locally heavy rain and windy conditions with a strong front later Monday into Tuesday"
   ],
-  "confidence": "The discussion gives no explicit confidence for Friday through the weekend; for next week, forecasters note models are in remarkably good agreement on a brief break Tuesday night into early Wednesday before more storms Wednesday night and Thursday."
+  "confidence": "The discussion gives no explicit confidence for Friday through the weekend; for next week, forecasters say models are in remarkably good agreement on a brief break Tuesday night into early Wednesday before more storms Wednesday night and Thursday."
 }
