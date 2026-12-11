@@ -1,18 +1,18 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "46bb16eb-d38f-4b5a-a5bd-552ef429cc31",
-  "afd_issued": "2026-12-10T19:38:00Z",
-  "generated": "2026-12-10T21:25:18Z",
-  "headline": "Charlotte gets a few afternoon showers and gusty winds Thursday before a breezy, dry Friday and Saturday, then widespread rain Sunday into Monday, possibly over 2 inches east of the mountains, with a growing chance of strong thunderstorms Monday.",
+  "afd_id": null,
+  "afd_issued": "2026-12-11T00:27:00Z",
+  "generated": "2026-12-11T01:25:01Z",
+  "headline": "Charlotte stays dry and turns breezy Friday, with mountain snow and strong high-elevation gusts tonight, then widespread rain Sunday into Monday, possibly over 2 inches east of the mountains, with a growing chance of strong thunderstorms Monday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A few showers, and a small chance (under 15 percent) of an isolated thunderstorm, are possible this afternoon across the eastern half of the area, mainly the North Carolina Piedmont including the Charlotte area; any shower could drop pea-size or smaller hail, and the severe risk is low. These showers should end or move east by 7 to 8 PM, and winds turn gusty this afternoon and evening. In the mountains, snow showers develop along the North Carolina–Tennessee border around sunset and continue overnight, with quick bursts of 1 to 2 inches possible at high elevations; a Winter Weather Advisory covers parts of Swain and Graham counties above 3,500 feet from 7 PM tonight to 1 PM Friday, where 2.5 to 3.5 inches is expected on average and the highest peaks such as Kuwohi and Mt. Guyot could get 8 to 10 inches. Gusts of 40 to 45 mph develop above 3,500 feet overnight."
+      "text": "Tonight is dry around Charlotte and the rest of the area east of the mountains, with some clouds developing late tonight before skies clear around daybreak; gusty winds pick up east of the mountains tonight, though the North Carolina Piedmont and foothills, including Charlotte, stay calmer until Friday morning. In the mountains, snow showers develop along the North Carolina–Tennessee border this evening and continue overnight, with quick bursts of 1 to 2 inches possible at high elevations. A Winter Weather Advisory covers Swain and Graham counties above 3,500 feet until 1 PM Friday, where 2.5 to 3.5 inches is expected on average and the highest peaks such as Kuwohi and Mt. Guyot could get 8 to 10 inches; lighter amounts are likely lower down in the border counties. Gusts of 40 to 45 mph develop above 3,500 feet overnight and may reach the valleys before dawn."
     },
     {
       "title": "Short Term",
-      "text": "Friday is breezy, with Piedmont gusts strongest in the afternoon but likely staying under 30 mph. Mountain snow tapers off from west to east Friday morning, though flurries could linger in the northern mountains into the afternoon; isolated peaks along the Tennessee border northeast of the French Broad could still total 3 to 5 inches. A Wind Advisory runs from 1 AM to 7 PM Friday for Avery County and elevations above 3,500 feet in Mitchell, Yancey, and Buncombe counties, where gusts could reach 45 to 50 mph, peaking early to mid-morning. Saturday looks dry, and then rain develops Sunday afternoon and should be falling in most places by Sunday evening."
+      "text": "Friday is sunny and breezy, with gusts reaching Charlotte and the Piedmont by mid to late morning, mostly around 20 to 25 mph and strongest in the afternoon but likely staying under 30 mph, then easing Friday evening. Mountain snow tapers off from west to east Friday morning, though flurries could linger in the northern mountains into the afternoon; isolated peaks along the Tennessee border northeast of the French Broad could still total 3 to 5 inches. A Wind Advisory runs from 1 AM to 7 PM Friday for Avery County and elevations above 3,500 feet in Mitchell, Yancey, and Buncombe counties, where gusts could reach 45 to 50 mph, peaking early to mid-morning. Saturday looks dry, and rain develops Sunday afternoon and should be falling in most places by Sunday evening."
     },
     {
       "title": "Long Term",
@@ -24,5 +24,5 @@
     "Rain totals over 2 inches along and east of the Blue Ridge Escarpment Sunday night into Monday",
     "High-elevation snow and 45 to 50 mph gusts in the North Carolina mountains tonight into Friday"
   ],
-  "confidence": "Confidence is good for today's showers, tonight's mountain snow and Friday's winds, but limited for Sunday and Monday, where rain totals depend on the storm's track and the thunderstorm threat depends on timing."
+  "confidence": "Confidence is good for tonight's mountain snow and Friday's winds, but limited for Sunday and Monday, where rain totals depend on the storm's track and the thunderstorm threat depends on timing."
 }
