@@ -1,29 +1,29 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "0697afde-070b-4b5c-a470-1f19a9ee1173",
-  "afd_issued": "2026-12-11T05:05:00Z",
-  "generated": "2026-12-11T06:25:15Z",
-  "headline": "After a warm Thursday, a dry cold front brings a cooler weekend with gusty north winds on the Central Coast, freezing nights inland and breezy Santa Ana winds returning Sunday, then a dry, warmer week with highs back in the mid to upper 70s.",
+  "afd_id": "e398978a-e2fb-47b8-99f4-3062d23bd047",
+  "afd_issued": "2026-12-11T12:10:00Z",
+  "generated": "2026-12-11T13:25:23Z",
+  "headline": "A cooler weekend brings gusty north winds, freezing nights in the interior valleys and Santa Ana winds Saturday night into Sunday, followed by a dry warming trend next week with highs in the mid 70s.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Thursday was warm, about 5 to 12 degrees above normal, with highs in the 70s to near 80 on the coast and in the valleys around Glendale and Burbank; skies stay clear tonight across the LA basin with only light east winds. On Friday a mostly dry cold front passes through, starting a cooling trend, with more clouds north of Point Conception and a small chance of showers on the Ventura County mountains and near the I-5 corridor Friday evening. A Wind Advisory runs until 8 AM Saturday for the Santa Lucia Range, the western Santa Ynez Range and the western Santa Barbara south coast as gusty north to northeast winds develop, and more wind advisories are possible Friday afternoon as northerly winds spread from the western Antelope Valley to the Santa Lucia Mountains."
+      "text": "A cooling trend starts Friday as a dip in the jet stream over the Pacific Northwest reaches Southern California; highs around Glendale and the rest of the southern coasts and valleys reach the upper 60s to low 70s, while the Central Coast, with more clouds, stays in the upper 50s to mid 60s. There is a small chance of a few showers this evening on the Ventura County mountains and near the I-5 corridor. A Wind Advisory runs until 8 AM Saturday for the Santa Lucia Range, the western Santa Ynez Range and the western Santa Barbara south coast, and more advisories are possible this afternoon as northerly winds spread across the western Antelope Valley, I-5 corridor and Central Coast. Tonight turns quite cold inland, with freezing temperatures likely in the colder valleys."
     },
     {
       "title": "Short Term",
-      "text": "The weekend is cooler, and for most of the area, including the LA valleys, forecasters expect few if any impacts. Friday night and Saturday night turn quite cold inland, with freezing temperatures likely; frost or freeze alerts may be needed for colder valleys such as the Cuyama and Santa Ynez Valleys and possibly the Ojai Valley and Antelope Valley foothills. Northerly winds may stay gusty enough for advisories Saturday, and another round of Santa Ana (offshore) winds begins Saturday night into Sunday morning in LA and Ventura Counties, likely staying below advisory levels in most places, with slight warming possible near the coast."
+      "text": "Saturday stays mild but cooler, with breezy north winds that could bring more wind advisories to the western Antelope Valley, the I-5 corridor and the Central Coast. Saturday night is cold again inland, with freezing temperatures likely; frost or freeze alerts may be needed for the Cuyama and Santa Ynez Valleys and possibly the Ojai Valley and Antelope Valley foothills. As the system moves east, another round of Santa Ana (offshore) winds develops Saturday night into Sunday morning across LA and Ventura Counties."
     },
     {
       "title": "Long Term",
-      "text": "Next week turns dry and warmer starting Monday as high pressure builds back in, with light to moderate offshore winds and periods of gusty Santa Ana winds. Highs at lower elevations return to the mid to upper 70s Tuesday and Wednesday, and temperatures should stay above normal most of the week. Chances of rain next week are dwindling, since the models (especially the newer AI-based ones) keep the storm track to the north until at least next weekend."
+      "text": "Next week brings a warming trend as high pressure builds and winds blow offshore, with periods of gusty Santa Ana winds. Highs on the coasts and in the valleys, including the Glendale area, climb to the mid 70s by Tuesday and Wednesday, several degrees above normal. Rain chances keep trending down because little moisture is expected to reach the region; there is about a 20% chance of light rain next Thursday into Friday (December 17–18)."
     }
   ],
-  "coast": "High Surf Advisories are in effect until 9 PM Saturday for part of the coast and until 9 AM Saturday for another stretch. On the outer waters, advisory-level winds and seas are highly likely through Sunday, with a Gale Warning (winds of 39 mph or more) from 3 AM Friday to 9 AM Saturday. North of Point Sal, advisory-level winds and seas are likely through Saturday night, with a 30% chance of advisory-level northeast winds Sunday. South of Point Conception, advisory-level northwest winds are likely across the western waters through Friday night, with a 20% chance of gales in the western half of the Santa Barbara Channel; Saturday looks calmer, then Saturday night and Sunday bring a 60–80% chance of advisory-level northeast winds from Point Mugu to Santa Monica and a 20–30% chance of gusts around 23–29 mph at Catalina Island, including Avalon Harbor and Two Harbors. Winds and seas drop below advisory levels Monday and Tuesday.",
+  "coast": "High Surf Advisories are in effect until 9 PM Saturday for part of the coast and until 9 AM Saturday for another stretch. On the outer waters, a Gale Warning (winds of 39 mph or more) runs until 9 AM Saturday, and advisory-level winds and seas are likely through Sunday. North of Point Sal, advisory-level winds and seas are likely through Saturday night, with a 30% chance of advisory-level northeast winds Sunday. South of Point Conception, advisory-level northwest winds are likely across the western waters through tonight, with a 20% chance of gales in the western half of the Santa Barbara Channel; Saturday looks calmer, then Saturday night and Sunday bring a 60–80% chance of advisory-level northeast winds from Point Mugu to Santa Monica and a 20–30% chance of gusts of 23 to 29 mph at Catalina Island, including Avalon Harbor and Two Harbors. Winds and seas drop below advisory levels Monday and Tuesday.",
   "watch_for": [
-    "More wind advisories possible Friday afternoon and Saturday from the western Antelope Valley to the Santa Lucia Mountains",
-    "Freezing temperatures in interior valleys Friday and Saturday nights, with frost or freeze alerts possible",
-    "Santa Ana winds returning to LA and Ventura Counties Saturday night into Sunday, expected to stay mostly below advisory levels"
+    "More wind advisories possible this afternoon and Saturday for the western Antelope Valley, I-5 corridor and Central Coast",
+    "Freezing temperatures in interior valleys tonight and Saturday night, with frost or freeze alerts possible",
+    "Santa Ana winds in LA and Ventura Counties Saturday night into Sunday morning, and again at times next week"
   ],
-  "confidence": "Forecasters expect few impacts for most of the area this weekend and are confident in a dry, warmer start to next week through at least Wednesday; rain chances beyond that look to be shrinking."
+  "confidence": "Forecasters sound confident in the cooler weekend and the warmer, mostly dry week ahead; the small rain chance for December 17–18 has been trending lower."
 }

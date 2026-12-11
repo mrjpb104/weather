@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "e415a075-ebd5-41d8-bc3b-db58f426af77",
-  "afd_issued": "2026-12-11T06:04:00Z",
-  "generated": "2026-12-11T08:25:33Z",
-  "headline": "Charlotte stays dry and turns briefly breezy Friday while the North Carolina mountains get snow and strong high-elevation gusts, then widespread rain arrives Sunday into Monday with a chance of strong thunderstorms Monday evening.",
+  "afd_id": "7322fb9b-a55d-4da2-a8df-f6d8a1f01002",
+  "afd_issued": "2026-12-11T11:48:00Z",
+  "generated": "2026-12-11T13:25:23Z",
+  "headline": "Charlotte stays dry and a bit breezy through Saturday while mountain snow and high-elevation winds wind down Friday, then widespread rain arrives Sunday into Monday with a chance of strong thunderstorms Monday evening.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around Charlotte and the rest of the area east of the mountains, Friday is dry with clouds clearing to mostly clear skies by late morning, and light gusty winds from late morning into the afternoon before easing in the evening. Friday night turns colder than earlier expected under clear, calm skies. In the mountains, snow showers along the North Carolina–Tennessee border end from south to north Friday morning, with only isolated flurries after early afternoon; totals reach 1 to 3 inches on lower peaks and ridges south of the French Broad Valley and 4 to 6 inches at the highest elevations of the Smokies, with 2 to 4 inches farther north. A Winter Weather Advisory covers the higher elevations of Graham and Swain counties until 1 PM Friday, and a Wind Advisory covers the high elevations of the northern Blue Ridge until 7 PM Friday, with gusts around 30 to 35 mph at Asheville."
+      "text": "Around Charlotte and the rest of the area east of the mountains, Friday is dry with mostly clear skies, and light gusty northwest winds from late morning into the afternoon that ease by evening. In the mountains, snow showers along the North Carolina–Tennessee border linger this morning and end from south to north, with no more than isolated flurries by early afternoon; storm totals reach 1 to 3 inches on lower peaks and ridges south of the French Broad Valley, 4 to 6 inches at the highest elevations of the Smokies, and 2 to 4 inches farther north, with only minor impacts below about 3,500 feet. A Winter Weather Advisory covers the higher elevations of Graham and Swain counties until 1 PM, and a Wind Advisory covers the high elevations of the northern Blue Ridge until 7 PM, where winds of 35 to 45 mph just above the peaks can mix down. Drier air moves in tonight."
     },
     {
       "title": "Short Term",
-      "text": "Saturday is dry. A storm forming near the Gulf Coast brings steady rain that starts sometime Sunday, likely Sunday afternoon around Charlotte, and continues through the day. Cool air trapped east of the mountains by the rain will keep Sunday's highs below normal."
+      "text": "Saturday and Saturday night are dry, and Sunday morning may be as well. A storm forming near the Gulf Coast brings steady rain that starts sometime Sunday, likely Sunday afternoon around Charlotte, and continues through the day. Cool air trapped east of the mountains by the rain will keep Sunday's highs below normal."
     },
     {
       "title": "Long Term",
-      "text": "A second storm moving in from the Ozarks keeps rain going into Monday, while the first low races northeast along the Carolina coast. If the trapped cool air breaks up Monday afternoon, as most guidance suggests, a narrow band of modest instability could form ahead of a cold front that crosses late Monday evening or Monday night; strong winds aloft could then support an organized storm system Monday evening, the kind that can be impactful even with little instability, though there is a lot of uncertainty and it is too soon to say. Some guidance shows a stripe of about 2 inches of rain somewhere in the area, but totals depend on the coastal storm's track and any flooding threat looks low-end at most."
+      "text": "On Monday, a second storm moving northeast from the Ozarks keeps rain going while the first low, by then near the Carolina coast, speeds off to the northeast. If the trapped cool air breaks up Monday afternoon, as most models suggest, a narrow band of modest instability could form ahead of a cold front that crosses late Monday evening or Monday night; strong winds aloft could then support an organized line of storms Monday evening, the kind that can be impactful even with little instability, though there is a lot of uncertainty and it is too soon to say. Some models show a stripe of about 2 inches of rain somewhere in the area, but totals depend on the coastal storm's track and any flooding threat looks low-end at most. The discussion does not detail the weather beyond Monday night."
     }
   ],
   "watch_for": [
     "Possible strong thunderstorms Monday evening as a cold front crosses the area",
     "Rain totals Sunday into Monday, with a stripe of around 2 inches possible depending on the coastal storm's track",
-    "High-elevation mountain snow and gusty winds through Friday afternoon"
+    "High-elevation mountain snow ending this afternoon and gusty Blue Ridge winds through this evening"
   ],
-  "confidence": "Confidence is good for Friday's mountain snow and winds and for a dry Saturday; models agree better on the Sunday–Monday storm, but confidence in its impacts, especially thunderstorms and rain totals, remains limited."
+  "confidence": "Confidence is good for the mountain snow and winds ending Friday and for a dry Saturday; models now agree much better on the Sunday–Monday storm, but confidence in its impacts, especially thunderstorms and rain totals, remains limited."
 }
