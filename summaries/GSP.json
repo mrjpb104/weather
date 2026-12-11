@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": null,
-  "afd_issued": "2026-12-11T00:27:00Z",
-  "generated": "2026-12-11T01:25:01Z",
-  "headline": "Charlotte stays dry and turns breezy Friday, with mountain snow and strong high-elevation gusts tonight, then widespread rain Sunday into Monday, possibly over 2 inches east of the mountains, with a growing chance of strong thunderstorms Monday.",
+  "afd_id": "e415a075-ebd5-41d8-bc3b-db58f426af77",
+  "afd_issued": "2026-12-11T06:04:00Z",
+  "generated": "2026-12-11T08:25:33Z",
+  "headline": "Charlotte stays dry and turns briefly breezy Friday while the North Carolina mountains get snow and strong high-elevation gusts, then widespread rain arrives Sunday into Monday with a chance of strong thunderstorms Monday evening.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Tonight is dry around Charlotte and the rest of the area east of the mountains, with some clouds developing late tonight before skies clear around daybreak; gusty winds pick up east of the mountains tonight, though the North Carolina Piedmont and foothills, including Charlotte, stay calmer until Friday morning. In the mountains, snow showers develop along the North Carolina–Tennessee border this evening and continue overnight, with quick bursts of 1 to 2 inches possible at high elevations. A Winter Weather Advisory covers Swain and Graham counties above 3,500 feet until 1 PM Friday, where 2.5 to 3.5 inches is expected on average and the highest peaks such as Kuwohi and Mt. Guyot could get 8 to 10 inches; lighter amounts are likely lower down in the border counties. Gusts of 40 to 45 mph develop above 3,500 feet overnight and may reach the valleys before dawn."
+      "text": "Around Charlotte and the rest of the area east of the mountains, Friday is dry with clouds clearing to mostly clear skies by late morning, and light gusty winds from late morning into the afternoon before easing in the evening. Friday night turns colder than earlier expected under clear, calm skies. In the mountains, snow showers along the North Carolina–Tennessee border end from south to north Friday morning, with only isolated flurries after early afternoon; totals reach 1 to 3 inches on lower peaks and ridges south of the French Broad Valley and 4 to 6 inches at the highest elevations of the Smokies, with 2 to 4 inches farther north. A Winter Weather Advisory covers the higher elevations of Graham and Swain counties until 1 PM Friday, and a Wind Advisory covers the high elevations of the northern Blue Ridge until 7 PM Friday, with gusts around 30 to 35 mph at Asheville."
     },
     {
       "title": "Short Term",
-      "text": "Friday is sunny and breezy, with gusts reaching Charlotte and the Piedmont by mid to late morning, mostly around 20 to 25 mph and strongest in the afternoon but likely staying under 30 mph, then easing Friday evening. Mountain snow tapers off from west to east Friday morning, though flurries could linger in the northern mountains into the afternoon; isolated peaks along the Tennessee border northeast of the French Broad could still total 3 to 5 inches. A Wind Advisory runs from 1 AM to 7 PM Friday for Avery County and elevations above 3,500 feet in Mitchell, Yancey, and Buncombe counties, where gusts could reach 45 to 50 mph, peaking early to mid-morning. Saturday looks dry, and rain develops Sunday afternoon and should be falling in most places by Sunday evening."
+      "text": "Saturday is dry. A storm forming near the Gulf Coast brings steady rain that starts sometime Sunday, likely Sunday afternoon around Charlotte, and continues through the day. Cool air trapped east of the mountains by the rain will keep Sunday's highs below normal."
     },
     {
       "title": "Long Term",
-      "text": "Two storm systems in quick succession bring widespread rain Sunday night into Monday, with over 2 inches likely in a stripe along and east of the Blue Ridge Escarpment, an area soaked by the last storm, though heavier storms near the coast could cut those totals. After a possible lull Monday morning, a cold front pushes through Monday afternoon or evening, and the setup looks more favorable for strong thunderstorms than the last event, so the timing will be key. The second system clears out Monday evening, followed by a brief chance of snow showers near the Tennessee border, then quiet weather with near-normal temperatures."
+      "text": "A second storm moving in from the Ozarks keeps rain going into Monday, while the first low races northeast along the Carolina coast. If the trapped cool air breaks up Monday afternoon, as most guidance suggests, a narrow band of modest instability could form ahead of a cold front that crosses late Monday evening or Monday night; strong winds aloft could then support an organized storm system Monday evening, the kind that can be impactful even with little instability, though there is a lot of uncertainty and it is too soon to say. Some guidance shows a stripe of about 2 inches of rain somewhere in the area, but totals depend on the coastal storm's track and any flooding threat looks low-end at most."
     }
   ],
   "watch_for": [
-    "Strong thunderstorm potential Monday afternoon or evening as a cold front crosses the area",
-    "Rain totals over 2 inches along and east of the Blue Ridge Escarpment Sunday night into Monday",
-    "High-elevation snow and 45 to 50 mph gusts in the North Carolina mountains tonight into Friday"
+    "Possible strong thunderstorms Monday evening as a cold front crosses the area",
+    "Rain totals Sunday into Monday, with a stripe of around 2 inches possible depending on the coastal storm's track",
+    "High-elevation mountain snow and gusty winds through Friday afternoon"
   ],
-  "confidence": "Confidence is good for tonight's mountain snow and Friday's winds, but limited for Sunday and Monday, where rain totals depend on the storm's track and the thunderstorm threat depends on timing."
+  "confidence": "Confidence is good for Friday's mountain snow and winds and for a dry Saturday; models agree better on the Sunday–Monday storm, but confidence in its impacts, especially thunderstorms and rain totals, remains limited."
 }
