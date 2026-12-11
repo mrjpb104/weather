@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "7442d28a-4164-4eb4-ae5f-f8a582c1ceb5",
-  "afd_issued": "2026-12-11T10:17:00Z",
-  "generated": "2026-12-11T11:24:35Z",
-  "headline": "A cooler weekend brings moderate to locally strong Santa Ana winds late Saturday night and Sunday, with northeast gusts of 45 to 65 mph along and below the mountains, before warmer, calmer weather returns Monday and Tuesday.",
+  "afd_id": "8a97ec9f-c34a-4518-addf-97b9f4fce328",
+  "afd_issued": "2026-12-11T19:26:00Z",
+  "generated": "2026-12-11T21:25:02Z",
+  "headline": "Moderate to locally strong Santa Ana winds arrive this weekend, strongest Saturday night into Sunday morning with gusts of 45 to 55 mph (up to 65 mph in passes and canyons) inland and near 35 mph reaching parts of the Orange and San Diego County coasts, followed by a dry, warmer-than-average week with chilly nights.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Stronger sea breezes from a low-pressure system passing inland to the north spread cooling inland on Friday, with highs from the coast to the coastal slopes of the mountains 5 to 10 degrees cooler than Thursday. Skies are clear, with mid-level clouds increasing from about 7 PM Friday evening. West to southwest winds on the desert slopes of the mountains and across the high desert pick up to 25 to 35 mph, locally 45 mph, Friday afternoon and early evening, then ease overnight."
+      "text": "A low-pressure system passing well to the north brings a brief cool-down, more clouds and stronger west winds on Friday, but conditions stay dry. Patchy low clouds were already returning to the coast late Friday morning, and low clouds around 3,000 to 3,500 feet are expected to spread across San Diego County after about 6 PM and cover much of the coast and western valleys overnight, breaking up by about 9 AM Saturday. West winds peak this afternoon and evening, gusting 40 to 50 mph in the mountains and locally up to 35 mph in the deserts."
     },
     {
       "title": "Short Term",
-      "text": "Saturday is cooler still, with highs in the low 60s in the inland valleys and the upper 60s to low 70s from the coast into the western valleys of San Diego County and on the Orange County coastal plain; the mountains and deserts drop as much as another 5 to 10 degrees, to the mid 30s to mid 50s in the mountains, low to mid 50s in the high desert and around 70 in the lower deserts. Offshore (Santa Ana) winds develop Saturday afternoon and evening and strengthen late Saturday night into Sunday, with northeast gusts of 45 to 65 mph along and below the coastal slopes of the mountains. Patchy frost is possible in wind-sheltered inland valleys late Saturday night, and the Riverside and San Diego County mountains and deserts cool another 5 degrees on Sunday."
+      "text": "Winds turn offshore Saturday: north winds start Saturday morning below the Cajon Pass into the Inland Empire and through the Santa Ana Mountains into inland Orange County, then northeast winds spread into the Riverside and San Diego County mountains, foothills and valleys Saturday evening. The strongest winds come Saturday night into Sunday morning, with gusts of 45 to 55 mph, up to 65 mph in and below wind-prone passes and canyons, and gusts near 35 mph reaching parts of the Orange and San Diego County coasts; Wind Advisories run from 7 AM Saturday (Inland Empire, inland Orange County, Santa Ana Mountains, San Bernardino Mountains) and 4 PM Saturday (Riverside and San Diego County mountains, San Diego County valleys, San Gorgonio Pass) until noon Monday. Winds ease a bit Monday but still gust 35 to 45 mph, locally 50 mph, so high-profile vehicles should take care on I-10, I-210 and I-8 and loose outdoor items should be secured. Weekend highs are near to slightly below normal inland and above average at the coast, warming to above average everywhere Monday; Monday morning is the coldest, with a 40 to 70 percent chance of lows below 38 degrees in parts of the Inland Empire and the eastern San Diego County valleys and a 20 to 70 percent chance in parts of the low deserts (best near Thermal and east of Borrego Springs)."
     },
     {
       "title": "Long Term",
-      "text": "Winds weaken early next week as high pressure builds over the West, though patchy frost is again possible in sheltered inland valleys late Sunday night. Monday warms by as much as 10 degrees in the mountains, with a few more degrees of warming Tuesday, when coast and valley highs are mostly in the 70s (5 to 10 degrees above average), the mountains in the mid 40s to mid 60s, the high desert in the mid 50s to low 60s and the lower deserts in the low to mid 70s. Little change on Wednesday, then cooling begins spreading inland on Thursday."
+      "text": "Winds weaken Monday afternoon into Tuesday, though light offshore breezes continue into Wednesday. High pressure keeps days dry and warmer than average for much of next week, while nights stay cool, especially where winds are calm; lows slowly warm from Tuesday on, but the usual cold spots may stay in the 30s through at least Thursday. By late next week computer models disagree: about 41 percent of scenarios keep high pressure and dry weather over the West Coast, 21 percent bring a low-pressure system into Northern California, 20 percent bring one into Central California, and 18 percent show a more neutral west-to-east flow."
     }
   ],
-  "coast": "A long-period northwest swell (3 feet at 17 to 18 seconds) keeps surf elevated at 3 to 5 feet with sets to 6 feet on Friday, then surf eases on Saturday. Northwest winds gusting 25 to 30 knots (about 30 to 35 mph) over the outer coastal waters Friday afternoon and evening, plus steep, choppy seas, make conditions hazardous for small boats through Saturday morning; a Small Craft Advisory runs from 7 AM to midnight Friday for the waters 10 to 60 nautical miles out from San Mateo Point to the Mexican border, including San Clemente Island. Otherwise no hazardous marine conditions are expected through next Tuesday.",
+  "coast": "A long-period northwest swell (3 feet at 17 to 18 seconds) keeps surf elevated at 3 to 5 feet with sets to 6 feet on Friday, then surf eases on Saturday. Northwest winds gusting 25 to 30 knots (about 30 to 35 mph) and steep, choppy seas make the outer coastal waters hazardous for small boats through Friday night, under a Small Craft Advisory until midnight for waters 10 to 60 nautical miles out from San Mateo Point to the Mexican border, including San Clemente Island. Offshore winds pick up over the water Saturday night and continue through Sunday with some gusts over 20 knots (about 23 mph); otherwise no hazardous marine conditions are expected through Tuesday.",
   "watch_for": [
-    "Santa Ana winds late Saturday night and Sunday: northeast gusts of 45 to 65 mph along and below the coastal slopes of the mountains",
-    "Patchy frost in wind-sheltered inland valleys late Saturday night and late Sunday night",
-    "Gusty west winds of 25 to 35 mph, locally 45 mph, on the desert slopes and high desert Friday afternoon and early evening"
+    "Santa Ana winds Saturday night into Sunday morning: gusts 45 to 55 mph inland, up to 65 mph in passes and canyons, near 35 mph on parts of the coast",
+    "Cold Monday morning: 40 to 70 percent chance of lows below 38 degrees in parts of the Inland Empire and eastern San Diego County valleys",
+    "Late next week: models split between continued dry high pressure (41 percent) and a low-pressure system moving into Northern or Central California"
   ],
-  "confidence": "The discussion gives no explicit confidence figures; it states the weekend cooling, the Saturday night–Sunday Santa Ana winds and the Monday–Tuesday warm-up without notable hedging, with less detail on Wednesday and Thursday."
+  "confidence": "Confidence is good in dry weather and weekend Santa Ana winds (which have trended stronger since yesterday) and in a warm, dry first half of next week, but low for late next week, when computer models show several different patterns."
 }

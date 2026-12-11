@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "2a2edd53-fa14-45d5-9ed3-e8b960fadfce",
-  "afd_issued": "2026-12-11T11:29:00Z",
-  "generated": "2026-12-11T13:25:23Z",
-  "headline": "A dry, sunny weekend around New York City gives way to a strong, windy rainstorm on Monday, with 1 to 2.5 inches of rain and gusts of 35 to 50 mph possible.",
+  "afd_id": "9ecebf24-a3b2-4ec8-8496-5ba52b80aeae",
+  "afd_issued": "2026-12-11T19:46:00Z",
+  "generated": "2026-12-11T21:25:02Z",
+  "headline": "The weekend stays dry, but a storm Monday into Monday night is likely to bring 1 to 2 inches of rain and potentially strong, gusty winds, especially on Long Island and coastal Connecticut.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Friday stays dry around New York City as a storm passes well offshore to the southeast; at most a few sprinkles are possible this morning. North winds of 10 to 15 mph turn northwest this afternoon, with occasional gusts around 20 to 25 mph from this afternoon into Saturday morning. Skies stay mostly clear tonight."
+      "text": "Low pressure passes well offshore toward the Canadian Maritimes while high pressure starts building in, keeping Friday afternoon and night dry apart from perhaps a stray sprinkle. Northwest winds around 10 to 15 mph pick up a bit tonight around New York City, with occasional gusts near 20 to 25 mph."
     },
     {
       "title": "Short Term",
-      "text": "High pressure takes over for the weekend, bringing sunny, dry weather both days. Saturday is near normal for mid-December, with northwest gusts of 15 to 20 mph mainly early, and Sunday is slightly warmer than normal with possible southerly gusts of 15 to 20 mph in the afternoon. Saturday night looks clear and calm, so it should cool off efficiently, especially away from the city."
+      "text": "Saturday is dry with highs in the mid to upper 40s and gusts fading through the day. Sunday stays dry and milder, with highs in the low to mid 50s as southerly winds develop, gusting 15 to 20 knots (about 17 to 23 mph) in the afternoon and early evening. Monday turns stormy as low pressure tracks north from the Gulf Coast through the Ohio Valley: rain develops, mainly in the afternoon, with southeast gusts of 25 to 35 knots (about 30 to 40 mph) by afternoon; Monday evening and night bring the heaviest rain, most likely 1 to 2 inches in total, and a band of 70 to 80 mph winds about 1,500 feet up that can bring strong gusts down to the ground, especially on Long Island and coastal Connecticut. Wind advisories or warnings are possible, though timing, strength and coverage are still uncertain, and because the storm moves quickly, significant flooding is not expected beyond typical nuisance flooding of low spots."
     },
     {
       "title": "Long Term",
-      "text": "A stronger storm is likely to hit Monday, fed by a fast stream of very moist air from the south and southwest; moisture levels may be above the highest typically seen for this time of year. Expect rain through much of Monday, possibly with an embedded thunderstorm, and southeast winds of 20 to 30 mph turning southerly Monday night, with gusts of 35 to 45 mph and locally near 50 mph along the coast; wind advisories or warnings look possible, with winds of 75 to 85 mph just a couple thousand feet up offshore. Rain totals look like a widespread 1 to 1.5 inches in one set of models and 1.5 to 2.5 inches in the blended forecast, falling over a long stretch with heavier bursts embedded. Winds turn westerly and ease Tuesday, with lingering chances of rain."
+      "text": "A cold front moves through Tuesday, with a chance of showers mainly during the day and early evening and southwest gusts of 20 to 25 knots (about 25 to 30 mph). Winds then turn west and northwest, bringing in colder air. Wednesday looks mainly dry with west gusts around 25 knots (about 30 mph), diminishing Wednesday night; the discussion gives no details beyond that."
     }
   ],
-  "coast": "A coastal flood statement is in effect for the south shore of Long Island, where the recent new moon and today's offshore storm may push water levels close to minor coastal flooding levels during the late-morning to early-afternoon high tide today only. On the ocean waters out to 20 nautical miles, a Small Craft Advisory runs from 6 PM tonight to 1 PM Saturday for marginal gusts around 29 mph and seas of 5 to 6 feet. Monday night's storm could bring storm-force gusts (55 mph or more) on the ocean, gale- to storm-force gusts on the bays, harbors and Long Island Sound, and seas possibly reaching 20 feet.",
+  "coast": "A Small Craft Advisory is in effect from 6 PM Friday to 1 PM Saturday for the ocean waters out to 20 nautical miles, with northwest gusts around 25 knots (about 30 mph) and seas of 5 to 6 feet; conditions then stay below advisory levels on all waters through Sunday night. Starting late Monday, gale-force winds are increasingly likely on all waters, with storm-force winds possible on the ocean, and marine watches will likely be issued closer to the event. Ocean seas could exceed 15 to 20 feet Monday night into Tuesday, with waves near 5 feet on New York Harbor and Long Island Sound, and small-craft conditions likely lasting on most waters into at least Tuesday afternoon.",
   "watch_for": [
-    "Monday's storm: possible wind advisories or warnings, with gusts of 35 to 50 mph, strongest along the coast",
-    "Rain totals Monday, ranging from 1 to 1.5 inches up to 1.5 to 2.5 inches depending on how slowly the storm moves",
-    "Minor coastal flooding possible on Long Island's south shore at today's late-morning high tide"
+    "Possible wind advisories or warnings for Monday evening and night, especially Long Island and coastal Connecticut",
+    "Heavy rain Monday evening (1 to 2 inches most likely) with possible nuisance flooding of low-lying spots",
+    "Gale to storm-force winds and seas over 15 feet on the ocean Monday night into Tuesday"
   ],
-  "confidence": "Forecasters are confident in a dry Friday and a sunny weekend; Monday's storm is still five days out, so details of wind and rain totals remain uncertain even though the overall picture has held steady."
+  "confidence": "Confidence is high in a dry weekend; it is fairly high that Monday's storm brings rain and strong winds, but the timing, strength and coverage of the strongest gusts are still uncertain."
 }
