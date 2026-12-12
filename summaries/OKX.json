@@ -1,18 +1,18 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "f654e315-3982-43ff-907f-028271fac01d",
-  "afd_issued": "2026-12-12T11:41:00Z",
-  "generated": "2026-12-12T13:24:50Z",
+  "afd_id": "b8ae01d0-510e-49f3-8cb1-f842c68f9158",
+  "afd_issued": "2026-12-12T14:34:00Z",
+  "generated": "2026-12-12T15:24:58Z",
   "headline": "The weekend stays dry and turns mild, then a strong storm brings 0.75 to 1.50 inches of rain (locally near 2 inches) and gusty south winds Monday evening into Monday night, with a 40 to 70 percent chance of advisory-level gusts east of New York City and possible record warmth Monday and Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Saturday is dry as high pressure builds in, with northwest winds gusting up to about 20 mph this morning (occasionally 25 mph or so around the NYC airports until about 10 AM) before easing this afternoon. Highs reach the 40s, near 50 at the coast. Tonight is clear with light winds, and lows fall into the 20s and 30s, near normal, but 35 to 40 degrees across the New York City metro."
+      "text": "Saturday is dry as high pressure builds in, with northwest winds gusting up to about 20 mph this morning (occasionally 25 to 30 mph around the NYC airports until about noon) before easing this afternoon. Highs reach the 40s, closing in on 50 at the coast. Tonight is clear with light winds, and lows fall into the 20s and 30s, near normal, but 35 to 40 degrees across the New York City metro."
     },
     {
       "title": "Short Term",
-      "text": "Sunday turns milder as southerly winds return, with highs in the lower to mid 50s, about 10 degrees above normal, and south breezes gusting near 20 mph in the afternoon. Rain chances climb through Monday, with the heaviest rain Monday evening and the first half of Monday night: 0.75 to 1.50 inches region-wide, locally up to about 2 inches, most in southern Connecticut, northeast New Jersey and the Lower Hudson Valley. A band of very strong winds just above the ground passes over New York City, Long Island and coastal Connecticut Monday night, giving a 40 to 70 percent chance of Wind Advisory-level gusts east of the city for about 6 hours (highest on the immediate and south-facing shores), southeast gusts of 30 to 40 mph, occasionally up to about 45 mph, at the NYC airports, and a much smaller chance of 58 mph-plus gusts, most likely on Long Island's East End forks; how much of that wind reaches the ground is uncertain. Highs Monday and Tuesday, and lows Monday night, could approach or break records (Central Park's record highs are 67 for December 14 and 68 for December 15); the heaviest rain moves east early Tuesday morning, but showers linger through Tuesday."
+      "text": "Sunday turns milder as southerly winds return, with highs in the lower to mid 50s, about 10 degrees above normal, and south breezes gusting near 20 mph in the afternoon and early evening. Rain chances climb through Monday, with the best chance Monday evening and the first half of Monday night: 0.75 to 1.50 inches region-wide, locally up to about 2 inches, most in southern Connecticut, northeast New Jersey and the Lower Hudson Valley, where the hills squeeze out extra rain. A band of very strong winds (70 to 90 mph) a few thousand feet up passes over New York City, Long Island and coastal Connecticut Monday night, giving a 40 to 70 percent chance of Wind Advisory-level gusts east of the city for about 6 hours (highest on the immediate and south-facing shores), southeast gusts of about 30 to 40 mph, occasionally near 45 mph, at the NYC airports, and a much smaller chance of 58 mph-plus gusts, most likely on Long Island's East End forks; how much of that wind mixes down to the ground is uncertain. Highs Monday and Tuesday, and lows Monday night, could approach or break records (Central Park's record highs are 67 for December 14 and 68 for December 15); the heaviest rain moves east early Tuesday morning, but showers linger through Tuesday with southwest gusts of 25 to 30 mph."
     },
     {
       "title": "Long Term",
@@ -25,5 +25,5 @@
     "Heavy rain Monday night: 0.75 to 1.50 inches, locally near 2 inches in southern Connecticut, northeast New Jersey and the Lower Hudson Valley",
     "Possible record warm highs Monday and Tuesday and record warm lows Monday night"
   ],
-  "confidence": "Confidence is high in the dry, mild weekend and in Monday night's rain amounts, which have changed little, but lower on how strong the winds get at ground level Monday night."
+  "confidence": "Confidence is high in the dry, mild weekend and in Monday night's rain amounts, which have changed little from the prior forecast, but lower on how strong the winds get at ground level Monday night and how much of the warmth reaches the surface."
 }
