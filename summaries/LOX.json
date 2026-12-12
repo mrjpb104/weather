@@ -1,14 +1,14 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "07eebc53-fc85-4bd1-9353-4608ddd838e2",
-  "afd_issued": "2026-12-11T21:02:00Z",
-  "generated": "2026-12-11T22:24:42Z",
+  "afd_id": "0673f5b5-1774-4bbb-b2bf-0a6b2676ee5d",
+  "afd_issued": "2026-12-12T00:09:00Z",
+  "generated": "2026-12-12T01:24:38Z",
   "headline": "Strong winds are the main story: north winds gusting over 50 mph in the Santa Barbara mountains through early Saturday, then Santa Ana winds Saturday night into Sunday across LA and Ventura Counties with gusts of 60 mph or more in the San Gabriel Mountains, before a dry warm-up into the mid 70s next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Winds are already stronger than computer models predicted, and north winds peak this Friday afternoon and evening, with gusts over 50 mph in the Santa Barbara mountains and possibly as high as 50 mph near the coast; wind advisories and high wind warnings run through early Saturday. Around Glendale and the rest of the LA basin it stays dry, with occasional north gusts of about 17 to 23 mph possible near Burbank and Van Nuys between about 4 and 9 PM and at LAX and Santa Monica at times tonight. Incoming colder air keeps highs mostly in the 60s, and humidity is very low, mostly in the teens and 20s."
+      "text": "Winds are running stronger than computer models predicted, and north winds peak this Friday evening, with gusts over 50 mph in the Santa Barbara mountains and possibly as high as 50 mph near the coast; wind advisories and a High Wind Warning run through early Saturday (the warning until 8 AM). Around Glendale and the rest of the LA basin, skies stay completely clear tonight, with north wind gusts of about 17 to 23 mph possible at times near Burbank between about 5 PM and midnight and steady north breezes near 11 mph at LAX from about 6 PM to midnight. Incoming colder air keeps temperatures on the cool side, and humidity is very low, mostly in the teens and 20s."
     },
     {
       "title": "Short Term",
@@ -16,7 +16,7 @@
     },
     {
       "title": "Long Term",
-      "text": "Dry, mild weather continues Tuesday through Friday with a warming trend as high pressure builds and winds blow offshore. Highs on the coasts and in the valleys, including the Glendale area, reach the mid 70s Tuesday and Wednesday, several degrees above normal, and stay about 3 to 6 degrees above normal for the rest of the week. Rain chances next week keep dropping and are now below 15%, and moderate offshore winds may return around midweek."
+      "text": "Dry, mild weather continues Tuesday through Friday with a warming trend as high pressure builds and winds blow offshore. Highs on the coasts and in the valleys, including the Glendale area, reach the mid 70s Tuesday and Wednesday, several degrees above normal, and most scenarios keep highs about 3 to 6 degrees above normal through the week. Rain chances next week keep dropping and are now below 15%, and moderate offshore winds may return around midweek."
     }
   ],
   "coast": "High Surf Advisories are in effect until 9 AM Saturday for one stretch of coast and until 9 PM Saturday for another. On the outer waters, gale-force winds (39 mph or more) are expected through tonight, with Gale Warnings until 9 PM Friday for one zone and until 9 AM Saturday for others, and advisory-level winds and seas continue through Sunday. North of Point Sal, advisory-level winds and seas are likely through Saturday night, with a 30–40% chance of advisory-level northeast winds Sunday. South of Point Conception, advisory-level northwest winds and short, choppy seas affect the western waters through tonight, with a 20% chance of gales in the western half of the Santa Barbara Channel; Saturday is calmer. Saturday night through Sunday afternoon, advisory-level northeast winds are highly likely from Ventura to Malibu, and northeast winds of about 17 to 29 mph with gusts near 35 mph are expected through the San Pedro Channel, likely reaching Catalina Island including Avalon and Two Harbors, with very rough seas; there is a 30–50% chance of gale-force gusts, best from Ventura to Malibu, so Gale Warnings may be needed. Winds and seas drop below advisory levels Monday and Tuesday.",
@@ -25,5 +25,5 @@
     "Very low humidity (teens and 20s) combined with the gusty winds this weekend",
     "Possible return of moderate offshore winds around midweek next week"
   ],
-  "confidence": "Forecasters have raised wind expectations because winds are running stronger than models predicted, and they are confident in dry weather and above-normal warmth next week, with rain chances continuing to trend lower."
+  "confidence": "Forecasters have raised wind expectations because winds are running stronger than models predicted, and they are highly confident in clear skies tonight and confident in dry weather and above-normal warmth next week, with rain chances continuing to trend lower."
 }

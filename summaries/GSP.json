@@ -1,22 +1,22 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "ce53770e-ceaf-451b-9c17-e2d15eafb554",
-  "afd_issued": "2026-12-11T18:25:00Z",
-  "generated": "2026-12-11T20:25:00Z",
-  "headline": "Charlotte stays sunny and dry through Saturday after a cold Friday night, then widespread rain moves in Sunday afternoon into Monday with a chance of a few thunderstorms Monday afternoon and evening, followed by a cool, dry week.",
+  "afd_id": "0bb2d81f-7a6d-4af0-a8bb-257f23bf5c18",
+  "afd_issued": "2026-12-11T23:48:00Z",
+  "generated": "2026-12-12T01:24:38Z",
+  "headline": "Charlotte stays dry through Saturday after a cold, clear Friday night, then widespread rain moves in Sunday afternoon into Monday with a chance of a few thunderstorms Monday afternoon and evening, followed by a cool, dry week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around Charlotte, the rest of Friday afternoon is dry and clear with west-northwest winds around 10 mph and gusts near 20 mph, which go light to calm tonight. Mountain winds have been weaker than expected and will keep easing, so the high-elevation Wind Advisory that was set to run until 7 PM has been cancelled. Under clear skies and calm air, Friday night will be cold, with lows almost 10 degrees below normal across the area."
+      "text": "Around Charlotte and across the region, cool, dry high pressure keeps skies clear Friday night as the upper-level system that brought the recent chill moves quickly off the East Coast. Winds go calm overnight, and with clear skies and still air, lows will be almost 10 degrees below normal."
     },
     {
       "title": "Short Term",
-      "text": "Saturday brings full sun, a few high clouds in the afternoon, and highs back near normal. Saturday night and at least Sunday morning stay dry, but moisture from the Gulf of Mexico streams in ahead of a strong storm system, and rain becomes likely to near-certain across most of the area by Sunday evening (around 7 PM) and continues into Monday. Cool air trapped east of the mountains should keep the rain from falling very hard Sunday night into Monday morning, and the odds of storm totals above 2 inches are low, essentially limited to the southern Blue Ridge escarpment and southeast-facing mountain slopes. On Monday that trapped cool air should break up during the day, and as a cold front sweeps through Monday afternoon and evening, scattered thunderstorms are possible, with strong winds aloft allowing a low-end chance of a severe storm."
+      "text": "Saturday starts sunny, then clouds increase in the afternoon while light south-southeast winds of about 3 to 9 mph pick up from mid-morning on, and highs rebound to near normal. It stays dry through Sunday morning, but moisture from the Gulf of Mexico streams in ahead of a strong storm system, and rain moves in Sunday afternoon, becoming likely to near-certain across most of the area by Sunday evening (around 7 PM) and continuing into late Monday. Cool air trapped east of the mountains should keep the rain from falling very hard Sunday night into Monday morning, and the odds of storm totals above 2 inches are low, essentially limited to the southern Blue Ridge escarpment and southeast-facing mountain slopes. On Monday that trapped cool air should break up during the day, and as a cold front sweeps through Monday afternoon and evening, scattered thunderstorms are possible, with strong winds aloft allowing a low-end chance of a severe storm."
     },
     {
       "title": "Long Term",
-      "text": "Behind the front, another round of snow showers is likely in the mountains Monday night through Tuesday, though conditions do not favor significant accumulation. Elsewhere, including Charlotte, skies dry out and improve Monday night and especially Tuesday. A large dip in the jet stream settles over the East for the rest of next week, bringing cool, dry high pressure and mostly below-normal temperatures from Tuesday onward."
+      "text": "Behind the front, another round of snow showers is likely in the mountains Monday night through Tuesday, though conditions do not favor significant accumulation. Elsewhere, including Charlotte, drier weather returns Tuesday. A large dip in the jet stream settles over the East for the rest of next week, bringing cool, dry high pressure and mostly below-normal temperatures from Tuesday onward."
     }
   ],
   "watch_for": [
