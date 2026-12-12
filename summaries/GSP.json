@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "9173b849-d974-42fd-bbf9-2ec9b4cdc0fe",
-  "afd_issued": "2026-12-12T11:38:00Z",
-  "generated": "2026-12-12T13:24:50Z",
-  "headline": "Charlotte stays dry Saturday, then widespread rain of about 1 to 2 inches arrives Sunday afternoon and lasts into Monday, with a chance of thunderstorms Monday evening before a cool, dry week.",
+  "afd_id": "573a0033-9604-41d6-94d9-3a3ce6f645e7",
+  "afd_issued": "2026-12-12T19:03:00Z",
+  "generated": "2026-12-12T20:25:00Z",
+  "headline": "Charlotte stays dry through Saturday night, then widespread rain of about 1.5 to 2 inches arrives Sunday afternoon and peaks Sunday night into early Monday, with a chance of thunderstorms (possibly strong) along a cold front Monday evening before a colder pattern sets in Wednesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Saturday stays dry around Charlotte and across the region, with mostly clear skies this morning and high, thin clouds spreading in from the west during the afternoon. Winds are calm to light this morning, picking up from the south or southeast at about 5 to 9 mph by late morning or early afternoon, then going calm again Saturday evening. Saturday night stays dry, though moisture starts flowing in ahead of the next storm."
+      "text": "Saturday stays dry around Charlotte and across the region, with thicker high clouds spreading in from the west this afternoon and continuing into tonight. Light south to southeast winds this afternoon go calm or nearly calm this evening. Some low clouds could form overnight or early Sunday morning, but confidence in that is low."
     },
     {
       "title": "Short Term",
-      "text": "Rain begins sometime during the day Sunday, most likely in the afternoon around Charlotte, and continues Sunday night into the first part of Monday as a weak low-pressure system crosses Florida and tracks up the Carolina coast, well to the east. Forecasters are growing more confident in 1 to 2 inches of rain across most of the area, with higher totals along the Blue Ridge Escarpment where southeast winds push moist air up the slopes; storms near the coast could cut off some of the moisture and keep totals lower. A shallow layer of cool air trapped east of the mountains should break down Monday afternoon as a second storm system approaches from the west, and thunderstorms could develop Monday evening ahead of its cold front. Only a little storm fuel is expected (though a bit more than earlier forecasts showed), but very strong winds aloft mean a storm or two could turn strong if the ingredients line up, and forecasters are watching this closely."
+      "text": "Low clouds thicken Sunday afternoon and light rain likely starts in Charlotte around 3 to 6 PM, turning steady Sunday evening, while a weak wedge of cool air near the ground turns Piedmont winds light northeasterly. Most of the rain falls from late Sunday evening through early Monday morning as a low-pressure system tracks north from the Gulf Coast toward the Ohio Valley, with a few rumbles of thunder possible Sunday night; rainfall totals have ticked up to 1.5 to 2 inches across most of the Piedmont and along the Blue Ridge Escarpment, and locally 2 to 2.5 inches on its south-facing slopes, though heavy rain along the Carolina coast could rob some of the moisture. Rain tapers to scattered showers by midday Monday, then a faster-moving cold front Monday evening (or possibly overnight Monday night) will likely bring at least a few thunderstorms, and strong winds aloft give a small chance of severe storms, though confidence is low. Tuesday into Tuesday night a brief period of mountain snow showers is possible with little to no accumulation, while lower elevations should dry out."
     },
     {
       "title": "Long Term",
-      "text": "Behind the cold front, snow showers may redevelop along the North Carolina–Tennessee border Monday night, but temperatures look borderline for accumulating snow and the snow may end sooner than usual going into Tuesday. Elsewhere, including Charlotte, dry weather returns Tuesday. A seasonably cool, dry air mass then settles in for the rest of the week."
+      "text": "Below-normal temperatures arrive Wednesday and last through the rest of the week. Another strong storm system crosses the Southern Appalachians Thursday into Friday, and two models now push showers farther south into northern Georgia and the Upstate Thursday afternoon or evening, with any snow expected to stay above about 3,500 feet. Snow showers then favor the mountains near the Tennessee border Thursday night into Friday, where some minor accumulations are possible."
     }
   ],
   "watch_for": [
-    "Rain totals Sunday into Monday: 1 to 2 inches for most areas, more along the Blue Ridge Escarpment",
-    "Possible strong thunderstorms Monday evening with strong winds aloft; confidence is moderate",
-    "Mountain snow showers along the NC–TN border Monday night, with borderline temperatures for accumulation"
+    "Rain totals of 1.5 to 2 inches (locally 2 to 2.5 inches on the escarpment), heaviest late Sunday evening into early Monday",
+    "Thunderstorms along the cold front Monday evening or Monday night, with a small, low-confidence chance of severe weather",
+    "Possible minor mountain snow near the Tennessee border Thursday night into Friday"
   ],
-  "confidence": "Forecasters are confident in dry weather Saturday and the Sunday rain, increasingly confident in 1 to 2 inch totals, only moderately confident in Monday evening thunderstorms, and expect dry, cool weather from Tuesday on."
+  "confidence": "Confidence is high in a dry Saturday and widespread rain Sunday night into Monday, about 50-50 on exactly when rain and low clouds reach Charlotte Sunday, low on the timing, location and strength of Monday evening's thunderstorms, and moderate on the cold, showery pattern late in the week."
 }
