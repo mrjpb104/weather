@@ -1,14 +1,14 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "c4c27aaf-d942-4308-9d98-d84b737c839a",
-  "afd_issued": "2026-12-12T13:39:00Z",
-  "generated": "2026-12-12T14:24:51Z",
-  "headline": "A moderate to strong Santa Ana wind event hits LA and Ventura Counties from this evening into Sunday afternoon, with gusts of 60 mph or more possible in the San Gabriel Mountains, before a mostly dry, slightly warmer-than-normal week ahead.",
+  "afd_id": "bc27f744-2612-4437-9c4f-934b03af517f",
+  "afd_issued": "2026-12-12T17:54:00Z",
+  "generated": "2026-12-12T18:25:28Z",
+  "headline": "A moderate to strong Santa Ana wind event ramps up quickly tonight into Sunday across LA and Ventura Counties, with damaging 60 to 70 mph gusts in the San Gabriel, Santa Susana and Santa Monica Mountains and 35 to 50 mph gusts in passes, canyons and some coastal areas, before a dry, slightly warmer-than-normal week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Saturday is cool and sunny, with highs mostly in the upper 60s to low 70s in the coasts and valleys south of Point Conception, including the Glendale area, and another very cool day in the upper 50s to low 60s on the Central Coast; a small chance of snow showers lingers this morning in the northern Ventura County mountains. North winds continue today over the higher terrain, the Santa Ynez Mountains and the Central Coast, with a High Wind Warning in some areas until 8 AM, a Wind Advisory in others until 10 AM, and a Freeze Warning for one inland area until 8 AM. This evening the winds swing around to the northeast as a moderate to strong Santa Ana event begins, hitting the usual spots: the San Fernando and Santa Clarita Valleys, the Santa Monica Mountains, and the coast and valleys of Ventura County. A Wind Advisory runs from 7 PM tonight to 9 AM Sunday for parts of LA and Ventura Counties and a High Wind Warning from 8 PM tonight to 2 PM Sunday for others, with the San Gabriel Mountains possibly gusting to 60 mph or locally higher."
+      "text": "Saturday is cool and sunny, with highs mostly in the upper 60s to low 70s in the coasts and valleys south of Point Conception, including the Glendale area, and upper 50s to low 60s on the Central Coast; winds have eased this morning, and a small chance of snow showers lingers this morning in the northern Ventura County mountains. Santa Ana winds increase rapidly tonight: a High Wind Warning from 8 PM tonight to 2 PM Sunday covers the San Gabriel, Santa Susana and Santa Monica Mountains with damaging gusts of 60 to 70 mph, and a Wind Advisory from 7 PM tonight to 9 AM Sunday covers the usual northeast-wind passes and canyons of LA and Ventura Counties, including the San Fernando and Santa Clarita Valleys and some coastal areas, with gusts of 35 to 50 mph. Recent heavy rain has greatly cut the fire danger, but the wet soil raises the risk of downed trees tonight into Sunday; the Santa Lucia Mountains and foothills in San Luis Obispo County may also need a Wind Advisory, and sheltered spots could see frost or a freeze late tonight."
     },
     {
       "title": "Short Term",
@@ -19,11 +19,11 @@
       "text": "Temperatures keep climbing through Wednesday under high pressure, likely with weak offshore breezes, and little in the way of weather impacts is expected Tuesday through Friday. Highs on the coasts and in the valleys, including the Glendale area, mostly reach the upper 60s to mid 70s, a few degrees above normal. Rain chances next week are around 15 percent, and any rain would be light; most computer models keep it dry through at least December 21."
     }
   ],
-  "coast": "High Surf Advisories run until 9 AM Saturday for one stretch of coast and until 9 PM Saturday for others. On the outer waters, a Gale Warning (winds of 39 mph or more) runs until 9 AM Saturday and Small Craft Advisories continue for parts of the waters until 3 PM or 9 PM Saturday, with advisory-level winds and seas lasting into Sunday morning; from Sunday afternoon through Wednesday there is a 20 to 30 percent chance of advisory-level winds. North of Point Sal, there is a 60 to 80 percent chance of advisory-level north winds and seas through Saturday and a 50 to 70 percent chance of advisory-level northeast winds Saturday night through Monday, then calmer Tuesday and Wednesday. South of Point Conception, it stays below advisory levels through Saturday evening, but Saturday night through Sunday advisory-level northeast winds are highly likely from Ventura south to Santa Monica and across the San Pedro Channel to Catalina Island (especially Avalon Harbor and Two Harbors), with potentially rough, choppy seas and a 30 to 50 percent chance of gale-force winds from Point Mugu to Malibu Sunday morning; conditions calm Sunday night through Wednesday.",
+  "coast": "A large northwest swell keeps high surf on the Central Coast through this evening, with 8 to 12 foot breakers and a High Surf Advisory until 9 PM Saturday. On the outer waters, a Gale Warning (winds of 39 mph or more) for the southern waters runs until 3 PM Saturday and a Small Craft Advisory until 3 PM Sunday, with advisory-level winds and seas lasting into Sunday morning and a 20 to 30 percent chance of advisory-level winds from Sunday afternoon through Wednesday. North of Point Sal, there is a 60 to 80 percent chance of advisory-level winds or seas through Sunday afternoon, then calmer Sunday night through Wednesday. South of Point Conception, it stays below advisory levels through this evening, but tonight through Sunday advisory-level northeast winds are highly likely from Ventura south to Santa Monica and across the San Pedro Channel to Catalina Island (especially Avalon Harbor and Two Harbors), with potentially rough, choppy seas and a 30 to 50 percent chance of gale-force winds from Point Mugu to Malibu Sunday morning; conditions calm Sunday night through Wednesday.",
   "watch_for": [
-    "Santa Ana winds this evening through Sunday afternoon: Wind Advisory 7 PM Saturday to 9 AM Sunday, High Wind Warning 8 PM Saturday to 2 PM Sunday, gusts to 60 mph or more in the San Gabriel Mountains",
-    "Very dry air combined with gusty winds on Sunday",
+    "Santa Ana winds tonight through Sunday: High Wind Warning 8 PM Saturday to 2 PM Sunday (60 to 70 mph gusts in the mountains), Wind Advisory 7 PM Saturday to 9 AM Sunday (35 to 50 mph gusts)",
+    "Downed trees on rain-soaked ground, and possible frost or freeze in sheltered spots late tonight",
     "A small (about 15 percent) chance of light rain next week, though most models stay dry through December 21"
   ],
-  "confidence": "Forecasters have issued warnings and advisories for the Saturday night–Sunday Santa Ana wind event and expect plenty of sunshine this weekend; for next week, most models agree on dry, slightly warmer-than-normal weather."
+  "confidence": "Forecasters say the latest guidance is on track for the Saturday night–Sunday Santa Ana wind event and have high confidence in clear skies this weekend; for next week, most models agree on dry, slightly warmer-than-normal weather."
 }
