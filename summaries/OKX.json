@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "8101041f-4ffb-4349-8237-8456e753f0da",
-  "afd_issued": "2026-12-12T07:54:00Z",
-  "generated": "2026-12-12T09:26:05Z",
-  "headline": "The weekend stays dry and turns mild, then a strong storm brings 0.75 to 1.50 inches of rain (locally near 2 inches) and gusty south winds Monday afternoon into Monday night, with a 40 to 70 percent chance of advisory-level gusts east of New York City and possible record warmth Monday and Tuesday.",
+  "afd_id": "f654e315-3982-43ff-907f-028271fac01d",
+  "afd_issued": "2026-12-12T11:41:00Z",
+  "generated": "2026-12-12T13:24:50Z",
+  "headline": "The weekend stays dry and turns mild, then a strong storm brings 0.75 to 1.50 inches of rain (locally near 2 inches) and gusty south winds Monday evening into Monday night, with a 40 to 70 percent chance of advisory-level gusts east of New York City and possible record warmth Monday and Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Saturday is dry as high pressure builds in, with northwest winds gusting up to 20 mph this morning before easing this afternoon. Highs reach the 40s, near 50 at the coast. Tonight is clear with light winds, and lows fall into the 20s and 30s, but 35 to 40 degrees across the New York City metro."
+      "text": "Saturday is dry as high pressure builds in, with northwest winds gusting up to about 20 mph this morning (occasionally 25 mph or so around the NYC airports until about 10 AM) before easing this afternoon. Highs reach the 40s, near 50 at the coast. Tonight is clear with light winds, and lows fall into the 20s and 30s, near normal, but 35 to 40 degrees across the New York City metro."
     },
     {
       "title": "Short Term",
-      "text": "Sunday turns milder as southerly winds return, with highs in the lower to mid 50s, about 10 degrees above normal, and afternoon south breezes gusting near 20 mph. Monday rain chances climb through the day, with the heaviest rain Monday evening and the first half of Monday night: 0.75 to 1.50 inches region-wide, locally up to about 2 inches, most in southern Connecticut, northeast New Jersey and the Lower Hudson Valley. A strong wind band just above the ground passes over New York City, Long Island and coastal Connecticut Monday night, giving a 40 to 70 percent chance of Wind Advisory-level gusts east of the city for about 6 hours (highest on south-facing shores), southeast gusts of 30 to 40 mph, occasionally up to 45 mph, at the NYC airports, and a smaller chance of 58 mph-plus gusts, most likely on Long Island's East End forks; how much of that wind mixes down to the ground is uncertain. Monday and Tuesday highs, and Monday night's lows, could approach or break records (Central Park's record highs are 67 for December 14 and 68 for December 15); the heaviest rain moves east early Tuesday, but showers linger through Tuesday."
+      "text": "Sunday turns milder as southerly winds return, with highs in the lower to mid 50s, about 10 degrees above normal, and south breezes gusting near 20 mph in the afternoon. Rain chances climb through Monday, with the heaviest rain Monday evening and the first half of Monday night: 0.75 to 1.50 inches region-wide, locally up to about 2 inches, most in southern Connecticut, northeast New Jersey and the Lower Hudson Valley. A band of very strong winds just above the ground passes over New York City, Long Island and coastal Connecticut Monday night, giving a 40 to 70 percent chance of Wind Advisory-level gusts east of the city for about 6 hours (highest on the immediate and south-facing shores), southeast gusts of 30 to 40 mph, occasionally up to about 45 mph, at the NYC airports, and a much smaller chance of 58 mph-plus gusts, most likely on Long Island's East End forks; how much of that wind reaches the ground is uncertain. Highs Monday and Tuesday, and lows Monday night, could approach or break records (Central Park's record highs are 67 for December 14 and 68 for December 15); the heaviest rain moves east early Tuesday morning, but showers linger through Tuesday."
     },
     {
       "title": "Long Term",
-      "text": "Wednesday turns cooler, with temperatures closer to normal as northwest winds bring in colder air, gusts near 30 mph and a few lingering showers possible before winds ease Wednesday night. The discussion does not go into detail beyond Wednesday."
+      "text": "Wednesday turns cooler, with temperatures closer to normal as northwest winds bring in colder air, west gusts near 30 mph and a few lingering showers possible before winds ease Wednesday night. The discussion does not go into detail beyond Wednesday."
     }
   ],
-  "coast": "A Small Craft Advisory covers the ocean waters out to 20 nautical miles until 1 PM Saturday, with northwest gusts near 25 knots (about 30 mph) and 4 to 6 foot seas easing this afternoon. Storm Watches (for the ocean and some other waters) and Gale Watches (for the rest) run from Monday afternoon through late Monday night, with storm-force winds possible on the ocean, ocean seas that could top 15 to 20 feet Monday night into Tuesday morning, and 5 to 8 foot waves on lower New York Harbor and Long Island Sound; small-craft conditions likely continue into Wednesday. High surf will cause beach flooding and some dune erosion, but because tides are astronomically low, waves washing over dunes and coastal flooding look unlikely.",
+  "coast": "A Small Craft Advisory covers the ocean waters out to 20 nautical miles until 1 PM Saturday, with northwest gusts near 25 knots (about 30 mph) and 4 to 6 foot seas easing this afternoon. New Storm Watches (for the ocean and some other waters) and Gale Watches (for the rest) run from Monday afternoon through late Monday night, with gale-force winds likely on all waters and storm-force winds possible on the ocean; ocean seas could top 15 to 20 feet Monday night into Tuesday morning, with 5 to 8 foot waves on lower New York Harbor and Long Island Sound. Small-craft conditions likely continue on the ocean into Wednesday and may spread to all waters as winds turn northwest. High surf will cause beach flooding and some dune erosion, but because tides are astronomically low, waves washing over dunes and coastal flooding look unlikely.",
   "watch_for": [
     "Strong south winds Monday evening into Monday night, especially on Long Island, coastal Connecticut and south-facing shores",
     "Heavy rain Monday night: 0.75 to 1.50 inches, locally near 2 inches in southern Connecticut, northeast New Jersey and the Lower Hudson Valley",
     "Possible record warm highs Monday and Tuesday and record warm lows Monday night"
   ],
-  "confidence": "Confidence is high in the dry, mild weekend and in Monday night's rain amounts, which have changed little, but more uncertain on how strong the winds get at ground level Monday night."
+  "confidence": "Confidence is high in the dry, mild weekend and in Monday night's rain amounts, which have changed little, but lower on how strong the winds get at ground level Monday night."
 }

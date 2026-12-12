@@ -1,18 +1,18 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "3957b5d3-71ef-426a-9d2a-db445b3a3339",
-  "afd_issued": "2026-12-12T06:25:00Z",
-  "generated": "2026-12-12T08:25:18Z",
+  "afd_id": "9173b849-d974-42fd-bbf9-2ec9b4cdc0fe",
+  "afd_issued": "2026-12-12T11:38:00Z",
+  "generated": "2026-12-12T13:24:50Z",
   "headline": "Charlotte stays dry Saturday, then widespread rain of about 1 to 2 inches arrives Sunday afternoon and lasts into Monday, with a chance of thunderstorms Monday evening before a cool, dry week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Saturday stays dry around Charlotte and across the region, with mostly clear skies in the morning and high, thin clouds spreading in from the west during the afternoon. Winds are calm to light this morning, picking up from the south-southeast at about 3 to 9 mph by late morning or early afternoon, then going calm again Saturday evening. Saturday night stays dry, though moisture starts flowing in ahead of the next storm."
+      "text": "Saturday stays dry around Charlotte and across the region, with mostly clear skies this morning and high, thin clouds spreading in from the west during the afternoon. Winds are calm to light this morning, picking up from the south or southeast at about 5 to 9 mph by late morning or early afternoon, then going calm again Saturday evening. Saturday night stays dry, though moisture starts flowing in ahead of the next storm."
     },
     {
       "title": "Short Term",
-      "text": "Rain begins sometime during the day Sunday, most likely in the afternoon around Charlotte, and continues Sunday night into the first part of Monday as a weak low-pressure system tracks up the Carolina coast. Forecasters are growing more confident in 1 to 2 inches of rain across most of the area, with higher totals likely along the Blue Ridge Escarpment where southeast winds push moist air up the slopes; storms near the coast could cut off some moisture and keep totals lower. A shallow layer of cool air trapped east of the mountains should break down Monday afternoon as a second storm system approaches from the west, and thunderstorms could develop Monday evening ahead of its cold front. Only a little storm fuel is expected, but very strong winds aloft mean a storm or two could turn strong if the ingredients line up, and forecasters are watching this closely."
+      "text": "Rain begins sometime during the day Sunday, most likely in the afternoon around Charlotte, and continues Sunday night into the first part of Monday as a weak low-pressure system crosses Florida and tracks up the Carolina coast, well to the east. Forecasters are growing more confident in 1 to 2 inches of rain across most of the area, with higher totals along the Blue Ridge Escarpment where southeast winds push moist air up the slopes; storms near the coast could cut off some of the moisture and keep totals lower. A shallow layer of cool air trapped east of the mountains should break down Monday afternoon as a second storm system approaches from the west, and thunderstorms could develop Monday evening ahead of its cold front. Only a little storm fuel is expected (though a bit more than earlier forecasts showed), but very strong winds aloft mean a storm or two could turn strong if the ingredients line up, and forecasters are watching this closely."
     },
     {
       "title": "Long Term",
@@ -21,7 +21,7 @@
   ],
   "watch_for": [
     "Rain totals Sunday into Monday: 1 to 2 inches for most areas, more along the Blue Ridge Escarpment",
-    "Possible thunderstorms Monday evening with strong winds aloft; confidence is moderate",
+    "Possible strong thunderstorms Monday evening with strong winds aloft; confidence is moderate",
     "Mountain snow showers along the NC–TN border Monday night, with borderline temperatures for accumulation"
   ],
   "confidence": "Forecasters are confident in dry weather Saturday and the Sunday rain, increasingly confident in 1 to 2 inch totals, only moderately confident in Monday evening thunderstorms, and expect dry, cool weather from Tuesday on."
