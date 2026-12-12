@@ -1,25 +1,25 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "9ecebf24-a3b2-4ec8-8496-5ba52b80aeae",
-  "afd_issued": "2026-12-11T19:46:00Z",
-  "generated": "2026-12-11T21:25:02Z",
+  "afd_id": "63b43de5-5baf-41cb-bca9-54dbcbdede46",
+  "afd_issued": "2026-12-11T23:04:00Z",
+  "generated": "2026-12-12T00:25:01Z",
   "headline": "The weekend stays dry, but a storm Monday into Monday night is likely to bring 1 to 2 inches of rain and potentially strong, gusty winds, especially on Long Island and coastal Connecticut.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Low pressure passes well offshore toward the Canadian Maritimes while high pressure starts building in, keeping Friday afternoon and night dry apart from perhaps a stray sprinkle. Northwest winds around 10 to 15 mph pick up a bit tonight around New York City, with occasional gusts near 20 to 25 mph."
+      "text": "Low pressure passes well offshore toward the Canadian Maritimes while high pressure starts building in, so Friday evening and night stay dry apart from perhaps a stray sprinkle. Northwest winds around 10 to 15 mph continue, with occasional gusts near 20 to 25 mph around New York City this evening and a better chance of gusts overnight."
     },
     {
       "title": "Short Term",
-      "text": "Saturday is dry with highs in the mid to upper 40s and gusts fading through the day. Sunday stays dry and milder, with highs in the low to mid 50s as southerly winds develop, gusting 15 to 20 knots (about 17 to 23 mph) in the afternoon and early evening. Monday turns stormy as low pressure tracks north from the Gulf Coast through the Ohio Valley: rain develops, mainly in the afternoon, with southeast gusts of 25 to 35 knots (about 30 to 40 mph) by afternoon; Monday evening and night bring the heaviest rain, most likely 1 to 2 inches in total, and a band of 70 to 80 mph winds about 1,500 feet up that can bring strong gusts down to the ground, especially on Long Island and coastal Connecticut. Wind advisories or warnings are possible, though timing, strength and coverage are still uncertain, and because the storm moves quickly, significant flooding is not expected beyond typical nuisance flooding of low spots."
+      "text": "Saturday is dry with highs in the mid to upper 40s, gusts fading during the day and winds turning light by evening. Sunday stays dry and milder, with highs in the low to mid 50s as southerly winds develop, gusting about 17 to 23 mph in the afternoon and early evening. Monday turns stormy as low pressure tracks north from the Gulf Coast through the Ohio Valley: rain develops, mainly in the afternoon, with southeast gusts of about 30 to 40 mph by afternoon; Monday evening and night bring the heaviest rain, most likely 1 to 2 inches in total, and a band of 70 to 80 mph winds about 1,500 feet up that can bring strong gusts down to the ground, with gusts of 30 to 40 mph and occasionally up to about 45 mph, highest along the coast and especially on Long Island and coastal Connecticut. Wind advisories or warnings are possible, though timing, strength and coverage are still uncertain, and because the storm moves quickly, significant flooding is not expected beyond typical nuisance flooding of low spots."
     },
     {
       "title": "Long Term",
-      "text": "A cold front moves through Tuesday, with a chance of showers mainly during the day and early evening and southwest gusts of 20 to 25 knots (about 25 to 30 mph). Winds then turn west and northwest, bringing in colder air. Wednesday looks mainly dry with west gusts around 25 knots (about 30 mph), diminishing Wednesday night; the discussion gives no details beyond that."
+      "text": "A cold front moves through Tuesday, with a chance of showers mainly during the day and early evening and southwest gusts of about 25 to 30 mph. Winds then turn west and northwest, bringing in colder air. Wednesday looks mainly dry with west gusts around 30 mph, diminishing Wednesday night; the discussion gives no details beyond that."
     }
   ],
-  "coast": "A Small Craft Advisory is in effect from 6 PM Friday to 1 PM Saturday for the ocean waters out to 20 nautical miles, with northwest gusts around 25 knots (about 30 mph) and seas of 5 to 6 feet; conditions then stay below advisory levels on all waters through Sunday night. Starting late Monday, gale-force winds are increasingly likely on all waters, with storm-force winds possible on the ocean, and marine watches will likely be issued closer to the event. Ocean seas could exceed 15 to 20 feet Monday night into Tuesday, with waves near 5 feet on New York Harbor and Long Island Sound, and small-craft conditions likely lasting on most waters into at least Tuesday afternoon.",
+  "coast": "A Small Craft Advisory is in effect until 1 PM Saturday for the ocean waters out to 20 nautical miles, with northwest gusts around 25 knots (about 30 mph) and seas of 5 to 6 feet; conditions then stay below advisory levels on all waters through Sunday night. Starting late Monday, gale-force winds are increasingly likely on all waters, with storm-force winds possible on the ocean, and marine watches will likely be issued closer to the event. Ocean seas could exceed 15 to 20 feet Monday night into Tuesday, with waves near 5 feet on New York Harbor and Long Island Sound, and small-craft conditions likely lasting on most waters into at least Tuesday afternoon.",
   "watch_for": [
     "Possible wind advisories or warnings for Monday evening and night, especially Long Island and coastal Connecticut",
     "Heavy rain Monday evening (1 to 2 inches most likely) with possible nuisance flooding of low-lying spots",
