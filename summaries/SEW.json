@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "d319ba88-1f47-42d1-8ece-8f6057c7a4ef",
-  "afd_issued": "2026-12-12T03:47:00Z",
-  "generated": "2026-12-12T04:25:16Z",
-  "headline": "A cool, mostly dry Saturday with morning fog gives way to an atmospheric river (a long plume of Pacific moisture) that brings two rounds of rain, mountain snow and wind from Sunday through early Tuesday, with more stormy weather favored through the end of next week.",
+  "afd_id": null,
+  "afd_issued": "2026-12-12T09:03:00Z",
+  "generated": "2026-12-12T09:26:05Z",
+  "headline": "After a mostly dry, cool Saturday, an atmospheric river (a long plume of Pacific moisture) brings two rounds of rain Sunday and late Monday, with 2 to 3 inches in the Olympics and Cascades, heavy mountain snow under a Winter Storm Watch for the north and central Cascades, and a Flood Watch for Mason County.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Friday evening's band of converging winds is still producing showers over Snohomish and eastern King Counties and snow in the Cascades, but it should fade after about 10 PM as winds along the coast turn northerly and air flows east-to-west through the Strait of Juan de Fuca; the Cascades winter storm warning and advisory expire at 10 PM as planned. The rest of the region, including the Sequim–Port Angeles shore and the Puget Sound lowlands, turns mostly dry overnight. It will be a chilly night with lows in the upper 20s to mid 30s and freezing temperatures around the South Sound, and with breaks in the clouds and light winds, areas of fog and freezing fog are likely into early Saturday morning, most likely from Kitsap County through the southern interior."
+      "text": "Saturday is mostly dry and cooler, starting with areas of fog and freezing fog this morning, especially around the south Sound, the Southwest Interior and the Kitsap Peninsula, where Bremerton is down to a quarter-mile visibility; around Seattle and south there is a 30 to 40 percent chance of low clouds until about 10 AM. Clouds thicken again by midday as a warm front approaches, and rain spreads inland from the coast tonight, reaching the Seattle area after about 10 PM. Snow levels start below pass level, and a Winter Storm Watch runs from this evening through Sunday evening for the Cascades of Whatcom, Skagit, Snohomish and northern King counties."
     },
     {
       "title": "Short Term",
-      "text": "Saturday is mostly dry and cooler with highs in the mid 40s; around Seattle there's a 30–50% chance of low clouds Saturday morning before skies improve. The next storm arrives Saturday night and keeps moisture streaming in through Sunday, starting with snow levels around 2,000 feet, so the mountains get a short burst of significant snow overnight into Sunday (a Winter Storm Watch covers the Cascades of Whatcom, Skagit, Snohomish and northern King Counties from Saturday evening through Sunday evening) before snow levels climb above the passes Sunday afternoon or evening and toward 5,000 feet. The heaviest rain falls on the Pacific coast, the Olympics and the central Cascades, while much of the Puget Sound interior is sheltered by the mountains and gets only a few tenths of an inch on Sunday."
+      "text": "Sunday is a soggy day across western Washington, though the Puget Sound area is partly in a rain shadow, sheltered from some of the rain; snow levels climb from below the passes to around 5,000 feet by Sunday night and stay there through Monday. Monday brings a relative lull in rain over the southern two-thirds of the region as the warm front lifts north, before a cold front sliding down the British Columbia coast brings heavier rain and locally windy conditions Monday evening. This atmospheric river delivers 2 to 3 inches in the Olympics and Cascades through Tuesday, a bit less than earlier forecasts; rivers may rise further, the Skokomish River could flood (a Flood Watch is in effect for Mason County), and landslides become increasingly likely on saturated soils."
     },
     {
       "title": "Long Term",
-      "text": "The warm front lifts north Sunday night into Monday, leaving most of Western Washington relatively dry during the day Monday as winds pick up. A fast cold front then sweeps through late Monday night into early Tuesday with the more significant round of rain and the strongest winds, while snow levels fall to around 3,000 feet on Tuesday; the Skokomish River, dropping below flood stage tonight, is expected to rise back into flood stage, other rivers may rise, and landslides become increasingly likely on saturated ground. A brief dry break is favored Tuesday into Wednesday, then computer models split between another strong storm and a system that slides south and weakens as it arrives. Either way, wet and impactful weather is favored through the end of the week and next weekend, and the Climate Prediction Center gives Western Washington a 40–60% risk of heavy rain, heavy mountain snow and strong winds through December 21."
+      "text": "The cold front pushes into the Cascades early Tuesday, dropping snow levels back below the passes to around 3,000 feet, with a band of showers where winds converge aimed at Stevens Pass. Later Tuesday into Wednesday turns cooler and mostly dry for a short break. The next system looks to split and weaken as it comes ashore Wednesday night into Thursday, but a series of fairly strong storms follows in quick succession through the end of the week with more rain, mountain snow and breezy winds, and another possible atmospheric river around 9 to 10 days out carries a moderate risk of heavy rain and snow according to the Climate Prediction Center."
     }
   ],
-  "coast": "Seas over the coastal waters stay above 10 feet through at least Saturday morning, with a Small Craft Advisory until 4 AM Saturday for the coastal waters from Cape Flattery to Cape Shoalwater and the western entrance of the Strait of Juan de Fuca. The Sunday–Monday storm will likely bring stronger winds and higher seas again, and with active weather continuing, seas could build to 15–20 feet Tuesday into Wednesday.",
+  "coast": "Fog may reduce visibility on parts of Puget Sound near the Kitsap Peninsula this morning, clearing by about 10 AM. A brief calm spell today lets coastal seas drop just under 10 feet this afternoon, but small-craft-strength winds return late tonight into Sunday morning: a Small Craft Advisory runs from 10 PM Saturday to 4 AM Sunday for the coastal waters from Cape Flattery to Cape Shoalwater, Admiralty Inlet and the northern inland waters including the San Juan Islands (an earlier advisory for the coastal waters and the western Strait of Juan de Fuca runs until 4 AM Saturday). Active weather continues through the first half of the week, with rising seas and breezy winds as each system passes.",
   "watch_for": [
-    "Short burst of significant mountain snow Saturday night into Sunday (Winter Storm Watch for the northern Cascades)",
-    "Atmospheric river Sunday through early Tuesday: Skokomish River back into flood stage, rising rivers and landslide risk",
-    "Strongest winds and heaviest rain with the cold front late Monday night into early Tuesday, then possibly another strong storm Wednesday onward"
+    "Heavy mountain snow in the north and central Cascades tonight through Sunday evening (Winter Storm Watch)",
+    "River rises, possible Skokomish River flooding and landslides Sunday through early Tuesday",
+    "A possible stronger atmospheric river around 9 to 10 days out"
   ],
-  "confidence": "Forecasters are fairly confident in the timing of the storms through Tuesday, but confidence drops from Wednesday on as models split between another strong storm and a weaker system sliding south."
+  "confidence": "Confidence is good on the timing of rain Sunday through Tuesday and the brief dry break later Tuesday into Wednesday, with improving agreement on the splitting Wednesday night system, but rain totals have trended down and details of late-week storms remain uncertain."
 }

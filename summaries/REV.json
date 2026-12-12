@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "14e8144c-700c-4eec-9437-52d6e32c96ac",
-  "afd_issued": "2026-12-11T21:19:00Z",
-  "generated": "2026-12-11T22:24:42Z",
-  "headline": "A short cold snap peaks Saturday, with highs about 10 degrees below average, single-digit to below-zero lows in Sierra valleys and ridgetop wind chills as low as -15°F, before dry weather and above-average temperatures settle in next week.",
+  "afd_id": "14e7646c-09fe-4769-8045-9342cff366f2",
+  "afd_issued": "2026-12-12T08:55:00Z",
+  "generated": "2026-12-12T09:26:05Z",
+  "headline": "Bitter cold continues today and tonight, with single-digit lows and wind chills down to 15 below zero in the Sierra by Sunday morning, before a warming trend brings highs back to the 40s and 50s and trapped valley air early next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Colder, blustery weather has arrived behind a cold front, with north wind gusts around 20 to 35 mph this Friday afternoon. Friday night turns very cold: single digits in Sierra valleys like the Mammoth Lakes area, below zero in the coldest Sierra valleys, and teens in the western Nevada valleys around Reno and Carson City. Exposed ridgetops above 9,000 feet see wind chills of 0 to -10°F overnight into Saturday morning. No warnings or advisories are in effect."
+      "text": "Saturday is downright cold, with highs in the 30s across the region and patchy freezing fog near Truckee this morning. Tonight lows drop into the single digits in Sierra communities such as Mammoth Lakes, and wind chills fall as low as 15 below zero by Sunday morning. Skies stay dry, with light easterly winds in the valleys, and no advisories are in effect."
     },
     {
       "title": "Short Term",
-      "text": "Saturday is the coldest day of the week, with highs only in the 30s across the eastern Sierra and western Nevada, about 10 degrees below average, and another frigid night follows with ridgetop wind chills as low as -15°F by Sunday morning. Temperatures rebound to near seasonal averages Sunday and keep climbing to about 5 to 10 degrees above average by Monday, with highs in the upper 40s in the eastern Sierra and low 50s in western Nevada. Skies stay dry with light winds."
+      "text": "A warming trend begins Sunday and brings highs back into the 40s and 50s as the new week starts, while north winds of 35 to 40 mph around 10,000 feet Saturday evening and Sunday make for bumpy flying near the Sierra. As warmer air builds over the valleys, cold air gets trapped near the ground under it (an inversion) and light south winds mean poor mixing, so haze and pollution can linger in valleys. Conditions turn drier into midweek."
     },
     {
       "title": "Long Term",
-      "text": "Dry, mild weather continues Tuesday through Friday as high pressure strengthens over the region, with temperatures holding above average. Cold air trapped in the valleys under warmer air above (inversions) will strengthen, so air will stagnate and air quality could worsen in the lower valleys. The only rain or snow chance is a brief 10 to 20% chance of light precipitation Thursday; meaningful amounts (a quarter inch or more) look unlikely until after about December 20–21."
+      "text": "Wednesday stays dry. On Thursday a weak passing system brings only a 10 to 20 percent chance of showers, mostly in the Sierra, with ridge-top gusts around 30 mph. Friday looks dry, but a storm could arrive Saturday with better chances for rain and snow showers that may linger into the following week."
     }
   ],
   "watch_for": [
-    "Bitter cold Friday and Saturday nights, with below-zero lows in the coldest Sierra valleys and ridgetop wind chills to -15°F",
-    "Worsening air quality in lower valleys next week as air stagnates under strong inversions",
-    "Wetter pattern possible after about December 20–21"
+    "Single-digit Sierra lows and wind chills to 15 below zero by Sunday morning",
+    "Poor air quality in valleys under strengthening inversions early next week",
+    "Possible storm next Saturday with better chances for rain and snow"
   ],
-  "confidence": "Forecasters sound confident in the brief weekend cold snap followed by a dry, warmer week, and expect any meaningful precipitation to hold off until after about December 20–21."
+  "confidence": "Confidence is high in the cold weekend and dry, warmer start to the week; Thursday's shower chances have been trending lower, and next Saturday's storm remains a possibility rather than a sure thing."
 }
