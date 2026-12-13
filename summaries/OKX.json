@@ -1,18 +1,18 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "0b355911-3437-4b75-aa53-beb3b83c49e9",
-  "afd_issued": "2026-12-13T08:15:00Z",
-  "generated": "2026-12-13T09:25:23Z",
-  "headline": "A fast-moving, unusually mild storm brings a burst of moderate rain and strong south winds Monday evening into early Tuesday, with gusts up to about 50 mph from eastern New York City across Long Island and coastal Connecticut and near-record warmth Monday and Tuesday.",
+  "afd_id": "a2cad311-44f5-4874-8890-940383ad30c0",
+  "afd_issued": "2026-12-13T11:40:00Z",
+  "generated": "2026-12-13T12:24:43Z",
+  "headline": "A fast-moving, unusually mild storm brings about six hours of moderate rain and strong south winds Monday evening into early Tuesday, with confidence growing in Wind Advisory-level gusts up to about 50 mph from eastern New York City across Long Island and coastal Connecticut, plus near-record warmth Monday and Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Sunday stays dry and mostly clear under high pressure. South winds pick up to around 10 to 15 mph Sunday afternoon, with a few gusts near 20 mph possible around New York City, then ease below about 10 mph after 7 PM. Sunday night stays dry."
+      "text": "Sunday stays dry under high pressure. Light winds this morning turn south and pick up to around 10 to 15 mph this afternoon, with a few gusts near 20 mph possible around New York City, then ease below about 10 mph after 7 PM. Sunday night stays dry."
     },
     {
       "title": "Short Term",
-      "text": "Clouds thicken Monday and rain develops Monday afternoon, with the main event a roughly 6-hour period of moderate rain and strong southerly winds Monday evening into the early morning hours Tuesday. Gusts of about 45 to 50 mph are expected from eastern New York City across Long Island and coastal Connecticut; a Wind Advisory has a good chance of being issued but has been held off for now, and there is a small, isolated chance far eastern Long Island and southeast coastal Connecticut reach High Wind Warning levels (gusts 58 mph or more). Rain totals of 0.75 to 1.5 inches are expected, highest in interior southern Connecticut, northeast New Jersey and the Lower Hudson Valley, where there is a 10 to 20 percent chance of more than 2 inches; little to no flooding is expected and any thunder should be isolated. Some places could approach or break record highs Monday and Tuesday (Central Park's records are 67 on December 14 and 68 on December 15) and record warm lows Monday night (53 in Central Park); after a chance of rain early Tuesday, rain is likely again Tuesday afternoon and evening, with southwest gusts around 25 to 30 mph."
+      "text": "Southeast winds build Monday and rain develops Monday afternoon, with the main event a roughly 6-hour burst of moderate rain and strong south winds from Monday evening into the early morning hours Tuesday. Confidence is increasing in gusts of about 45 to 50 mph from eastern New York City across Long Island and coastal Connecticut, enough for a Wind Advisory, though none has been issued yet; there is a small, isolated chance far eastern Long Island and southeast coastal Connecticut reach High Wind Warning levels (gusts 58 mph or more). Rain totals of 0.75 to 1.5 inches are expected, highest in interior southern Connecticut, northeast New Jersey and the Lower Hudson Valley, where there is a 10 to 20 percent chance of more than 2 inches; little to no flooding is expected and any thunder should be isolated. Some places could approach or break record highs Monday and Tuesday (Central Park's records are 67 on December 14 and 68 on December 15) and record warm lows Monday night (53 in Central Park); after a chance of rain early Tuesday, rain is likely again Tuesday afternoon and evening, with southwest gusts around 25 to 30 mph."
     },
     {
       "title": "Long Term",
@@ -21,7 +21,7 @@
   ],
   "coast": "Water levels Monday night should mostly stay below minor flood levels because the astronomical tides are low, but given the unusually strong winds, isolated minor coastal flooding is possible in spots along Long Island's south shore, especially the back bays. High surf will likely cause beach flooding and some dune erosion, though water washing over the dunes is unlikely. On the water, Storm Watches (for the ocean and several other waters) and Gale Watches (for others) run from Monday afternoon through late Monday night: gale-force winds (39 mph or more) are increasingly likely on all waters starting late Monday and storm-force winds (55 mph or more) are possible on the ocean. Ocean seas could exceed 15 to 20 feet Monday night into Tuesday morning, with 5 to 8 foot waves on lower New York Harbor and Long Island Sound; conditions hazardous for small boats likely persist on the ocean Tuesday into Wednesday, may spread to the harbor, bays and Sound Wednesday in northwest winds (possibly gales on the ocean), and ocean seas likely stay above 5 feet Thursday.",
   "watch_for": [
-    "Whether a Wind Advisory (or, less likely, a High Wind Warning for far eastern Long Island and southeast Connecticut) is issued for Monday night",
+    "A likely Wind Advisory (and a small chance of a High Wind Warning for far eastern Long Island and southeast Connecticut) for Monday night",
     "Isolated minor coastal flooding Monday night on Long Island's south shore back bays",
     "Possible record highs and record warm lows Monday and Tuesday"
   ],
