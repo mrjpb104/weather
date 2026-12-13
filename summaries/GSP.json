@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "2683c66f-75a5-4607-b240-a65d520a8db2",
-  "afd_issued": "2026-12-13T11:59:00Z",
-  "generated": "2026-12-13T13:24:55Z",
-  "headline": "Widespread soaking rain arrives Sunday afternoon and continues into Monday, with 1.5 to 2 inches across most of the western Carolinas, followed by a low-confidence chance of thunderstorms Monday night and colder, mostly dry weather later in the week.",
+  "afd_id": "f7f7cc0c-b57a-4a4c-9887-91e7807e71f8",
+  "afd_issued": "2026-12-13T19:00:00Z",
+  "generated": "2026-12-13T20:25:36Z",
+  "headline": "A widespread, soaking 1.5 to 2 inches of rain falls across Charlotte and the rest of the area Sunday night into Monday morning, with up to 2 to 3 inches along the Blue Ridge Escarpment, before colder-than-normal, mostly dry weather takes over for the second half of the week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Low clouds have already spread over Charlotte and the rest of the Upstate and Piedmont Sunday morning, with scattered showers developing in the afternoon and northeast winds picking up outside the mountains. Rain becomes widespread by around 7 p.m. Sunday as a low-pressure system forming along the Gulf Coast pushes moisture into the Carolinas, and it continues through the night with very low clouds and reduced visibility. Most of the western Carolinas should get 1.5 to 2 inches of rain, with more than 2 inches possible on the slopes of the Blue Ridge Escarpment; only a narrow strip of the area south and east of I-85 is flagged for a risk of flooding rainfall Sunday and Sunday night."
+      "text": "Showers increase Sunday afternoon, and by about 7 p.m. widespread light to moderate rain with heavier downpours spreads across the whole area, including Charlotte, continuing through the night with low clouds and reduced visibility; an isolated rumble of thunder can't be ruled out. Most areas east of the mountains should get a beneficial 1.5 to 2 inches of rain, while the southern and eastern Blue Ridge Escarpment and nearby foothills could see 2 to 3 inches by Monday morning. Those amounts should stay below flash flood levels, but the Escarpment and adjacent foothills now carry a marginal (lowest-level) risk of flooding rain, since some streams there are still running high from the last storm. Winds in Charlotte turn southeasterly Sunday evening and overnight."
     },
     {
       "title": "Short Term",
-      "text": "Rain continues through the first part of Monday, lingering in places into Monday evening, with winds turning southeasterly and a bit gusty. As the chilly air trapped near the ground erodes Monday ahead of a cold front, the air becomes slightly unstable, but thunderstorms now look likely to stay west of the North Carolina-Tennessee border until well after sunset, so the window for severe storms Monday evening and night is narrowing and the threat appears to be decreasing. Another weak disturbance may bring a round of rain during the day Tuesday before drier air settles in Tuesday evening into Wednesday; brief light snow showers are expected along the North Carolina-Tennessee border Tuesday night, with low accumulations."
+      "text": "The steady rain moves off to the east Monday morning, becoming more showery, though skies stay mostly cloudy and highs reach the mid to upper 60s at lower elevations. Another round of showers and possible storms arrives with a cold front late Monday evening or after midnight, but the chance of severe storms Monday night appears to be decreasing. Another weak disturbance could bring more rain on Tuesday, along with light snow showers along the North Carolina-Tennessee border, before drier air settles in Tuesday evening into Wednesday. Snow amounts along the Tennessee border Tuesday night have trended a bit higher but should stay below advisory level."
     },
     {
       "title": "Long Term",
-      "text": "Wednesday and Wednesday night look dry. On Thursday the next storm system drops in from the Midwest, and rain could briefly return to the Upstate and Piedmont, including the Charlotte area; about two-thirds of long-range computer-model runs now show at least some rain east of the mountains, up from the night before, but confidence is low. Snow showers are likely along the North Carolina-Tennessee border Thursday night into early Friday, but accumulations aren't expected to cause problems. Colder air then settles in, keeping conditions mostly dry and temperatures below normal through next Saturday."
+      "text": "Another strong disturbance crosses the Ohio Valley and central Appalachians Thursday into Thursday night; models now track it a little farther north, lowering the chance that showers reach Charlotte and other areas east of the mountains Thursday afternoon and evening. Snow showers are likely along the North Carolina-Tennessee border mainly Thursday night, with light accumulations. Temperatures stay below normal for the second half of the week and likely through the weekend, and Friday and Saturday are forecast dry; only the American model, an outlier, brings a southern storm with rain back on Saturday."
     }
   ],
   "watch_for": [
-    "Rain totals Sunday into Monday, especially along the Blue Ridge Escarpment and south and east of I-85",
-    "Whether thunderstorms reach the area Monday evening or night (severe threat decreasing)",
-    "Whether Thursday's rain reaches the Charlotte area and Upstate or stays in the mountains"
+    "Heavier rain of 2 to 3 inches and quick stream rises along the Blue Ridge Escarpment and foothills Sunday night into Monday morning",
+    "Whether storms Monday night turn strong, though that threat is decreasing",
+    "Light snow showers along the North Carolina-Tennessee border Tuesday night and Thursday night"
   ],
-  "confidence": "Confidence is good in widespread rain Sunday afternoon into Monday, limited on the timing and strength of storms Monday night, and low on whether Thursday's rain reaches the lower terrain."
+  "confidence": "Confidence is high in a soaking rain Sunday night into Monday, moderate and improving on Monday night's storms staying below severe levels, and fairly good on a cold, mostly dry end to the week now that models agree better on Thursday's system."
 }
