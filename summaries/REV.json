@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "967d0508-60af-4ad9-a425-2364397c3b91",
-  "afd_issued": "2026-12-12T20:19:00Z",
-  "generated": "2026-12-12T21:25:00Z",
-  "headline": "A very cold, clear night tonight drops lows to single digits and low teens in Sierra valleys and below zero in the coldest Mono County valleys, then high pressure brings a dry, milder week with hazy, cold-air-trapped valley mornings through Wednesday.",
+  "afd_id": "331f15cd-0fe1-49c4-a122-d5fdbc7e5db9",
+  "afd_issued": "2026-12-13T08:54:00Z",
+  "generated": "2026-12-13T09:25:23Z",
+  "headline": "After a very cold Sunday morning (near zero in the coldest Mono County valleys), high pressure brings a dry, milder week with highs in the upper 40s to low 50s around the eastern Sierra and hazy, cold-air-trapped valley mornings.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Saturday stays dry with a few high clouds and light winds. Clear skies and cold, dry air make tonight very cold: lows fall to the single digits and low teens in Sierra valleys such as the Mammoth Lakes area, below zero in the coldest Mono County valleys (about 5 below at Bodie), and the teens in western Nevada valleys. If mid-level clouds drift back in late tonight, lows near the Sierra Front could end up warmer, as happened last night; no advisories are in effect."
+      "text": "Sunday starts very cold despite some overnight clouds: lows are in the single digits to low teens in Sierra valleys such as the Mammoth Lakes area, near zero in the coldest Mono County valleys, and in the teens to low 20s in western Nevada valleys. High pressure builds today, lifting highs about 5 to 10 degrees from Saturday to near normal for mid-December. Northeast winds gust 35 to 45 mph along the mountain ridges, while winds are light elsewhere. Cold air trapped in the valleys under warmer air above brings hazy mornings, and a few mid-level clouds may develop late tonight around Truckee and Lake Tahoe; no advisories are in effect."
     },
     {
       "title": "Short Term",
-      "text": "High pressure builds over the region Sunday and traps cold air in the valleys under a layer of warmer air (Sunday morning it is about 12 degrees warmer 2,000 feet above Reno than at the ground), so expect hazy valley mornings with poor air mixing through Wednesday. Highs reach the mid 40s Sunday and the low to mid 50s Monday through Wednesday. Northeast winds along the Sierra ridges gust 35 to 45 mph Sunday night into Monday, while valley winds stay light."
+      "text": "Monday warms further, to the upper 40s to low 50s in eastern Sierra communities like Mammoth Lakes and the low to mid 50s in western Nevada valleys, with northeast ridge-top gusts of 35 to 45 mph continuing. A weak disturbance moving through Oregon on Tuesday flattens the high pressure, mainly turning ridge-top winds to the west and southwest with gusts of 35 to 45 mph; temperatures stay about the same, in the upper 40s to low 50s for eastern Sierra communities. Valley winds stay light, and hazy mornings continue in western Nevada through Tuesday."
     },
     {
       "title": "Long Term",
-      "text": "A weak disturbance passes Wednesday night into Thursday, with most of its energy staying up over Oregon: there is only a 10 to 15 percent chance of an inch or more of snow near the Sierra crest, with snow levels of 4,500 to 5,500 feet, and about a 5 percent chance of measurable rain in western Nevada valleys. Ridge-top gusts reach 35 to 45 mph with that system, while valley winds stay light. High pressure rebuilds Friday, and computer models keep the best moisture aimed at the Pacific Northwest next weekend, so chances of Sierra rain or snow look low for now."
+      "text": "Another weak disturbance passes through the Pacific Northwest late Wednesday into Thursday, keeping ridge-top gusts around 35 to 45 mph with light winds elsewhere. It is mostly dry, with just a 15 to 20 percent chance of snow showers in the Surprise Valley of far northeastern California Wednesday night. High pressure takes over again Friday and Saturday, keeping the storm track and moisture to the north, and the next chance of measurable rain or snow isn't until next Sunday at the end of the 7-day period."
     }
   ],
   "watch_for": [
-    "Very cold lows tonight: single digits to low teens in Sierra valleys, below zero in the coldest Mono County valleys",
-    "Hazy valley mornings with trapped cold air and poor mixing Sunday through Wednesday",
-    "Small (10 to 15 percent) chance of light Sierra snow Wednesday night into Thursday, with gusty ridge winds"
+    "Hazy, cold-air-trapped valley mornings through midweek",
+    "Ridge-top gusts of 35 to 45 mph much of the week",
+    "Next possible chance of rain or snow next Sunday"
   ],
-  "confidence": "Confidence is high in the cold night tonight and the dry, milder, hazy pattern through Wednesday, with the main uncertainty tonight being whether clouds keep lows warmer near the Sierra Front; chances for precipitation Thursday and next weekend look low."
+  "confidence": "Confidence is high in the dry, milder pattern with light valley winds through Saturday, as the passing disturbances stay mostly dry; the possible precipitation next Sunday is at the far end of the forecast and less certain."
 }

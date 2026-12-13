@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "7f543821-8ce7-4cec-8611-dad213b9c2e0",
-  "afd_issued": "2026-12-13T05:01:00Z",
-  "generated": "2026-12-13T07:25:46Z",
-  "headline": "Santa Ana winds peak tonight into Sunday morning with gusts of 35 to 55 mph in the inland valleys and foothills, up to 65 mph in wind-prone passes and canyons, and around 35 mph reaching parts of the Orange and San Diego County coasts, followed by a dry, warmer-than-normal week with cold valley mornings.",
+  "afd_id": "52e02bad-f45c-4925-aaf0-ef0861e66a2c",
+  "afd_issued": "2026-12-13T08:28:00Z",
+  "generated": "2026-12-13T09:25:23Z",
+  "headline": "Santa Ana winds peak this Sunday morning under a Wind Advisory for the inland valleys, foothills and mountains, then ease, leading into a dry, sunny week that turns 8 to 12 degrees warmer than normal by Tuesday and Wednesday, with chilly mornings.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Dry northeast (Santa Ana) winds strengthen tonight as high pressure builds over Nevada and Utah, spreading into the Riverside and San Diego County mountains, foothills and valleys by Sunday morning. The strongest winds come tonight into Sunday morning, with gusts of 35 to 55 mph across the Inland Empire, inland Orange County and the San Diego County valleys, and up to 65 mph in and below wind-prone passes and canyons; a Wind Advisory runs until noon Monday for those inland valleys, foothills, mountains and the San Gorgonio Pass. A few low clouds west of the mountains clear by about 11 PM, leaving clear skies. Secure loose outdoor items, and high-profile vehicles should use caution on I-10, I-210 and I-8."
+      "text": "Strong, dry northeast (Santa Ana) winds are blowing early Sunday, with gusts of 50 to 65 mph along the coastal foothills and 40 to 50 mph in the Inland Empire and inland Orange County; San Diego County valleys were gusting 25 to 35 mph overnight, and their strongest winds arrive around or just after sunrise. A Wind Advisory runs until noon Monday for all areas except the immediate coastline and the deserts, so the coast itself stays outside the advisory; secure loose outdoor items, and high-profile vehicles should use caution on I-10, I-210 and I-8. Winds weaken substantially Sunday afternoon in the north but linger in San Diego County until at least evening, and the coastal mountains keep occasional gusts of 30 to 35 mph into early Monday, with some reaching parts of the Inland Empire. Skies stay clear, and lows Sunday night drop near or locally below freezing in wind-sheltered valleys and the deserts."
     },
     {
       "title": "Short Term",
-      "text": "Gusts around 35 mph reach portions of the Orange and San Diego County coasts Sunday morning; winds ease somewhat after mid-morning Sunday but pick up a bit again Sunday night. Monday brings gusts of 35 to 45 mph, with a few local gusts to 55 mph in wind-prone spots, before winds weaken Monday afternoon and stay mostly in the usual windy locations through Wednesday. Highs Sunday are near to slightly below normal inland and above normal at the coast, then turn above normal everywhere from Monday as high pressure builds over the West Coast. Monday morning is the coldest, with lows below 38 degrees in parts of the Inland Empire, the eastern San Diego County valleys and the low deserts, and near or locally below freezing in wind-sheltered valleys, so protect outdoor pets and plants."
+      "text": "Monday morning is the coldest of the week, near or locally below freezing in sheltered valleys and the deserts. There is a 70 to 80 percent chance the winds die down faster than expected on Monday, which could let the Wind Advisory end early; there is a 20 percent chance gusts of 30 to 40 mph continue into Monday morning west of the mountains. High pressure building off the coast starts a warming trend, with highs 5 to 7 degrees above normal Monday and 8 to 12 degrees above normal Tuesday and Wednesday, helped by light east winds. Skies stay mostly clear and dry with no morning marine clouds, aside from a few high clouds possible Wednesday, while clear, calm nights keep mornings chilly."
     },
     {
       "title": "Long Term",
-      "text": "Highs stay above normal for much of the week, while nights remain cool where winds are calm; lows slowly warm from Tuesday on, but the usual cold spots may stay in the 30s through at least Thursday. Thursday is uncertain: 47 percent of computer-model runs bring a weak low-pressure system into Northern California, while 53 percent keep some high pressure in place. The forecast calls for a few degrees of cooling Thursday, then warming again Friday and Saturday, with chances of rain staying below 10 percent."
+      "text": "A weak disturbance passes Thursday but looks dry, with little moisture to work with; it may cool temperatures a few degrees from Wednesday before warming returns Friday as high pressure rebuilds. For next weekend and into the following week, the computer models disagree: the European model brings in a large storm system that could mean significantly colder weather and rain or snow, while the American model keeps a quieter, dry pattern. Forecasters say it is too far off to have confidence either way but worth watching."
     }
   ],
-  "coast": "Coastal communities in Orange and San Diego counties may see gusts around 35 mph Sunday morning as the Santa Ana winds reach the shore. Over the far northern coastal waters, northeast winds gusting to around 20 knots (about 23 mph) are possible tonight into early Sunday afternoon, which can make getting in and out of Newport Harbor and Oceanside Harbor difficult at times. No hazardous marine conditions are expected Sunday evening through Thursday, though surf could become elevated late next week.",
+  "coast": "The immediate coastline is outside the Wind Advisory, and no surf or rip-current concerns are mentioned. Over the far northern coastal waters, northeast winds gusting to around 20 knots (about 23 mph) are possible into early Sunday afternoon, which can make getting in and out of Newport Harbor and Oceanside Harbor difficult at times. No hazardous marine conditions are expected Sunday evening through Thursday, and the usual coastal marine-layer clouds stay away all week.",
   "watch_for": [
-    "Peak Santa Ana winds tonight into Sunday morning: gusts 35 to 55 mph inland, up to 65 mph in passes, around 35 mph on parts of the coast",
-    "Coldest morning Monday, with lows below 38 degrees in the Inland Empire, eastern San Diego County valleys and low deserts",
-    "Thursday's pattern is close to a coin flip between a weak low-pressure system and continued high pressure; possible elevated surf late next week"
+    "Peak Santa Ana winds Sunday morning, with the Wind Advisory possibly ending earlier than noon Monday",
+    "Near or below freezing Monday morning in sheltered valleys and the deserts",
+    "Whether a colder, wetter storm arrives next weekend (the European model) or the dry pattern continues (the American model)"
   ],
-  "confidence": "Confidence is high in the strong winds tonight into Sunday and in dry, warmer-than-normal weather early in the week, and lower for Thursday, when computer models are split roughly evenly between a weak storm system to the north and continued high pressure."
+  "confidence": "Confidence is high in strong winds this morning and a dry, warming week; it is moderate on when the winds end Monday (70 to 80 percent chance of an earlier finish), and low for next weekend, when the main computer models disagree on whether a cold storm arrives."
 }
