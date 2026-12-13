@@ -1,14 +1,14 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "f3c764f4-02b7-466b-9873-6c89e52815fc",
-  "afd_issued": "2026-12-13T13:56:00Z",
-  "generated": "2026-12-13T15:24:55Z",
-  "headline": "A cold, moderate to strong Santa Ana wind event is underway, with gusts of 60+ mph in the San Gabriel, Santa Monica and Santa Susana Mountains and 35 to 55 mph across advisory areas until 2 PM Sunday, followed by weaker offshore winds and a warming trend that brings highs in the 70s through the week.",
+  "afd_id": null,
+  "afd_issued": "2026-12-13T17:39:00Z",
+  "generated": "2026-12-13T18:24:44Z",
+  "headline": "A cold, moderate to strong Santa Ana wind event continues until 2 PM Sunday, with gusts of 60+ mph in the San Gabriel, Santa Monica and Santa Susana Mountains and 35 to 55 mph elsewhere, before weaker offshore winds and a gradual warm-up bring highs in the 70s through the week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Sunday is windy, dry and clear across much of Los Angeles and Ventura Counties, with a High Wind Warning until 2 PM for the San Gabriel Mountains just north of Glendale, plus the Santa Monica and Santa Susana Mountains, where gusts of 60 mph or more are occurring or likely. Wind Advisories elsewhere bring gusts of 35 to 55 mph into the afternoon (some advisories, mainly in interior Santa Barbara and San Luis Obispo counties, end at 10 AM), and there are no Red Flag Warnings despite the wind and low humidity because recent rain left vegetation wetter. Cold air arriving with the wind keeps temperatures within a few degrees of normal, with highs in the upper 60s to low 70s for coasts and valleys south of Point Conception and mostly in the 60s north of it. A Freeze Warning covers the Ojai Valley and western Santa Barbara County until 8 AM with lows near 30, the Antelope Valley and interior San Luis Obispo County valleys dip to the mid 20s to low 30s, and tonight is cold again though a few degrees milder."
+      "text": "Sunday is windy, dry and clear across much of Los Angeles and Ventura Counties, with a High Wind Warning until 2 PM for the San Gabriel Mountains just north of Glendale and the Santa Monica and Santa Susana Mountains, where gusts of 60 mph or more are occurring or likely; Wind Advisories elsewhere bring gusts of 35 to 55 mph into the afternoon. Because this wind is bringing in cold air, temperatures are running 2 to 8 degrees cooler than yesterday in most places outside the mountains and Antelope Valley, and humidity is 20 to 30 percent lower, yet highs stay near normal in the upper 60s to low 70s for coasts and valleys south of Point Conception and mostly in the 60s north of it. There are no Red Flag Warnings despite the wind and dry air, because recent rain left vegetation wetter. Tonight turns cold again in wind-sheltered spots, though a few degrees milder than this morning, when the Antelope Valley and interior San Luis Obispo County valleys dipped to the mid 20s to low 30s and the Ojai Valley and western Santa Barbara County had lows near 30."
     },
     {
       "title": "Short Term",
@@ -16,14 +16,14 @@
     },
     {
       "title": "Long Term",
-      "text": "Little changes from day to day Wednesday through Saturday, with warm, dry weather and highs across the coasts and valleys mostly in the 70s, several degrees above normal, under a persistent area of high pressure. The wind keeps blowing from land toward the sea, so periods of gusty north to northeast winds continue, and they could strengthen somewhat late in the week. The next chance of rain still looks to be around December 20 or 21, most likely just light rain."
+      "text": "Little changes from day to day Wednesday through Saturday, with warm, dry weather and highs across the coasts and valleys mostly in the 70s, several degrees above normal, under a persistent area of high pressure aloft. Winds keep blowing from land toward the sea, so periods of gusty north to northeast winds continue, and they could strengthen somewhat late in the week. The next chance of rain still looks to be around December 20 or 21, most likely just light rain."
     }
   ],
-  "coast": "A large northwest swell keeps surf high on the Central Coast through Sunday morning, with breakers of 6 to 9 feet and local sets to 10 feet, while Ventura County beaches, especially west-facing ones, see 5 to 6 foot surf and dangerous rip currents; a Beach Hazards Statement runs until 9 AM Sunday. Offshore, a Gale Warning runs until 3 PM Sunday, with gale-force winds likely from Point Mugu to Malibu Sunday morning and gusty northeast winds with rough, choppy seas from Ventura to Santa Monica and across the San Pedro Channel to Catalina Island, including Avalon Harbor and Two Harbors. A Small Craft Advisory covers much of the coastal waters until 3 PM Sunday, with small-craft-level winds possibly lingering from Point Mugu to Malibu Sunday night; after that conditions are mostly below advisory levels through Wednesday, with about a 50 percent chance of small-craft conditions returning in the outer waters, the western Santa Barbara Channel and north of Point Sal on Thursday and Thursday night.",
+  "coast": "Offshore, a Gale Warning runs until 3 PM Sunday, with gale-force winds possible from Point Mugu to Malibu and gusty northeast winds with rough, choppy seas from Ventura to Santa Monica and across the San Pedro Channel to Catalina Island, including Avalon Harbor and Two Harbors. A Small Craft Advisory covers much of the coastal waters until 3 PM Sunday, with small-craft-level winds possibly lingering from Point Mugu to Malibu into Sunday night. After that, winds and seas stay mostly below advisory levels through Wednesday, with about a 50 percent chance of small-craft conditions returning in the outer waters and western Santa Barbara Channel Thursday and Thursday night, and rough seas north of Point Sal Thursday night.",
   "watch_for": [
     "Gusts of 60+ mph in the San Gabriel, Santa Monica and Santa Susana Mountains until 2 PM Sunday",
     "Offshore winds that could strengthen again late in the week",
     "A chance of light rain around December 20 or 21"
   ],
-  "confidence": "Confidence is high in today's wind event and in the warm, dry pattern through Saturday, with less certainty about how strong the winds get late in the week and about rain around December 20–21."
+  "confidence": "Forecasters see no meaningful changes to today's wind event and are confident in the warm, dry pattern through Saturday, with less certainty about how strong winds get late in the week and about rain around December 20–21."
 }
