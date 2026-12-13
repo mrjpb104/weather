@@ -1,22 +1,22 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "9b4356f9-218f-4d92-808a-4bbfc91e8967",
-  "afd_issued": "2026-12-13T18:02:00Z",
-  "generated": "2026-12-13T19:24:40Z",
+  "afd_id": "23c2b781-6a00-476a-a1b6-8c700bdf2cb2",
+  "afd_issued": "2026-12-13T20:35:00Z",
+  "generated": "2026-12-13T21:24:57Z",
   "headline": "A cold, moderate to strong Santa Ana wind event continues until 2 PM Sunday, with gusts of 60+ mph in the San Gabriel, Santa Monica and Santa Susana Mountains and 35 to 55 mph elsewhere, before weaker offshore winds and a gradual warm-up bring highs in the 70s through the week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Sunday is windy, dry and clear across much of Los Angeles and Ventura Counties, with a High Wind Warning until 2 PM for the San Gabriel Mountains just north of Glendale and the Santa Monica and Santa Susana Mountains, where gusts of 60 mph or more are occurring or likely; Wind Advisories elsewhere bring gusts of 35 to 55 mph into the afternoon. Because this wind is bringing in cold air, temperatures are running 2 to 8 degrees cooler than yesterday in most places outside the mountains and Antelope Valley, and humidity is 20 to 30 percent lower, yet highs stay near normal in the upper 60s to low 70s for coasts and valleys south of Point Conception and mostly in the 60s north of it. There are no Red Flag Warnings despite the wind and dry air, because recent rain left vegetation wetter. Tonight turns cold again in wind-sheltered spots, though a few degrees milder than this morning, when the Antelope Valley and interior San Luis Obispo County valleys dipped to the mid 20s to low 30s and the Ojai Valley and western Santa Barbara County were under a Freeze Warning with lows near 30."
+      "text": "Sunday is windy, dry and clear across much of Los Angeles and Ventura Counties, with a High Wind Warning until 2 PM for the San Gabriel Mountains just north of Glendale and the Santa Monica and Santa Susana Mountains, where gusts of 60 mph or more are occurring or likely; Wind Advisories elsewhere bring gusts of 35 to 55 mph into the afternoon. Because this wind is bringing in cold air, temperatures are running 2 to 8 degrees cooler than yesterday in most places outside the mountains and Antelope Valley, and humidity is 20 to 30 percent lower, yet highs stay near normal in the upper 60s to low 70s for coasts and valleys south of Point Conception and mostly in the 60s north of it. There are no Red Flag Warnings despite the wind and dry air, because recent rain left vegetation wetter. Tonight turns cold again in wind-sheltered spots, though a few degrees milder than Sunday morning, when the Antelope Valley and interior San Luis Obispo County valleys dipped to the mid 20s to low 30s and the Ojai Valley and western Santa Barbara County were under a Freeze Warning with lows near 30."
     },
     {
       "title": "Short Term",
-      "text": "Offshore winds continue Monday and Tuesday but are weaker and mostly confined to the usual LA and Ventura County mountain and valley spots. Daytime temperatures warm gradually both days, with highs climbing into the 70s for much of the coast and valleys."
+      "text": "Offshore winds continue Monday through Wednesday but are weaker and mostly confined to the usual LA and Ventura County mountain and valley spots. Daytime temperatures warm gradually Monday and Tuesday, with highs climbing into the 70s for much of the coast and valleys, and skies stay clear."
     },
     {
       "title": "Long Term",
-      "text": "Little changes from day to day Wednesday through Saturday, with warm, dry weather and highs across the coasts and valleys mostly in the 70s, several degrees above normal, under a persistent area of high pressure aloft. Winds keep blowing from land toward the sea, so periods of gusty north to northeast winds continue, and they could strengthen somewhat late in the week. The next chance of rain still looks to be around December 20 or 21, most likely just light rain."
+      "text": "Little changes from day to day Thursday through next Sunday, with warm, dry weather and highs across the coasts and valleys mostly in the 70s, several degrees above normal, under a persistent area of high pressure aloft. Winds keep blowing from land toward the sea, so periods of gusty north to northeast winds continue, and they could strengthen somewhat late in the week. The next chance of rain still looks to be around December 20 or 21 (next Sunday or Monday), most likely just light rain."
     }
   ],
   "coast": "A Gale Warning runs until 3 PM Sunday for the waters near Point Mugu to Malibu, where gale-force winds are likely through early afternoon, with gusty northeast winds and rough, choppy seas from Ventura to Santa Monica and across the San Pedro Channel to Catalina Island, including Avalon Harbor and Two Harbors. A Small Craft Advisory covers much of the coastal waters until 3 PM Sunday; small-craft-level winds may linger in spots from Point Mugu to Malibu Sunday evening and possibly into early Monday. From Sunday night through Wednesday night the outer waters have a 20 to 40 percent chance of small-craft winds at times, while waters closer to shore stay below advisory levels; Thursday and Thursday night bring about a 50 percent chance of small-craft conditions returning in the outer waters and western Santa Barbara Channel, and of rough seas north of Point Sal Thursday night.",
@@ -25,5 +25,5 @@
     "Offshore winds that could strengthen again late in the week",
     "A chance of light rain around December 20 or 21"
   ],
-  "confidence": "Forecasters see no meaningful changes to today's wind event and are confident in the warm, dry pattern through Saturday, with less certainty about how strong winds get late in the week and about rain around December 20–21."
+  "confidence": "Forecasters report no meaningful changes to today's wind event and have high confidence in clear skies, and they expect the warm, dry pattern to hold through next Sunday, with less certainty about how strong winds get late in the week and about rain around December 20 or 21."
 }
