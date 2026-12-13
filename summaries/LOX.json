@@ -1,29 +1,29 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "59091b2c-04b2-4f84-b3b7-c7cc0ab1c79d",
-  "afd_issued": "2026-12-12T22:49:00Z",
-  "generated": "2026-12-13T00:25:15Z",
-  "headline": "A moderate to strong Santa Ana wind event hits LA and Ventura Counties from this evening into Sunday afternoon, with damaging 55 to 65 mph gusts in the San Gabriel, Santa Susana and Santa Monica Mountains and 35 to 55 mph gusts in the coasts and valleys, followed by a warm, dry week.",
+  "afd_id": "6af4d2d9-1bee-4f9d-a1cd-e944a1506ea5",
+  "afd_issued": "2026-12-13T06:07:00Z",
+  "generated": "2026-12-13T07:25:46Z",
+  "headline": "Moderate to strong Santa Ana winds peak tonight into Sunday morning, with damaging gusts of 55 to 65 mph in the San Gabriel, Santa Susana and Santa Monica Mountains and 35 to 55 mph in the LA and Ventura County valleys, before a warm, dry week with highs in the 70s.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Saturday has been cooler with north-northeast gusts mostly of 20 to 40 mph, mainly in higher elevations, the Santa Ynez Mountains, the Central Coast and the LA/Ventura valleys. Santa Ana winds strengthen this evening: a High Wind Warning from 6 PM tonight to 2 PM Sunday covers the San Gabriel, Santa Susana and Santa Monica Mountains for damaging gusts of 55 to 65 mph, and Wind Advisories from 6 PM tonight cover the usual Santa Ana wind corridors of the LA/Ventura coasts and valleys, with gusts of 35 to 55 mph common, plus the I-5 corridor, the Ventura mountains, much of San Luis Obispo County and the interior Santa Barbara County mountains. Despite the wind and dry air, fire danger stays relatively low with no Red Flag Warnings because vegetation is still damp from recent rain. Wind-sheltered spots get chilly tonight, with the Antelope Valley and interior San Luis Obispo County valleys dipping to the mid 20s to low 30s, and a Freeze Warning from 3 AM to 8 AM Sunday for the Ojai Valley, where lows near 30 are expected."
+      "text": "Skies are clear and north to northeast winds are already gusting 30 to 50 mph in many areas, and they strengthen overnight into Sunday morning. A High Wind Warning runs until 2 PM Sunday for the San Gabriel, Santa Susana and Santa Monica Mountains, where there is a 70 to 90 percent chance of gusts over 60 mph and damaging gusts of 55 to 65 mph are expected; for the LA and Ventura County valleys and coasts around Glendale, Wind Advisories call for common gusts of 35 to 55 mph, with advisories also covering the I-5 corridor, the Ventura and interior Santa Barbara mountains and much of San Luis Obispo County. Despite the winds and dry air, there are no Red Flag Warnings because recent rain has left vegetation wetter than usual. Wind-sheltered spots get chilly tonight: the Antelope Valley and interior San Luis Obispo valleys dip to the mid 20s to low 30s, and a Freeze Warning covers the Ojai Valley from 3 to 8 AM Sunday with lows around 30."
     },
     {
       "title": "Short Term",
-      "text": "The Santa Ana winds continue Sunday morning and ease by Sunday afternoon, with skies clear and highs in the 60s across most coasts and valleys, including the Glendale area. Offshore winds continue Sunday night through Tuesday but are weaker and mostly limited to the LA/Ventura mountains and valleys. A gradual daytime warming trend starts Monday, and by Tuesday highs climb above 70 in parts of the coasts and valleys."
+      "text": "Winds stay strong through Sunday morning and ease Sunday afternoon, with highs Sunday in the 60s across most coasts and valleys. Weaker offshore winds continue Sunday night through Tuesday, mostly in the LA and Ventura County mountains and valleys. Daytime temperatures warm gradually Monday and Tuesday, with highs climbing above 70 degrees in parts of the coast and valleys."
     },
     {
       "title": "Long Term",
-      "text": "Wednesday through Saturday stays warm and dry under high pressure, with periods of gusty north to northeast winds that may pick up again Thursday or Friday. Highs on the coasts and in the valleys are mostly in the 70s, and few weather impacts are expected. The next chance of rain likely holds off until around December 20 or 21."
+      "text": "Warm, dry weather continues Wednesday through Saturday under persistent high pressure, with highs across the coasts and valleys mostly in the 70s. Periods of gusty north to northeast winds are possible, with a potential uptick Thursday or Friday, but little weather impact is expected. The next chance of rain probably holds off until about December 20 or 21."
     }
   ],
-  "coast": "A large northwest swell keeps high surf on the Central Coast through this evening, with 8 to 12 foot breakers and a High Surf Advisory until 9 PM Saturday. Ventura County beaches, especially west-facing ones, have 5 to 6 foot surf and dangerous rip currents through Sunday morning under a Beach Hazards Statement. Offshore, a Small Craft Advisory runs until 3 PM Sunday for the outer waters and much of the inner waters; tonight through Sunday strong northeast winds are highly likely from Ventura south to Santa Monica and across the San Pedro Channel to Catalina Island (especially Avalon Harbor and Two Harbors) with rough, choppy seas, and a Gale Warning (winds of 39 mph or more) runs until 3 PM Sunday, with about a 50 percent chance of gale-force winds from Point Mugu to Malibu tonight into Sunday morning and advisory-level winds lingering there Sunday afternoon and night. North of Point Sal there is a 60 to 80 percent chance of advisory-level winds through Sunday afternoon. Monday through Wednesday is mostly calmer near shore (the outer waters keep a 20 to 40 percent chance of advisory-level winds at times), then Thursday brings about a 50 percent chance of advisory-level winds or seas on the outer waters, north of Point Sal (Thursday night) and in the western Santa Barbara Channel.",
+  "coast": "A large northwest swell keeps surf high on the Central Coast through Sunday morning, with breakers of 6 to 9 feet and local sets to 10 feet; a Beach Hazards Statement runs until 9 AM Sunday. Ventura County beaches, especially west-facing ones, see 5 to 6 foot surf and dangerous rip currents through Sunday morning under the same statement. Offshore, a Gale Warning runs until 3 PM Sunday, with a good chance of gale-force northeast winds (39 mph or more) from Point Mugu to Malibu tonight into Sunday morning, and gusty northeast winds with rough, choppy seas from Ventura to Santa Monica and across the San Pedro Channel to Catalina Island, including Avalon Harbor and Two Harbors. A Small Craft Advisory covers much of the coastal waters until 3 PM Sunday; after that conditions are mostly below advisory levels through midweek, with about a 50 percent chance of small-craft conditions returning in the outer waters and western Santa Barbara Channel Thursday and Thursday night.",
   "watch_for": [
-    "Santa Ana winds 6 PM Saturday to 2 PM Sunday: 55 to 65 mph gusts in the San Gabriel, Santa Susana and Santa Monica Mountains, 35 to 55 mph in the coasts and valleys",
-    "Freeze in the Ojai Valley 3 AM to 8 AM Sunday, and mid 20s to low 30s in the Antelope Valley and interior San Luis Obispo County",
-    "Another possible uptick in offshore winds Thursday or Friday"
+    "Peak winds late tonight and Sunday morning, with damaging gusts of 55 to 65 mph in the San Gabriel, Santa Susana and Santa Monica Mountains",
+    "Freezing temperatures in the Ojai Valley, Antelope Valley and interior San Luis Obispo valleys early Sunday",
+    "A possible uptick in offshore winds Thursday or Friday"
   ],
-  "confidence": "Forecasters are confident in the Santa Ana wind event tonight into Sunday and in clear skies at the airports through the weekend, and expect a warm, dry, low-impact week with rain unlikely before about December 20."
+  "confidence": "Confidence is high in the wind event tonight and Sunday and in the warm, dry pattern through next week, with less certainty only about how gusty winds get again late in the week."
 }
