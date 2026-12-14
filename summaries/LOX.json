@@ -1,25 +1,25 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "b6ca4ac1-97ba-4a50-96fc-7318d911cc0c",
-  "afd_issued": "2026-12-14T12:28:00Z",
-  "generated": "2026-12-14T14:24:50Z",
-  "headline": "Santa Ana winds are weaker Monday than Sunday, and clear, dry, breezy weather continues all week with highs warming into the 70s across the coast and valleys, and the next chance of light rain not until around December 21.",
+  "afd_id": "79ee19d2-f255-43dd-9d85-5e40d142307c",
+  "afd_issued": "2026-12-14T17:29:00Z",
+  "generated": "2026-12-14T18:25:15Z",
+  "headline": "Santa Ana winds are weaker Monday than Sunday, and clear, dry, breezy weather continues all week with coast and valley highs warming into the 70s; the next chance of light rain isn't until around December 21.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "After a cold start, with pockets of below-freezing temperatures this morning in the deserts, mountains and far interior valleys, Monday is clear and dry. Santa Ana winds are weaker than Sunday, but a Wind Advisory runs until 2 p.m. for parts of Los Angeles and Ventura counties, with northeast winds 15 to 30 mph and gusts of 30 to 45 mph, isolated to 50 mph, strongest in the foothills and lower slopes facing the coast. Skies stay clear tonight, with breezy offshore winds lingering in the mountains and hills."
+      "text": "After a cold morning with pockets of below-freezing temperatures in the deserts, mountains and far interior valleys, Monday is another clear, dry Santa Ana day in parts of Los Angeles and Ventura counties, though weaker than Sunday. A Wind Advisory runs until 2 p.m. for parts of LA and Ventura counties, with northeast winds 15 to 30 mph and gusts of 30 to 45 mph, isolated to 50 mph, strongest in the foothills and lower slopes facing the coast, and winds ease somewhat this afternoon. Highs reach the 70s at lower elevations and the 50s and 60s elsewhere; skies stay clear tonight with breezy north to northeast winds in the foothills and mountains, and there is a 30% chance of dense fog at Paso Robles after 4 a.m. Tuesday."
     },
     {
       "title": "Short Term",
-      "text": "Tuesday and Wednesday change little from day to day, with strong high pressure overhead and no storms in sight. Daytime highs warm gradually into the 70s for much of the coast and valleys, several degrees above normal. Breezy offshore winds continue in the mountains and hills, with only a small chance that more wind advisories are needed."
+      "text": "Tuesday and Wednesday change little from day to day, with strong high pressure overhead and no storms in sight. Daytime highs warm gradually into the 70s for much of the coast and valleys, several degrees above normal. Breezy offshore winds continue in the mountains and hills, with only a small chance more wind advisories are needed."
     },
     {
       "title": "Long Term",
-      "text": "Thursday through Sunday stay warm and dry, with coast and valley highs mostly in the 70s, several degrees above normal. Winds stay offshore, with periods of gusty north to northeast winds. The next chance of rain is around Monday, December 21, most likely light (under half an inch), though confidence is low because computer models disagree widely."
+      "text": "Thursday through Sunday stay warm and dry, with coast and valley highs mostly in the 70s, several degrees above normal. Winds stay offshore, with periods of gusty north to northeast winds. The next chance of rain is around Monday, December 21, most likely light (under half an inch), but confidence is low because computer models disagree widely."
     }
   ],
-  "coast": "There is no marine layer, so beaches stay clear. Gusty northeast winds from Ventura south to Santa Monica and across the San Pedro Channel to Catalina Island (especially Avalon Harbor and Two Harbors) can kick up rough, choppy seas into Monday, and a Small Craft Advisory runs until noon Monday for nearshore waters south of Point Conception. From Monday afternoon through Thursday night, nearshore winds and seas stay below advisory levels except for a 50% chance of advisory-level winds in the western Santa Barbara Channel Thursday night, plus a 40% chance of advisory-level seas north of Point Sal Thursday night. Farther offshore, Small Craft Advisories are in effect into early Wednesday, with a 40 to 60% chance of advisory-level winds at times through Wednesday night and a 50% chance of advisory winds and seas Thursday through Friday night.",
+  "coast": "Gusty northeast winds affect nearshore waters through Monday afternoon from Ventura south through Malibu, along the Orange County coast, and on the Central Coast near Morro Bay and Cayucos, with Small Craft Advisories until noon and 2 p.m. Monday for the inner waters south of Point Conception; weaker northeast winds return at times through the week. Inner waters south of Point Conception otherwise stay fairly calm, though seas build late in the week to as much as about 7 feet in the western Santa Barbara Channel. Farther out, increasing north to northwest winds create hazardous conditions in the western outer waters through Tuesday, then advisory-level winds spread across most of the outer waters and nearshore Central Coast waters Wednesday through at least Friday, and a large northwest swell brings big seas to the outer waters and Central Coast nearshore waters Thursday through the weekend and possibly into next week.",
   "watch_for": [
     "Wind Advisory until 2 p.m. Monday for parts of LA and Ventura counties, with gusts to 50 mph in the foothills",
     "Gusty offshore winds continuing at times in the mountains and hills through the week",
