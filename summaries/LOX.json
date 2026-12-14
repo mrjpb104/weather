@@ -1,10 +1,10 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "77e17930-a719-4ac7-90f5-617f81321bbc",
-  "afd_issued": "2026-12-14T11:13:00Z",
-  "generated": "2026-12-14T12:25:48Z",
-  "headline": "Santa Ana winds are weaker Monday than Sunday, and clear, dry and mild weather continues all week with highs in the 70s across the coast and valleys, and the next chance of light rain not until around December 20 or 21.",
+  "afd_id": "b6ca4ac1-97ba-4a50-96fc-7318d911cc0c",
+  "afd_issued": "2026-12-14T12:28:00Z",
+  "generated": "2026-12-14T14:24:50Z",
+  "headline": "Santa Ana winds are weaker Monday than Sunday, and clear, dry, breezy weather continues all week with highs warming into the 70s across the coast and valleys, and the next chance of light rain not until around December 21.",
   "sections": [
     {
       "title": "Today & Tonight",
@@ -16,14 +16,14 @@
     },
     {
       "title": "Long Term",
-      "text": "Thursday through Sunday stay warm and dry, with coast and valley highs mostly in the 70s, several degrees above normal. Gusty north to northeast winds continue at times and could strengthen somewhat late in the week. The next chance of rain is around Sunday, December 20, or Monday, December 21, most likely light (under half an inch), though confidence is low because computer models disagree widely."
+      "text": "Thursday through Sunday stay warm and dry, with coast and valley highs mostly in the 70s, several degrees above normal. Winds stay offshore, with periods of gusty north to northeast winds. The next chance of rain is around Monday, December 21, most likely light (under half an inch), though confidence is low because computer models disagree widely."
     }
   ],
-  "coast": "There is no marine layer, so beaches stay clear. Gusty northeast winds from Ventura south to Santa Monica and across the San Pedro Channel to Catalina Island (especially Avalon Harbor and Two Harbors) can kick up rough, choppy seas into Monday, and a Small Craft Advisory runs until noon Monday for nearshore waters south of Point Conception. From Monday afternoon through Thursday night, nearshore winds and seas stay below advisory levels except for a 50% chance of advisory-level winds in the western Santa Barbara Channel Thursday night, plus a 40% chance of advisory-level seas north of Point Sal Thursday night. Farther offshore, Small Craft Advisories are in effect through early Wednesday, with a 40 to 60% chance of advisory-level winds at times through Wednesday night and a 50% chance of advisory winds and seas Thursday through Friday night.",
+  "coast": "There is no marine layer, so beaches stay clear. Gusty northeast winds from Ventura south to Santa Monica and across the San Pedro Channel to Catalina Island (especially Avalon Harbor and Two Harbors) can kick up rough, choppy seas into Monday, and a Small Craft Advisory runs until noon Monday for nearshore waters south of Point Conception. From Monday afternoon through Thursday night, nearshore winds and seas stay below advisory levels except for a 50% chance of advisory-level winds in the western Santa Barbara Channel Thursday night, plus a 40% chance of advisory-level seas north of Point Sal Thursday night. Farther offshore, Small Craft Advisories are in effect into early Wednesday, with a 40 to 60% chance of advisory-level winds at times through Wednesday night and a 50% chance of advisory winds and seas Thursday through Friday night.",
   "watch_for": [
     "Wind Advisory until 2 p.m. Monday for parts of LA and Ventura counties, with gusts to 50 mph in the foothills",
-    "Offshore winds possibly strengthening again late in the week",
-    "Possible light rain around December 20–21 (low confidence)"
+    "Gusty offshore winds continuing at times in the mountains and hills through the week",
+    "Possible light rain around December 21 (low confidence)"
   ],
-  "confidence": "Forecasters are highly confident in clear, dry, warm weather all week; confidence is low for the possible rain around December 20–21."
+  "confidence": "Forecasters are highly confident in clear, dry, warm weather all week; confidence is low for the possible rain around December 21."
 }

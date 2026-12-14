@@ -1,14 +1,14 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "5421f2ca-3fae-454d-b572-6a0a3bf67f7c",
-  "afd_issued": "2026-12-14T06:18:00Z",
-  "generated": "2026-12-14T07:25:38Z",
-  "headline": "Rain is heaviest around Charlotte and the rest of the region from after midnight through mid-morning Monday, with a few thunderstorms possible Monday evening (a severe storm is unlikely), more showers into Tuesday, and only light snow showers along the NC-Tennessee border Tuesday night and Thursday night.",
+  "afd_id": "deb4dfac-621f-4864-8f3c-a371f71b5e11",
+  "afd_issued": "2026-12-14T12:07:00Z",
+  "generated": "2026-12-14T14:24:50Z",
+  "headline": "Rain around Charlotte and the rest of the region tapers to scattered showers Monday afternoon, with a few thunderstorms possible Monday evening (a severe storm is unlikely), more showers into early Tuesday, and only light snow showers along the NC-Tennessee border Tuesday night and Thursday night.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Rain spreading north from a weak low over the Florida Panhandle was still light late Sunday (under a quarter inch so far), but it is expected to pick up after midnight, with the bulk falling from midnight through mid-morning Monday across the Charlotte area and the rest of the region, and low clouds lingering through the day. A lull in the rain is expected late Monday morning and afternoon as winds shift from easterly to southwesterly, and some weak instability may develop across the Upstate and Piedmont. Scattered to numerous showers return Monday evening into early Tuesday, and thunderstorms most likely hold off until after 7 p.m., when that instability is already fading, so a surprise severe storm can't be ruled out but the odds look limited."
+      "text": "Widespread light to moderate rain, with some heavier bands, is moving north across the Charlotte area and the rest of the region Monday morning, with the bulk of it expected through mid-morning. Rain turns more scattered and showery Monday afternoon, but low clouds likely hang on through the day, and winds shift from easterly to southwesterly with occasional light gusts; an isolated thunderstorm can't be ruled out. Scattered to numerous showers return Monday evening into early Tuesday, and thunderstorms most likely hold off until after 7 p.m., when the weak instability is already fading, so a surprise severe storm can't be ruled out but the odds look limited."
     },
     {
       "title": "Short Term",
@@ -20,9 +20,9 @@
     }
   ],
   "watch_for": [
-    "Whether a more organized line of heavier rain forms around dawn Monday (one model has hinted at it)",
     "Thunderstorms Monday evening; a surprise severe storm can't be ruled out",
+    "Light snow showers along the NC-Tennessee border Tuesday night and Thursday night",
     "Thursday's rain track and the weekend storm's path"
   ],
-  "confidence": "Confidence is fair for Monday's rain timing but low on the afternoon cloud and instability details, moderate that Thursday trends drier, and very low for the weekend."
+  "confidence": "Confidence is fair for Monday's rain timing but low on whether skies improve Monday afternoon, moderate that Thursday trends drier, and very low for the weekend."
 }
