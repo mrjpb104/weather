@@ -1,29 +1,29 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "333b9cb7-f3d4-4a4e-bbc8-174f16eccc4c",
-  "afd_issued": "2026-12-14T06:41:00Z",
-  "generated": "2026-12-14T07:25:38Z",
-  "headline": "Gusty northeast winds (gusts 30 to 45 mph, isolated 50) continue in the usual wind-prone foothills and slopes of LA and Ventura counties under a Wind Advisory until 2 p.m. Monday, then the week stays dry, clear and warming, with 70s for the coast and valleys.",
+  "afd_id": "77e17930-a719-4ac7-90f5-617f81321bbc",
+  "afd_issued": "2026-12-14T11:13:00Z",
+  "generated": "2026-12-14T12:25:48Z",
+  "headline": "Santa Ana winds are weaker Monday than Sunday, and clear, dry and mild weather continues all week with highs in the 70s across the coast and valleys, and the next chance of light rain not until around December 20 or 21.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Offshore (northeast) winds eased Sunday evening but may strengthen a bit again overnight into Monday morning, and a Wind Advisory stays in effect until 2 p.m. Monday for the typical northeast-wind-prone areas of Los Angeles and Ventura counties. Those areas can expect northeast winds of 15 to 30 mph with gusts of 30 to 45 mph and isolated gusts to 50 mph, strongest across the foothills and lower coastal slopes, before the winds weaken somewhat Monday afternoon. Skies stay clear, and tonight is another chilly one in wind-sheltered interior spots, with pockets of below-freezing temperatures in the deserts, mountains and far interior valleys."
+      "text": "After a cold start, with pockets of below-freezing temperatures this morning in the deserts, mountains and far interior valleys, Monday is clear and dry. Santa Ana winds are weaker than Sunday, but a Wind Advisory runs until 2 p.m. for parts of Los Angeles and Ventura counties, with northeast winds 15 to 30 mph and gusts of 30 to 45 mph, isolated to 50 mph, strongest in the foothills and lower slopes facing the coast. Skies stay clear tonight, with breezy offshore winds lingering in the mountains and hills."
     },
     {
       "title": "Short Term",
-      "text": "A gradual warming trend runs Monday through Wednesday, with highs climbing into the 70s for much of the coast and valleys, including the LA basin and valleys. Weak offshore breezes continue across the mountains and valleys of LA and Ventura counties, but they are expected to stay below advisory strength. Skies stay clear and dry."
+      "text": "Tuesday and Wednesday change little from day to day, with strong high pressure overhead and no storms in sight. Daytime highs warm gradually into the 70s for much of the coast and valleys, several degrees above normal. Breezy offshore winds continue in the mountains and hills, with only a small chance that more wind advisories are needed."
     },
     {
       "title": "Long Term",
-      "text": "Thursday through next Sunday changes little day to day: warm and dry, with coast and valley highs mostly in the 70s, several degrees above normal, under a persistent area of high pressure. Periods of gusty north to northeast winds continue and could strengthen somewhat late in the week. The next chance of rain is around Sunday the 20th or Monday the 21st, most likely light (less than half an inch), but confidence is low because the computer models disagree widely."
+      "text": "Thursday through Sunday stay warm and dry, with coast and valley highs mostly in the 70s, several degrees above normal. Gusty north to northeast winds continue at times and could strengthen somewhat late in the week. The next chance of rain is around Sunday, December 20, or Monday, December 21, most likely light (under half an inch), though confidence is low because computer models disagree widely."
     }
   ],
-  "coast": "Tonight into Monday, gusty northeast winds blow from Ventura south to Santa Monica and across the San Pedro Channel to Catalina Island (especially Avalon Harbor and Two Harbors), with potentially rough, choppy seas; a Small Craft Advisory covers parts of the near-shore waters until noon Monday, and parts of the outer waters have advisories from 4 a.m. Monday to 4 p.m. Tuesday and from 4 p.m. Monday to 3 a.m. Wednesday. From Monday afternoon through Thursday night the near-shore waters south of Point Conception stay below advisory levels, except for a 50% chance of small-craft-level winds in the western Santa Barbara Channel Thursday night. The outer waters have a 40 to 60% chance of small-craft-level winds at times through Wednesday night and about a 50% chance of small-craft winds and seas Thursday through Friday night, and waters north of Point Sal have a 40% chance of rough seas Thursday night.",
+  "coast": "There is no marine layer, so beaches stay clear. Gusty northeast winds from Ventura south to Santa Monica and across the San Pedro Channel to Catalina Island (especially Avalon Harbor and Two Harbors) can kick up rough, choppy seas into Monday, and a Small Craft Advisory runs until noon Monday for nearshore waters south of Point Conception. From Monday afternoon through Thursday night, nearshore winds and seas stay below advisory levels except for a 50% chance of advisory-level winds in the western Santa Barbara Channel Thursday night, plus a 40% chance of advisory-level seas north of Point Sal Thursday night. Farther offshore, Small Craft Advisories are in effect through early Wednesday, with a 40 to 60% chance of advisory-level winds at times through Wednesday night and a 50% chance of advisory winds and seas Thursday through Friday night.",
   "watch_for": [
-    "Wind Advisory until 2 p.m. Monday, with gusts to 45 mph and isolated 50 mph in the foothills and slopes",
-    "Sub-freezing pockets tonight in the deserts, mountains and far interior valleys",
+    "Wind Advisory until 2 p.m. Monday for parts of LA and Ventura counties, with gusts to 50 mph in the foothills",
+    "Offshore winds possibly strengthening again late in the week",
     "Possible light rain around December 20–21 (low confidence)"
   ],
-  "confidence": "Forecasters are confident in the clear, dry, warming pattern through the week; confidence is low on the rain chance around December 20–21."
+  "confidence": "Forecasters are highly confident in clear, dry, warm weather all week; confidence is low for the possible rain around December 20–21."
 }
