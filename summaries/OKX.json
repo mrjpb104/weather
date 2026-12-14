@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "5bce43be-0f8c-4f3e-94cc-07f143cb312f",
-  "afd_issued": "2026-12-14T02:35:00Z",
-  "generated": "2026-12-14T03:24:46Z",
-  "headline": "A fast-moving, unusually mild storm brings a Wind Advisory from 6 PM Monday to 4 AM Tuesday for New York City, Long Island and coastal Westchester and Connecticut, with gusts around 50 mph, 0.75 to 1.5 inches of rain and possible record warmth Monday and Tuesday.",
+  "afd_id": "bb9ec077-79ab-49a8-be83-042cdd0d0201",
+  "afd_issued": "2026-12-14T05:39:00Z",
+  "generated": "2026-12-14T07:25:38Z",
+  "headline": "A strong, unusually warm storm brings about 1 to 1.5 inches of rain and a Wind Advisory for New York City, Long Island and coastal Connecticut from 6 p.m. Monday to 4 a.m. Tuesday, with gusts around 50 mph and possible record warmth in the 60s.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "The rest of Sunday night stays dry as high pressure moves offshore, with light southeast winds overnight. Clouds and rain hold off until Monday."
+      "text": "Monday starts dry, then rain arrives in the afternoon and turns moderate in the evening as a deepening low passes northwest of the region, tapering off after about 1 a.m. Tuesday. Southeast winds build through the day, and a Wind Advisory runs from 6 p.m. Monday to 4 a.m. Tuesday for New York City, Long Island and coastal Westchester and Connecticut; the strongest winds come in a 6- to 8-hour window from Monday evening until shortly after midnight, with gusts around 50 mph from eastern parts of the city across Long Island into coastal Connecticut, and an isolated gust of 58 mph or more possible on far eastern Long Island and southeast coastal Connecticut. Rain totals of 0.75 to 1.5 inches are expected, highest in interior southern Connecticut, northeast New Jersey and the Lower Hudson Valley, with an isolated 2 inches possible; thunder is very unlikely. It is unusually mild, with highs in the 60s (Central Park's record for the date is 67°F) and Monday night lows in the 50s that could break records for warmest low (53°F in Central Park)."
     },
     {
       "title": "Short Term",
-      "text": "Southeast winds pick up Monday morning, gusting around 25 mph by afternoon, and rain arrives Monday afternoon before turning steadier and heavier in the evening. The main event is a roughly 6 to 8 hour stretch of moderate rain and strong south winds from Monday evening until shortly after midnight: a Wind Advisory runs 6 PM Monday to 4 AM Tuesday for New York City, Long Island and coastal Westchester and Connecticut (all of New London County), with gusts around 50 mph from eastern New York City across Long Island and coastal Connecticut, and an isolated gust of 58 mph or more possible on far eastern Long Island and southeast coastal Connecticut. Rain totals of 0.75 to 1.5 inches are expected, highest in interior southern Connecticut, northeast New Jersey and the Lower Hudson Valley, with an isolated 2 inches possible and only a very low chance of thunder; the rain tapers early Tuesday as winds shift south-southwest and gusts ease to about 25 to 30 mph by daybreak, but rain becomes likely again Tuesday afternoon and evening. Highs Monday and Tuesday reach the 60s with Monday night lows in the 50s, close to or possibly breaking records (Central Park's record highs are 67 on December 14 and 68 on December 15, and its record warm low is 53 both days)."
+      "text": "Tuesday stays in the 60s, again near record highs (Central Park's record for December 15 is 68°F), with a chance of rain early and rain likely again Tuesday afternoon and evening as winds shift to the south-southwest and ease. Wednesday may start with some rain, then turns drier with gusty west-northwest winds of roughly 30 to 35 mph into the evening."
     },
     {
       "title": "Long Term",
-      "text": "Wednesday may start with a lingering shower, then turns dry with west-northwest winds gusting around 30 to 35 mph into the evening. Thursday and Friday look mainly dry and quiet. This update gives no further detail on temperatures or weather beyond Friday."
+      "text": "The discussion says little about Thursday and Friday beyond the airport outlook, which calls for good flying conditions both days, suggesting mainly dry weather after the storm."
     }
   ],
-  "coast": "Water levels Monday night should just barely reach minor flood levels along the back bays of Long Island's south shore, so localized minor coastal flooding is possible there. High surf will likely cause beach flooding and some dune erosion, but water washing over the dunes is unlikely because water levels stay fairly low. On the water, a Storm Warning (storm-force gusts) runs 4 PM Monday to 6 AM Tuesday for most waters, including Long Island's south shore bays, while New York Harbor and the western and central Long Island Sound have a Gale Warning. Ocean seas could top 15 to 20 feet Monday night into Tuesday morning, with 5 to 8 foot waves on lower New York Harbor and Long Island Sound; conditions hazardous for small boats likely persist on the ocean Tuesday into Wednesday as winds turn from southwest to northwest, may spread to the harbor, bays and Sound on Wednesday (possibly gales on the ocean), and ocean seas likely stay above 5 feet Thursday.",
+  "coast": "Water levels along the south shore back bays of Long Island may just barely reach minor coastal flooding Monday night with the strong southerly winds. High surf will likely cause beach flooding and some dune erosion, but water washing over the dunes is unlikely because water levels stay fairly low. A Storm Warning (storm-force gusts) runs from 4 p.m. Monday to 6 a.m. Tuesday for most waters, now including the south shore bays, with a Gale Warning for New York Harbor and the western and central Long Island Sound. Ocean seas could exceed 15 to 20 feet Monday night into Tuesday morning, with 5 to 8 foot waves on lower New York Harbor and Long Island Sound; small-craft conditions likely persist on the ocean Tuesday into Wednesday, may spread to the harbor and Sound Wednesday with northwest winds (possibly gales on the ocean), and ocean seas likely stay above 5 feet Thursday.",
   "watch_for": [
-    "Wind Advisory gusts around 50 mph Monday evening into early Tuesday, with an isolated 58+ mph gust possible on far eastern Long Island and southeast Connecticut",
-    "Localized minor coastal flooding Monday night on Long Island's south shore back bays",
-    "Possible record highs and record warm lows Monday and Tuesday"
+    "Peak winds Monday evening to shortly after midnight, gusts around 50 mph, isolated 58+ on eastern Long Island and southeast Connecticut",
+    "Locally heavy rain up to 2 inches in interior southern Connecticut, northeast New Jersey and the Lower Hudson Valley",
+    "Possible record-warm highs and lows Monday and Tuesday"
   ],
-  "confidence": "Forecasters say the storm remains on track, though the start and peak of the strongest gusts could be off by 1 to 3 hours, and how much of the very strong wind a few thousand feet up reaches the ground over cooling waters is still uncertain."
+  "confidence": "Forecasters say the forecast remains on track, though it's hard to say how much of the very strong wind just above the ground will reach the surface, and the timing of the strongest gusts could be off by 1 to 3 hours."
 }
