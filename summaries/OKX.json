@@ -1,18 +1,18 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "f35cd200-d415-4178-9b6c-45b0947d8f64",
-  "afd_issued": "2026-12-13T23:31:00Z",
-  "generated": "2026-12-14T00:24:58Z",
-  "headline": "A Wind Advisory runs from 6 PM Monday to 4 AM Tuesday for New York City, Long Island and coastal Westchester and Connecticut, as a fast-moving, unusually mild storm brings gusts around 50 mph, 0.75 to 1.5 inches of rain and possible record warmth Monday and Tuesday.",
+  "afd_id": "5bce43be-0f8c-4f3e-94cc-07f143cb312f",
+  "afd_issued": "2026-12-14T02:35:00Z",
+  "generated": "2026-12-14T03:24:46Z",
+  "headline": "A fast-moving, unusually mild storm brings a Wind Advisory from 6 PM Monday to 4 AM Tuesday for New York City, Long Island and coastal Westchester and Connecticut, with gusts around 50 mph, 0.75 to 1.5 inches of rain and possible record warmth Monday and Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Sunday evening stays dry as high pressure moves offshore. South to southeast winds die down this evening and stay light and variable overnight, with dry weather continuing through Sunday night."
+      "text": "The rest of Sunday night stays dry as high pressure moves offshore, with light southeast winds overnight. Clouds and rain hold off until Monday."
     },
     {
       "title": "Short Term",
-      "text": "Southeast winds pick up Monday morning, gusting around 25 to 30 mph by afternoon, and rain arrives Monday afternoon before turning steadier in the evening. The main event is a roughly 6 to 8 hour stretch of moderate rain and strong south winds from Monday evening until shortly after midnight: a Wind Advisory runs 6 PM Monday to 4 AM Tuesday for New York City, Long Island and coastal Westchester and Connecticut (all of New London County), with gusts around 50 mph from eastern New York City across Long Island and coastal Connecticut, and an isolated gust of 58 mph or more possible on far eastern Long Island and southeast coastal Connecticut. Rain totals of 0.75 to 1.5 inches are expected, highest in interior southern Connecticut, northeast New Jersey and the Lower Hudson Valley, with an isolated 2 inches possible and only a very low chance of thunder; the rain tapers early Tuesday as winds shift southwest and gusts ease to about 25 to 30 mph by daybreak, but rain becomes likely again Tuesday afternoon and evening. Highs Monday and Tuesday reach the 60s with Monday night lows in the 50s, close to or possibly breaking records (Central Park's record highs are 67 on December 14 and 68 on December 15, and its record warm low is 53 both days)."
+      "text": "Southeast winds pick up Monday morning, gusting around 25 mph by afternoon, and rain arrives Monday afternoon before turning steadier and heavier in the evening. The main event is a roughly 6 to 8 hour stretch of moderate rain and strong south winds from Monday evening until shortly after midnight: a Wind Advisory runs 6 PM Monday to 4 AM Tuesday for New York City, Long Island and coastal Westchester and Connecticut (all of New London County), with gusts around 50 mph from eastern New York City across Long Island and coastal Connecticut, and an isolated gust of 58 mph or more possible on far eastern Long Island and southeast coastal Connecticut. Rain totals of 0.75 to 1.5 inches are expected, highest in interior southern Connecticut, northeast New Jersey and the Lower Hudson Valley, with an isolated 2 inches possible and only a very low chance of thunder; the rain tapers early Tuesday as winds shift south-southwest and gusts ease to about 25 to 30 mph by daybreak, but rain becomes likely again Tuesday afternoon and evening. Highs Monday and Tuesday reach the 60s with Monday night lows in the 50s, close to or possibly breaking records (Central Park's record highs are 67 on December 14 and 68 on December 15, and its record warm low is 53 both days)."
     },
     {
       "title": "Long Term",
