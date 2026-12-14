@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "1c86ad88-4fa2-41f5-8783-bf894a515f34",
-  "afd_issued": "2026-12-14T18:00:00Z",
-  "generated": "2026-12-14T19:25:13Z",
-  "headline": "Santa Ana winds fade after Monday morning's gusts, and a dry, sunny warm spell builds through the week, with the coast and valleys 10 to 15 degrees above normal by Saturday and possible minor coastal flooding as big surf meets rising tides Friday into the weekend.",
+  "afd_id": "c2097cab-7cb0-4ff3-8baa-182b5f33d183",
+  "afd_issued": "2026-12-14T21:38:00Z",
+  "generated": "2026-12-14T23:25:00Z",
+  "headline": "Santa Ana winds keep fading through Wednesday while a dry warm spell builds, with the coast and valleys up to 10 to 15 degrees above normal by Saturday, a long-period swell and rising tides that could bring minor coastal flooding Friday into the weekend, and a possible (low-confidence) cooldown with light rain next Monday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Dry northeast Santa Ana winds gusted 30 to 40 mph this morning, with isolated gusts to 55 mph, along and below the coastal slopes of the mountains; a Wind Advisory runs until noon Monday for the San Diego County valleys and mountains, inland Orange County, the Inland Empire and the Santa Ana Mountains, while the immediate coast is not included. Winds ease this afternoon, though gusts around 30 mph can linger in the foothills until about 5 p.m. under clear skies. Highs run about 4 to 8 degrees above normal for the coast and valleys, mostly in the 70s, with the mountains in the 40s and 50s, the high desert near 60 and the lower deserts in the low 70s. Weaker northeast to east winds return late tonight into Tuesday morning, with isolated gusts near 30 mph on the foothill slopes."
+      "text": "Dry northeast Santa Ana winds were still gusting 35 to 40 mph in the usual windy spots Monday afternoon, under sunny skies and temperatures several degrees warmer than Sunday. Gusts around 30 mph linger mainly in the foothills until about 5 p.m. Skies stay mostly clear tonight, with isolated gusts near 30 mph on the foothill slopes into Tuesday morning; no advisories are in effect."
     },
     {
       "title": "Short Term",
-      "text": "Weaker offshore winds blow again late Monday night into Tuesday morning and late Tuesday night into Wednesday morning, getting lighter and more limited each time. Strong high pressure overhead keeps skies clear and dry, with a little more warming Tuesday and Wednesday. By Wednesday, highs at the coast and in the valleys reach as much as 8 to 12 degrees above normal."
+      "text": "The offshore winds keep weakening and become more limited over the next day or two, mostly gone by Wednesday. A weak storm passing through Washington and Oregon Tuesday and Wednesday has little effect here, and high pressure builds back over the West. Skies stay sunny and dry, and the warming continues into Wednesday, when coast and valley highs run about 8 to 12 degrees above normal (as much as 5 to 15 degrees in spots)."
     },
     {
       "title": "Long Term",
-      "text": "A fast-moving storm passing well to the north on Thursday cools highs a few degrees from the coast to the coastal mountain slopes, with no rain mentioned. Warming of up to about 5 degrees follows Friday and Saturday, and Saturday looks like the warmest day: 10 to 15 degrees above normal for the coast and valleys, with highs in the mid 70s to low 80s (warmest in inland Orange County and the western San Diego County valleys), mountains in the upper 40s to upper 60s, the high desert in the low to mid 60s and the lower deserts in the mid to upper 70s. On Sunday the coast and valleys cool slightly while the deserts warm a few more degrees."
+      "text": "A faster, stronger storm passing well to the north cools things a few degrees on Thursday, with no rain mentioned. Temperatures climb again Friday and Saturday as high pressure rebuilds, and Saturday will likely be the warmest day, 10 to 15 degrees above normal west of the mountains. Models now agree better that another storm will likely move into California next Monday, bringing significant cooling, a stronger sea breeze and a chance of rain; confidence in rain is low because many model runs keep it dry, and the wetter ones show only light amounts."
     }
   ],
-  "coast": "No hazardous marine conditions are expected through Friday. A long-period swell from the west-northwest (about 4 feet every 17 seconds) is forecast to arrive Friday, which could bring 3 to 6 foot breaking waves with sets to 7 to 8 feet on San Diego County beaches. Tides are climbing toward the next King Tides (peaking December 24), and Friday morning's high tide could reach 5.7 feet, so the combination of high surf and rising tides could bring minor coastal flooding this weekend. The swell's timing and size are still uncertain.",
+  "coast": "No hazardous marine conditions are expected through Friday. A long-period swell from the west-northwest (about 4 feet every 17 seconds) is forecast to arrive Friday and could bring 3 to 6 foot breaking waves, with sets to 7 to 8 feet, on San Diego County beaches. Tides are rising toward the next King Tides (peaking December 24), and Friday morning's high tide could reach 5.7 feet, so the mix of high surf and rising tides could bring minor coastal flooding at high tide this weekend. The swell's timing and size are still uncertain.",
   "watch_for": [
-    "Wind Advisory until noon Monday for inland valleys, foothills and mountains, with weaker gusts returning late at night and in the mornings through Wednesday",
-    "High surf and rising tides Friday into the weekend, with possible minor coastal flooding",
-    "Unusually warm weekend, with low 80s possible in the inland valleys Saturday"
+    "High surf and rising tides Friday into the weekend, with possible minor coastal flooding at high tide",
+    "Very warm Saturday, 10 to 15 degrees above normal at the coast and valleys",
+    "Possible cooldown and light rain next Monday (low confidence)"
   ],
-  "confidence": "The discussion is confident in clear skies, easing winds and the warming trend through the week; the main uncertainty it flags is the timing and strength of the swell arriving Friday."
+  "confidence": "Forecasters are confident in easing winds, dry skies and the warming trend through Saturday; confidence is lower on the swell's timing and size and low on any rain next Monday."
 }

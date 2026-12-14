@@ -1,29 +1,29 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "79ee19d2-f255-43dd-9d85-5e40d142307c",
-  "afd_issued": "2026-12-14T17:29:00Z",
-  "generated": "2026-12-14T18:25:15Z",
-  "headline": "Santa Ana winds are weaker Monday than Sunday, and clear, dry, breezy weather continues all week with coast and valley highs warming into the 70s; the next chance of light rain isn't until around December 21.",
+  "afd_id": "61c257b0-9813-4727-bb95-83394d022781",
+  "afd_issued": "2026-12-14T22:07:00Z",
+  "generated": "2026-12-14T23:25:00Z",
+  "headline": "Mountain Santa Ana winds wind down this evening, leaving a clear, dry, breezy week with coast and valley highs in the 70s, before a possible weak storm late Sunday into Monday brings a big cooldown and mostly under half an inch of rain.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "After a cold morning with pockets of below-freezing temperatures in the deserts, mountains and far interior valleys, Monday is another clear, dry Santa Ana day in parts of Los Angeles and Ventura counties, though weaker than Sunday. A Wind Advisory runs until 2 p.m. for parts of LA and Ventura counties, with northeast winds 15 to 30 mph and gusts of 30 to 45 mph, isolated to 50 mph, strongest in the foothills and lower slopes facing the coast, and winds ease somewhat this afternoon. Highs reach the 70s at lower elevations and the 50s and 60s elsewhere; skies stay clear tonight with breezy north to northeast winds in the foothills and mountains, and there is a 30% chance of dense fog at Paso Robles after 4 a.m. Tuesday."
+      "text": "Gusty Santa Ana winds continue in the mountains Monday afternoon, and the Wind Advisory there was extended until 6 p.m.; winds elsewhere are weaker than earlier. Wind speeds drop significantly by this evening, and skies stay clear with breezy north to northeast winds in the foothills and mountains. Lows tonight are chilly away from the coast under clear, calm skies, and there is a 30% chance of dense fog at Paso Robles after 4 a.m. Tuesday."
     },
     {
       "title": "Short Term",
-      "text": "Tuesday and Wednesday change little from day to day, with strong high pressure overhead and no storms in sight. Daytime highs warm gradually into the 70s for much of the coast and valleys, several degrees above normal. Breezy offshore winds continue in the mountains and hills, with only a small chance more wind advisories are needed."
+      "text": "Tuesday through Thursday bring very little weather of note as high pressure steers storms well to the north. Highs stay within a couple of degrees of Monday's, in the 70s across the coast and valleys, with light offshore winds continuing. Nights stay chilly away from the coast thanks to clear skies and light winds, though lows in most areas end up near or slightly above normal because ocean temperatures are still unusually warm, in the low 70s."
     },
     {
       "title": "Long Term",
-      "text": "Thursday through Sunday stay warm and dry, with coast and valley highs mostly in the 70s, several degrees above normal. Winds stay offshore, with periods of gusty north to northeast winds. The next chance of rain is around Monday, December 21, most likely light (under half an inch), but confidence is low because computer models disagree widely."
+      "text": "Little changes Friday and Saturday, and highs may climb another degree or two Saturday as light offshore winds continue. Models show a possible storm late Sunday into Monday, followed by a significant drop in temperatures next week. Nearly all model runs favor only a weak system, with rain mostly under half an inch."
     }
   ],
-  "coast": "Gusty northeast winds affect nearshore waters through Monday afternoon from Ventura south through Malibu, along the Orange County coast, and on the Central Coast near Morro Bay and Cayucos, with Small Craft Advisories until noon and 2 p.m. Monday for the inner waters south of Point Conception; weaker northeast winds return at times through the week. Inner waters south of Point Conception otherwise stay fairly calm, though seas build late in the week to as much as about 7 feet in the western Santa Barbara Channel. Farther out, increasing north to northwest winds create hazardous conditions in the western outer waters through Tuesday, then advisory-level winds spread across most of the outer waters and nearshore Central Coast waters Wednesday through at least Friday, and a large northwest swell brings big seas to the outer waters and Central Coast nearshore waters Thursday through the weekend and possibly into next week.",
+  "coast": "Gusty northeast winds affect nearshore waters through this evening from Ventura south through Malibu, along the Orange County coast, and on the Central Coast near Morro Bay and Cayucos, with weaker northeast winds at times through the week. Inner waters south of Point Conception otherwise stay fairly calm. Farther out, increasing north to northwest winds make the western outer waters locally hazardous through Tuesday, then advisory-level winds spread across most of the outer waters and nearshore Central Coast waters Wednesday through at least Friday. A series of large northwest swells brings elevated to high surf as soon as Thursday morning and into next week, largest on west- and northwest-facing beaches; high tides reach about 5.5 to 6 feet Thursday and Friday and 6.5 to 7 feet this weekend, with King Tides likely topping 8 feet south of Point Conception on the mornings of December 23 to 25 (7.5 to 8 feet on the Central Coast). Beach hazard statements and high surf and coastal flood advisories may be needed at times from Thursday through at least Christmas Day, with a low chance of High Surf Warnings on the Central Coast.",
   "watch_for": [
-    "Wind Advisory until 2 p.m. Monday for parts of LA and Ventura counties, with gusts to 50 mph in the foothills",
-    "Gusty offshore winds continuing at times in the mountains and hills through the week",
-    "Possible light rain around December 21 (low confidence)"
+    "Wind Advisory for the mountains until 6 p.m. Monday",
+    "Possible weak storm late Sunday into Monday with a sharp cooldown and mostly under half an inch of rain",
+    "High surf and very high tides from Thursday through Christmas, with possible coastal flooding"
   ],
-  "confidence": "Forecasters are highly confident in clear, dry, warm weather all week; confidence is low for the possible rain around December 21."
+  "confidence": "Forecasters are highly confident in clear, dry weather and steady temperatures through Saturday; the possible storm late Sunday into Monday is less certain, though most model runs keep it weak."
 }
