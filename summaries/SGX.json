@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "ffeeecaf-6e19-4587-a842-0acdf9910ad8",
-  "afd_issued": "2026-12-13T20:52:00Z",
-  "generated": "2026-12-13T21:24:57Z",
-  "headline": "Santa Ana winds are slowly easing but a Wind Advisory stays up for the inland valleys, foothills and mountains until noon Monday; after a near-freezing Monday morning inland, the week turns dry, sunny and steadily warmer, peaking next Saturday with highs in the upper 70s to low 80s in the inland valleys.",
+  "afd_id": "cfaddfb3-76a6-44ff-9c88-31243a299603",
+  "afd_issued": "2026-12-14T00:08:00Z",
+  "generated": "2026-12-14T02:24:49Z",
+  "headline": "Santa Ana winds keep easing, with a Wind Advisory for the inland valleys, foothills and mountains until noon Monday; after a near-freezing Monday morning in sheltered inland spots, the week turns dry, sunny and steadily warmer, with next Saturday the warmest day (upper 70s to low 80s in the inland valleys).",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Dry northeast (Santa Ana) winds are still gusting 40 to 50 mph, locally stronger, as of Sunday midday, under a Wind Advisory until noon Monday for the San Diego County valleys and mountains, the Inland Empire, inland Orange County and the Santa Ana Mountains; the immediate coast, including Carlsbad, is outside it. Gusts become less widespread Sunday afternoon, holding at about 25 to 35 mph mainly in the mountain passes and on the coast-facing mountain slopes through tonight, and high-profile vehicles should use caution on I-10, I-210 and I-8 and loose outdoor objects should be secured. Skies stay clear, and cold, dry air flowing in from the north keeps it chilly: Sunday morning bottomed out in the mid 30s in parts of coastal San Diego County and Orange County, the high 20s to low 30s in sheltered inland valleys and the 20s in the high deserts, and Sunday night should be colder still in wind-sheltered spots."
+      "text": "Santa Ana (dry northeast) winds were still gusting 40 to 50 mph, locally stronger, Sunday afternoon, and a Wind Advisory runs until noon Monday for the San Diego County valleys and mountains, the Inland Empire, inland Orange County and the Santa Ana Mountains; the immediate coast, including Carlsbad, is not in it. Gusts become very localized along the foothill slopes Sunday evening, and high-profile vehicles should use caution on I-10, I-210 and I-8 and loose outdoor objects should be secured. Skies stay clear, and cold, dry air from the north makes for another chilly night: Sunday morning dipped to the mid 30s in parts of coastal San Diego County and Orange County, the high 20s to low 30s in sheltered inland valleys and the 20s in the high deserts, and Monday morning should be colder still in wind-sheltered spots."
     },
     {
       "title": "Short Term",
-      "text": "Monday morning is the coldest of the week, with lows near or locally below freezing in wind-sheltered valleys and the deserts. Gusts are expected to spread back into the inland valleys below the mountain passes from about 7 a.m. to 7 p.m. Monday, though the winds gradually weaken over Monday and Tuesday. After that chilly start, a warming trend begins under a persistent area of high pressure over the West, with weaker Santa Ana winds continuing much of the week and no morning marine-layer clouds west of the mountains. A passing disturbance well to the north on Tuesday has little effect on Southern California."
+      "text": "Monday morning is the coldest of the week, with lows near or locally below freezing in wind-sheltered valleys and the deserts. Winds pick up again from about 7 a.m. Monday along the foothills (gusts roughly 30 to 50 mph), and to a lesser degree below the Cajon Pass near Ontario and San Bernardino and on the Santa Ana Mountain slopes, before gradually weakening over Monday and Tuesday. After that, a warming trend sets in under a persistent area of high pressure over the West, with weaker Santa Ana winds through much of the week and no morning marine-layer clouds west of the mountains. A passing disturbance well to the north on Tuesday has little effect on Southern California."
     },
     {
       "title": "Long Term",
       "text": "A second disturbance passes to the north Thursday, again with little effect, and fair, dry weather with periods of weak offshore winds continues. Friday looks well above normal everywhere, as much as 10 to 15 degrees above normal in the inland valleys, and next Saturday is currently expected to be the warmest day, with highs in the upper 70s to low 80s in the inland valleys."
     }
   ],
-  "coast": "Offshore northeast winds gusting 15 to 20 knots (about 17 to 23 mph) over the coastal waters weaken through Sunday afternoon, and no hazardous marine conditions are expected through Friday; marine-layer clouds stay away all week. A long-period swell from the west-northwest (about 4 feet every 17 seconds) is forecast to arrive Friday, which could bring 3 to 6 foot breaking waves with sets to 7 to 8 feet on San Diego County beaches. Tides are rising toward the next King Tides (peaking December 24), and Friday morning's high tide could reach 5.7 feet, so the combination of high surf and high tides could bring minor coastal flooding Friday into next weekend; the timing and size of the swell are still uncertain.",
+  "coast": "No hazardous marine conditions are expected through Friday, and marine-layer clouds stay away all week. A long-period swell from the west-northwest (about 4 feet every 17 seconds) is forecast to arrive Friday, which could bring 3 to 6 foot breaking waves with sets to 7 to 8 feet on San Diego County beaches. Tides are rising toward the next King Tides (peaking December 24), and Friday morning's high tide could reach 5.7 feet, so the combination of elevated surf and high tides could bring minor coastal flooding Friday into next weekend; the swell's timing and size are still uncertain.",
   "watch_for": [
-    "Wind Advisory until noon Monday, with gusts returning to inland valleys below the passes about 7 a.m. to 7 p.m. Monday",
+    "Wind Advisory until noon Monday, with gusts returning along the foothills Monday morning",
     "Near- or below-freezing lows Monday morning in sheltered valleys and deserts",
     "Large surf and rising tides Friday into next weekend, with possible minor coastal flooding"
   ],
-  "confidence": "Forecasters are confident in clear skies, easing winds and a dry warming trend all week; the main uncertainty is the exact timing and size of the swell arriving Friday."
+  "confidence": "Forecasters are confident in clear skies, easing winds and a dry warming trend all week; the main uncertainty is the timing and size of the swell arriving Friday."
 }
