@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "00a21eb4-89f1-4fd3-a51a-f0132e929144",
-  "afd_issued": "2026-12-13T21:47:00Z",
-  "generated": "2026-12-13T22:24:56Z",
-  "headline": "Dry, mild weather with cold mornings and hazy valleys lasts through Saturday, then a Pacific storm next Sunday into Monday could bring strong winds, valley rain and 6+ inches of snow over the Sierra passes.",
+  "afd_id": "1e89e284-60dc-4284-8626-804d7d39f431",
+  "afd_issued": "2026-12-14T09:26:00Z",
+  "generated": "2026-12-14T10:25:19Z",
+  "headline": "Dry, mild weather with light winds and hazy valley mornings lasts through Saturday, then a colder Pacific storm next Sunday into Monday (Dec. 21–22) brings a 40–60% chance of valley rain and Sierra snow and could bring back winter travel trouble.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Thicker clouds than expected this Sunday afternoon are keeping cold air trapped in the valleys, so valleys are stuck in the 30s while the higher Sierra, including the Mammoth Lakes area, is actually warmer, in the 40s. Skies clear this evening for a cold night, with lows near 10 to the mid teens in Mono County spots like Bodie and Bridgeport and in the 20s to near 30 elsewhere. Winds stay light, and no advisories are in effect."
+      "text": "Monday is dry and seasonably mild under strengthening high pressure, with highs in the Eastern Sierra communities, including the Mammoth Lakes area, and western Nevada in the upper 40s to low 50s. Cold air trapped near the ground with light winds may bring haze to the lower valleys Monday morning, especially just after sunrise, and could hurt air quality. Monday night a weak disturbance brushes northern Nevada, giving only the ridgetops gusts near 50 mph; no rain or snow is expected and no advisories are in effect."
     },
     {
       "title": "Short Term",
-      "text": "From Monday through Wednesday, a strong area of high pressure parks over the Great Basin, keeping things dry with light winds. Highs run 5 to 10 degrees above normal: the 40s to near 50 in the Sierra (including Mammoth Lakes) and the upper 40s to low 50s in the valleys. With little wind to stir the air, haze builds each morning in populated areas along the Sierra Front such as Reno and Carson City."
+      "text": "Tuesday and Wednesday stay dry with highs running 5 to 10 degrees above mid-December normals, in the upper 40s to low 50s for Sierra and western Nevada communities. Light winds and trapped air mean more hazy mornings and possibly poorer air quality in the lower valleys Tuesday and Wednesday. Another weak disturbance Wednesday evening brings ridgetop gusts near 50 mph and stronger west winds along the Sierra crest Wednesday night, plus a less than 15% chance of a stray shower in the Surprise Valley near the Oregon border."
     },
     {
       "title": "Long Term",
-      "text": "A weak disturbance clips northeast California Wednesday night, giving Surprise Valley about a 20% chance of light showers, and Thursday runs slightly cooler elsewhere. High pressure and hazy mornings return Friday, and Saturday is the warmest day, near 60 in western Nevada valleys (10 to 15 degrees above normal), with breezes Saturday afternoon and stronger winds Saturday night as the next storm approaches. Next Sunday a Pacific storm and cold front most likely arrive: there is about an 85% chance of mountain-ridge gusts over 70 mph and a 40 to 60% chance of valley gusts over 45 mph, western Nevada valleys have a 50 to 55% chance of rain Sunday, and Donner Pass, Echo Summit and the upper Tahoe Basin have a 30 to 45% chance of 6 inches or more of snow Sunday night into Monday. The pattern looks to stay active into Christmas week."
+      "text": "Dry, mild weather continues Thursday through Saturday, with Saturday the warmest day: highs near 60 in western Nevada valleys and the mid-50s in Sierra valleys. The pattern starts to change Sunday as a dip in the jet stream digs into the Pacific Northwest, with winds increasing Sunday afternoon and a cold front sweeping through early next week, bringing a 40 to 60% chance of valley rain and Sierra snow. Timing and amounts are still quite uncertain; the storm looks colder with lower snow levels but less moisture, and winter travel impacts could return around December 21–22."
     }
   ],
   "watch_for": [
-    "Sierra travel next Sunday and Monday: 30-45% chance of 6+ inches of snow at Donner Pass and Echo Summit",
-    "Strong winds Saturday night into Sunday, with ridge gusts over 70 mph and possible valley gusts over 45 mph",
-    "Hazy morning air in Sierra Front valleys Monday through Wednesday and again Friday"
+    "Next Sunday–Monday (Dec. 21–22) storm: 40–60% chance of rain and snow, colder with lower snow levels, possible Sierra travel impacts",
+    "Hazy mornings and reduced air quality in lower valleys through midweek",
+    "Ridgetop gusts near 50 mph Monday night and Wednesday evening"
   ],
-  "confidence": "Forecasters are confident in the dry, mild stretch through Saturday; next Sunday's storm is favored by most computer model runs, especially for strong winds, but its rain and snow amounts are still uncertain."
+  "confidence": "Forecasters are confident in the dry, mild stretch through Saturday, but timing and precipitation totals for the storm late in the weekend remain quite uncertain."
 }
