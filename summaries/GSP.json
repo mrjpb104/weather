@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "e6e04b5f-525c-445e-9c18-9f5a998a31a1",
-  "afd_issued": "2026-12-15T12:00:00Z",
-  "generated": "2026-12-15T12:24:52Z",
-  "headline": "Showers and a few thunderstorms move through Tuesday morning into early afternoon as a cold front passes, followed by the coldest air of the season from Wednesday into the weekend, with mountain snow showers and possibly a few flakes elsewhere Thursday into Friday.",
+  "afd_id": "d12a3b01-59b0-4096-bf8d-cb5a5a046b9c",
+  "afd_issued": "2026-12-15T19:15:00Z",
+  "generated": "2026-12-15T20:24:52Z",
+  "headline": "The coldest air of the season settles in from Wednesday through the weekend, with light snow showers mainly along the NC–Tennessee border tonight and again Thursday, while a possible weekend coastal storm currently looks to stay offshore and leave the Charlotte area dry.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A cold front crossing the region brings scattered showers and a few isolated thunderstorms this morning into early afternoon, including around Charlotte. Any severe weather should be isolated, with locally damaging straight-line winds the main concern; locally heavy rain is also possible, and isolated minor flooding can't be ruled out near the southern Blue Ridge escarpment, where soils are already soaked. Low clouds linger through much of the morning before drier air breaks them up, and south to southwest winds gust to roughly 25 to 35 mph this afternoon before easing and turning westerly this evening. Snow showers develop along the North Carolina–Tennessee border from late afternoon through Wednesday morning, with only light accumulations expected (below advisory levels)."
+      "text": "Tuesday's cold front has passed, and clearer, drier and cooler air is moving in behind it; any leftover low clouds around Charlotte should move off to the east by mid-afternoon. Gusty winds continue this afternoon and into the evening across the Piedmont, then die down overnight as high pressure settles in. In the mountains, scattered snow showers develop along the immediate Tennessee border this evening, with a quick, fast-moving burst of snow possible there just before daybreak Wednesday. Totals stay light, generally an inch or less, with up to about two inches on the highest ridges; the pre-dawn burst could briefly put a very light coating on roads in those border areas."
     },
     {
       "title": "Short Term",
-      "text": "The coldest air so far this season arrives Wednesday, with highs only in the 30s to mid 40s across the region and lows in the low to mid 20s Wednesday night. The cold is slow to ease, so temperatures stay below normal through the rest of the week. A fast-moving, fairly dry storm system crossing the southern Appalachians could bring some light precipitation Thursday and Thursday night."
+      "text": "The coldest air so far this season arrives Wednesday and sticks around, with clear skies and calm nights letting temperatures drop efficiently: daytime highs range from the upper 30s to low 50s and overnight lows fall well into the 20s, with some teens possible in the mountains. A quick-moving but moisture-starved disturbance crosses the region Thursday into Thursday night, sending a fast band of rain and snow showers into the mountains, where a brief round of accumulating snow is most likely along the Tennessee border. Some of it could spill farther east than usual, mainly in the southwest mountains, and flurries can't be ruled out over the north Georgia mountains and far western Upstate South Carolina; any accumulations should be light and below advisory levels, and the Charlotte area looks to stay largely out of it."
     },
     {
       "title": "Long Term",
-      "text": "That system brings another round of snow showers to the mountains Thursday into Friday, but limited moisture should keep amounts low. Some models show small amounts of precipitation over north Georgia and the western Upstate falling into fairly cold air, so a rain/snow mix with a few flakes outside the mountains is possible. Chilly, below-normal temperatures continue into the weekend."
+      "text": "Cold, below-normal temperatures continue through the weekend. Another disturbance swings across the Southeast Saturday and is expected to spin up a low-pressure system off the coast by early Sunday. Most computer models keep that low far enough offshore that rain or snow stays near the immediate coast, but the American (GFS) model and a few of its variations bring the low right up to the coast and spread precipitation into at least the southern half of the region. Forecasters treat the wetter scenario as an outlier and are keeping the weekend forecast dry for now."
     }
   ],
   "watch_for": [
-    "Isolated damaging wind gusts and nuisance flooding with Tuesday morning's storms, mainly near the Blue Ridge escarpment",
-    "Season's coldest air: lows in the low to mid 20s Wednesday night and below-normal temperatures into the weekend",
-    "Whether Thursday–Friday's system brings a few snowflakes outside the mountains"
+    "Possible pre-dawn Wednesday snow burst coating roads along the NC–Tennessee border",
+    "Thursday–Thursday night snow showers in the mountains, with a chance of flurries in the north Georgia mountains and western Upstate",
+    "Whether the weekend coastal storm tracks closer to shore and brings precipitation inland"
   ],
-  "confidence": "Forecasters are confident in Tuesday's front and the multi-day cold snap; amounts and precipitation type with the Thursday–Friday system are less certain because it looks fairly dry."
+  "confidence": "Forecasters are confident in the light mountain snow tonight and the week-long cold spell, fairly confident that Thursday's snow will be light and mostly in the mountains, and have low confidence in whether this weekend stays dry."
 }
