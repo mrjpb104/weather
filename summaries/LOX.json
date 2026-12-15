@@ -1,29 +1,28 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "3f6e6fb8-cb3d-4d85-815a-c9bc98dc95dd",
-  "afd_issued": "2026-12-15T05:45:00Z",
-  "generated": "2026-12-15T07:25:00Z",
-  "headline": "Santa Ana winds keep easing overnight, leaving a clear, dry, breezy week with coast and valley highs in the 70s and light offshore winds through at least Friday, before a possible weak storm late Sunday into Monday brings a sharp cooldown and mostly under half an inch of rain.",
+  "afd_id": "e10397dc-5aa6-45f4-8f84-54e8565ae74b",
+  "afd_issued": "2026-12-15T10:33:00Z",
+  "generated": "2026-12-15T11:25:59Z",
+  "headline": "Dry, clear and mild weather holds all week, with Glendale-area highs in the low to mid 70s, warming to the mid to upper 70s Friday and Saturday, before a weak front Monday brings a 30 to 50 percent chance of light rain and a 10 to 12 degree cooldown.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Gusty Santa Ana winds were still blowing Monday evening through the usual northeast-facing passes and canyons of Los Angeles and Ventura counties, with gusts of 25 to 40 mph common and isolated gusts up to 45 mph in the windiest mountain spots. The winds keep weakening overnight into Tuesday, so the Wind Advisories were allowed to expire, though breezy north to northeast winds and bumpy air linger over the foothills and mountains. Skies stay clear, and lows turn chilly away from the coast; there is a 30% chance of dense fog at Paso Robles early Tuesday morning, roughly 5 to 8 a.m."
+      "text": "Skies stay mostly clear across Glendale and the rest of the Los Angeles area, with weak offshore winds in the usual Santa Ana spots this morning, mostly 15 to 25 mph. Coast and valley highs reach the low to mid 70s, about 5 to 10 degrees above normal. Dry air lets temperatures drop well overnight, but most lows still stay above normal; the far interior falls to around freezing and the Ojai and Santa Ynez Valleys to about 35. There is about a 30 percent chance of dense fog around Paso Robles early this morning (roughly 5 to 8 AM). No weather advisories are in effect."
     },
     {
       "title": "Short Term",
-      "text": "Tuesday through Thursday stay warm, dry and clear as weak offshore winds continue, with highs in the 70s common across the coast and valleys, including the Glendale area. Nights stay chilly away from the coast under clear skies and light winds, though lows in most areas end up near or slightly above normal because ocean temperatures are still remarkably warm, in the low 70s."
+      "text": "Wednesday and Thursday look much the same as high pressure strengthens slightly by Thursday: mostly clear skies, light offshore winds of 15 to 25 mph each morning in Santa Ana-prone areas, and coast and valley highs in the low to mid 70s, 5 to 10 degrees above normal. Morning lows stay near freezing in the far interior and around 35 in the Ojai and Santa Ynez Valleys."
     },
     {
       "title": "Long Term",
-      "text": "Very little changes Friday and Saturday, with offshore winds continuing through at least Friday and highs climbing another degree or two Saturday. Models show a possible storm late Sunday into Monday, followed by a significant drop in temperatures next week. Nearly all model runs favor only a weak system, with rain mostly under half an inch."
+      "text": "Friday and Saturday stay dry with light offshore winds and a slight warming trend, bringing most coast and valley highs into the mid to upper 70s. Sunday is a transition day: skies stay mostly sunny, but sea breezes return and coast and valley highs drop 2 to 5 degrees, while the far interior actually warms several degrees. A weak front crosses the area sometime Monday, with a 30 to 50 percent chance of rain (highest north of Point Conception), but it is not a strong storm and most places will be lucky to see a quarter inch; highs fall 10 to 12 degrees to slightly below normal."
     }
   ],
-  "coast": "Gusty but weakening northeast winds affect nearshore waters through much of the week from Ventura south through Malibu, along the Orange County coast, and on the Central Coast near Morro Bay and Cayucos; inner waters south of Point Conception otherwise stay fairly calm. Farther out, advisory-level winds for small craft spread across most of the outer waters and nearshore Central Coast waters Wednesday night through Friday or early Saturday, with lower chances over the weekend. A series of large northwest swells brings large seas offshore and elevated to high surf to the beaches as soon as Thursday morning and into next week, largest on west- and northwest-facing beaches; high tides reach about 5.5 to 6 feet Thursday and Friday and 6.5 to 7 feet this weekend, with King Tides likely topping 8 feet south of Point Conception on the mornings of December 23 to 25 (7.5 to 8 feet on the Central Coast). Beach hazard statements and high surf and coastal flood advisories may be needed at times from Thursday through at least Christmas Day, with a low chance of High Surf Warnings on the Central Coast.",
+  "coast": "Gusty but weakening northeast winds continue near shore from Ventura south through Malibu, along the Orange County coast, and near Morro Bay and Cayucos through much of the week. Gusty north to northwest winds make the western offshore waters locally hazardous through this afternoon, then small-craft-advisory-strength winds spread across most of the offshore waters and the nearshore Central Coast waters Wednesday night through Friday or early Saturday, easing over the weekend. A series of large northwest swells brings big seas to the offshore waters and the Central Coast from Thursday through the weekend and likely into next week. Waters inside the islands south of Point Conception stay relatively calm apart from the northeast winds near shore, though the swells raise wave heights there late this week and into next week. No marine advisories are in effect right now.",
   "watch_for": [
-    "Lingering Santa Ana gusts in the passes, canyons and mountains overnight, fading Tuesday",
-    "Possible weak storm late Sunday into Monday with a sharp cooldown and mostly under half an inch of rain",
-    "High surf and very high tides from Thursday through Christmas, with possible coastal flooding"
+    "A weak front Monday: 30 to 50 percent chance of light rain (most places under a quarter inch) and a 10 to 12 degree temperature drop",
+    "Large northwest swells and small-craft-strength winds offshore and along the Central Coast from Thursday into next week"
   ],
-  "confidence": "Forecasters are highly confident in clear, dry weather and steady temperatures through Saturday; the possible storm late Sunday into Monday is less certain, though most model runs keep it weak."
+  "confidence": "Forecasters are confident in the dry, mild, mostly clear weather through Saturday; the timing of Monday's weak front is less certain, but it is not expected to be a significant storm."
 }

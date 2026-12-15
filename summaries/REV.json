@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "b7eda268-44c5-40a2-90fe-9e63787c7806",
-  "afd_issued": "2026-12-14T20:40:00Z",
-  "generated": "2026-12-14T22:25:26Z",
-  "headline": "Dry, calm weather with hazy, foggy valley mornings lasts most of the week apart from strong ridgetop winds late Tuesday into Thursday, then a cold storm around December 20–22 brings a 50–70% chance of Sierra snow and rain showers and possibly slick roads for the Monday morning commute.",
+  "afd_id": "814bb5b9-660d-4d84-9e81-7728f5e523c2",
+  "afd_issued": "2026-12-15T10:19:00Z",
+  "generated": "2026-12-15T11:25:59Z",
+  "headline": "Mild, dry weather with hazy valley air lasts through Saturday, then a strong cold front Sunday brings a burst of potentially damaging wind and a short, intense round of Sierra snow Sunday night into Monday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Calm, cold conditions continue Monday across the eastern Sierra, including the Mammoth Lakes area, and western Nevada under high pressure, with cold air trapped in the valleys causing localized fog, haze and freezing fog in sheltered mountain valleys. This morning's strong ridgetop gusts are tapering, though a few more gusts are possible on the ridges this afternoon. Overnight, northwest winds around 10,000 feet gust near 50 mph as a weak disturbance moves through, and freezing fog is possible around Truckee early Tuesday from about 4 a.m. until 9 or 10 a.m.; no advisories are in effect."
+      "text": "Mammoth Lakes and the rest of the eastern Sierra stay dry and mild, with highs in the upper 40s to low 50s in eastern Sierra and western Nevada communities, about 5 to 10 degrees above mid-December averages. Ridgetop winds gust 50 to 60 mph this morning, but winds stay light in most towns and valleys. Cold air trapped in the valleys under warmer air above, plus light winds, lets haze build up and may reduce air quality; patchy freezing fog is possible around Truckee early this morning. No advisories are in effect."
     },
     {
       "title": "Short Term",
-      "text": "Tuesday stays quiet through the afternoon, with temperatures climbing to around 5 to 10 degrees above normal and haze in the valleys Tuesday and Wednesday mornings as the trapped cold air persists. Another disturbance skirts to the north late Tuesday into Wednesday, bringing gusts of 50 mph or more along exposed ridges, with ridgetop gusts possibly reaching about 70 mph Wednesday night into Thursday morning. A chillier air mass cools things a few degrees Wednesday into Thursday, most noticeably in the cold lower valleys, and there is a 15% chance of a brief snow shower near the Oregon border late Wednesday into Thursday morning."
+      "text": "Wednesday through Friday stay dry and mild with temperatures 5 to 10 degrees above normal and morning haze in the lower valleys. A second round of 50 to 60 mph ridgetop gusts comes Wednesday afternoon and evening, with gusts around 35 mph reaching the ground in far northern Washoe County near Oregon; elsewhere winds stay light. Apart from a low (under 15 percent) chance of a stray shower in Surprise Valley near the Oregon border Wednesday evening, no precipitation is expected."
     },
     {
       "title": "Long Term",
-      "text": "High pressure returns Thursday into Friday with more dry weather and light winds, while valley fog and haze continue on cold mornings. Confidence is growing in a cold storm from late Saturday into early next week (December 20–22), with Monday the 21st looking like the main day: a 50 to 70% chance of rain and snow showers across the Sierra. Snow levels may drop all the way to the valley floors late Sunday, with about a 20% chance of up to 1 inch of snow there, which could make roads slick for the Monday morning commute; details will be fine-tuned as the storm gets closer."
+      "text": "Saturday looks to be the warmest day, with highs near 60 in western Nevada valleys and the mid 50s in Sierra valleys. A powerful cold front sweeps through Sunday, with the strongest winds during a 3 to 6 hour window Sunday afternoon and evening, mainly north of Highway 50 along the Sierra Front and into northeast California and far northwest Nevada, with a 20 to 30 percent chance of damaging gusts over 60 mph. Sunday night into Monday is the main window for snow: it is not a big storm by Sierra standards, but the snow may come all at once in a 3 to 6 hour burst, with a 30 to 40 percent chance of up to a foot along the Sierra crest by Monday afternoon and a 20 to 30 percent chance of up to an inch with travel impacts on lower western Nevada valley floors."
     }
   ],
   "watch_for": [
-    "Cold storm December 20–22: 50–70% chance of Sierra showers, snow possibly down to valley floors, slick roads Monday morning",
-    "Strong ridgetop winds late Tuesday into Thursday morning, 50 mph or more and possibly near 70 mph",
-    "Morning freezing fog and haze in sheltered valleys all week"
+    "High winds with the Sunday cold front, strongest north of Highway 50 (20 to 30 percent chance of gusts over 60 mph)",
+    "A short, intense burst of Sierra snow Sunday night into Monday that could quickly affect mountain travel — timing and amounts still being refined",
+    "Hazy valley air and possible air quality impacts during the mild, calm stretch through Saturday"
   ],
-  "confidence": "Forecasters are confident in the dry, calm pattern through Friday, and confidence is growing in the late-weekend storm, though its timing and details are still far enough out to change."
+  "confidence": "Forecasters are confident in mild, dry weather through Saturday and increasingly confident in a significant wind event Sunday, but the timing and amounts of Sunday night's snow still need refinement."
 }
