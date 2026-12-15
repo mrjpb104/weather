@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "7b1f0d30-b6df-447a-8fa6-8e223621f796",
-  "afd_issued": "2026-12-14T23:36:00Z",
-  "generated": "2026-12-15T00:25:00Z",
-  "headline": "A strong storm brings 50 to 55 mph coastal gusts and a quick burst of heavy rain this evening, ending around midnight, then record-challenging warmth Tuesday gives way to blustery, 20-degree-colder, seasonable weather from Wednesday on.",
+  "afd_id": "78ce3291-caeb-41d8-a896-1c9de6aef001",
+  "afd_issued": "2026-12-15T02:15:00Z",
+  "generated": "2026-12-15T04:24:58Z",
+  "headline": "Strong winds and heavy rain end around midnight tonight after soaking Central Park with nearly 2 inches, Tuesday stays record-mild with occasional showers, and blustery, 20-degree-colder seasonable weather arrives Wednesday and lasts into the weekend.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A Wind Advisory runs until 4 a.m. Tuesday for New York City, Long Island, southern Westchester and coastal Connecticut, though the strongest winds will likely end earlier: gusts of 50 to 55 mph along the coast and 40 to 45 mph farther inland peak roughly 9 p.m. to 1 a.m., and areas outside the advisory may see brief gusts of 35 to 40 mph. Moderate to locally heavy rain, falling at up to a quarter to half an inch per hour, tapers off from south to north between about 10 p.m. and 2 a.m., with only localized minor street and poor-drainage flooding possible. Winds weaken quickly after midnight and fog may form toward daybreak, especially near the coast, after a day that tied or set record highs (LaGuardia 64, Bridgeport 60, Islip a record 63)."
+      "text": "A Wind Advisory runs until 4 a.m. Tuesday for New York City, Long Island, southern Westchester and coastal Connecticut, with gusts of 45 to 55 mph this evening and brief gusts of 30 to 40 mph outside the advisory area; the strong winds should drop off quickly between about midnight and 2 a.m., so the advisory will likely be cancelled early. Rain has been heavier than expected, with Central Park picking up 1.84 inches by 9 p.m.; the heaviest rain is shifting north and should taper off from south to north between about 11 p.m. and 1 a.m., causing nothing worse than minor street flooding and ponding. Fog may form toward daybreak Tuesday, especially near the coast, after a day when LaGuardia and Bridgeport tied record highs (64 and 60) and Islip set a new record of 63."
     },
     {
       "title": "Short Term",
-      "text": "Tuesday stays very mild and damp with low clouds, possible fog and occasional showers from late morning into the afternoon, and little temperature change between day and night; for reference, Tuesday's record highs include 68 at Central Park and Newark. A cold front crosses late Tuesday night into early Wednesday, ending the showers. Wednesday may start with a stray morning shower, but the afternoon looks dry and blustery, with northwest gusts of 30 to 35 mph and peaks near 40 mph, strong enough to blow around loose outdoor objects and holiday decorations. Temperatures fall through the morning to afternoon readings in the mid 40s inland and near 50 at the coast, up to 20 degrees cooler than Tuesday and close to normal for mid December, then drop into the 20s Wednesday night, 30s in the New York City area."
+      "text": "Tuesday stays in the warm air with another quite mild day, low clouds and possible fog near the coast, and occasional showers mainly from late morning into the afternoon as a second storm passes north of the area; temperatures will barely change between day and night (Tuesday's record highs include 68 at Central Park and Newark). That storm's cold front crosses late Tuesday night into early Wednesday, ending the showers. Wednesday may bring a lingering morning shower, but the afternoon looks dry and blustery, with northwest gusts of 30 to 35 mph and peaks near 40 mph, enough to blow around loose outdoor objects and holiday decorations. Temperatures fall through the morning to afternoon readings in the mid 40s inland and near 50 at the coast, up to 20 degrees cooler than Tuesday and close to normal for mid December, then drop into the 20s Wednesday night (30s in the New York City area)."
     },
     {
       "title": "Long Term",
-      "text": "The cooler pattern holds through the end of the week with afternoon highs in the 40s and dry weather through at least Thursday. A fast-moving storm may develop offshore late in the week and bring a chance of rain Friday morning, mainly for eastern Long Island and southern Connecticut, but models have trended weaker and farther out to sea. Mostly dry weather is expected to continue through the weekend."
+      "text": "The cooler pattern holds through the end of the week with afternoon highs in the 40s and dry weather through at least Thursday. A fast-moving disturbance may spin up a storm offshore late in the week and raise rain chances into Friday, mainly for eastern Long Island and southern Connecticut, but models keep trending weaker and farther out to sea. Mostly dry weather is expected to continue through the weekend."
     }
   ],
-  "coast": "Strong southerly winds tonight into Tuesday morning will drive large breaking waves on the ocean beaches, causing areas of beach flooding and minor erosion; a Coastal Flood Statement covers the oceanfront, where water levels should just barely touch minor flood levels along Long Island's south shore. The statement was expanded to the Long Island Sound shore of Connecticut and southern Westchester, where 3 to 6 foot surf on top of high tides will likely cause minor flooding from waves splashing over. Storm Warnings (ocean waters, eastern Long Island Sound and the south shore bays) and Gale Warnings (western Long Island Sound, New York Harbor and the Peconic and Gardiners bays) run until 6 a.m. Tuesday. Winds drop off substantially Tuesday, but ocean seas stay hazardous for small craft, gales are possible on most waters Wednesday into Wednesday night, and winds ease Thursday into Friday, though ocean seas may stay rough for small boats through late week.",
+  "coast": "Strong southerly winds tonight into Tuesday morning will drive large breaking waves on the ocean beaches, causing areas of beach flooding and minor erosion; a Coastal Flood Statement covers the oceanfront, where water levels should just barely touch minor flood levels along Long Island's south shore. The statement also covers the Long Island Sound shore of Connecticut and southern Westchester, where 3 to 6 foot surf on top of elevated tides will likely cause minor flooding from waves splashing over. Storm and Gale Warnings cover the coastal waters until 6 a.m. Tuesday. Winds drop off substantially Tuesday, but ocean seas stay hazardous for small craft (and possibly eastern Long Island Sound early Tuesday); gales are possible on most waters Wednesday into Wednesday night, winds ease Thursday into Friday, and ocean seas may stay rough for small boats through mid to late week.",
   "watch_for": [
-    "Strong coastal gusts of 50 to 55 mph this evening, possibly an hour or two earlier or later than forecast",
-    "Minor beach erosion and splash-over flooding at high tide tonight into Tuesday morning",
+    "Strong gusts ending between midnight and 2 a.m.; timing could be off by an hour or two",
+    "Minor beach erosion and splash-over flooding along the shore tonight into Tuesday morning",
     "Blustery northwest winds up to 40 mph Wednesday afternoon; secure outdoor decorations"
   ],
-  "confidence": "Forecasters are confident in tonight's wind and rain and the cooldown Wednesday, with some uncertainty on the exact timing of peak winds and on whether a late-week offshore storm brings any rain to eastern areas."
+  "confidence": "Forecasters are confident the wind and rain end tonight and that colder, drier weather takes over Wednesday, with some uncertainty about the exact timing of the wind drop-off and whether a late-week offshore storm brings any rain to eastern areas."
 }
