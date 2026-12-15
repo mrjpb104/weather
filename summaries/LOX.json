@@ -1,14 +1,14 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "250fd62a-26d5-44e8-ba3a-8efd6d153a6f",
-  "afd_issued": "2026-12-15T04:03:00Z",
-  "generated": "2026-12-15T05:25:00Z",
-  "headline": "Santa Ana winds keep easing tonight, leaving a clear, dry week with coast and valley highs in the 70s and light offshore winds through at least Friday, before a possible weak storm late Sunday into Monday brings a sharp cooldown and mostly under half an inch of rain.",
+  "afd_id": "3f6e6fb8-cb3d-4d85-815a-c9bc98dc95dd",
+  "afd_issued": "2026-12-15T05:45:00Z",
+  "generated": "2026-12-15T07:25:00Z",
+  "headline": "Santa Ana winds keep easing overnight, leaving a clear, dry, breezy week with coast and valley highs in the 70s and light offshore winds through at least Friday, before a possible weak storm late Sunday into Monday brings a sharp cooldown and mostly under half an inch of rain.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Gusty Santa Ana winds are still blowing this Monday evening through the usual northeast-facing passes and canyons of Los Angeles and Ventura counties, with gusts of 25 to 40 mph common and isolated gusts up to 45 mph in the windiest mountain spots. The winds keep weakening overnight into Tuesday, so the Wind Advisories were allowed to expire. Skies stay clear, and lows tonight turn chilly away from the coast; there is a 30% chance of dense fog at Paso Robles early Tuesday morning, roughly 5 to 8 a.m."
+      "text": "Gusty Santa Ana winds were still blowing Monday evening through the usual northeast-facing passes and canyons of Los Angeles and Ventura counties, with gusts of 25 to 40 mph common and isolated gusts up to 45 mph in the windiest mountain spots. The winds keep weakening overnight into Tuesday, so the Wind Advisories were allowed to expire, though breezy north to northeast winds and bumpy air linger over the foothills and mountains. Skies stay clear, and lows turn chilly away from the coast; there is a 30% chance of dense fog at Paso Robles early Tuesday morning, roughly 5 to 8 a.m."
     },
     {
       "title": "Short Term",
@@ -19,9 +19,9 @@
       "text": "Very little changes Friday and Saturday, with offshore winds continuing through at least Friday and highs climbing another degree or two Saturday. Models show a possible storm late Sunday into Monday, followed by a significant drop in temperatures next week. Nearly all model runs favor only a weak system, with rain mostly under half an inch."
     }
   ],
-  "coast": "Gusty northeast winds affect nearshore waters tonight into early Tuesday from Ventura south through Malibu, along the Orange County coast, and on the Central Coast near Morro Bay and Cayucos, with weaker northeast winds at times through the week. Inner waters south of Point Conception otherwise stay fairly calm. Farther out, gusty north to northwest winds make the western outer waters locally hazardous through Tuesday, then advisory-level winds for small craft spread across most of the outer waters and nearshore Central Coast waters Wednesday night through Friday or early Saturday, with lower chances over the weekend. A series of large northwest swells brings elevated to high surf as soon as Thursday morning and into next week, largest on west- and northwest-facing beaches; high tides reach about 5.5 to 6 feet Thursday and Friday and 6.5 to 7 feet this weekend, with King Tides likely topping 8 feet south of Point Conception on the mornings of December 23 to 25 (7.5 to 8 feet on the Central Coast). Beach hazard statements and high surf and coastal flood advisories may be needed at times from Thursday through at least Christmas Day, with a low chance of High Surf Warnings on the Central Coast.",
+  "coast": "Gusty but weakening northeast winds affect nearshore waters through much of the week from Ventura south through Malibu, along the Orange County coast, and on the Central Coast near Morro Bay and Cayucos; inner waters south of Point Conception otherwise stay fairly calm. Farther out, advisory-level winds for small craft spread across most of the outer waters and nearshore Central Coast waters Wednesday night through Friday or early Saturday, with lower chances over the weekend. A series of large northwest swells brings large seas offshore and elevated to high surf to the beaches as soon as Thursday morning and into next week, largest on west- and northwest-facing beaches; high tides reach about 5.5 to 6 feet Thursday and Friday and 6.5 to 7 feet this weekend, with King Tides likely topping 8 feet south of Point Conception on the mornings of December 23 to 25 (7.5 to 8 feet on the Central Coast). Beach hazard statements and high surf and coastal flood advisories may be needed at times from Thursday through at least Christmas Day, with a low chance of High Surf Warnings on the Central Coast.",
   "watch_for": [
-    "Lingering Santa Ana gusts in the passes and canyons tonight, fading Tuesday",
+    "Lingering Santa Ana gusts in the passes, canyons and mountains overnight, fading Tuesday",
     "Possible weak storm late Sunday into Monday with a sharp cooldown and mostly under half an inch of rain",
     "High surf and very high tides from Thursday through Christmas, with possible coastal flooding"
   ],
