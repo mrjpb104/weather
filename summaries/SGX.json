@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "4f673f16-cc6b-4248-b78d-edacdb28a112",
-  "afd_issued": "2026-12-15T18:06:00Z",
-  "generated": "2026-12-15T19:24:49Z",
-  "headline": "Clear skies and a warm spell continue, with coast and valley highs 8 to 12 degrees above normal Wednesday and 10 to 15 above normal Saturday, before a fast-moving Pacific storm brings showers and strong gusty winds around next Monday.",
+  "afd_id": "1b2e01f7-89fa-4a91-94ff-555e374ab2cc",
+  "afd_issued": "2026-12-15T21:19:00Z",
+  "generated": "2026-12-15T23:25:00Z",
+  "headline": "Sunny, dry and unusually warm weather lasts through the weekend, peaking Saturday with coast and valley highs 10 to 15 degrees above normal, before a fast-moving Pacific storm brings showers and strong, gusty winds on Monday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Skies are clear this Tuesday with light offshore (east to northeast) winds; gusts of 25 to 35 mph blow along and below the coastal mountain slopes, locally to 45 mph in the San Diego County mountains. Winds pick up briefly along the ridgetops late this afternoon but stay generally light at the coast and valleys through tonight. The slow warming trend continues, and no weather advisories are in effect."
+      "text": "This Tuesday stays clear with spectacular blue skies and very good visibility, and midday temperatures are a few degrees warmer than yesterday, with lots of 70s at the coast and valleys. Light offshore (east to northeast) winds gusted to 25 to 35 mph in parts of the foothills this morning but are easing. Winds pick up briefly along the ridgetops late this afternoon and stay generally light elsewhere tonight; no weather advisories are in effect."
     },
     {
       "title": "Short Term",
-      "text": "Offshore winds strengthen again early Wednesday, with east to northeast gusts to around 40 mph spreading through the foothills from about 6 AM. Wednesday is the warmest day so far, with coast and valley highs mostly in the 70s to around 80, about 8 to 12 degrees above normal; the mountains reach the mid 40s to mid 60s, the high desert around 60, and the lower deserts the low to mid 70s. Thursday turns a few degrees cooler at the coast and valleys."
+      "text": "Offshore winds strengthen a bit early Wednesday, with east to northeast gusts of 25 to 35 mph spreading through the foothills and into some inland valleys from about 6 AM, and isolated gusts of 40 mph or more; the coast won't see much wind. Wednesday is warm, with highs in the high 70s and a few spots near 80 at the coast and valleys, about 8 to 12 degrees above normal. Thursday turns slightly cooler as the offshore breeze weakens, then warming resumes Friday under clear skies."
     },
     {
       "title": "Long Term",
-      "text": "Temperatures climb again Friday and Saturday, with Saturday highs in the mid 70s to low 80s at the coast and valleys, 10 to 15 degrees above normal; the mountains reach the 50s and 60s, the high desert mostly the 60s, and the lower deserts the mid to upper 70s (about 10 degrees above normal). Sunday cools a few degrees at the coast and valleys. Around Monday, a fast-moving low-pressure storm crossing California brings showers and strong, gusty west to northwest winds: the chance of half an inch or more of rain is about 10 percent near the coast and 20 to 30 percent in the mountains, and the chance of gusts of 40 mph or more is about 40 percent near the coast and 70 to 80 percent on the desert-facing mountain slopes."
+      "text": "Saturday looks like the warmest day of the week, with highs in the upper 70s to mid 80s at lower elevations, about 10 to 15 degrees above normal, and clouds will be hard to find through Saturday. On Sunday the Pacific jet stream (the fast river of air high overhead that steers storms) sags south and breaks down the warm high-pressure dome, letting a low-pressure storm move through California early next week. Monday and Monday night are the most likely time for showers, and the energetic system should bring strong onshore (west) winds to all areas before moving out quickly for mostly dry weather Tuesday. Looking further ahead, there are signs the storm track may strengthen toward Christmas Day, which could bring a wet end to the month and year."
     }
   ],
-  "coast": "A long-period swell from the west-northwest (4 to 5 feet arriving every 17 to 19 seconds) reaches the coast Friday and lasts through the weekend, bringing 3 to 6 foot breaking waves with sets to 7 to 8 feet on San Diego County beaches. Morning high tides could reach about 5.7 feet Friday and around 6.75 feet by Sunday morning, so the surf plus rising tides could cause minor coastal flooding around the early-morning high tides this weekend. Elevated to high surf could also line up with the King Tides on December 23 to 25, though confidence in the swell size then is low. For boaters, seas of 6 to 9 feet are expected south and west of San Clemente Island Thursday night into Friday; otherwise no hazardous marine conditions are expected through Saturday. Around Monday, there is about a 40 percent chance of gusts of 40 mph or more over the coastal waters.",
+  "coast": "A long-period swell from the west-northwest (4 to 5 feet, arriving every 17 to 19 seconds) reaches the coast Friday and lasts through the weekend, bringing 3 to 6 foot breaking waves with sets to 7 to 8 feet on San Diego County beaches; forecasters call the high surf Friday into Saturday the biggest concern this week. Morning high tides could reach about 5.7 feet Friday, rising to around 6.75 feet by Sunday morning, so the combination of surf and rising tides could cause minor coastal flooding around the early-morning high tides this weekend. Elevated to high surf could also coincide with the King Tides on December 23 to 25 and lead to some coastal flooding, though confidence in the swell size then is low. For boaters, seas of 6 to 9 feet are expected south and west of San Clemente Island Thursday night into Friday; otherwise no hazardous marine conditions are expected through Saturday.",
   "watch_for": [
     "Minor coastal flooding possible around early-morning high tides Friday through the weekend as big surf meets rising tides",
-    "Showers and strong, gusty winds from a fast-moving storm around next Monday",
-    "Possible high surf during the King Tides December 23 to 25 (low confidence)"
+    "Showers and strong, gusty onshore winds from a fast-moving storm Monday and Monday night",
+    "King Tides December 23 to 25, possibly with high surf, and a possible turn to wetter weather around Christmas"
   ],
-  "confidence": "Forecasters are confident in clear, warming weather through the weekend; next Monday's storm is less certain, with low odds of significant rain near the coast but better odds of strong winds."
+  "confidence": "Forecasters are confident in clear, warm, dry weather through Saturday; computer models are agreeing more on Monday's storm timing and rain chances, but some uncertainty remains, and confidence in surf size during next week's King Tides is low."
 }
