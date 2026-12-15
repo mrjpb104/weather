@@ -1,22 +1,22 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "56fccf7e-c73d-43b1-99c3-ad24962bb8c4",
-  "afd_issued": "2026-12-15T07:36:00Z",
-  "generated": "2026-12-15T09:24:42Z",
-  "headline": "Showers and a few thunderstorms clear out by early Tuesday afternoon as a cold front passes, ushering in the coldest air of the season from Wednesday into the weekend, with mountain snow showers and a chance of a few flakes elsewhere Thursday into Friday.",
+  "afd_id": "e6e04b5f-525c-445e-9c18-9f5a998a31a1",
+  "afd_issued": "2026-12-15T12:00:00Z",
+  "generated": "2026-12-15T12:24:52Z",
+  "headline": "Showers and a few thunderstorms move through Tuesday morning into early afternoon as a cold front passes, followed by the coldest air of the season from Wednesday into the weekend, with mountain snow showers and possibly a few flakes elsewhere Thursday into Friday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A cold front crossing the region brings a line of showers and a few isolated thunderstorms this morning into early afternoon, including around Charlotte. Any severe weather should be isolated, with locally damaging straight-line winds the main concern, and locally heavy rain is possible; isolated minor flooding can't be ruled out near the southern Blue Ridge escarpment, where soils are already soaked. Low clouds linger into the morning before drier air breaks them up, and south to southwest winds gust about 25 to 35 mph this afternoon before easing and turning westerly this evening. Snow showers develop along the North Carolina–Tennessee border from late afternoon through Wednesday morning, with only light accumulations expected."
+      "text": "A cold front crossing the region brings scattered showers and a few isolated thunderstorms this morning into early afternoon, including around Charlotte. Any severe weather should be isolated, with locally damaging straight-line winds the main concern; locally heavy rain is also possible, and isolated minor flooding can't be ruled out near the southern Blue Ridge escarpment, where soils are already soaked. Low clouds linger through much of the morning before drier air breaks them up, and south to southwest winds gust to roughly 25 to 35 mph this afternoon before easing and turning westerly this evening. Snow showers develop along the North Carolina–Tennessee border from late afternoon through Wednesday morning, with only light accumulations expected (below advisory levels)."
     },
     {
       "title": "Short Term",
-      "text": "The coldest air so far this season arrives Wednesday, with highs only in the 30s to mid 40s across the region and lows in the low to mid 20s Wednesday night. The cold is slow to ease, so temperatures stay below normal through the rest of the week. A fast-moving, fairly dry storm system crossing the southern Appalachians Thursday into Thursday night could bring some light precipitation."
+      "text": "The coldest air so far this season arrives Wednesday, with highs only in the 30s to mid 40s across the region and lows in the low to mid 20s Wednesday night. The cold is slow to ease, so temperatures stay below normal through the rest of the week. A fast-moving, fairly dry storm system crossing the southern Appalachians could bring some light precipitation Thursday and Thursday night."
     },
     {
       "title": "Long Term",
-      "text": "That system brings another round of snow showers to the mountains Thursday into Friday, but limited moisture should keep amounts low. Some models show small amounts of precipitation over north Georgia and the western Upstate falling into fairly cold air, so a mix of rain and snow with a few flakes outside the mountains is possible. Chilly, below-normal temperatures continue into the weekend."
+      "text": "That system brings another round of snow showers to the mountains Thursday into Friday, but limited moisture should keep amounts low. Some models show small amounts of precipitation over north Georgia and the western Upstate falling into fairly cold air, so a rain/snow mix with a few flakes outside the mountains is possible. Chilly, below-normal temperatures continue into the weekend."
     }
   ],
   "watch_for": [
