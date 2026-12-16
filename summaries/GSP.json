@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "513ccccd-66df-44f1-88fe-c6fd6bbe78b8",
-  "afd_issued": "2026-12-16T06:29:00Z",
-  "generated": "2026-12-16T08:24:34Z",
-  "headline": "The coldest air of the season settles in Wednesday and lasts through the weekend, with only light snow showers along the NC–Tennessee border early Wednesday and again Thursday, while a possible weekend coastal storm currently looks to stay offshore and leave the Charlotte area dry.",
+  "afd_id": "26605053-465d-433e-bfef-629a3e055b9f",
+  "afd_issued": "2026-12-16T11:42:00Z",
+  "generated": "2026-12-16T12:25:20Z",
+  "headline": "The coldest air of the season settles in through the weekend, with a quick round of mainly mountain snow showers Thursday into Thursday night and only a low-confidence, outlier chance of weekend rain.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Charlotte and the Piedmont turn dry and mostly clear Wednesday as the coldest air so far this season arrives, with west-southwest winds early becoming light and northwesterly in the afternoon and calm by evening. In the mountains, scattered snow showers along the immediate Tennessee border wind down early Wednesday, possibly with one more quick burst just before daybreak; totals stay light, generally an inch or less with up to about two inches on the highest ridges, and that burst could briefly put a very light coating on roads. Low clouds linger over the North Carolina mountains through the morning before clearing by afternoon, and gusty winds around Asheville ease by sunrise, return lightly in the late morning and die down by mid-afternoon. Daytime highs this week run from the upper 30s to low 50s, and clear, calm conditions Wednesday night let temperatures drop well into the 20s, with some teens possible in the mountains."
+      "text": "Charlotte and the rest of the Piedmont are dry and mostly clear Wednesday, with west to west-southwest winds this morning turning lighter from the northwest this afternoon and going calm Wednesday evening. Along the North Carolina–Tennessee border, scattered snow showers and a fast-moving pre-dawn band overnight into early Wednesday bring generally an inch or less, up to about 2 inches on the highest ridges, with a slight chance of very light accumulation on roads. Lingering low clouds over the North Carolina mountains and foothills this morning clear out by afternoon. Wednesday night turns cold under clear skies and calm winds, with lows well into the 20s."
     },
     {
       "title": "Short Term",
-      "text": "The cold sticks around through the end of the week under high pressure, with highs in the upper 30s to low 50s and lows well into the 20s. A fast-moving but moisture-starved disturbance crosses the region Thursday into Thursday night, sending a quick band of rain and snow showers into the mountains, where a brief round of accumulating snow is most likely along the Tennessee border. Some of it could spill farther than usual, especially in the southwest mountains, and flurries can't be ruled out over the north Georgia mountains and far western Upstate; any accumulations should be light and below advisory levels. Outside the mountains, including Charlotte, dry weather is expected."
+      "text": "The coldest air so far this season stays in place, with daytime highs in the upper 30s to low 50s across the region and lows well into the 20s, with some teens possible in the mountains. A fast-moving disturbance crosses Thursday and Thursday night, but with very little moisture it brings only a quick band of rain and snow showers, mainly in the mountains; accumulating snow is most likely along the Tennessee border, with a brief burst possible a bit farther south and flurries possible in the north Georgia mountains and far western Upstate. Any accumulations should be light and below advisory levels, and Charlotte and the Piedmont should stay dry. Friday is dry and cold."
     },
     {
       "title": "Long Term",
-      "text": "Cold temperatures continue through the weekend. Another disturbance swings across the Southeast Saturday and is expected to spin up a low-pressure system off the coast by early Sunday. Most computer models, including AI models, keep that low far enough offshore that any rain stays near the immediate coast, but the American (GFS) model and a few of its variations bring the low right up to the coast and spread precipitation into at least the southern half of the region. Forecasters treat that wetter scenario as an outlier and are keeping the weekend forecast dry for now."
+      "text": "Another disturbance crosses the Southeast Saturday and moves offshore by early Sunday, likely spinning up a storm off the coast. Most computer models, including the AI models, keep that storm far enough offshore that rain stays near the immediate coast, so the forecast for Charlotte and the rest of the area stays dry. One model (the American GFS) and a handful of its variations bring the storm right along the coast and spread rain into at least the southern half of the area, but forecasters treat that as an outlier for now. The cold air hangs on through the weekend."
     }
   ],
   "watch_for": [
-    "Possible pre-dawn Wednesday snow burst lightly coating roads along the NC–Tennessee border",
-    "Thursday–Thursday night snow showers in the mountains, with a chance of flurries in the north Georgia mountains and far western Upstate",
-    "Whether the weekend coastal storm tracks closer to shore and brings rain inland"
+    "Thursday–Thursday night rain/snow showers, mainly in the mountains near the Tennessee border; a brief burst could reach a bit farther south",
+    "Weekend coastal storm: most models keep it offshore and dry here, but an outlier model brings rain into the southern half of the area",
+    "Hard freezes with lows well into the 20s, and some teens possible in the mountains"
   ],
-  "confidence": "Forecasters are confident in the light mountain snow early Wednesday and the cold spell through the weekend, fairly confident Thursday's snow stays light and mostly in the mountains, and have low confidence in whether this weekend stays dry."
+  "confidence": "Forecasters are confident in the cold and in only light mountain snow Thursday, but confidence is low on whether any weekend rain reaches inland."
 }
