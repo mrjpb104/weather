@@ -1,29 +1,29 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "eca8b3d7-0427-4d24-b112-6d9dd24b16df",
-  "afd_issued": "2026-12-16T03:46:00Z",
-  "generated": "2026-12-16T04:24:59Z",
-  "headline": "Dry, sunny and warm weather with highs in the 70s across the coast and valleys lasts through Saturday, then a cooler Sunday leads into a quick cold front Monday with light rain, gusty northwest winds and possible mountain snow.",
+  "afd_id": "1516a16b-6eae-4049-b79b-e96de34f95fe",
+  "afd_issued": "2026-12-16T06:23:00Z",
+  "generated": "2026-12-16T08:24:34Z",
+  "headline": "Dry, sunny and warm weather with coast and valley highs in the 70s lasts through Saturday, then a cooler Sunday leads into a quick cold front Monday with light rain, gusty northwest winds and possible mountain snow.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Glendale and the rest of the Los Angeles-area coast and valleys have a quiet Tuesday night under high pressure, with mostly clear skies apart from a few high clouds from a weak passing disturbance. Light offshore (northeast) flow keeps the air warm and very dry, but with light winds it will still be chilly overnight, with many areas dropping into the 30s and 40s. Paso Robles has about a 30 percent chance of dense fog from about 4 to 10 AM Wednesday, and no weather advisories are in effect on land."
+      "text": "Glendale and the rest of the Los Angeles-area coast and valleys stay sunny, dry and warm Wednesday under high pressure, with highs in the 70s, about 5 to 10 degrees above normal, and only a few passing high clouds. Light offshore (northeast) flow continues; Wednesday morning could bring pockets of winds near advisory strength in the San Gabriel, Santa Susana and Santa Lucia mountains and light northeast winds across the Oxnard plain, but nothing significant elsewhere. Wednesday night turns chilly again with the very dry air and light winds, with many areas dropping into the 30s and 40s. Paso Robles has about a 30 percent chance of dense fog from about 4 to 10 AM Wednesday, and no weather advisories are in effect on land."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday through Friday change very little: dry and sunny with coast and valley highs in the 70s, about 5 to 10 degrees above normal, and cool nights. Offshore breezes continue but stay mostly weak, though Wednesday morning could bring pockets of winds near advisory strength in the San Gabriel, Santa Susana and Santa Lucia mountains, plus light northeast winds across the Oxnard plain. Forecasters are making no changes to this quiet stretch."
+      "text": "Thursday and Friday change very little: dry and sunny, with coast and valley highs in the 70s, 5 to 10 degrees above normal, and cool nights in the 30s and 40s. Storms stay well to the north, and the weak offshore breezes are not expected to produce significant winds. Forecasters say this quiet stretch is in good shape and are making no changes."
     },
     {
       "title": "Long Term",
       "text": "Saturday stays dry and warm. Sunday is a transition day: skies stay mostly sunny, but sea breezes return and coast and valley highs cool 2 to 5 degrees, while the far interior actually warms a few degrees. A weak, fast cold front sweeps through Monday morning, with showers ending by roughly late morning to mid-afternoon as gusty northwest winds develop; rain totals should mostly be a quarter inch or less, highest on the Central Coast and north-facing mountain slopes, highs only reach the 60s at lower elevations, and light snow could fall in the mountains down to about 3,500 feet into Monday evening. Tuesday turns dry but very cool, with gusty north winds at times."
     }
   ],
-  "coast": "A series of large northwest swells brings periods of elevated to high surf starting as soon as Thursday morning and continuing into next week, with west- and northwest-facing beaches getting the biggest waves. Peak high tides reach about 5.5 to 6 feet Thursday and Friday and 6.5 to 7 feet this weekend; next week's King Tides will likely top 8 feet on the mornings of December 23 to 25 (Christmas Day) south of Point Conception and 7.5 to 8 feet on the Central Coast. Beach hazard statements, high surf advisories and coastal flood advisories may all be needed at times from Thursday through at least Christmas Day, with a low chance of high surf warnings on the Central Coast. For boaters, a Small Craft Advisory runs until 9 PM tonight for parts of the outer waters; breezy northeast winds affect nearshore waters from Ventura to Malibu, the Orange County coast and near Morro Bay and Cayucos much of the week; small-craft-level winds and large seas cover most of the outer waters and Central Coast nearshore waters from Wednesday afternoon through much of next week, while inner waters south of Point Conception stay fairly calm through the weekend apart from the nearshore northeast winds; and there is a moderate chance of widespread gale-force winds over all coastal waters, including nearshore, Monday and Tuesday, with very dangerous boating conditions likely.",
+  "coast": "A series of large northwest swells brings periods of elevated to high surf starting as soon as Thursday morning and continuing into next week, with west- and northwest-facing beaches getting the biggest waves. Peak high tides reach about 5.5 to 6 feet Thursday and Friday and 6.5 to 7 feet this weekend; next week's King Tides will likely top 8 feet on the mornings of December 23 to 25 (Christmas Day) south of Point Conception and reach 7.5 to 8 feet on the Central Coast. Beach hazard statements, high surf advisories and coastal flood advisories may all be needed at times from Thursday through at least Christmas Day, with a low chance of high surf warnings on the Central Coast. For boaters, a Small Craft Advisory is in effect until 3 AM Thursday for parts of the outer waters; breezy northeast winds affect nearshore waters from Ventura to Malibu, the Orange County coast and near Morro Bay and Cayucos much of the week; small-craft-level winds and large seas cover most of the outer waters and Central Coast nearshore waters from Wednesday afternoon through much of next week, while inner waters south of Point Conception stay fairly calm through the weekend apart from the nearshore northeast winds and building swell late in the week; and there is a moderate chance of widespread gale-force winds over all coastal waters, including nearshore, Monday and Tuesday, with very dangerous boating conditions likely.",
   "watch_for": [
     "Monday's quick cold front: light rain (mostly a quarter inch or less), gusty northwest winds and possible mountain snow down to about 3,500 feet",
     "High surf and coastal flooding advisories possible from Thursday through Christmas Day, especially during the King Tides December 23 to 25",
-    "Pockets of near-advisory-strength offshore winds in the San Gabriel and Santa Susana mountains Wednesday morning"
+    "Pockets of near-advisory-strength offshore winds in the San Gabriel, Santa Susana and Santa Lucia mountains Wednesday morning"
   ],
   "confidence": "Forecasters are highly confident in clear, dry, warm weather through Saturday; details of Monday's fast cold front and the size and timing of next week's swells, which drive the coastal impacts, are less certain."
 }
