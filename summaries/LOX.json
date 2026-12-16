@@ -1,14 +1,14 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "bbbc6ac3-29ba-488c-9e90-8856251d4a75",
-  "afd_issued": "2026-12-15T22:08:00Z",
-  "generated": "2026-12-15T23:25:00Z",
+  "afd_id": null,
+  "afd_issued": "2026-12-16T01:04:00Z",
+  "generated": "2026-12-16T01:25:17Z",
   "headline": "Dry, sunny and warm weather with highs in the 70s across the coast and valleys lasts through Saturday, then a cooler Sunday leads into a quick cold front Monday with light rain, gusty northwest winds and possible mountain snow.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Glendale and the rest of the Los Angeles-area coast and valleys see a very quiet, clear Tuesday as high pressure over the eastern Pacific steers storms well to the north, with a gradual warming trend underway. Tonight will be chilly under very dry air and light winds, with many areas dropping into the 30s and 40s. No weather advisories are in effect on land."
+      "text": "Glendale and the rest of the Los Angeles-area coast and valleys finish a very quiet, clear Tuesday, with no marine layer at the coast and a gradual warming trend underway as high pressure over the eastern Pacific steers storms well to the north. Tonight will be chilly under very dry air and light winds, with many areas dropping into the 30s and 40s, and clear skies continue at the airports. No weather advisories are in effect on land."
     },
     {
       "title": "Short Term",
@@ -25,5 +25,5 @@
     "High surf and coastal flooding advisories possible from Thursday through Christmas Day, especially during the King Tides December 23 to 25",
     "Pockets of near-advisory-strength offshore winds in the San Gabriel and Santa Susana mountains Wednesday morning"
   ],
-  "confidence": "Forecasters are confident in quiet, dry, warm weather through Saturday; details of Monday's fast cold front and the size and timing of next week's swells, which drive the coastal impacts, are less certain."
+  "confidence": "Forecasters are highly confident in clear, dry, warm weather through Saturday; details of Monday's fast cold front and the size and timing of next week's swells, which drive the coastal impacts, are less certain."
 }

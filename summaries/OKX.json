@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "a8de7462-7078-4728-992d-98eefc466e9a",
-  "afd_issued": "2026-12-15T21:05:00Z",
-  "generated": "2026-12-15T21:24:59Z",
-  "headline": "A storm brings a soaking burst of rain tonight, with half an inch to an inch, local downpours of up to an inch an hour and a stray thunderstorm, then a cold front ushers in a much colder, very windy Wednesday before quiet, mostly dry weather the rest of the week.",
+  "afd_id": "6b7ebdb2-8dae-4b21-a1b1-7d44af900e36",
+  "afd_issued": "2026-12-16T00:04:00Z",
+  "generated": "2026-12-16T01:25:17Z",
+  "headline": "A storm brings a soaking burst of rain tonight, mostly a half inch to an inch with brief downpours near an inch an hour and a possible thunderstorm around the city from 9 to 11 PM, then a much colder, very windy Wednesday gives way to quiet, mostly dry weather the rest of the week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Patchy dense fog lingers this evening on Long Island, in southern Connecticut and in southern Westchester (a fog statement runs until 8 PM, and a Dense Fog Advisory is possible), with the best odds in eastern Long Island and southeastern Connecticut; the fog clears late tonight. A developing area of low pressure crosses the region this evening, bringing moderate to locally heavy rain, with totals mostly a half inch to 1 inch and locally more, and brief downpours that could approach 1 inch per hour. An isolated thunderstorm is possible and could produce a brief gust of 40 to 50 mph, and western parts of the region, including the New York City area, have a marginal risk of flash flooding, with minor flooding of urban, poor-drainage and low-lying spots expected. The cold front behind the storm passes New York City roughly 9 to 11 PM, and the showers taper off overnight as winds turn to the north and northwest."
+      "text": "A band of steady, moderate rain moves in from the west and reaches New York City by about 10 PM, as a developing low-pressure system crosses the region and drags a cold front through. Rain totals are mostly a half inch to 1 inch with locally more, brief downpours could approach 1 inch per hour, and an isolated thunderstorm is possible around the city roughly 9 to 11 PM, with a brief gust to 40 to 50 mph. Western parts of the region, including the city, have a marginal risk of flash flooding, with minor flooding of urban, poor-drainage and low-lying spots expected. Patchy dense fog this evening on Long Island, in southern Connecticut and in southern Westchester (most likely in eastern Long Island and southeastern Connecticut) clears late tonight, and the rain tapers off during the Wednesday morning commute as winds turn northwest."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday turns blustery and much colder as the storm strengthens on its way into Maine and then Atlantic Canada: west to northwest gusts of 30 to 40 mph are expected, locally up to about 45 mph, strongest in the afternoon and easing after midnight. Temperatures start Wednesday near 40 to 50 and fall to the mid 30s to near 40 by late afternoon, with a few leftover showers that could briefly mix with snow north and west of the city, though no snow accumulation is expected. Wednesday night lows drop to the mid 20s to mid 30s. Thursday is dry under high pressure."
+      "text": "Wednesday turns blustery and much colder as the storm strengthens on its way into Maine and then Atlantic Canada: west to northwest gusts of 30 to 40 mph are expected, locally up to about 45 mph, strongest late in the afternoon and easing overnight. Temperatures start Wednesday near 40 to 50 and fall to the mid 30s to near 40 by late afternoon, with clouds lingering through the morning and a few leftover showers that could briefly mix with snow north and west of the city, though no snow accumulation is expected. Wednesday night lows drop to the mid 20s to mid 30s. Thursday is dry under high pressure."
     },
     {
       "title": "Long Term",
       "text": "A weak area of low pressure may pass nearby on Friday and bring a brief chance of rain showers, mainly in the morning and most likely toward eastern Connecticut, but forecasters expect little impact. Otherwise, weak high pressure keeps the weather mainly dry with no significant weather expected through the weekend and into early next week."
     }
   ],
-  "coast": "Ocean buoys are still reporting 12 to 16 foot seas, and large breaking waves are pushing farther up ocean-facing beaches, so a coastal flood statement covers the oceanfront for high surf and possible beach erosion, with isolated, spotty minor coastal flooding possible around high tide tonight. The high surf will be slow to subside Wednesday, though gusty offshore winds will help lower water levels. On the water, Dense Fog Advisories run until 9 PM this evening for some waters and until 1 AM Wednesday for most others, and a Small Craft Advisory covers the ocean and Long Island Sound east of the mouth of the Connecticut River until 6 AM Wednesday. Gale Warnings then cover all waters from 6 AM Wednesday until between 11 PM Wednesday and 5 AM Thursday depending on the zone; advisory-level gusts linger early Thursday on the ocean and eastern waters, and rough ocean seas likely persist Thursday into Friday before dropping below advisory levels Saturday.",
+  "coast": "Ocean buoys are still reporting 12 to 16 foot seas, and large breaking waves are pushing farther up ocean-facing beaches, so a coastal flood statement covers the oceanfront for high surf and possible beach erosion, with isolated, spotty minor coastal flooding possible around high tide tonight. The high surf will be slow to subside Wednesday, though gusty offshore winds will help lower water levels. On the water, Dense Fog Advisories run until 9 PM this evening for some waters and until 1 AM Wednesday for most others, and a Small Craft Advisory now covers the ocean and Long Island Sound east of the mouth of the Connecticut River through tonight (until 6 AM Wednesday). Gale Warnings then cover all waters from 6 AM Wednesday until between 11 PM Wednesday and 5 AM Thursday depending on the zone; advisory-level gusts linger early Thursday on the ocean and eastern waters, and rough ocean seas likely persist Thursday into Friday before dropping below advisory levels Saturday.",
   "watch_for": [
-    "Heavy downpours and a possible thunderstorm this evening could cause minor flooding of streets, poor-drainage and low-lying areas, especially in the western part of the region including NYC",
-    "Strong west-northwest gusts of 30 to 40 mph, locally near 45 mph, on Wednesday as temperatures drop sharply",
-    "Whether patchy dense fog on Long Island, southern Connecticut and southern Westchester becomes widespread enough this evening for a Dense Fog Advisory"
+    "Heavy downpours and a possible thunderstorm around 9 to 11 PM tonight could cause minor flooding of streets, poor-drainage and low-lying areas, especially in the western part of the region including NYC",
+    "Strong west-northwest gusts of 30 to 40 mph, locally near 45 mph, on Wednesday afternoon as temperatures drop sharply",
+    "Patchy dense fog this evening on Long Island, southern Connecticut and southern Westchester"
   ],
   "confidence": "Forecasters are confident in tonight's rain and Wednesday's windy, colder turn but unsure how widespread the dense fog on land becomes this evening, and they expect Friday's possible weak low to be low-impact with mainly dry weather beyond."
 }
