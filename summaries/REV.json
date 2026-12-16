@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "4432079e-93db-428a-92d0-c8aeabe94a8f",
-  "afd_issued": "2026-12-16T08:19:00Z",
-  "generated": "2026-12-16T09:25:04Z",
-  "headline": "Dry, unusually mild weather lasts through Saturday, then a strong, very cold storm Sunday into Monday brings gusts over 50 mph, a short burst of heavy Sierra snow with snow down to valley floors, and bitter cold behind it.",
+  "afd_id": "7001e09d-4eee-4407-97c0-ced6a34e69c6",
+  "afd_issued": "2026-12-16T21:58:00Z",
+  "generated": "2026-12-16T23:24:51Z",
+  "headline": "Dry, mild weather lasts through Saturday, then a strong cold front Sunday brings damaging high winds everywhere (a High Wind Watch is out), a short, intense burst of Sierra snow with whiteouts, and the coldest air of the season Monday and Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Mammoth Lakes and the rest of the eastern Sierra and western Nevada stay dry and mild Wednesday, with temperatures 10 to 15 degrees above average; Reno hit 60 on Tuesday, about 15 degrees above normal. Winds stay light in town, but ridgetop gusts of about 40 to 50 mph pick up Wednesday morning. Cold air trapped in the valleys under warmer air above (an inversion) keeps morning haze in the lower valleys, with possible air quality impacts. No weather advisories are in effect."
+      "text": "Mammoth Lakes and the rest of the eastern Sierra and western Nevada stay dry and mild Wednesday, with highs about 10 to 15 degrees above average. Light winds and cold air trapped in the valleys under warmer air above (an inversion) keep areas of haze and possible air quality problems in the lower valleys; fire.airnow.gov has the latest air quality. Wednesday night into early Thursday, a weak passing disturbance brings west winds gusting 35 to 45 mph on the ridgetops, but little of that should reach lower elevations."
     },
     {
       "title": "Short Term",
-      "text": "Thursday through Saturday stay dry with light winds and a continued warming trend. Saturday is the warmest day, with highs in the mid to upper 50s for Sierra communities and the low 60s in the valleys; Reno is forecast around 61 but could run warmer, possibly challenging its Saturday record high of 67 set in 1917. Morning inversions and valley haze continue."
+      "text": "Thursday levels off or cools slightly but stays above average, then Friday and Saturday warm up again, with highs near or above 60 in some western Nevada valleys and even in valleys of Alpine and Mono Counties. Winds stay light with morning inversions and valley haze through Saturday. Forecasters advise securing loose items, including wind-sensitive holiday decorations, by Saturday afternoon, since a High Wind Watch begins late Saturday night for some areas."
     },
     {
       "title": "Long Term",
-      "text": "A strong, cold storm arrives Sunday into Monday with very strong winds and rain changing to snow, with snow levels dropping to the valley floors by early Monday morning. The strongest gusts, over 50 mph, and heavy snow falling at 2 inches or more per hour will come together as the cold front passes, so the worst conditions will be intense but shorter than usual; the cold air will also make the snow fluffier, piling up faster and likely reducing visibility and causing travel delays, though exact timing is still uncertain. Behind the storm, temperatures drop more than 20 degrees from Sunday to Monday, with lows in the teens in the valleys and single digits or below zero in Sierra communities. Brisk north winds along the crest Tuesday morning push wind chills to 10 to 25 below zero above 9,000 feet in Mono County, including the high terrain around Mammoth, so backcountry visitors should start well after sunrise, layer up, and cover exposed skin."
+      "text": "Sunday brings very strong winds that start in the high elevations early in the morning and spread everywhere during the day, with a High Wind Watch for all areas Sunday into Sunday night; the strongest gusts won't last long but could cause damage and power outages, and southern Mono County, dry since Thanksgiving, faces elevated fire concerns Sunday afternoon and evening with humidity as low as 10 to 15 percent. Temperatures may climb well into the 60s south of US-50 ahead of a fast cold front that reaches areas south of US-50, including Mammoth, mainly Sunday evening into late Sunday night; snow will fall above about 5,500 feet (rain changing to snow lower down) for only about 4 to 8 hours, but at 2 to 3 inches per hour with whiteouts, totaling near 12 inches above 7,000 feet and 4 to 8 inches in the Tahoe basin, and wet roads will likely freeze into slick conditions for the Monday morning commute. Monday and Tuesday bring the season's coldest air, with Tuesday highs in the 20s in the Sierra and lower to mid 30s in western Nevada, lows in the teens in the valleys and single digits to below zero in Sierra communities, possible snow showers from a weaker second storm plus lake-effect snow downwind of Tahoe, Pyramid and Walker Lakes, and wind chills of 10 to 25 below zero above 9,000 feet in Mono County both nights, raising frostbite and hypothermia risk. Another storm could arrive around Christmas, ranging from valley rain and mountain snow to colder scenarios with snow at lower elevations."
     }
   ],
   "watch_for": [
-    "Timing of Sunday's cold front, which brings gusts over 50 mph and a burst of heavy snow at 2+ inches per hour",
-    "Snow down to valley floors by early Monday with possible travel delays",
-    "Wind chills of 10 to 25 below zero above 9,000 feet in Mono County Tuesday morning"
+    "Sunday's High Wind Watch: short but potentially damaging gusts with possible power outages, plus fire concerns in southern Mono County",
+    "Sunday night's burst of Sierra snow at 2 to 3 inches per hour with whiteouts, and icy roads into Monday morning",
+    "Wind chills of 10 to 25 below zero above 9,000 feet in Mono County Monday and Tuesday nights, and a possible Christmas storm"
   ],
-  "confidence": "Forecasters are confident in dry, mild weather through Saturday and that Sunday's storm will be cold with fluffy, fast-accumulating snow, but the timing of the precipitation and strongest winds remains uncertain."
+  "confidence": "Forecasters are confident in the quiet, mild weather through Saturday and the strong winds and cold behind Sunday's front, but the front's exact timing has shifted in recent days and the Christmas storm has a wide range of possible outcomes."
 }
