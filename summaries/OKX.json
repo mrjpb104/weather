@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": null,
-  "afd_issued": "2026-12-16T06:19:00Z",
-  "generated": "2026-12-16T06:25:09Z",
-  "headline": "Light rain ends Wednesday morning as a strengthening storm pulls away, followed by a sharply colder, very windy Wednesday with gusts of 30 to 40 mph, then mainly dry, quiet weather through the weekend.",
+  "afd_id": "7e8e0c24-a099-4d2a-af42-a846b1d02979",
+  "afd_issued": "2026-12-16T07:44:00Z",
+  "generated": "2026-12-16T09:25:04Z",
+  "headline": "A blustery, falling-temperature Wednesday with west-northwest gusts of 40 to 45 mph in the afternoon and evening kicks off the first lasting stretch of seasonably chilly weather, which holds through the weekend.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A weak low-pressure system riding along a slow-moving cold front crosses the area early Wednesday, keeping periods of mostly light rain going before it moves off to the northeast later in the morning; low clouds may linger into the afternoon, especially on Long Island and in Connecticut. Wednesday turns blustery as the storm strengthens over Maine, with west to northwest gusts of 30 to 40 mph, locally near 45 mph, strongest late in the afternoon. Temperatures near 40 to 50 in the morning drop to the mid 30s to near 40 by late afternoon, and a few leftover showers could briefly mix with snow north and west of New York City, with no snow accumulation expected. Winds slowly ease Wednesday night as lows fall to the mid 20s to mid 30s."
+      "text": "The last of the overnight wet weather clears eastern Long Island and southeast Connecticut around 7 AM Wednesday as the storm pulls away to the northeast and strengthens, though low clouds may hang on into the afternoon, especially on Long Island and in Connecticut. Around New York City, winds pick up out of the west-northwest from about 1 to 4 PM and are strongest from roughly 3 to 8 PM, with peak gusts mostly 40 to 45 mph; a gust or two near wind-advisory strength can't be ruled out, but no advisory was issued. Temperatures slowly fall through the 40s during the day, reaching the mid and upper 30s in the northern and northwestern suburbs by late afternoon, with wind chills of 25 to 30 near sunset. Gusts ease after about 10 PM and winds keep diminishing overnight as lows drop to the 20s and low 30s."
     },
     {
       "title": "Short Term",
-      "text": "Thursday is dry under high pressure as the storm moves away into Atlantic Canada. A weak area of low pressure may pass nearby on Friday, bringing a brief chance of rain showers, mainly in the morning and most likely toward eastern Connecticut, but forecasters expect it to be low impact."
+      "text": "High pressure moves overhead Thursday, bringing light winds and dry weather with highs mainly 40 to 45 and lows in the 20s to low 30s. That chilly pattern continues Friday and Saturday; the only hint of rain is a chance Friday morning in eastern Connecticut near Groton."
     },
     {
       "title": "Long Term",
-      "text": "Weak high pressure is expected to be in control most of the time over the weekend and into early next week, keeping conditions mainly dry with no significant weather expected."
+      "text": "Seasonably chilly, mainly dry weather lasts through Sunday and into early next week, with daytime highs mostly 40 to 45 and nighttime lows in the 20s to low 30s. Forecasters call this the first prolonged chilly air mass in quite some time, and temperatures aren't expected to warm much until Tuesday."
     }
   ],
-  "coast": "Large breaking surf continues to affect beaches through tonight, and a coastal flood statement remains in effect for the south shore of Long Island. The high surf will be slow to subside Wednesday, but gusty offshore winds will help lower water levels. On the water, dense fog at times overnight improves into Wednesday morning, and a Small Craft Advisory runs until 6 AM Wednesday for parts of the ocean and Long Island Sound. Gale Warnings then cover all waters from 6 AM Wednesday until between 11 PM Wednesday (New York Harbor) and 1 to 5 AM Thursday depending on the zone; advisory-level gusts linger early Thursday on the ocean and eastern waters, and rough ocean seas likely persist Thursday into Friday before easing below advisory levels Saturday.",
+  "coast": "Gale Warnings cover all local waters from 6 AM Wednesday, ending between 11 PM Wednesday (New York Harbor) and 1 to 5 AM Thursday depending on the zone. Winds are strongest late Wednesday afternoon and early evening, with gusts of 40 to 45 knots and 13 to 15 foot seas on the eastern ocean waters. After a few hours of advisory-level gusts late Wednesday night, rough ocean seas linger Thursday morning and become marginal for small craft by late Thursday afternoon. Calmer conditions follow Thursday night through Sunday, with ocean seas around 4 feet at times, though small craft conditions may return Sunday night into Monday.",
   "watch_for": [
-    "Strong west-northwest gusts of 30 to 40 mph, locally near 45 mph, Wednesday afternoon as temperatures fall into the 30s",
-    "Leftover showers Wednesday that could briefly mix with snow north and west of NYC (no accumulation expected)",
-    "A brief chance of showers Friday morning from a weak passing low, mainly toward eastern Connecticut"
+    "West-northwest gusts of 40 to 45 mph, possibly a gust near 50, from about 3 to 8 PM Wednesday",
+    "Wind chills of 25 to 30 by Wednesday evening and a cold stretch through the weekend",
+    "A chance of rain Friday morning in eastern Connecticut"
   ],
-  "confidence": "Forecasters are confident in the windy, colder turn Wednesday and expect Friday's possible weak low to be low impact, with mainly dry weather through the weekend and into early next week."
+  "confidence": "Forecasters are confident in a windy, colder Wednesday and a chilly, quiet stretch through the weekend, but less sure gusts will reach wind-advisory strength."
 }
