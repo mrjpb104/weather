@@ -1,28 +1,28 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "4a4172b7-79f4-4b65-a762-506254c6ae61",
-  "afd_issued": "2026-12-16T12:13:00Z",
-  "generated": "2026-12-16T12:25:20Z",
-  "headline": "Strong west-northwest winds gusting 40 to 45 mph this afternoon and evening usher in the first lasting stretch of seasonably cold air, with highs only around 40 to 45 and lows in the 20s and low 30s through the weekend.",
+  "afd_id": "3507d87c-1a4e-4267-9031-4a632e7cb884",
+  "afd_issued": "2026-12-16T18:59:00Z",
+  "generated": "2026-12-16T19:25:03Z",
+  "headline": "Gusty west-northwest winds of 40 to 45 mph ease after about 8 PM Wednesday, then high pressure brings a long dry stretch with seasonable temperatures through the weekend and a warming trend next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "The storm that brought the recent rain pulls away to the northeast and strengthens Wednesday, and winds around New York City ramp up from the west-northwest from about 1 to 5 PM, strongest from roughly 3 to 8 PM. Peak gusts should mostly reach 40 to 45 mph; a wind advisory was considered but not issued, though a gust or two near 50 mph wouldn't be a surprise. Temperatures slowly fall through the 40s during the day, with mid to upper 30s reaching the northern and northwestern suburbs by late afternoon and wind chills of 25 to 30 around sunset, and a few showers are possible this afternoon into early evening as skies clear from west to east. After about 10 PM the winds ease and keep diminishing overnight."
+      "text": "Colder air is pouring in behind the departing storm, and west-northwest winds around New York City are gusting over 40 mph as the rain ends and clouds lift; most peak gusts should reach 40 to 45 mph, with a few possibly reaching Wind Advisory strength, strongest through about 7 to 8 PM. A Wind Advisory was considered but not issued because the strong winds should be short-lived and spotty, most likely on higher ground in the northern suburbs and at a few spots near the coast, with impacts limited to a few downed tree limbs and loose objects blowing around. Rain, mixed with wet snow in Connecticut and maybe parts of Long Island, ends by about 7 PM with no snow accumulation. Winds steadily diminish overnight, and wind chills run mostly 25 to 30 through tonight."
     },
     {
       "title": "Short Term",
-      "text": "High pressure moves overhead Thursday, bringing light winds and dry, seasonably chilly weather. Daytime highs run mainly 40 to 45 Thursday and Friday, with overnight lows mostly in the 20s to low 30s. A little morning rain is possible Friday at the far eastern end of the area around Groton, Connecticut; otherwise it stays dry."
+      "text": "High pressure moves in late tonight, so Thursday starts with light winds under about 10 mph and stays dry. Dry weather and seasonable, near-normal temperatures continue Friday and Saturday."
     },
     {
       "title": "Long Term",
-      "text": "The chilly pattern holds through the weekend, with highs mainly 40 to 45 and lows in the 20s to low 30s Saturday and Sunday. Temperatures won't warm up much until Tuesday of next week. The discussion doesn't call for any significant precipitation over the weekend."
+      "text": "High pressure likely keeps things dry through the weekend and probably through next Tuesday, with near-normal temperatures through Sunday. West winds could gust around 20 to 25 mph late Sunday night into Monday morning. A strong, lasting area of high pressure aloft starts a warming trend Monday that becomes more noticeable by the middle of next week."
     }
   ],
-  "coast": "Gale Warnings are in effect for all local waters: until 11 PM Wednesday for one zone, until 1 AM Thursday for most zones, and until 5 AM Thursday for others. The strongest winds come late Wednesday afternoon and early evening, with the easternmost waters gusting to 40 to 45 knots and seas of 13 to 15 feet on the eastern ocean. Conditions improve late Wednesday night into Thursday morning, with only a few hours of small-craft-level gusts after the gales and small-craft-level seas lingering on the ocean Thursday morning and marginally into Thursday afternoon. Thursday night through Sunday should be below advisory levels with ocean seas up to about 4 feet at times, but small-craft conditions may return Sunday night into Monday.",
+  "coast": "Gale Warnings cover all local waters for part of tonight: until 11 PM Wednesday for one zone, until 1 AM Thursday for most zones, and until 5 AM Thursday for the rest, with the easternmost waters dropping below gale strength by the end of the night. Small-craft-level gusts linger for a few hours after each warning ends, and rough seas on the nearshore ocean waters will likely need a Small Craft Advisory into part of Thursday. Conditions stay below advisory levels through the weekend, with ocean seas occasionally reaching 5 feet Thursday and Friday, but small-craft conditions may briefly return Sunday night into Monday.",
   "watch_for": [
-    "Gusts of 40 to 45 mph (possibly near 50) Wednesday afternoon and evening, strongest about 3 to 8 PM",
-    "Wind chills of 25 to 30 by Wednesday evening as the first prolonged cold stretch of the season sets in"
+    "Gusts of 40 to 45 mph, a few possibly stronger, until about 7 to 8 PM Wednesday, with wind chills of 25 to 30 tonight",
+    "Possible return of breezy west winds late Sunday night into Monday morning"
   ],
-  "confidence": "Forecasters are confident in the strong winds and the multi-day chilly stretch, but less sure whether gusts will reach advisory level Wednesday afternoon."
+  "confidence": "Forecasters are confident winds weaken tonight and that dry weather likely holds through the weekend and probably through Tuesday, but aren't sure enough of widespread advisory-level gusts this evening to issue a Wind Advisory."
 }
