@@ -1,28 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "702044bf-8e87-416e-9527-dbcdc5212b59",
-  "afd_issued": "2026-12-16T18:21:00Z",
-  "generated": "2026-12-16T19:25:03Z",
-  "headline": "The coldest night of the season comes tonight, with lows in the upper teens to low 20s, before a quick round of rain and mountain snow showers Thursday; it then stays dry and warms to above normal early next week, with a potentially strong storm possible December 23 into Christmas Eve morning.",
+  "afd_id": "6167a72b-c17a-4ef2-bdaf-66386b6c4ac9",
+  "afd_issued": "2026-12-16T23:24:00Z",
+  "generated": "2026-12-17T03:26:01Z",
+  "headline": "After the coldest night of the season so far tonight, a quick-moving system brings a few rain showers to Charlotte and the Piedmont Thursday afternoon and light snow to the mountains, then it stays cold and dry through Saturday before warming above average next week ahead of a potentially strong storm around December 23 to Christmas Eve.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Very dry, cold air covers Charlotte and the region Wednesday, with highs in the mid 40s outside the mountains and struggling to reach 40 in the mountains, plus a few fair-weather clouds and occasional light gusts this afternoon. High pressure settles overhead tonight, and clear skies, calm winds and dry air make it the coldest night so far this season, with lows in the upper teens to low 20s across much of the area."
+      "text": "Very dry, cold air has settled over the region, with highs Wednesday only in the mid 40s outside the mountains and struggling to reach 40 in the mountains. Clear skies, calm winds and dry air tonight make for the coldest night so far this season, with lows in the upper teens to low 20s across much of the area."
     },
     {
       "title": "Short Term",
-      "text": "On Thursday winds turn southerly and high clouds increase ahead of a fast-moving disturbance that sends a band of rain and snow showers into the mountains late in the morning and across the foothills and Piedmont, including Charlotte, in the afternoon. Outside the mountains it's too warm for snow, and dry air near the ground may evaporate much of the rain, so expect only isolated to scattered showers with a few sprinkles or a quick 0.01 to 0.05 inch before they end by evening. In the mountains, 1 to 2 inches of snow is forecast on the higher peaks of the Smokies and far southwest mountains, valleys could get a dusting to a few tenths of an inch on grass and elevated surfaces, flakes may reach the north Georgia mountains and the mountains and foothills of Oconee and Pickens Counties, and higher ridges in the southwest mountains could see a little freezing drizzle or freezing rain; no Winter Weather Advisory is expected. The cold lingers through Saturday, and a second disturbance passing over the weekend should bring only clouds here, with any rain staying at the immediate coast."
+      "text": "A fast-moving disturbance sweeps in Thursday, bringing rain and snow showers into the mountains late morning and across the foothills and Piedmont during the afternoon; around Charlotte it's too warm for snow, and much of the rain may evaporate before reaching the ground, but a few sprinkles or a quick 0.01 to 0.05 inch are possible (about a 30 percent chance at the airports) before showers end by evening. In the mountains, the highest elevations of the Smokies and far southwest mountains could see 1 to 2 inches of snow, valleys could get a dusting to a few tenths of an inch on grass and elevated surfaces, flakes could fly in the north Georgia mountains and the mountains and foothills of Oconee and Pickens Counties, and a little freezing drizzle or freezing rain is possible on high southwest ridges; no Winter Weather Advisory is expected. Another disturbance passes over the weekend, but its storm should form far enough offshore to keep rain confined to the immediate coast, leaving just some passing clouds here as the cold air lingers through Saturday."
     },
     {
       "title": "Long Term",
-      "text": "The air finally moderates starting Sunday, with highs back to normal Sunday and above normal Monday through Wednesday as a strong area of high pressure aloft builds over the East. Attention then turns to a large storm developing over the Great Plains: computer models are in remarkable agreement on a potent system that pulls Gulf moisture north, and it's currently forecast to reach the region on Wednesday, December 23, into at least the morning of Christmas Eve. Details are still murky, but forecasters say it bears watching for multiple hazards."
+      "text": "The cold air finally eases Sunday, with highs returning to about average, then turning above average Monday through Wednesday as high pressure builds over the Appalachians. Forecasters are watching a large storm system expected to take shape over the Great Plains, drawing plenty of moisture up from the Gulf; models are in remarkable agreement on a potent system, currently forecast to affect the region on December 23 into at least the morning of Christmas Eve. Details are murky this far out, but it could bring multiple hazards and is worth watching."
     }
   ],
   "watch_for": [
-    "Coldest night of the season tonight, with lows in the upper teens to low 20s",
-    "Thursday's quick band of showers: 1 to 2 inches of snow on the highest mountain peaks, possible freezing drizzle on southwest mountain ridges, only sprinkles in Charlotte",
-    "A potentially strong storm with multiple hazards around December 23 into Christmas Eve morning"
+    "Thursday's light mountain snow and possible slick spots on high ridges; a Special Weather Statement may be issued",
+    "A potentially strong, wet storm with multiple possible hazards around December 23 into Christmas Eve"
   ],
-  "confidence": "Forecasters are confident in the cold, the light Thursday precipitation and a dry, warming weekend into early next week, and their confidence is increasing in an unsettled, stormy pattern late next week, though its details remain uncertain."
+  "confidence": "Forecasters are confident in Thursday's light, fast-moving showers and the dry, cold weekend, and confidence is growing that stormy weather returns late next week, though the details of that system are still uncertain."
 }
