@@ -1,28 +1,28 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "efbf94c8-566d-4117-8d76-33ae28f9c633",
-  "afd_issued": "2026-12-17T02:41:00Z",
-  "generated": "2026-12-17T03:26:01Z",
-  "headline": "Tonight's gusty winds die down after midnight, then high pressure keeps things dry with near-normal temperatures through the weekend and likely through next Tuesday, with a warming trend starting Monday.",
+  "afd_id": "144bb0da-c43f-4a58-b74a-c9f7a4b19b77",
+  "afd_issued": "2026-12-17T09:07:00Z",
+  "generated": "2026-12-17T10:26:25Z",
+  "headline": "New York stays dry and seasonably chilly, with highs in the low 40s, through the weekend, then warms well above normal next week to the 50s Tuesday and 60s Wednesday before rain likely arrives around midweek.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Strong west-northwest winds peaked early this evening and will ease through the night, though a few gusts could still top 40 mph before midnight; gusts should largely end at the New York City airports by around 4 AM. The last rain and wet snow in Connecticut and Long Island moves out early this evening with no snow accumulation, since ground temperatures are above freezing. Wind chills stay mostly in the 25 to 30 degree range tonight."
+      "text": "High pressure settles over the area Thursday, bringing light winds (under about 12 mph, turning southwest in the afternoon) and dry weather in New York City and the surrounding area. It stays fairly chilly compared with the recent mild stretch, with highs mostly in the low 40s. Tonight winds go light and variable, lows fall into the 20s to low 30s, and two weak low-pressure systems pass by, one to the west and one offshore, bringing only occasional clouds."
     },
     {
       "title": "Short Term",
-      "text": "High pressure moves overhead Thursday and passes quickly east in the afternoon, with light west-northwest winds in the morning turning southwest later in the day. Thursday through Saturday look dry with near-normal temperatures for mid-December; the only exception is a chance of rain around Groton in eastern Connecticut Friday morning."
+      "text": "Friday through Sunday stay mainly dry with near-normal temperatures: daytime highs mostly in the low 40s and nighttime lows in the 20s to low 30s, with just intervals of clouds. The only hint of rain is a small chance Friday morning near Groton in eastern Connecticut as the offshore system passes. There are no weather advisories for New York, New Jersey or Connecticut."
     },
     {
       "title": "Long Term",
-      "text": "Dry weather likely continues Sunday and probably through next Tuesday as high pressure holds on. A long-lasting area of high pressure in the upper atmosphere brings a warming trend starting Monday, becoming more noticeable by the middle of next week."
+      "text": "Monday starts to warm a bit but will feel brisk, with dry weather continuing into early next week. A bigger warm-up follows Tuesday into Wednesday as south winds pick up, with most places reaching the 50s Tuesday and the 60s Wednesday, well above normal. The next storm tracks well west of the area, but its trailing frontal system brings the next likely chance of rain around the middle of the week."
     }
   ],
-  "coast": "Gale Warnings cover the local waters tonight, until 1 AM Thursday for some zones and until 5 AM Thursday for the rest, with small-craft-level gusts lingering a few hours after each warning ends. Rough seas on the nearshore ocean waters will likely need a Small Craft Advisory into part of Thursday. Conditions then stay below advisory levels through the weekend, with ocean seas occasionally reaching 5 feet Thursday and Friday, but small-craft conditions may briefly return Sunday night into Monday.",
+  "coast": "For boaters, the overnight gales have eased to small-craft conditions, and Small Craft Advisories end from west to east in stages between 6 AM and 6 PM Thursday, lasting longest on the eastern ocean waters, where some 5-foot seas linger. Calmer conditions follow Thursday night into Friday morning, then marginal small-craft seas are expected over much of the ocean late Friday and Friday night. Saturday and Sunday should stay below advisory levels, but small-craft conditions are likely to return on the ocean by Sunday evening and possibly on the Sound and bays Sunday night and Monday.",
   "watch_for": [
-    "A few gusts over 40 mph possible before midnight tonight",
-    "Warming trend starting Monday and building into midweek"
+    "Timing and amount of the midweek rain next week as a frontal system moves through",
+    "Brisk winds Monday and stronger south winds Tuesday into Wednesday as temperatures surge into the 50s and 60s"
   ],
-  "confidence": "Forecasters are confident the winds ease overnight (timing could be off by an hour or two) and fairly confident in dry, near-normal weather through the weekend, with dry weather probably lasting through Tuesday."
+  "confidence": "Forecasters made no noteworthy changes from the previous forecast and expect the dry, seasonably chilly pattern through the weekend and next week's warm-up to hold, with rain becoming likely only around midweek."
 }
