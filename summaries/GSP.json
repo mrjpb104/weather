@@ -1,27 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "f77c48da-6935-4f69-940b-c62f137b5515",
-  "afd_issued": "2026-12-17T07:04:00Z",
-  "generated": "2026-12-17T10:27:02Z",
-  "headline": "Charlotte sees a few quick, light showers Thursday afternoon and stays chilly through the week, then dries out and warms from Sunday before rain returns Tuesday and a stronger storm Wednesday night into Thursday could bring heavy rain and severe thunderstorms.",
+  "afd_id": "2969605d-8bbb-4111-97d0-7ac40c0f13e9",
+  "afd_issued": "2026-12-17T11:39:00Z",
+  "generated": "2026-12-17T17:25:00Z",
+  "headline": "A fast-moving line of showers crosses the region Thursday afternoon with a little mountain snow and only sprinkles around Charlotte, then dry, warming weather takes over until rain returns Tuesday and a stronger front could bring heavy rain and severe storms Wednesday night into Thursday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A fast-moving disturbance sends a line of scattered showers across the area Thursday afternoon, and rain chances have been raised east of the mountains, including around Charlotte, where it is too warm for snow. Because the air near the ground is dry and the showers move quickly, many spots may see only sprinkles or a quick 0.01 to 0.05 inch before the showers leave by evening; south winds pick up late morning and clouds increase in the afternoon. In the mountains, a rain-snow mix (possibly with patches of sleet or freezing rain) brings 1 to 2 inches to the higher peaks of the Smokies, Balsams and northern mountains and a dusting to a few tenths of an inch in valleys, mainly on grass and elevated surfaces; skies clear tonight and winds go light, with no winter advisories expected."
+      "text": "A quick-moving line of showers crosses the area Thursday afternoon; around Charlotte and elsewhere east of the mountains it will be too warm for snow, and with dry air near the ground the showers may bring only a few sprinkles or a quick 0.01 to 0.05 inch of rain before ending by evening. In the North Carolina mountains the showers fall mainly as snow, possibly with patchy sleet or freezing rain, with 1 to 2 inches on the higher peaks of the Smokies, Balsams and parts of the northern mountains, and a dusting to a few tenths of an inch in the mountain valleys (mainly on grass and elevated surfaces). A little sleet or snow could briefly mix in as showers first reach northeast Georgia and the far northwestern Upstate. Skies clear and winds go light to calm tonight, and temperatures stay below normal."
     },
     {
       "title": "Short Term",
-      "text": "Below-normal temperatures continue through the rest of the week. A disturbance passing Friday night into Saturday brings no moisture but helps form a low-pressure system off the Carolina coast, which may add some clouds while forecasts agree on no rain here. Dry weather continues Sunday as high pressure builds in and a warming trend begins."
+      "text": "Friday and Saturday stay dry with below-normal temperatures. A disturbance crossing Friday night into Saturday spins up a low-pressure system off the Carolina coast, which may add some clouds but no rain here. Dry weather continues into the weekend."
     },
     {
       "title": "Long Term",
-      "text": "The dry warming trend continues Monday, then moist southerly flow from the Gulf brings increasing rain chances Tuesday, warm enough to fall as all rain. Wednesday may bring a relative lull before a strong cold front from a storm organizing over the central U.S. arrives, mostly Wednesday night into Thursday. With plenty of Gulf moisture, that front could bring heavy rain and a severe thunderstorm threat, depending on how fast it moves and whether it arrives during the warmest part of the day."
+      "text": "High pressure builds in Sunday through Tuesday, bringing a warming trend. Moisture streaming north from the Gulf brings increasing rain chances Tuesday, warm enough to be all rain, followed by a possible lull Wednesday. A stronger cold front tied to a large storm over the central U.S. could then bring heavy rain and severe thunderstorms, mostly Wednesday night into Thursday (Christmas Eve), depending on its speed and whether it arrives during the warmest part of the day."
     }
   ],
   "watch_for": [
-    "Heavy rain and possible severe thunderstorms Wednesday night into Thursday next week, with multiple hazards possible",
-    "Light snow accumulations in the mountains Thursday afternoon into early evening; a Special Weather Statement is likely"
+    "Light mountain snow Thursday afternoon into early evening, 1 to 2 inches on the higher peaks",
+    "Rain chances increasing Tuesday",
+    "Possible heavy rain and severe thunderstorms Wednesday night into Thursday (Christmas Eve); details still murky"
   ],
-  "confidence": "Forecasters are confident the showers Thursday will be quick and light with only minor impacts, and confidence is increasing that unsettled weather with heavy rain arrives by the middle to late part of next week, though the details remain murky."
+  "confidence": "Forecasters are fairly confident in Thursday's quick, light showers and the dry weekend, and confidence is growing that wet, unsettled weather returns next week, though the details of the Wednesday night–Thursday storm remain uncertain."
 }
