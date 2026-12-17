@@ -1,28 +1,27 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "6295b910-4900-46fd-a83e-42877fa4df64",
-  "afd_issued": "2026-12-17T11:23:00Z",
-  "generated": "2026-12-17T17:25:00Z",
-  "headline": "Dry, seasonably chilly weather with highs in the low 40s lasts through the weekend, then it turns much warmer next week, reaching the 60s by Wednesday before rain likely arrives around midweek.",
+  "afd_id": "6fc5171e-5cae-457a-b90c-b777816500be",
+  "afd_issued": "2026-12-17T20:32:00Z",
+  "generated": "2026-12-17T21:25:00Z",
+  "headline": "Dry weather with near-normal temperatures in the 40s lasts through Monday, then a mild Tuesday in the 50s comes ahead of a storm that could bring rain, wind and coastal flooding Wednesday through Thursday night, possibly peaking on Christmas Eve.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "High pressure brings light winds and dry weather Thursday, though it feels chilly compared with the recent mild stretch. Highs are mostly in the low 40s and lows tonight fall into the 20s to low 30s, which is about normal for mid-December. A weak low passes offshore late tonight into early Friday but should only bring some clouds."
+      "text": "High pressure keeps New York City and the rest of the area dry and clear, with highs in the 40s, close to normal. Winds are light from the south-southwest this afternoon and turn light and variable tonight."
     },
     {
       "title": "Short Term",
-      "text": "Friday through Sunday stay near normal and mainly dry, with daytime highs mostly in the low 40s and nights in the 20s to low 30s. Two weak low-pressure systems pass by, one to the west and one offshore, bringing nothing more than occasional clouds. Southwest breezes pick up a bit Friday."
+      "text": "Dry, near-normal weather continues Friday through Sunday under high pressure, with highs in the 40s each day and clear skies. West winds pick up a little Friday afternoon, around 10 to 14 mph."
     },
     {
       "title": "Long Term",
-      "text": "Monday stays dry and starts to warm slightly, but it will be brisk, with west gusts of around 17 to 23 mph possible. A bigger jump follows Tuesday and Wednesday as south winds strengthen, with most places reaching the 50s Tuesday and the 60s Wednesday, well above normal. The next storm tracks well west of the area, but its complex frontal system brings the next good chance of rain around the middle of next week."
+      "text": "Monday stays dry with highs in the 40s and west gusts of about 17 to 23 mph possible, then a warming trend begins Tuesday under strong high pressure aloft, with highs mostly 50 to 55. As that high moves east, a storm approaching from the west brings the next chance of rain starting Wednesday and possibly lasting through Thursday night, perhaps centered during the day Thursday (Christmas Eve). Models agree well that a system will affect the area, but it is too early for confidence in the details; there may be impacts from rain, wind and coastal flooding."
     }
   ],
-  "coast": "For boaters, Small Craft Advisories end from west to east during the day Thursday (by 10 AM for some waters, 3 PM and 6 PM for others), lasting longest on the eastern ocean waters where some 5-foot seas linger. Calmer conditions follow Thursday night into Friday morning, then marginal small-craft seas are expected over much of the ocean late Friday and Friday night. Saturday and Sunday should stay below advisory levels, but small-craft conditions are likely to return on the ocean by Sunday evening and possibly on the Sound and bays later Sunday night and Monday.",
+  "coast": "A Small Craft Advisory remains in effect until 6 PM this evening for the ocean waters east of Moriches Inlet because of lingering high seas. Winds and seas on the ocean may briefly approach advisory levels late Friday into Friday night, though no advisory has been issued yet, and conditions should stay below advisory levels Saturday and Sunday. Small craft conditions are likely to return on the ocean by Sunday evening and possibly on some bays and the Sound later Sunday night and Monday. The midweek storm could bring some coastal flooding.",
   "watch_for": [
-    "How warm it gets Tuesday and Wednesday, with 60s possible by Wednesday",
-    "Timing of next week's midweek rain from a frontal system"
+    "Wednesday–Thursday night storm: possible rain, wind and coastal flooding around Christmas Eve, with details still uncertain"
   ],
-  "confidence": "Forecasters report no noteworthy changes from the previous forecast: the dry, near-normal weekend and next week's warm-up look on track, while next week's rain is so far described only as likely by midweek."
+  "confidence": "Confidence is high in dry, near-normal weather through Monday; models agree well that a storm arrives Wednesday into Thursday night, but confidence in its timing, strength and impacts is still low."
 }
