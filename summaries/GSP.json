@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": null,
-  "afd_issued": "2026-12-18T11:33:00Z",
-  "generated": "2026-12-18T12:27:05Z",
-  "headline": "Dry and chilly through the weekend after a morning of black ice and freezing fog, warming early next week before a prolonged, possibly heavy rain event Tuesday through Christmas Eve, followed by a sharp cooldown on Christmas Day.",
+  "afd_id": "310dbe7e-33ed-45f4-b1cb-9c8515fdceb0",
+  "afd_issued": "2026-12-18T18:32:00Z",
+  "generated": "2026-12-18T21:26:21Z",
+  "headline": "Mostly quiet, dry weather through early next week, apart from a brief touch of very light rain, sleet or flurries around Charlotte and the Piedmont Saturday morning with no accumulation, before widespread rain arrives midweek with a low-confidence chance of flooding or severe storms around Christmas Eve.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Friday starts near or below freezing in many areas, so watch for black ice where earlier rain and snow refroze on roads, especially in the North Carolina and northeast Georgia mountains, and for patchy dense fog, including some freezing fog, near lakes and river valleys. Around Charlotte, fog and low clouds clear by late morning, leaving a sunny, dry afternoon with light winds and below-normal temperatures. Late tonight clouds increase as a fast-moving disturbance passes, with lows below freezing."
+      "text": "Friday is clear and dry across virtually the whole area, including Charlotte, with light and variable winds. Clouds increase this evening and tonight as a weak disturbance approaches from the west. Before dawn Saturday, very light, scattered precipitation may begin over the North Carolina Piedmont and eastern Upstate South Carolina."
     },
     {
       "title": "Short Term",
-      "text": "Early Saturday a few sprinkles or flurries are possible, most likely in the eastern half of the area including the Charlotte region, with little to no impact expected, though a spotty slick patch can't be ruled out. Skies clear by early Saturday afternoon and temperatures rise above freezing everywhere except the highest peaks, staying below normal. Sunday and Monday stay dry as high pressure builds over the East, with temperatures near normal Sunday and above normal Monday."
+      "text": "On Saturday, very light precipitation comes and goes around Charlotte and the Piedmont until about 10 AM; temperatures are cold enough for rain mixed with sleet and perhaps a few flurries, but much of it may evaporate before reaching the ground, and virtually no accumulation is expected. Skies clear by mid-afternoon Saturday. Sunday and Monday look mostly clear and quiet as broad high pressure stays in control, shifting offshore late Monday."
     },
     {
       "title": "Long Term",
-      "text": "Rain likely develops Tuesday in the western part of the area and spreads across the rest, including Charlotte, Tuesday night, and a layer of cool air trapped against the mountains likely lingers into Wednesday. With a storm tracking north from the Plains, a steady stream of Gulf moisture stays over the region for a prolonged period: there is already a 50 to 70 percent chance of more than 3 inches of rain in 24 hours along the Blue Ridge Escarpment, which just had heavy rain, and some severe storms are possible with the main cold front Wednesday or Thursday (Christmas Eve). The front should clear the area by Christmas Day with a sharp drop in temperatures, possibly with very light mountain snow Thursday night, but it is too soon to say whether anyone gets a white Christmas."
+      "text": "By Tuesday, cool air gets trapped against the eastern side of the mountains (a pattern known locally as a wedge), and rain begins Tuesday night, with widespread rain likely Wednesday into Thursday. Computer models split into two camps: a slower scenario (favored by 55 to 60 percent of model runs) brings on-and-off rain through Wednesday and most of Thursday with the cold front passing late Thursday or Thursday night, raising the chance of a low-end flooding threat along the Blue Ridge Escarpment and of severe storms Thursday afternoon and evening, driven by strong winds aloft despite limited instability. A faster scenario (40 to 45 percent) sweeps the front through Wednesday night into Thursday morning and dries things out by early Thursday afternoon, though it would still leave some chance of severe weather Wednesday evening. Behind the front Thursday night and Christmas Day, conditions look only marginal for mountain snow, though some light accumulation at higher elevations cannot be ruled out."
     }
   ],
   "watch_for": [
-    "Black ice and patchy freezing fog Friday morning",
-    "Heavy rain and flooding risk along the Blue Ridge Escarpment Tuesday through Christmas Eve",
-    "Possible severe storms with the cold front Wednesday or Thursday"
+    "Timing of next week's cold front: slower means more rain Thursday and a possible severe storm threat Thursday afternoon and evening",
+    "A low-end flooding threat along the Blue Ridge Escarpment if the slower scenario wins out",
+    "Possible light snow at higher mountain elevations Thursday night into Christmas Day"
   ],
-  "confidence": "Models agree well on the overall midweek pattern but still disagree on details, with the European model faster and the American and Canadian models slower to bring the front through, so rain timing and totals are uncertain."
+  "confidence": "Confidence is high in the dry weekend and the lack of accumulation Saturday, but very low for midweek impacts beyond widespread rain, since models have not yet agreed on the timing of the cold front."
 }
