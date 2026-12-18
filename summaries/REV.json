@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "3fa7db20-0d72-47c3-a6d8-db9e67c4b407",
-  "afd_issued": "2026-12-17T19:02:00Z",
-  "generated": "2026-12-17T21:25:00Z",
-  "headline": "Mild, calm weather through Saturday gives way to a strong cold front Sunday with potentially damaging winds areawide (the strongest gusts so far this season), a quick burst of snow in the Sierra and down to the valley floors, and very cold temperatures with sub-zero wind chills in the Sierra early next week.",
+  "afd_id": "eeb35c76-468b-4cfa-af0c-179784525abc",
+  "afd_issued": "2026-12-18T09:55:00Z",
+  "generated": "2026-12-18T12:27:05Z",
+  "headline": "Mild, dry weather through Saturday ends with a strong cold front Sunday bringing damaging winds (gusts 70 to 80 mph along US-395 and over 100 mph on Sierra ridges), 3 to 6 inches of snow along US-395 in Mono County, and the coldest temperatures of the winter Monday through Wednesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Mammoth Lakes and the rest of the region stay dry and mild today and tonight, with highs 10 to 15 degrees above average. Light winds allow inversions to trap haze in valleys in the mornings, and the lower valleys of west central Nevada warm more slowly."
+      "text": "Friday stays dry and mild around Mammoth Lakes and the rest of the region, with highs 10 to 15 degrees above average, in the 50s to low 60s for much of western Nevada, northeast California and Sierra communities. Winds stay light in the valleys, so cold air stays trapped near valley floors in the mornings with areas of haze. Tonight remains dry and calm, with no forecast changes."
     },
     {
       "title": "Short Term",
-      "text": "Friday and Saturday stay dry with highs in the 50s to near 60 for most places, and Saturday is the last good window to secure loose items and holiday decorations before Sierra ridge-top winds start increasing Saturday afternoon. Sunday a strong, fast cold front brings potentially damaging winds (High Wind Watches cover the whole region, including Mono County from Sunday morning through Sunday night), peaking over 4 to 8 hours Sunday afternoon and evening with gusts over 60 mph in valleys, 70 to 80 mph in wind-prone spots such as US-395/I-580 and US-95, and over 100 mph on Sierra ridges, plus possible power outages, flight delays, dangerous lake conditions and blowing dust along I-80; with humidity of 10 to 15 percent after nearly a month of dry weather, brief elevated to critical fire danger is possible Sunday afternoon along US-395 from south of Mammoth Lakes to Bishop and US-6 through the Chalfant Valley. Snow arrives after sunset Sunday in Mono County, with 1 to 5 inches from US-395 westward and up to 7 inches near the crest, while Tahoe is under a Winter Storm Watch for sudden heavy, wind-driven snow late Sunday afternoon through Sunday night and Reno-Carson sees rain turn to snow (up to an inch below 5,000 feet, 1 to 3 inches in foothills like Virginia City). The main snow lasts only 4 to 8 hours, but temperatures crash behind the front, so roads turn slick and icy overnight into the Monday morning commute."
+      "text": "Saturday is still dry and mild, but ridge-top gusts reach 45 to 50 mph by afternoon as the storm approaches. Sunday a strong cold front brings likely the strongest winds of the winter so far: a High Wind Warning covers Mono County and the rest of the eastern Sierra from 7 AM Sunday to 4 AM Monday (and the Reno-Carson City-Minden area, northeast California and Mineral County from Sunday morning), with gusts over 60 mph in valleys, 70 to 80 mph in wind-prone spots including US-395/I-580 and US-95, and over 100 mph on Sierra ridges, strongest for 4 to 8 hours late Sunday afternoon into early evening; secure holiday decorations and loose items, and expect possible power outages, air travel delays, 3 to 6 foot waves on lakes and blowing dust along I-80. Wind, humidity of 10 to 15 percent and nearly a month of dry weather could create brief elevated to critical fire danger Sunday afternoon along US-395 from south of Mammoth Lakes to Bishop and US-6 through the Chalfant Valley. Snow follows Sunday evening and night: 3 to 6 inches along US-395 in Mono County and up to 12 inches on the crests, 3 to 8 inches around Tahoe (up to 12 above 7,000 feet, Winter Storm Watch Sunday afternoon through Sunday night), 1 to 6 inches in northeast California, and in western Nevada rain turning quickly to snow with up to an inch below 5,000 feet and 1 to 3 inches in the foothills, raising the risk of icy roads for the Monday morning commute."
     },
     {
       "title": "Long Term",
-      "text": "Monday and Tuesday bring occasional light snow showers, though heavier bands could form over the Sierra, northeast California, or downwind of Tahoe, Pyramid and Walker Lakes. Highs Monday through Wednesday are mostly mid 20s to low 30s in Sierra communities and 30s at lower elevations, 20 to 30 degrees colder than this week, and Monday and Tuesday nights are coldest, with lows in the teens in valleys and single digits to below zero in Sierra communities. Winds are mostly light after Monday, but lingering north ridge winds push wind chills to 10 to 25 below zero in Mono County's higher elevations and near zero to 10 below in the Tahoe Basin. Thursday warms slightly to the upper 30s to mid 40s, near average, and another storm could bring a quick round of rain and snow to the Sierra and western Nevada around Christmas, with snow levels still uncertain."
+      "text": "Monday brings a 40 to 70 percent chance of lingering snow showers, possible lake-effect snow bands east and southeast of Lake Tahoe and Pyramid and Walker lakes, and more minor snow showers possible into Tuesday, with temperatures about 30 degrees colder than before the front. Monday through Wednesday are the coldest days of the winter so far: highs in the upper 20s in Sierra communities like Mammoth Lakes and in the 30s in western Nevada, lows from single digits to below zero in Sierra communities and in the teens in valleys, and wind chills of 10 to 25 below zero in the higher elevations of Mono County, near zero to 10 below around Tahoe and in the single digits in western Nevada mornings. Tuesday and Wednesday bring a quick dry break before the next chance of rain and higher-elevation snow sometime December 24 to 26, with the pattern looking active through the end of the year."
     }
   ],
   "watch_for": [
-    "Sunday afternoon–evening wind: gusts over 60 mph in valleys, 70 to 80 mph on US-395/I-580 and US-95, and over 100 mph on Sierra ridges, plus brief fire danger in southern Mono County",
-    "Sunday night snow (1 to 5 inches in Mono County, up to 7 near the crest; heavier at Tahoe) and icy roads into Monday morning",
-    "Possible quick rain and snow storm around Christmas"
+    "Sunday's damaging winds, peaking late afternoon into early evening, plus brief critical fire danger along US-395 south of Mammoth Lakes",
+    "Sunday night snow and a quick freeze on roads for the Monday morning commute",
+    "Next storm December 24 to 26, with uncertain snow levels"
   ],
-  "confidence": "Forecasters are confident in mild weather through Saturday and in Sunday's strong wind, snow and cold, though snow amounts depend on short, intense bursts, and confidence in the Christmas storm's details, including snow levels, is still low."
+  "confidence": "Confidence is high in Sunday's strong wind event, with the latest guidance for winds, snow amounts and timing little changed, while snow levels for the December 24 to 26 storm are uncertain."
 }
