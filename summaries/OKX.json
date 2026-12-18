@@ -1,25 +1,25 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "514ee1ff-d2a8-46a1-a5d4-a18d199730f6",
-  "afd_issued": "2026-12-18T11:22:00Z",
-  "generated": "2026-12-18T12:27:05Z",
+  "afd_id": "de1696ae-0940-40e1-83a3-c46fc04b9ace",
+  "afd_issued": "2026-12-18T14:19:00Z",
+  "generated": "2026-12-18T17:25:07Z",
   "headline": "A dry, seasonably chilly weekend (Central Park may see its first freeze of the season) gives way to well-above-normal warmth Tuesday and Wednesday before a strong storm brings rain, possibly heavy, and gusty winds around Christmas Eve night, followed by much colder air on Christmas Day.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Friday is dry and seasonably chilly in New York City and the surrounding area, with high pressure in control. West winds pick up this afternoon to around 10 to 15 mph, with a few gusts near 20 mph possible around the city in the late afternoon and early evening. Tonight winds turn northwest and ease, and lows drop into the 20s and low 30s by Saturday morning; Central Park, which hasn't hit 32 degrees yet this season, may finally do so."
+      "text": "Friday stays dry and seasonably chilly in New York City and the surrounding area, with high pressure in control and clear flying weather. West winds pick up this afternoon to around 10 to 15 mph, with an occasional gust near 20 mph around the city in the late afternoon and early evening. Tonight winds turn northwest and drop below about 10 mph, and lows fall into the 20s and low 30s by Saturday morning; Central Park, which hasn't hit 32 degrees yet this season, may finally do so."
     },
     {
       "title": "Short Term",
-      "text": "Saturday is the chilliest day of the forecast, with highs struggling to reach the lower 40s, and Sunday morning may again bring Central Park to freezing. Sunday afternoon reaches about 40 to 45 across the area. Temperatures warm a few degrees Sunday night into Monday, with breezy west winds Monday, and it stays dry as weak disturbances pass well north of the area."
+      "text": "Saturday is the chilliest day of the forecast, with highs struggling to reach the lower 40s, and Sunday morning may again bring Central Park to freezing. Sunday afternoon reaches about 40 to 45 across the area. Temperatures warm a few degrees Sunday night into Monday, with west winds gusting around 20 mph Monday, and it stays dry as weak disturbances pass well north of the area."
     },
     {
       "title": "Long Term",
       "text": "A bigger warmup arrives Tuesday into Wednesday as high pressure moves offshore and south winds take over, with highs in the 50s Tuesday and widespread 60s Wednesday, well above normal. A strong storm tracking through the Midwest, with a second low forming along its front, brings increasing chances of showers later Wednesday and Wednesday night, possibly a break during the day on Christmas Eve (Thursday), and then rain Christmas Eve night with a period of heavy rain and strong, gusty winds possible. Most models have the front sweep through by Christmas morning, bringing drier, gusty west winds and much colder air on Christmas Day, though exact timing is still hard to pin down."
     }
   ],
-  "coast": "Ocean seas reach 4 to 5 feet tonight, near small-craft-advisory levels, then settle to 3 to 4 feet Saturday and Sunday. Small-craft conditions are likely to return on the ocean Sunday evening and possibly the harbors, bays and Long Island Sound later Sunday night into part of Monday, before easing Monday night into Tuesday. With tides running astronomically high after this week's full moon, the midweek storm could also bring coastal flooding concerns.",
+  "coast": "Ocean conditions stay below advisory levels today, then seas build to 4 to 5 feet tonight, near small-craft-advisory levels, before settling to 3 to 4 feet Saturday and Sunday. Small-craft conditions are likely to return on the ocean Sunday evening and possibly the harbors, bays and Long Island Sound later Sunday night into part of Monday, before easing Monday night into Tuesday. With tides running astronomically high with the full moon earlier that week, the midweek storm could also bring coastal flooding concerns.",
   "watch_for": [
     "Christmas Eve night: possible heavy rain and strong, gusty south winds as the storm's front passes",
     "Coastal flooding risk with high tides during the midweek storm",

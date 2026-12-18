@@ -1,29 +1,29 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "cff477d3-f923-4fdd-927e-15eac77c6ced",
-  "afd_issued": "2026-12-18T10:12:00Z",
-  "generated": "2026-12-18T12:27:05Z",
-  "headline": "Warm, dry Santa Ana weather lasts through Saturday, then a cold storm Sunday night through Tuesday brings very strong northwest winds, light rain, snow down to 1,500 to 2,500 feet, and frosty nights before a dry, chilly Christmas Eve.",
+  "afd_id": "559ea5de-f2ce-4dcd-b9f4-a530802a6743",
+  "afd_issued": "2026-12-18T16:43:00Z",
+  "generated": "2026-12-18T17:25:07Z",
+  "headline": "Warm, dry Santa Ana weather lasts through Saturday, then a cold storm Sunday night through Tuesday brings very strong northwest winds, light rain, snow down to 1,500 to 2,500 feet, and frosty nights before a dry, chilly Christmas week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Friday is clear, dry and warm around Glendale and the LA area as high pressure peaks overhead, with temperatures at least 6 to 12 degrees above normal. Weak to moderate Santa Ana (dry northeast) winds gust 35 to 55 mph in the windiest spots, and a Wind Advisory runs until 11 AM for parts of the Santa Ana wind corridor across Ventura and LA counties as well as the Santa Lucia Range. Tonight the offshore winds continue but are weaker and more localized."
+      "text": "Friday is clear, dry and warm around Glendale and the LA area as high pressure peaks overhead, with temperatures at least 6 to 12 degrees above normal. Weak to moderate Santa Ana (dry northeast) winds peak this morning, with pockets of gusts of 35 to 50 mph, and a Wind Advisory runs until 11 AM for parts of the Santa Ana wind corridor across Ventura and LA counties as well as the Santa Lucia Range. Tonight the offshore winds continue but are weaker and more localized, and no further advisories are expected."
     },
     {
       "title": "Short Term",
-      "text": "Saturday stays clear, dry and warm, 6 to 12 degrees or more above normal, with lighter, more localized offshore winds and no advisories expected. Sunday brings a noticeable change as a strong cold front approaches: clouds increase, temperatures drop at least 4 to 8 degrees, and strong southwest winds develop ahead of the front, with a good chance of advisory-level winds in the interior and on the Central Coast. Through Sunday evening, measurable rain (about a tenth of an inch or less) is mainly limited to Santa Barbara and San Luis Obispo counties."
+      "text": "Saturday stays clear, dry and warm, 6 to 12 degrees or more above normal, with lighter, more localized offshore winds. Sunday brings a noticeable change as a strong cold front approaches: clouds increase through the evening, temperatures drop at least 4 to 8 degrees, and strong southwest winds develop ahead of the front, with a good chance of advisory-level winds in the interior and on the Central Coast. Through Sunday evening, measurable rain (about a tenth of an inch or less) is mainly limited to Santa Barbara and San Luis Obispo counties."
     },
     {
       "title": "Long Term",
       "text": "The cold front sweeps through Sunday night into Monday morning, followed by cold, showery air through Monday night; the storm is short on moisture, so most areas get less than a quarter inch of rain, with a quarter to half inch on north-facing mountain slopes. Snow levels fall from 6,000 to 7,000 feet before the front to 2,500 to 3,000 feet Monday and 1,500 to 2,500 feet Monday night, with 2 to 4 inches of snow likely above 5,000 feet and a dusting to 2 inches between 2,500 and 5,000 feet. Very strong northwest winds blow Sunday night through Tuesday, strongest Monday and Monday night, with widespread advisory-level winds likely and a good chance of damaging, warning-level winds in the mountains and northwest Antelope Valley; highs only reach the 40s and 50s Monday and Tuesday, with very cold nights and a good chance frost or freeze alerts will be needed. Wednesday and Christmas Eve are dry but chilly, with highs in the 50s to mid 60s and Santa Ana winds likely, and Christmas Day stays dry except for possible light showers in northern San Luis Obispo County."
     }
   ],
-  "coast": "A series of large, long-period northwest swells brings elevated to high surf through next week, biggest on west- and northwest-facing beaches; a High Surf Advisory runs until 6 PM Sunday for parts of the coast, and there is a 30 to 40 percent chance a High Surf Warning will be needed Saturday on the Central Coast. A Coastal Flood Advisory is in effect until 8 AM Friday for parts of the coast, another runs 4 to 9 AM Monday for other beaches, and a Beach Hazards Statement covers some beaches through Sunday morning. Peak high tides of 5.5 to 6.0 feet Friday rise to 6.5 to 7.0 feet this weekend, and next week's King Tides will likely peak at 8.0 to 8.5 feet south of Point Conception (the LA and Ventura coasts) and 7.5 to 8.0 feet on the Central Coast, possibly higher Monday and Tuesday with strong onshore winds; more beach and coastal flood alerts are likely through at least Christmas Day. For boaters, small-craft-level winds and seas continue in the outer waters through Sunday, and Gale Watches run Sunday evening or night through Tuesday, with gusts of about 40 to 52 mph and 12 to 17 foot seas offshore, and gale-force winds with rough, short-period seas likely in the inner waters, including south of Point Conception.",
+  "coast": "A series of large, long-period northwest swells brings elevated to high surf through next week, biggest on west- and northwest-facing beaches. On the Central Coast, a High Surf Advisory runs until 1 AM Saturday, followed by a High Surf Warning from 1 AM to 9 PM Saturday and a Coastal Flood Advisory from 1 to 9 AM Saturday; farther south, a High Surf Advisory runs until 6 PM Sunday for part of the coast, a Beach Hazards Statement covers some beaches through Sunday morning, and a Coastal Flood Advisory runs 4 to 9 AM Monday. Peak high tides of 5.5 to 6.0 feet Friday rise to 6.5 to 7.0 feet this weekend, and next week's King Tides will likely peak at 8.0 to 8.5 feet south of Point Conception (the LA and Ventura coasts) and 7.5 to 8.0 feet on the Central Coast, possibly higher Monday and Tuesday with strong onshore winds; more beach and coastal flood alerts are likely through at least Christmas Day. For boaters, small-craft-level winds and seas continue in the outer waters and north of Point Sal through Sunday, and Gale Watches run Sunday evening or night through Tuesday, with gusts of about 40 to 52 mph and 12 to 17 foot seas offshore, and gale-force winds with rough, short-period seas likely in the inner waters, including south of Point Conception.",
   "watch_for": [
     "Monday and Monday night: very strong northwest winds, possibly damaging in the mountains and Antelope Valley",
     "Snow down to 2,500 to 3,000 feet Monday and 1,500 to 2,500 feet Monday night, affecting mountain roads and passes",
     "Frost and freezing temperatures Monday and Tuesday nights, and King Tide coastal flooding next week"
   ],
-  "confidence": "Models are in rather good agreement through Sunday and in decent agreement for Monday through Thursday, with no significant changes to the storm forecast, and confidence in the marine forecast is high."
+  "confidence": "Models are in decent agreement on the storm, with no significant changes to the forecast for Sunday night through Monday night, and confidence in the marine forecast is high."
 }
