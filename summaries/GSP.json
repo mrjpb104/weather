@@ -1,27 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "be2d928a-2f71-4a62-a90d-404c64672809",
-  "afd_issued": "2026-12-17T18:07:00Z",
-  "generated": "2026-12-17T21:25:00Z",
-  "headline": "Light rain and mountain snow showers end this evening, then dry, chilly weather lasts through the weekend before a warming trend and a potentially strong, wet storm around midweek that could bring 2 inches or more of rain and possibly severe storms during holiday travel.",
+  "afd_id": "361c910d-7c90-4be5-af3f-3a634d11f093",
+  "afd_issued": "2026-12-17T23:21:00Z",
+  "generated": "2026-12-18T00:25:00Z",
+  "headline": "Light rain and mountain snow showers end this evening, then dry, chilly weather lasts through the weekend before a warming trend and a potentially strong, wet storm late next week that could bring 2 inches or more of rain and possibly severe storms during holiday travel.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Light rain showers are possible around Charlotte and the rest of the Piedmont until about 5 to 7 PM, with no accumulation outside the mountains, while flurries and a rain-snow mix in the North Carolina and northeast Georgia mountains could leave under 2 inches in isolated high-elevation spots (a Special Weather Statement runs through this evening). The showers taper off this evening as the disturbance lifts away, skies clear outside the mountains, and winds turn calm tonight."
+      "text": "Most of the light rain has already moved east of Charlotte and the other Piedmont airports, and the remaining rain and snow showers taper off this evening as the disturbance lifts away, with no accumulation expected outside the mountains. Flurries and a rain-snow mix in the North Carolina and northeast Georgia mountains could leave less than 2 inches in isolated spots, mainly the higher North Carolina peaks (a Special Weather Statement runs through this evening). Clouds scatter out later this evening outside the mountains, and winds go light and variable overnight."
     },
     {
       "title": "Short Term",
-      "text": "Drier air and below-normal temperatures return Friday through the weekend under strong high pressure. A weak disturbance passes Friday night into Saturday but is not expected to produce anything, and Saturday night turns colder, with lows widely in the 20s before warming begins early next week."
+      "text": "Drier air and below-normal temperatures return Friday through the weekend under strong high pressure, with light winds Friday outside the mountains. A weak disturbance passes Friday night into Saturday but is not expected to produce anything, and Saturday night turns colder, with lows widely in the 20s, before warming begins early next week."
     },
     {
       "title": "Long Term",
-      "text": "Dry weather continues early next week as temperatures rise to near normal and then above normal by midweek. A strong storm with a cold front may then bring rain starting around Wednesday along with some instability, so strong to severe thunderstorms are possible depending on where the storm's lift sets up, though uncertainty is high this far out. Confidence is growing that it will be all rain, not winter weather, with a 60 to 80 percent chance of at least 2 inches of rain for most of the region, the strongest signal for now in Upstate South Carolina and parts of the North Carolina and Georgia mountains; heavy rain could affect holiday travel, and the timing is not yet nailed down."
+      "text": "Dry weather continues early next week as temperatures climb to near normal and then above normal by midweek. A strong storm with a cold front may then bring rain starting around Wednesday along with some instability, so strong to severe thunderstorms are possible depending on where the storm's lift sets up, though uncertainty remains high this far out. Confidence is increasing that it will be all rain rather than winter weather, with a 60 to 80 percent chance of at least 2 inches for most of the region and the strongest signal for now in Upstate South Carolina and parts of the North Carolina and Georgia mountains; heavy rain could affect holiday travel, and the timing is not nailed down."
     }
   ],
   "watch_for": [
-    "Midweek storm: a 60 to 80 percent chance of at least 2 inches of rain, possible strong to severe storms, and holiday travel impacts",
-    "Saturday night's cold, with lows in the 20s"
+    "Late-week storm: a 60 to 80 percent chance of at least 2 inches of rain, possible strong to severe storms, and holiday travel impacts",
+    "Saturday night's cold, with lows widely in the 20s"
   ],
-  "confidence": "Confidence is high in dry, cool weather through the weekend and early next week, and growing that a heavy-rain storm arrives midweek, but its timing, rain totals and severe storm risk remain quite uncertain."
+  "confidence": "Confidence is high in dry, cool weather through the weekend and early next week and growing that a heavy-rain storm arrives around midweek or later, but its timing, rain totals and severe storm risk remain quite uncertain."
 }
