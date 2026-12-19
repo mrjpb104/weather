@@ -1,14 +1,14 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "5de6cd5e-1bda-413e-aa11-00874d97e4bc",
-  "afd_issued": "2026-12-18T19:59:00Z",
-  "generated": "2026-12-18T21:26:21Z",
+  "afd_id": "00f8fc39-249c-47a2-8998-06278583e43f",
+  "afd_issued": "2026-12-18T23:51:00Z",
+  "generated": "2026-12-19T00:25:03Z",
   "headline": "Seasonably chilly, dry weather holds through early next week, with Central Park possibly hitting its first freeze of the season Saturday or Sunday morning, before a strong storm Wednesday into Christmas brings likely moderate coastal flooding, strong coastal winds and 1 to 2 inches of rain.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Friday stays dry and seasonably chilly under high pressure, with light west winds and an occasional gust of about 15 to 20 mph around New York City into early evening. Tonight is clear and cold, with lows by Saturday morning in the 20s and low 30s across the area. Central Park has not yet reached 32 degrees this cold season but may early Saturday morning."
+      "text": "Friday evening stays dry and chilly, with a few flurries possible inland in the Hudson Valley and southern Connecticut this evening and light west to northwest winds. Tonight is cold, with lows by Saturday morning in the 20s and low 30s. Central Park has not yet reached 32 degrees this cold season but may early Saturday morning."
     },
     {
       "title": "Short Term",
@@ -16,14 +16,14 @@
     },
     {
       "title": "Long Term",
-      "text": "Tuesday stays dry before a strong storm system tracks from the Plains into Canada and drags its cold front through the area by Christmas. Showers become increasingly likely Wednesday with south-southeast gusts of about 30 to 35 mph around the city's airports, and the storm peaks Christmas Eve, when winds could approach advisory levels at the coast (less inland). Moisture drawn up from the subtropics and the Gulf brings a locally heavy rain threat, with 1 to 2 inches the current best estimate, though the window for heavy rain is fairly short because the storm moves through quickly."
+      "text": "Tuesday stays dry before a strong storm tracks from the Plains into Canada and drags its cold front through the area by Christmas. Showers become increasingly likely Wednesday, with south-southeast gusts of about 30 to 35 mph around the city's airports, and the storm peaks Christmas Eve, when winds could approach advisory levels at the coast (less inland). Moisture drawn up from the subtropics and the Gulf brings a locally heavy rain threat, with 1 to 2 inches the current best estimate, though the window for heavy rain is fairly short because the storm moves through quickly."
     }
   ],
-  "coast": "A Small Craft Advisory runs from 5 PM Friday to 6 AM Saturday for the ocean waters as seas build to about 5 feet, then all waters drop below advisory levels through Sunday. Southwest winds increase Sunday night, with advisory conditions possible on all waters into Monday, then calmer Tuesday before conditions worsen Wednesday ahead of the strong storm, with storm-force winds possible on the ocean late Wednesday and Thursday and gales elsewhere. Ahead of the cold front, strengthening onshore winds combine with especially high (perigean spring) tides to cause coastal flooding, particularly along shores exposed to south winds; unless the storm's track or strength changes dramatically, at least areas of moderate coastal flooding look likely, and the threat has been added to the Hazardous Weather Outlook.",
+  "coast": "A Small Craft Advisory runs until 6 AM Saturday for the ocean waters as seas build to about 5 feet tonight, then all waters drop below advisory levels through the day Sunday. Southwest winds increase Sunday night, with advisory conditions possible on all waters into Monday, then calmer Tuesday before conditions worsen Wednesday ahead of the strong storm, with storm-force gusts possible on the ocean late Wednesday and Thursday and gales elsewhere. Ahead of the cold front, strengthening winds combine with especially high (perigean spring) tides to cause coastal flooding, particularly along shores exposed to south winds; unless the storm's track or strength changes dramatically, at least areas of moderate coastal flooding look likely, and the threat has now been added to the Hazardous Weather Outlook.",
   "watch_for": [
-    "Moderate coastal flooding Wednesday into Christmas Eve, especially along south-facing shores",
+    "Moderate coastal flooding ahead of the cold front Wednesday into Christmas Eve, especially along south-facing shores",
     "Strong winds near advisory levels at the coast on Christmas Eve",
     "Locally heavy rain of about 1 to 2 inches Wednesday into Christmas"
   ],
-  "confidence": "Forecasters are confident in the dry, chilly pattern through early next week and reasonably confident (at least 30 percent) in moderate coastal flooding, but the exact strength of next week's winds and rain is still to be determined."
+  "confidence": "Forecasters see no meaningful weather changes through early next week and enough confidence (at least 30 percent) in moderate coastal flooding to flag it, but the exact strength of next week's winds and rain is still to be determined."
 }

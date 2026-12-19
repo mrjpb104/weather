@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "e619b161-6177-4512-a1fe-ae2fadb6efcd",
-  "afd_issued": "2026-12-18T18:22:00Z",
-  "generated": "2026-12-18T21:26:21Z",
-  "headline": "Wet, unsettled weather continues with heavy Cascade snow tonight into Saturday, then colder air brings snow levels down to the hills Sunday and near sea level Monday, though lowlands should see little or no snow accumulation; Tuesday turns dry and cold before more rain and mountain snow midweek.",
+  "afd_id": "51b93423-07e2-4e6e-adae-b355acd03c3b",
+  "afd_issued": "2026-12-18T23:29:00Z",
+  "generated": "2026-12-19T00:25:03Z",
+  "headline": "Rain and heavy Cascade snow continue into the weekend (up to 3 feet in the Cascades by Sunday afternoon), then colder air Sunday into Monday could bring 1 to 3 inches of lowland snow under a localized band of heavier precipitation, with lows near freezing and refreezing roads early next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Rain and snow showers linger across the lowlands and Cascades Friday morning, with temperatures around 50 and snow levels near 3,500 feet, meaning snow at the Cascade passes and a rain/snow mix at Snoqualmie Pass. Around Sequim, Port Angeles and Puget Sound, clouds thicken this afternoon and rain spreads in this evening as the next storm front arrives around 10 PM, with gusty south winds near the front before they ease overnight. Cascade snow is heaviest tonight into Saturday morning under a Winter Storm Warning until 4 PM Sunday, and a Winter Weather Advisory covers the Olympics until 10 AM Sunday."
+      "text": "Rain and mountain snow continue across western Washington this evening, with an isolated thunderstorm possible near the coast and gusty south to southwest winds (around 25 to 30 mph at Sea-Tac) as a front moves ashore late tonight. Snowfall picks up overnight above about 3,500 feet. A Winter Storm Warning covers the Cascades until 4 PM Sunday and a Winter Weather Advisory covers the Olympics until 10 AM Sunday."
     },
     {
       "title": "Short Term",
-      "text": "Saturday stays gray and showery with snow levels dropping to 1,500 to 2,000 feet as snow keeps piling up in the mountains. The heaviest precipitation slides south into Oregon Saturday night, then returns north on Sunday with snow levels near 1,500 feet, so a rain/snow mix is possible in the higher hills and foothills. No significant lowland snow accumulation is expected, with highs in the lower 40s. More lowland rain this weekend keeps the landslide threat elevated on soggy slopes, and the Skokomish River, which crested Friday morning, will likely stay near flood stage through the weekend."
+      "text": "Saturday stays gray and damp, with low clouds lingering across the Puget Sound lowlands for much of the day as winds ease behind the front; heavy mountain snow continues, adding up to as much as 3 feet in the Cascades and about a foot in the Olympics by Sunday afternoon, so check WSDOT pass conditions and travel requirements. A colder low-pressure system arrives Sunday into Monday, and a convergence zone (a band of heavier precipitation where winds meet after flowing around the Olympics) may form Sunday afternoon into Monday morning, most likely south of I-90 but possibly as far north as US 2; under that band, rain could turn to snow with 1 to 3 inches possible and locally hazardous driving. Sunday highs struggle to get much above 40 around Puget Sound, mountains stay below freezing, and Monday morning lows in the low 30s could refreeze wet roads."
     },
     {
       "title": "Long Term",
-      "text": "Monday a cold storm system passes overhead and drops snow levels to a few hundred feet, bringing a rain/snow mix to the lowlands again, but moisture is limited and most lowland areas see little to no snow; foothill communities near the Cascades have the best chance of measurable snow. Tuesday turns cold and dry as the wind shifts offshore, with morning lows in the 20s to lower 30s, highs only in the mid to upper 30s, and below-freezing temperatures again Tuesday night. A warm front Wednesday may bring a brief period of lowland snow or a rain/snow mix Wednesday morning before it turns to all rain by afternoon and evening; places slow to warm, like Hood Canal and the Cascade foothills, have a 15 to 20 percent chance of an inch or more. Thursday a cold front brings more lowland rain (temperatures above freezing) and more snow at all mountain passes, and rain around December 24 and 25 may push the Skokomish River into minor flooding again."
+      "text": "The cold lingers through the first half of next week, with lowland highs in the low 40s and lows near freezing. Tuesday is drier, with most precipitation staying in Oregon. More systems start moving in Wednesday, bringing rounds of rain and mountain snow through Friday, with winds picking up late Wednesday night into Thursday along the coast and through Puget Sound. The Skokomish River, the only river in flood, may dip just below minor flood stage Saturday morning before rising slightly above it again, with more minor flood peaks expected around December 24 and 25; saturated soils keep the landslide risk elevated."
     }
   ],
-  "coast": "Seas of 15 to 21 feet off the coast Friday slowly subside over the weekend but stay above 10 feet into the first half of next week; a High Surf Advisory runs 1 PM Friday to 10 AM Saturday for the Grays Harbor County coast and northern Washington coast. Tonight's front brings mostly Small Craft Advisory winds to area waters: an advisory runs until 7 PM Saturday for the coastal waters and Grays Harbor Bar and until 4 PM Friday for the western entrance of the Strait of Juan de Fuca, while a Gale Warning for the central Strait ran until 10 AM Friday. Winds ease Saturday, turn northerly Sunday, stay fairly light over inland waters early next week, and another front reaches the coastal waters midweek. Next week also brings a risk of coastal flooding from very high tides, which low pressure, wind and waves could make worse.",
+  "coast": "Seas of 17 to 22 feet off the coast today slowly subside over the weekend but stay above 10 feet into the first half of next week; a High Surf Advisory runs until 10 AM Saturday for the Grays Harbor County coast and northern Washington coast. Tonight's front brings mostly Small Craft Advisory winds: advisories run until 7 PM Saturday for the coastal waters and Grays Harbor Bar, until 4 AM Saturday for the central and western Strait of Juan de Fuca, until 10 AM Saturday for the eastern Strait, and until 2 AM Saturday for Puget Sound and Hood Canal. Winds ease Saturday, turn northerly Sunday, stay fairly light over inland waters early next week, and another front reaches the coastal waters midweek. Coastal flooding also needs watching next week, with very high tides possibly lining up with weather that could make it worse.",
   "watch_for": [
-    "Monday's rain/snow mix in the lowlands, especially foothill communities near the Cascades",
-    "A possible brief burst of lowland snow Wednesday morning (15 to 20 percent chance of 1 inch or more in Hood Canal and the Cascade foothills)",
-    "Coastal flooding from high tides next week, landslides on saturated slopes, and another possible minor flood on the Skokomish River around December 24 and 25"
+    "Possible 1 to 3 inches of lowland snow Sunday afternoon into Monday morning under a convergence zone, most likely south of I-90",
+    "Refreezing wet roads Monday morning with lows in the low 30s",
+    "Heavy Cascade pass snow through Sunday, and renewed rain, wind and river rises Wednesday through Friday"
   ],
-  "confidence": "Forecasters made no major changes and are fairly confident widespread, significant lowland snow will not happen, but the timing of Wednesday's switch from snow to rain depends on current model timing and could shift."
+  "confidence": "Forecasters are confident in heavy mountain snow through Sunday, less certain about where (or whether) the Sunday-night convergence zone and lowland snow develop, and are still fine-tuning river forecasts based on expected rainfall."
 }
