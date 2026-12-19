@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "51b93423-07e2-4e6e-adae-b355acd03c3b",
-  "afd_issued": "2026-12-18T23:29:00Z",
-  "generated": "2026-12-19T00:25:03Z",
-  "headline": "Rain and heavy Cascade snow continue into the weekend (up to 3 feet in the Cascades by Sunday afternoon), then colder air Sunday into Monday could bring 1 to 3 inches of lowland snow under a localized band of heavier precipitation, with lows near freezing and refreezing roads early next week.",
+  "afd_id": "3dc3768d-ea57-42b6-b6e9-f554fb99b5a3",
+  "afd_issued": "2026-12-19T04:29:00Z",
+  "generated": "2026-12-19T06:25:31Z",
+  "headline": "Rain and heavy mountain snow continue into the weekend (up to 3 feet in the Cascades and about a foot in the Olympics by Sunday afternoon), and the chance of lowland snow Sunday into Monday has gone up, though how much remains very uncertain.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Rain and mountain snow continue across western Washington this evening, with an isolated thunderstorm possible near the coast and gusty south to southwest winds (around 25 to 30 mph at Sea-Tac) as a front moves ashore late tonight. Snowfall picks up overnight above about 3,500 feet. A Winter Storm Warning covers the Cascades until 4 PM Sunday and a Winter Weather Advisory covers the Olympics until 10 AM Sunday."
+      "text": "Rain and mountain snow continue across western Washington tonight, after an isolated thunderstorm this afternoon, as the next front moves ashore late tonight. Gusty south to southwest winds (gusts around 25 to 30 mph at Sea-Tac as the front passes) ease overnight, and snowfall picks up above about 3,500 feet. A Winter Storm Warning covers the Cascades until 4 PM Sunday and a Winter Weather Advisory covers the Olympics until 10 AM Sunday."
     },
     {
       "title": "Short Term",
-      "text": "Saturday stays gray and damp, with low clouds lingering across the Puget Sound lowlands for much of the day as winds ease behind the front; heavy mountain snow continues, adding up to as much as 3 feet in the Cascades and about a foot in the Olympics by Sunday afternoon, so check WSDOT pass conditions and travel requirements. A colder low-pressure system arrives Sunday into Monday, and a convergence zone (a band of heavier precipitation where winds meet after flowing around the Olympics) may form Sunday afternoon into Monday morning, most likely south of I-90 but possibly as far north as US 2; under that band, rain could turn to snow with 1 to 3 inches possible and locally hazardous driving. Sunday highs struggle to get much above 40 around Puget Sound, mountains stay below freezing, and Monday morning lows in the low 30s could refreeze wet roads."
+      "text": "Saturday stays gray and damp, with low clouds across the lowlands for much of the day, while heavy mountain snow adds up to as much as 3 feet in the Cascades and about a foot in the Olympics by Sunday afternoon, so check WSDOT pass conditions and travel requirements. A colder low-pressure system, now tracking a bit farther north, arrives Sunday into Monday, and a convergence zone (a band of heavier precipitation where winds meet after flowing around the Olympics) may form Sunday afternoon into Monday morning, most likely south of I-90 but possibly as far north as US 2; under it, rain could turn to snow with 1 to 3 inches possible and locally hazardous driving. Tonight's latest high-resolution models raise the odds of lowland snow Sunday into Monday, with the middle range of outcomes spanning 3 to 7 inches across the region, but forecasters stress uncertainty remains high. Sunday highs struggle to get much above 40 around Puget Sound, mountains stay below freezing, and Monday morning lows in the low 30s could refreeze wet roads."
     },
     {
       "title": "Long Term",
-      "text": "The cold lingers through the first half of next week, with lowland highs in the low 40s and lows near freezing. Tuesday is drier, with most precipitation staying in Oregon. More systems start moving in Wednesday, bringing rounds of rain and mountain snow through Friday, with winds picking up late Wednesday night into Thursday along the coast and through Puget Sound. The Skokomish River, the only river in flood, may dip just below minor flood stage Saturday morning before rising slightly above it again, with more minor flood peaks expected around December 24 and 25; saturated soils keep the landslide risk elevated."
+      "text": "The cold lingers through the first half of next week, with lowland highs in the low 40s and lows near freezing. Tuesday is drier, with most precipitation staying in Oregon. A series of systems starts moving in Wednesday, bringing rounds of rain and mountain snow through Friday, with winds picking up late Wednesday night into Thursday along the coast and through Puget Sound. The Skokomish River, the only river in flood, may dip just below minor flood stage Saturday morning before rising slightly above it again, with more minor flood peaks expected around December 24 and 25; saturated soils keep the landslide risk elevated."
     }
   ],
-  "coast": "Seas of 17 to 22 feet off the coast today slowly subside over the weekend but stay above 10 feet into the first half of next week; a High Surf Advisory runs until 10 AM Saturday for the Grays Harbor County coast and northern Washington coast. Tonight's front brings mostly Small Craft Advisory winds: advisories run until 7 PM Saturday for the coastal waters and Grays Harbor Bar, until 4 AM Saturday for the central and western Strait of Juan de Fuca, until 10 AM Saturday for the eastern Strait, and until 2 AM Saturday for Puget Sound and Hood Canal. Winds ease Saturday, turn northerly Sunday, stay fairly light over inland waters early next week, and another front reaches the coastal waters midweek. Coastal flooding also needs watching next week, with very high tides possibly lining up with weather that could make it worse.",
+  "coast": "Seas of 17 to 22 feet off the coast slowly subside over the weekend but stay above 10 feet into the first half of next week; a High Surf Advisory runs until 10 AM Saturday for the Grays Harbor County coast and northern Washington coast. Tonight's front brings mostly Small Craft Advisory winds: advisories run until 2 AM Saturday for Puget Sound and Hood Canal, until 4 AM Saturday for the central and western Strait of Juan de Fuca, until 10 AM Saturday for the eastern Strait, and until 7 PM Saturday for the coastal waters and Grays Harbor Bar. Winds ease Saturday, turn northerly Sunday, stay fairly light over inland waters early next week, and another front reaches the coastal waters midweek. Coastal flooding also needs watching next week, with very high tides possibly lining up with weather that could make it worse.",
   "watch_for": [
-    "Possible 1 to 3 inches of lowland snow Sunday afternoon into Monday morning under a convergence zone, most likely south of I-90",
+    "Lowland snow Sunday into Monday: odds are up, with 1 to 3 inches possible under a convergence zone (most likely south of I-90) and a wide range of possible totals regionwide",
     "Refreezing wet roads Monday morning with lows in the low 30s",
     "Heavy Cascade pass snow through Sunday, and renewed rain, wind and river rises Wednesday through Friday"
   ],
-  "confidence": "Forecasters are confident in heavy mountain snow through Sunday, less certain about where (or whether) the Sunday-night convergence zone and lowland snow develop, and are still fine-tuning river forecasts based on expected rainfall."
+  "confidence": "Forecasters are confident in heavy mountain snow through Sunday but say uncertainty remains high on lowland snow Sunday into Monday, including where a convergence zone sets up, and are still fine-tuning river forecasts based on expected rainfall."
 }
