@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "465ce767-441f-4c73-ae39-766f8f376f50",
-  "afd_issued": "2026-12-19T15:21:00Z",
-  "generated": "2026-12-19T16:25:35Z",
-  "headline": "Dry and quiet through Monday, then a strong storm brings widespread heavy rain and a flooding risk Tuesday night through Wednesday night, with a chance of damaging-wind storms right before Christmas.",
+  "afd_id": "de90685c-49d8-4881-a24b-db9b1bf0412b",
+  "afd_issued": "2026-12-19T18:54:00Z",
+  "generated": "2026-12-19T20:26:28Z",
+  "headline": "Dry, chilly weather lasts into Tuesday, then a strong storm brings widespread rain Tuesday night through Wednesday night with some risk of flooding near the mountains and a low-end severe thunderstorm threat Wednesday night.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Light snow showers and flurries, mixed with rain or sleet in spots, linger around Charlotte this morning until about 10 AM, then skies clear quickly with sunshine by mid-afternoon. Northeast winds of 5 to 10 mph turn north-northwest and weaken this afternoon and evening. Tonight is clear and dry, with some fog possible in mountain valleys."
+      "text": "After this morning's widespread flurries across the lower elevations, skies are clearing and drying around Charlotte and most of the region this afternoon, with lingering clouds mainly in the North Carolina foothills fading. Winds are light from the north. Tonight is clear with light and variable winds, and fog is likely in mountain valleys by Sunday morning."
     },
     {
       "title": "Short Term",
-      "text": "Sunday and Monday stay dry, with possible mountain valley fog each morning. Tuesday begins dry, but moisture starts streaming in from the Atlantic as high pressure moves offshore ahead of a strong storm developing over the central U.S."
+      "text": "Sunday and Monday stay dry and chilly under high pressure, with morning fog possible in mountain valleys. Monday night a weak disturbance passes along the Gulf Coast; it likely won't form a storm, but it lets cold air wedge in against the east side of the mountains (\"cold-air damming\") by Tuesday. Rain is expected to begin after sunset Tuesday across the area."
     },
     {
       "title": "Long Term",
-      "text": "Widespread rain arrives Tuesday night and continues through Wednesday night. Heavy rain and flooding are the main concern: the chance of 2 inches or more is above 80 percent from the Blue Ridge Escarpment eastward, including the Charlotte area, and there's a 60 to 70 percent chance of more than 4 inches where southeast winds push moisture up the foothills and Escarpment; a slower storm would raise the flood risk and a faster one would lower it. A few severe storms with damaging winds are possible, since strong winds aloft could make up for limited storm fuel, but timing and how far north that threat reaches are uncertain. The storm weakens toward the end of the week, and holiday travelers by road or air should prepare for delays Tuesday and Wednesday."
+      "text": "Widespread rain continues Wednesday through at least Wednesday night, with a cold, stable layer near the ground in many areas and warmer, muggier air wherever that cold layer breaks down, until a cold front clears things out, possibly sooner than earlier thought. Rain is the main concern: even faster scenarios bring enough rain along the Blue Ridge Escarpment for some flooding risk, slower scenarios could cause isolated nuisance flooding elsewhere, and the western half of the area has a slight (level 2 of 4) risk of excessive rainfall. Strong winds aloft could also support a low-end severe thunderstorm threat Wednesday night into early Thursday if the cold layer erodes. A brief round of snow showers is possible along the Tennessee border Thursday night into early Friday without significant accumulation, then the rest of the week is dry and cold."
     }
   ],
   "watch_for": [
-    "Rain totals and flooding risk Tuesday night through Wednesday night, especially in the foothills and Escarpment",
-    "Possible severe storms with damaging winds Wednesday",
-    "Whether the storm speeds up or slows down, which changes the flood risk and holiday travel impacts"
+    "Rain totals and flooding risk Tuesday night through Wednesday night, especially along the Blue Ridge Escarpment",
+    "A possible low-end severe thunderstorm threat Wednesday night into early Thursday",
+    "Timing of the cold front, which could arrive faster than earlier forecasts"
   ],
-  "confidence": "Forecasters are confident in dry weather through Monday and increasingly confident in widespread midweek rain, but rain amounts will likely change and confidence in any severe weather is low."
+  "confidence": "Forecasters are confident in dry weather through Tuesday and in rain starting Tuesday night, but only moderately confident at best in how fast the storm moves through and how serious the flooding and severe weather impacts will be."
 }
