@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "4fb08ef9-19e5-455b-82c4-b23aabce1e64",
-  "afd_issued": "2026-12-19T23:48:00Z",
-  "generated": "2026-12-20T02:26:08Z",
-  "headline": "Dry and chilly weather holds around Charlotte through Tuesday, then a strong storm brings widespread rain from Tuesday night into Christmas Eve, with a possible flooding threat mainly toward the mountains and a low-end chance of severe storms Wednesday night into early Thursday.",
+  "afd_id": "b1083fe9-8091-47e6-ae7f-b363afbda242",
+  "afd_issued": "2026-12-20T06:01:00Z",
+  "generated": "2026-12-20T07:25:08Z",
+  "headline": "Dry, chilly weather holds through Tuesday, then a strong storm brings widespread, possibly heavy rain from Tuesday night into Christmas Eve, with some flooding risk (mainly toward the mountains) and a chance of a few severe storms Wednesday night.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Saturday morning's widespread flurries across the lower terrain have ended, and skies are clearing and drying across the Charlotte area and most of the region. Saturday night is clear or nearly so with light winds, and fog is possible in the mountain valleys around Asheville."
+      "text": "After Saturday morning's flurries, skies have cleared and dried out around Charlotte and across the region, and Sunday stays mostly clear with light southwest winds. Tonight is clear and chilly, with patchy fog possible in mountain valleys toward daybreak."
     },
     {
       "title": "Short Term",
-      "text": "Dry, chilly weather continues Sunday and Monday under high pressure, with southwest breezes picking up Sunday late morning and morning fog possible in the mountain valleys. A weak disturbance moving along the Gulf Coast Monday night pushes the high-pressure system north by Tuesday, setting up a 'wedge' of cool, damp air trapped east of the mountains. Rain likely begins after sunset Tuesday as moist air rides up over that cool wedge."
+      "text": "Dry, chilly weather continues through Monday evening under high pressure, with mountain-valley fog possible each morning. A weak disturbance passing along the Gulf Coast Monday night nudges the high pressure north on Tuesday, setting up a wedge of cool, damp air trapped against the east side of the mountains. Rain is likely to begin across the area after sunset Tuesday as moist air rides up over that cool wedge."
     },
     {
       "title": "Long Term",
-      "text": "Widespread rain continues Wednesday into Wednesday night, and the main concern is how much falls: even the faster scenarios bring enough rain along the Blue Ridge Escarpment for a low-end flooding threat, and slower ones could cause isolated nuisance flooding elsewhere, with the western half of the region (toward the mountains) under a Slight Risk, level 2 of 4, for excessive rainfall. A secondary concern is severe weather: the cool wedge should limit storms, but strong winds aloft mean that if it breaks down around Charlotte or elsewhere, a few strong-wind, low-instability severe storms are possible, mainly Wednesday night into early Thursday. Lingering clouds or light rain may return for a time on Christmas Eve (Thursday), a brief bit of snow is possible along the Tennessee border Thursday night into early Friday without significant accumulation, and the rest of the week turns dry and cold."
+      "text": "Widespread rain continues Wednesday into early Thursday (Christmas Eve), and the main concern is rainfall totals: even the faster computer-model runs bring enough rain along the Blue Ridge Escarpment for some flooding risk, while slower runs could cause isolated nuisance flooding elsewhere, including away from the mountains; the western half of the region is under a slight (level 2 of 4) risk of excessive rain. If the cool wedge breaks down Wednesday night, strong winds aloft could support a few severe storms, mainly Wednesday night into early Thursday, though the wedge may limit that. Light rain may linger for a time Thursday, a brief burst of light snow is possible along the Tennessee border Thursday night into early Friday without significant accumulation, and the rest of the week turns dry and cold."
     }
   ],
   "watch_for": [
-    "How fast the storm moves, which affects rain totals and flooding risk, especially near the Blue Ridge Escarpment",
-    "Whether the cool wedge breaks down Wednesday night, which would raise the chance of severe storms",
-    "Exact start time of the rain Tuesday night for holiday travel"
+    "How fast the midweek storm moves, which controls how much rain falls and how long it lasts",
+    "Flooding risk, especially along the Blue Ridge Escarpment Wednesday into Christmas Eve",
+    "A chance of a few severe storms Wednesday night into early Thursday if the cool wedge breaks down"
   ],
-  "confidence": "Forecasters are confident in dry weather through Tuesday and fairly confident rain starts after sunset Tuesday, but only moderately confident in the storm's speed and the cold front's arrival time five days out, and limited in confidence on flooding and severe impacts."
+  "confidence": "Forecasters are confident in dry weather through Tuesday and increasingly confident in widespread rain by midweek, but only moderately confident in its timing (models now lean faster) and less certain about flooding and severe-storm impacts."
 }

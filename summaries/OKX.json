@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "c71f9546-3547-463c-844b-2f9f1ea36d61",
-  "afd_issued": "2026-12-20T00:01:00Z",
-  "generated": "2026-12-20T02:26:08Z",
-  "headline": "A hard freeze tonight may finally give Central Park its first freeze of the season, a little light snow is possible Sunday night mainly north and west of the city, and a strong, very warm storm from Wednesday into Christmas Eve could bring 1 to 3 inches of rain, strong winds, coastal flooding and near-record highs around 70.",
+  "afd_id": "8e542107-897d-444b-a4b4-f5c148a005f2",
+  "afd_issued": "2026-12-20T06:38:00Z",
+  "generated": "2026-12-20T07:25:08Z",
+  "headline": "A quick, mostly dry clipper brings a few light showers (wet snow inland) Sunday night, then a strong, very warm storm from Wednesday into Christmas Eve is likely to bring 2 or more inches of rain, strong winds, coastal flooding and possibly record highs near 70.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Saturday night turns cold everywhere, with lows in the upper 20s to low 30s in New York City, mid to upper 20s in most other areas and upper teens to low 20s in the interior. Central Park is forecast to drop to 30 degrees by Sunday morning, which would be its first freeze of the season and the second-latest first freeze since records began in 1869 (the latest was December 22, 1998)."
+      "text": "Sunday is dry around New York City, with west winds picking up this afternoon and gusts near 20 to 25 mph. A fast-moving clipper (a quick, moisture-starved storm from Canada) brings a chance of light showers Sunday night, mostly just a trace to a few hundredths of an inch; in the city and southern half of the area it would be rain, while higher spots in northern Orange, Putnam and southern Connecticut could see wet snowflakes and maybe a light dusting, with no significant impacts expected and temperatures possibly rising a bit in the evening."
     },
     {
       "title": "Short Term",
-      "text": "Sunday is a bit milder, with highs in the low 40s and west winds gusting near 20 mph in the city. Sunday night brings a chance of light snow, mainly in the interior north and west of the city, with rain or a rain-snow mix at the coast; most guidance keeps it north of New York City, but the storm has been trending south, so light precipitation could reach almost the whole area. No snow accumulation is expected along the coast, though the interior could see a dusting in spots, and Sunday night lows range from the upper 20s to around 40. Monday is breezy with west gusts of 20 to 25 knots (about 25 to 30 mph), and the warming trend continues with highs near 50 in spots by Tuesday."
+      "text": "The showers end before sunrise Monday, and Monday turns breezy with west gusts of 20 to 25 mph, strongest near the coast. Highs rebound to above normal in the mid to upper 40s, with some spots in northeast New Jersey and the New York City metro touching 50, and Tuesday is similar under high pressure."
     },
     {
       "title": "Long Term",
-      "text": "A strong storm system pulls a surge of very moist, subtropical air into the region Wednesday through Christmas, with rain starting Wednesday afternoon or evening, heaviest Wednesday night into Christmas Eve, and tapering off Christmas morning; the chance of more than 1 inch is near 100%, more than 2 inches about 75% and more than 3 inches over 30%. Strong south winds are possible, mainly late Wednesday night into Christmas Eve and especially in the eastern part of the area, with gusts near advisory levels possible near the coast (a similar setup on December 14 brought 45 to 50 mph gusts), though warm air over the cold ocean could hold winds down. Highs reach the upper 50s to mid 60s Wednesday and well into the 60s on Christmas Eve, with northeast New Jersey and possibly New York City near 70, close to Christmas Eve records of 72 at Central Park and LaGuardia and 71 at Newark (all from 2015). Rain and wind ease Christmas Eve night into Christmas Day, and temperatures fall but may stay above normal to end the week."
+      "text": "Rain spreads in Wednesday afternoon and evening as highs reach the upper 50s to mid 60s, and a strong cold front pulls deep tropical moisture (near-record levels for this time of year) up the coast, with the heaviest rain likely late Wednesday night through Christmas Eve and steady rain possibly lingering into early Christmas morning. Event totals have a 75 to 85% chance of topping 2 inches and a 30 to 50% chance of topping 3 inches (highest inland), so at least minor flooding of streets and poor-drainage areas is possible, and the area is under a marginal risk of excessive rain. Christmas Eve could be near-record warm, well into the 60s with parts of northeast New Jersey and possibly NYC near 70 (records for Dec 24 are 72 at Central Park and LaGuardia and 71 at Newark), and strong south winds could gust to advisory levels, especially near the coast, though warm air over the cooler ocean may limit them; Christmas Day turns drier with west gusts of 25 to 35 mph, and temperatures ease late in the week but stay above normal."
     }
   ],
-  "coast": "A Small Craft Advisory covers all waters from midnight Sunday night to 6 AM Tuesday for increasing southwest winds, with an occasional gale-force gust possible on the ocean, before a brief lull Tuesday. Advisory-level winds likely return Wednesday ahead of the strong storm, with possible storm-force gusts on the ocean late Wednesday and Thursday and gales elsewhere. Coming off the December 23 full moon and its extra-high tides, minor to moderate coastal flooding is possible starting as early as Wednesday's high tide and lasting into late week, with moderate flooding most likely when the strongest south winds hit on Christmas Eve.",
+  "coast": "Minor to moderate coastal flooding is possible, mainly around Christmas Eve's high tides, when strong south winds pile up water on top of high tides following the December 23 full moon; any flooding Wednesday should be localized at worst. For boaters, west winds rise late tonight into Monday with Small Craft Advisories on all waters starting at midnight (gusts around 30 knots) and a Gale Warning from 4 AM to 6 PM Monday for the ocean east of Moriches Inlet 20 to 60 nautical miles out; conditions ease Monday evening except on the ocean, a brief lull follows Tuesday, and gales are possible late Wednesday night and especially Christmas Eve, with a chance of storm-force gusts on the ocean.",
   "watch_for": [
-    "Whether Sunday night's light snow reaches farther south toward the city",
-    "Rain totals, wind strength and the exact timing of the Wednesday-Christmas Eve storm, to be fine-tuned early next week",
-    "Minor to moderate coastal flooding around high tides Wednesday through late week, most likely Christmas Eve"
+    "How heavy Christmas Eve's rain gets (a 30 to 50% chance of over 3 inches) and whether street flooding develops",
+    "Strong south wind gusts on Christmas Eve, especially near the coast",
+    "Coastal flooding around Christmas Eve's high tides"
   ],
-  "confidence": "Forecasters are fairly confident in tonight's freeze, less sure how far south Sunday night's light snow reaches, and confident a strong, warm storm arrives midweek, but still uncertain about its exact timing and the size of its rain, wind and coastal flooding impacts."
+  "confidence": "Forecasters are confident in quiet weather through Tuesday and increasingly agree that the midweek storm's worst rain and wind hit on Christmas Eve, but exact rain rates, wind strength and coastal flooding remain uncertain and should sharpen early this week."
 }

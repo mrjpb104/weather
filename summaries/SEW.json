@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "74147d6a-b4fb-4c0f-8db6-64191072c491",
-  "afd_issued": "2026-12-19T22:41:00Z",
-  "generated": "2026-12-20T02:26:08Z",
+  "afd_id": "02bf5fab-d3af-4c37-898b-60247880f2d0",
+  "afd_issued": "2026-12-20T04:13:00Z",
+  "generated": "2026-12-20T07:25:08Z",
   "headline": "Rain and mountain snow return Sunday with a chance of brief lowland snow around Puget Sound into Monday, a short, cold break on Tuesday may bring icy roads, and more storms with pass snow, lowland rain, wind and coastal flooding risk follow Wednesday into the holiday weekend.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Rain is tapering off this afternoon around Sequim, Port Angeles and the Puget Sound lowlands, with what's left shifting south overnight; a Winter Weather Advisory for the Olympics runs until 10 AM Sunday. Saturday night lows drop to the mid 30s around Puget Sound and the mid 20s in the mountains."
+      "text": "Saturday evening is mostly dry around Sequim, Port Angeles and the Puget Sound lowlands with just isolated showers, as the bulk of the moisture sits to the south and starts creeping back north late tonight. Lows drop to the mid 30s around Puget Sound and the mid 20s in the mountains; a Winter Weather Advisory for the Olympics runs until 10 AM Sunday and a Winter Storm Warning for the Cascades from Snohomish County south runs until 4 PM Sunday."
     },
     {
       "title": "Short Term",
-      "text": "Moisture swings back north on Sunday, bringing more lowland rain and mountain snow. Seattle has about a 20% chance of measurable snow (a tenth of an inch or more) Sunday afternoon, rising to 25 to 30% Monday into Monday afternoon depending on where a 'convergence zone' (a band where winds meet and showers focus) sets up, most likely over Snohomish and northern King County; temperatures stay above freezing, so any lowland snow won't stick for long. A Winter Weather Advisory runs from 4 PM Sunday to 4 AM Monday for the Cascade foothills and valleys from Snohomish County south, with 2 to 4 inches along lower I-90 (North Bend), Enumclaw, Buckley and US 2 (Baring, Skykomish) and locally more south of Mount Rainier and along US 12 through Monday afternoon, while a Winter Storm Warning continues for the Cascades until 4 PM Sunday."
+      "text": "Sunday turns active again as widespread rain and mountain snow spread back north, with gusty winds returning Sunday afternoon into Sunday night; models keep precipitation as rain at Port Angeles. Seattle has about a 20% chance of measurable snow (a tenth of an inch or more) Sunday afternoon, rising to 25 to 30% Monday into Monday afternoon depending on where a 'convergence zone' (a band where winds meet and showers focus) sets up, most likely over Snohomish and northern King County; temperatures stay above freezing, so any lowland snow won't stick for long and the forecast could change quickly. A Winter Weather Advisory runs from 4 PM Sunday to 4 AM Monday for the Cascade foothills and valleys from Snohomish County south, with 2 to 4 inches along lower I-90 and areas south (North Bend, Enumclaw, Buckley) and along US 2 (Baring, Skykomish), and locally more south of Mount Rainier and along US 12 from Sunday afternoon to Monday afternoon."
     },
     {
       "title": "Long Term",
-      "text": "Tuesday brings a brief break as high pressure returns, with a few showers near the coast but mostly dry weather inland, and colder morning lows in the upper 20s around Puget Sound and low 20s to teens in the mountains, so wet roads from Monday could refreeze into icy driving Tuesday morning. More storms move through Wednesday into Thursday and likely the rest of the week, with snow levels staying below pass level, so expect more mountain, foothill and valley snow and rain in the lowlands; breezy to windy conditions are possible Wednesday night and Thursday, especially on the coast and in the north interior, and holiday travelers crossing the Cascades should check WSDOT for pass conditions. The Skokomish River, now below flood stage, is forecast to rise above it again later in the week, and the landslide threat continues on saturated soils; by the weekend, some scenarios keep rain and mountain snow going while others turn quieter."
+      "text": "Tuesday brings a brief break as high pressure returns, with a few coastal showers but a mostly dry interior; morning lows drop to the upper 20s around Puget Sound and the low 20s to teens in the mountains, so leftover water from Monday may refreeze into icy roads Tuesday morning. More storms move through Wednesday into Thursday and likely through the end of the week, with snow levels staying below pass level: more mountain, foothill and valley snow and lowland rain, plus breezy to windy conditions Wednesday night and Thursday, especially on the coast and in the north interior. By next weekend some scenarios keep rain and mountain snow going while others turn quieter, so a chance of precipitation stays in the forecast; holiday travelers crossing the Cascades should check WSDOT for pass conditions."
     }
   ],
-  "coast": "Coastal flooding threats increase through the week, starting on the outer coast Monday and spreading to inland shorelines, including Puget Sound and the Strait, later in the week, with vulnerable shorelines, nearby roads and beaches possibly flooding through the end of the week. Seas stay elevated this weekend on the coastal waters and the west entrance of the Strait of Juan de Fuca, where a Small Craft Advisory runs until 4 PM Sunday (until 4 AM Sunday for the Grays Harbor bar). Northwest winds increase Sunday, and south winds and seas build again toward midweek as another strong storm arrives.",
+  "coast": "Coastal flooding risk grows through the week, starting on the Pacific coast Monday and spreading to inland shorelines later in the week, when vulnerable shorelines, beaches and nearby roads could flood. Seas stay elevated this weekend on the coastal waters and the west entrance to the Strait of Juan de Fuca, with northwest winds increasing Sunday; Small Craft Advisories run until 4 PM Sunday for the coastal waters and the western Strait (until 4 AM Sunday for the Grays Harbor bar). Southerly winds and seas build again toward midweek as another strong storm arrives.",
   "watch_for": [
-    "Brief lowland snow chances around Seattle Sunday afternoon and Monday, depending on where the convergence zone sets up",
-    "Icy roads Tuesday morning as wet surfaces refreeze",
-    "Coastal and shoreline flooding, more pass snow and Skokomish River flooding later in the week"
+    "Where Monday's convergence zone sets up, which decides whether Seattle and Snohomish County see brief lowland snow",
+    "Icy roads Tuesday morning as temperatures drop into the upper 20s around Puget Sound",
+    "Midweek storms bringing pass snow for holiday travel, renewed flooding on the Skokomish River, landslides on soaked hillsides and coastal flooding"
   ],
-  "confidence": "Forecasters have low confidence in lowland snow Sunday and Monday, which hinges on small temperature differences and where the convergence zone forms, reasonable confidence in a dry, cold Tuesday and more storms midweek, and low confidence in the forecast by the end of the week."
+  "confidence": "Confidence is low for lowland snow Sunday and Monday, which hinges on small temperature and wind details, good for Tuesday's dry, cold break, and lower for next weekend, where computer models split between staying wet and turning quieter."
 }
