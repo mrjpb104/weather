@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "66159c67-a003-4600-b2d7-c71974b8032b",
-  "afd_issued": "2026-12-19T16:58:00Z",
-  "generated": "2026-12-19T20:26:28Z",
-  "headline": "An atmospheric river (a long, narrow plume of Pacific moisture) brings heavy mountain snow through Sunday, then the coldest air of the season arrives Sunday night into Tuesday with a chance of a light rain-snow mix in the lowlands, before a much warmer, wetter storm returns Wednesday night through Christmas.",
+  "afd_id": "74147d6a-b4fb-4c0f-8db6-64191072c491",
+  "afd_issued": "2026-12-19T22:41:00Z",
+  "generated": "2026-12-20T02:26:08Z",
+  "headline": "Rain and mountain snow return Sunday with a chance of brief lowland snow around Puget Sound into Monday, a short, cold break on Tuesday may bring icy roads, and more storms with pass snow, lowland rain, wind and coastal flooding risk follow Wednesday into the holiday weekend.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Light rain lingers across western Washington Saturday morning, turning showery on the coast, with rain chances dropping in the afternoon as the moisture plume sags south; a \"rain shadow\" keeps the central Puget Sound drier, and Seattle trends drier late morning to early afternoon. The discussion doesn't single out the north Olympic Peninsula, but a Winter Weather Advisory covers the Olympics until 10 AM Sunday. The Cascades pick up another 3 to 6 inches from about Stevens Pass southward (a bit more on Mount Rainier), with snow levels well below the passes. Saturday night is a mostly dry break with lows in the 30s, though the mountains could add another inch or two."
+      "text": "Rain is tapering off this afternoon around Sequim, Port Angeles and the Puget Sound lowlands, with what's left shifting south overnight; a Winter Weather Advisory for the Olympics runs until 10 AM Sunday. Saturday night lows drop to the mid 30s around Puget Sound and the mid 20s in the mountains."
     },
     {
       "title": "Short Term",
-      "text": "Sunday the moisture swings back north over at least the southern part of western Washington, likely reaching only about as far north as Everett, while northerly winds bring colder air; highs in the mid 30s to low 40s come in the morning, and snow levels fall to 500 to 1,000 feet by evening, so higher spots could see light accumulation. The Winter Storm Warning for the Cascades runs until 4 PM Sunday, with 8 to 18 inches possible from Stevens Pass southward (the North Cascades may get less). Sunday afternoon and night, the Cascade foothills of Pierce and especially Lewis County (Morton, Mossyrock) could get 1 to 3 inches of snow, while a rain-snow mix is possible Sunday evening from Snohomish County south, with light accumulation possible above about 500 feet; lows are near freezing, mid 30s near the water. Monday a weak, cold disturbance brings a few rain-snow showers that could briefly whiten the ground, with highs only in the 30s inland (Seattle's only sub-40 high this year was 35 on March 13) and low to mid 40s on the coast."
+      "text": "Moisture swings back north on Sunday, bringing more lowland rain and mountain snow. Seattle has about a 20% chance of measurable snow (a tenth of an inch or more) Sunday afternoon, rising to 25 to 30% Monday into Monday afternoon depending on where a 'convergence zone' (a band where winds meet and showers focus) sets up, most likely over Snohomish and northern King County; temperatures stay above freezing, so any lowland snow won't stick for long. A Winter Weather Advisory runs from 4 PM Sunday to 4 AM Monday for the Cascade foothills and valleys from Snohomish County south, with 2 to 4 inches along lower I-90 (North Bend), Enumclaw, Buckley and US 2 (Baring, Skykomish) and locally more south of Mount Rainier and along US 12 through Monday afternoon, while a Winter Storm Warning continues for the Cascades until 4 PM Sunday."
     },
     {
       "title": "Long Term",
-      "text": "Monday night and Tuesday turn dry under northwesterly winds, with a cold Tuesday morning in the 20s; Seattle's forecast low of 28 would be its first freeze of the season and coldest morning since January 25, and highs Tuesday stay in the 30s (low 40s on the coast). A much warmer storm brings increasing rain Wednesday night that scours out the cold air, though it may hang on briefly in Whatcom County (Lynden, Sumas) and along Hood Canal until onshore winds clear it Thursday. A front Thursday brings another good shot of mountain snow with snow levels below the passes and windy conditions in the northwest interior, and a weaker system keeps rain going on Christmas Day, while the Skokomish River, above flood stage early Saturday, drops below it Saturday but could rise above flood stage again Thursday or Christmas Day, and saturated soils keep landslide risk up."
+      "text": "Tuesday brings a brief break as high pressure returns, with a few showers near the coast but mostly dry weather inland, and colder morning lows in the upper 20s around Puget Sound and low 20s to teens in the mountains, so wet roads from Monday could refreeze into icy driving Tuesday morning. More storms move through Wednesday into Thursday and likely the rest of the week, with snow levels staying below pass level, so expect more mountain, foothill and valley snow and rain in the lowlands; breezy to windy conditions are possible Wednesday night and Thursday, especially on the coast and in the north interior, and holiday travelers crossing the Cascades should check WSDOT for pass conditions. The Skokomish River, now below flood stage, is forecast to rise above it again later in the week, and the landslide threat continues on saturated soils; by the weekend, some scenarios keep rain and mountain snow going while others turn quieter."
     }
   ],
-  "coast": "A High Surf Advisory covered the Grays Harbor County and northern Washington coasts until 10 AM Saturday, and seas stay elevated all weekend on the coastal waters and at the western entrance to the Strait of Juan de Fuca. Small Craft Advisories run until 4 AM Sunday for the Grays Harbor Bar and until 4 PM Sunday for the coastal waters and the western Strait. Northerly winds increase Sunday as a strong low moves into Oregon, turning onshore late Sunday into Monday; southerly winds then increase toward midweek ahead of another strong storm.",
+  "coast": "Coastal flooding threats increase through the week, starting on the outer coast Monday and spreading to inland shorelines, including Puget Sound and the Strait, later in the week, with vulnerable shorelines, nearby roads and beaches possibly flooding through the end of the week. Seas stay elevated this weekend on the coastal waters and the west entrance of the Strait of Juan de Fuca, where a Small Craft Advisory runs until 4 PM Sunday (until 4 AM Sunday for the Grays Harbor bar). Northwest winds increase Sunday, and south winds and seas build again toward midweek as another strong storm arrives.",
   "watch_for": [
-    "Whether Sunday's precipitation reaches far enough north, and comes down hard enough, to turn to snow in the lowlands (best chance Sunday evening from Snohomish County south, above about 500 feet)",
-    "Seattle's first freeze of the season Tuesday morning (forecast 28)",
-    "Skokomish River possibly back above flood stage Thursday or Christmas Day, plus landslide risk on saturated soils"
+    "Brief lowland snow chances around Seattle Sunday afternoon and Monday, depending on where the convergence zone sets up",
+    "Icy roads Tuesday morning as wet surfaces refreeze",
+    "Coastal and shoreline flooding, more pass snow and Skokomish River flooding later in the week"
   ],
-  "confidence": "Forecasters are fairly confident in heavy Cascade snow through Sunday and the cold snap into Tuesday, but call Sunday's lowland setup complex and uncertain, since there may not be heavy enough precipitation to drag snow down to sea level."
+  "confidence": "Forecasters have low confidence in lowland snow Sunday and Monday, which hinges on small temperature differences and where the convergence zone forms, reasonable confidence in a dry, cold Tuesday and more storms midweek, and low confidence in the forecast by the end of the week."
 }
