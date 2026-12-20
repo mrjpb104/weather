@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "b1083fe9-8091-47e6-ae7f-b363afbda242",
-  "afd_issued": "2026-12-20T06:01:00Z",
-  "generated": "2026-12-20T07:25:08Z",
-  "headline": "Dry, chilly weather holds through Tuesday, then a strong storm brings widespread, possibly heavy rain from Tuesday night into Christmas Eve, with some flooding risk (mainly toward the mountains) and a chance of a few severe storms Wednesday night.",
+  "afd_id": "a9b98e57-30db-4717-995f-770bc0cdddc8",
+  "afd_issued": "2026-12-20T10:54:00Z",
+  "generated": "2026-12-20T13:27:10Z",
+  "headline": "Quiet, dry and warming through Tuesday, then a two-part storm brings widespread heavy rain Tuesday night through Christmas Eve, with an 80% or better chance of 2+ inches around Charlotte and possible flooding.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "After Saturday morning's flurries, skies have cleared and dried out around Charlotte and across the region, and Sunday stays mostly clear with light southwest winds. Tonight is clear and chilly, with patchy fog possible in mountain valleys toward daybreak."
+      "text": "Sunday is dry and mostly clear around Charlotte as a warming trend continues, with calm early winds becoming southwest at about 5 to 10 mph by noon and then dying down tonight. A little fog is possible in the mountain valleys early this morning."
     },
     {
       "title": "Short Term",
-      "text": "Dry, chilly weather continues through Monday evening under high pressure, with mountain-valley fog possible each morning. A weak disturbance passing along the Gulf Coast Monday night nudges the high pressure north on Tuesday, setting up a wedge of cool, damp air trapped against the east side of the mountains. Rain is likely to begin across the area after sunset Tuesday as moist air rides up over that cool wedge."
+      "text": "Monday and Tuesday stay quiet, dry and warming, with fog possible in the mountain valleys each morning. The first wave of rain, ahead of a cold front, moves in as early as Tuesday night, followed by a lull on Wednesday before the main storm arrives Wednesday night."
     },
     {
       "title": "Long Term",
-      "text": "Widespread rain continues Wednesday into early Thursday (Christmas Eve), and the main concern is rainfall totals: even the faster computer-model runs bring enough rain along the Blue Ridge Escarpment for some flooding risk, while slower runs could cause isolated nuisance flooding elsewhere, including away from the mountains; the western half of the region is under a slight (level 2 of 4) risk of excessive rain. If the cool wedge breaks down Wednesday night, strong winds aloft could support a few severe storms, mainly Wednesday night into early Thursday, though the wedge may limit that. Light rain may linger for a time Thursday, a brief burst of light snow is possible along the Tennessee border Thursday night into early Friday without significant accumulation, and the rest of the week turns dry and cold."
+      "text": "The heaviest rain comes with the cold front Wednesday night into Thursday, Christmas Eve, with at least an 80% chance of 2 inches or more from Tuesday through Thursday for areas east of the Blue Ridge Escarpment, including Charlotte; expected totals have come down since Saturday, but the air is unusually moist for December, and flooding problems are possible if trends hold. Instability is trending down, but with a strong storm system and plenty of wind shear a strong to severe thunderstorm can't be ruled out. The widespread rain ends early Thursday, though light rain or low clouds could return for a time on Christmas Eve, and travel impacts are possible."
     }
   ],
   "watch_for": [
-    "How fast the midweek storm moves, which controls how much rain falls and how long it lasts",
-    "Flooding risk, especially along the Blue Ridge Escarpment Wednesday into Christmas Eve",
-    "A chance of a few severe storms Wednesday night into early Thursday if the cool wedge breaks down"
+    "Heavy rain and possible flooding Wednesday night into Christmas Eve",
+    "A chance of a strong to severe thunderstorm with the main storm",
+    "Holiday travel impacts as timing details firm up"
   ],
-  "confidence": "Forecasters are confident in dry weather through Tuesday and increasingly confident in widespread rain by midweek, but only moderately confident in its timing (models now lean faster) and less certain about flooding and severe-storm impacts."
+  "confidence": "Forecasters are confident in dry weather through Tuesday but have low confidence in the exact timing and impacts of the midweek storm, though all the long-range models agree on its general timing."
 }
