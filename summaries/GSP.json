@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "ea8bf610-b3f6-487f-b02f-9797ab7ed34b",
-  "afd_issued": "2026-12-20T19:10:00Z",
-  "generated": "2026-12-20T22:26:10Z",
-  "headline": "After a dry, pleasant Sunday and Monday, a strong storm brings a long soaking rain from Tuesday night into Thursday morning (up to 2–3 inches in the Charlotte area and lowlands, up to 6 inches on the Blue Ridge Escarpment), with a low-confidence chance of severe storms Wednesday evening, then chillier, dry weather for Christmas.",
+  "afd_id": "1318131a-74f9-4b2e-bf6f-ce09dac544c0",
+  "afd_issued": "2026-12-20T23:39:00Z",
+  "generated": "2026-12-21T01:26:51Z",
+  "headline": "Dry and pleasant through Tuesday, then a strong storm brings widespread soaking rain Tuesday night through Christmas Eve morning, heaviest along the Blue Ridge Escarpment, with a low-confidence chance of severe storms Wednesday evening before a cold, dry Christmas.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Sunday is clear and pleasant across the western Carolinas, including the Charlotte area, with light southwest breezes that die down overnight. Sunday night stays clear and dry; a little fog is possible in mountain valleys but less likely given how dry the air is."
+      "text": "Clear skies and quiet weather continue tonight across the western Carolinas, including the Charlotte area, with light southwest winds. Fog looks unlikely Monday morning, even in the mountain valleys around Asheville."
     },
     {
       "title": "Short Term",
-      "text": "Monday stays dry and pleasant, with breezes picking up during the day. On Tuesday, high pressure over New England begins wedging cool, damp air against the east side of the mountains, and rain begins Tuesday night, likely easing to lighter, patchier rain Wednesday morning between two waves before ramping back up Wednesday evening and Wednesday night. If the cool wedge breaks up in spots Wednesday afternoon, strong winds aloft could support damaging wind gusts and even an isolated weak tornado or two Wednesday evening into Wednesday night, but forecasters stress this threat is highly conditional and confidence is low."
+      "text": "Monday stays dry and pleasant, and patchy fog may return Monday night into Tuesday morning. On Tuesday afternoon, cool, damp air from high pressure over New England starts wedging in against the east side of the mountains, and rain begins Tuesday night. Rain may lighten or turn patchy Wednesday morning, then ramps back up Wednesday evening and night. If that cool wedge breaks up in spots Wednesday afternoon, a highly conditional, low-confidence severe threat follows Wednesday evening into Wednesday night, with damaging winds and even an isolated weak tornado or two possible."
     },
     {
       "title": "Long Term",
-      "text": "Rain continues into Thursday morning (Christmas Eve) before a cold front clears it out, most likely by mid-afternoon Thursday or earlier, though a few light showers can't be ruled out Thursday. Higher-end totals for the 30-plus-hour event are 2–3 inches across most of the lower terrain, including the Charlotte area, where flooding should stay fairly tame, and up to 6 inches on the southeast-facing slopes of the Blue Ridge Escarpment, where there is a slight risk of flooding rain (highest concern on the steep terrain along the North Carolina–South Carolina line) and nuisance to minor river flooding is possible at a few spots. Behind the front it turns chillier, with a dusting of snow possible Christmas morning near the North Carolina–Tennessee border and on the higher Blue Ridge peaks, then cool, dry weather through next weekend."
+      "text": "Rain continues into Thursday morning (Christmas Eve) before a cold front clears it out, most likely by mid-afternoon Thursday if not earlier, though a bit of light rain could return for a time Thursday. Higher-end storm totals are now 2–3 inches across most lower terrain, including the Charlotte area, and up to 6 inches on southeast-facing slopes of the Blue Ridge Escarpment, where nuisance to minor flooding is possible at a few river gauges; a Slight Risk of flooding rain covers the mountains, foothills and parts of the western Upstate, especially the steep terrain along the NC–SC line, while the 30-plus-hour duration should keep lower areas tamer. Behind the front it turns chillier, with at most a dusting of snow Christmas morning near the NC–TN border and in the higher Blue Ridge, then cold, dry weather through the weekend."
     }
   ],
   "watch_for": [
-    "Heavy rain and possible flooding along the Blue Ridge Escarpment, Tuesday night through Thursday morning",
-    "A low-confidence chance of damaging winds or a brief tornado Wednesday evening into Wednesday night",
-    "A possible dusting of snow in the mountains Christmas morning"
+    "Heavy rain and flooding along the Blue Ridge Escarpment Tuesday night into Thursday morning (up to 6 inches)",
+    "Whether the cool wedge breaks up Wednesday afternoon, which would allow damaging-wind storms or a brief tornado Wednesday evening and night",
+    "How quickly the cold front clears on Christmas Eve"
   ],
-  "confidence": "Forecasters are confident in dry weather through Tuesday and increasingly confident in heavy rain along the Escarpment, though most model runs now favor a faster front and lower totals, and confidence in any severe weather remains low."
+  "confidence": "Forecasters are confident in dry weather through Tuesday and increasingly confident in a heavy rain threat along the Escarpment, though a trend toward a faster front has trimmed rain totals and confidence in any severe storms remains low."
 }
