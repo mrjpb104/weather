@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "c8d46350-b5aa-48c6-a6d5-1c661477dffc",
-  "afd_issued": "2026-12-21T11:17:00Z",
-  "generated": "2026-12-21T16:26:41Z",
-  "headline": "After the weekend snow, scattered rain and snow showers today give way to the coldest morning of the season Tuesday with icy spots, then a windy, wet front Wednesday night into Thursday brings heavy Cascade pass snow and King Tide coastal flooding worst on Christmas Eve and Christmas Day.",
+  "afd_id": "b03bec58-fa07-4365-9eb1-5010764aa032",
+  "afd_issued": "2026-12-21T17:43:00Z",
+  "generated": "2026-12-21T23:28:04Z",
+  "headline": "Lingering snow showers end today and Tuesday morning brings the coldest temperatures of the season with icy roads, then a stronger storm Wednesday night into Thursday brings lowland rain, heavy Cascade pass snow and wind, with King Tide coastal flooding worst on Christmas Eve and Christmas Day.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "The storm that brought snow has moved east, and today (the winter solstice, at 12:50 PM) brings scattered showers in cool, moist ocean air, with highs near 40. Showers are most likely along the coast and in the southwest interior, with only a chance elsewhere, including the Puget Sound lowlands and the north Olympic Peninsula; this morning's showers could briefly turn to snow, and stronger ones could drop ice pellets. A band of converging winds near the Snohomish–Skagit county line keeps rain and snow showers going there, with another inch or two of snow possible underneath it. Skies clear and winds go light tonight as the showers end."
+      "text": "A band of showers parked over Snohomish and Skagit counties (and possibly eastern Clallam County, which includes the Sequim–Port Angeles area) keeps adding light lowland snow this morning, with a Winter Weather Advisory until 1 PM for Everett, Marysville and the western Skagit/northwest Snohomish lowlands; it drifts south, weakens and shifts mainly into the Cascades this afternoon. Elsewhere around Puget Sound and the coast, scattered showers could briefly turn to snow or ice pellets this morning, with highs near 40. Showers taper this evening and skies clear, setting up the coldest morning of the season Tuesday with lows in the 20s, and leftover moisture will freeze into icy patches, especially on less-traveled roads."
     },
     {
       "title": "Short Term",
-      "text": "Tuesday morning is the coldest of the season so far, with lows in the 20s, and leftover moisture from Sunday and today will freeze, which could make less-traveled roads icy; a Winter Weather Advisory covers the Everett–Marysville area and the western Skagit and northwestern Snohomish lowlands from 7 AM to 4 PM Tuesday. Tuesday is sunny but chilly, with highs only in the mid 30s to low 40s. Tuesday night is cold again, with lows in the mid 20s to low 30s as high clouds increase, and Wednesday is milder, with highs in the mid 40s, a chance of rain in the interior and rain along the coast as a warm front brushes the area."
+      "text": "Tuesday is sunny but cold, with highs only in the mid 30s to lower 40s. Tuesday night stays cold, with lows in the mid 20s to lower 30s as high clouds move in ahead of the next system. On Wednesday a warm front (the leading edge of milder air) brushes the area, bringing a chance of rain to the interior, rain on the coast and highs in the mid 40s."
     },
     {
       "title": "Long Term",
-      "text": "A cold front brings rain to the lowlands and snow to the mountains Wednesday night into Thursday, slowing as it drags through, with winds rising to at least Wind Advisory strength over the northwest interior. Snow levels drop below pass level, bringing another round of significant Cascade snow and difficult pass driving. A weaker system arrives Christmas Day and a stronger one Saturday night, with snow levels staying at or below 3,000 feet so the passes keep getting snow through the holiday weekend. The Skokomish River, already near flood levels, will likely rise above flood stage Thursday from heavy rain on the south slopes of the Olympics and stay near flood stage through the weekend; other rivers are not expected to flood, but the landslide risk is being watched with more rain falling on soaked ground."
+      "text": "A cold front brings lowland rain and mountain snow Wednesday night into Thursday, with snow levels below pass level making for significant Cascade snow and difficult driving over the passes; winds pick up over the northwest interior to at least Wind Advisory strength, and the front may move through slowly. A weaker system arrives Christmas Day and a stronger one Saturday night, with snow levels at or below 3,000 feet keeping the passes snowy through the holiday weekend. Heavy rain on the south slopes of the Olympics will likely push the Skokomish River back above flood stage Thursday and keep it near flood stage through the weekend (no other river flooding is forecast), and forecasters are watching the landslide risk as more rain falls on saturated ground."
     }
   ],
-  "coast": "Coastal Flood Advisories are in effect this morning for the eastern Strait of Juan de Fuca shore (8 AM to 1 PM) and the Grays Harbor County coast (7 AM to 1 PM). Another King Tide cycle (the year's highest tides) begins Wednesday, and wind and low pressure from the passing fronts will push water levels higher, with the worst coastal flooding expected on Christmas Eve and Christmas Day. On the water, strong onshore winds ease this afternoon but seas stay rough into Tuesday: a Gale Warning covers the coastal waters until 4 PM today, followed by a Small Craft Advisory until 4 AM Tuesday; Small Craft Advisories also run until 4 AM Tuesday for the Grays Harbor bar and the western entrance of the Strait and until 10 AM today for the central and eastern Strait. South winds strengthen Wednesday and Thursday with seas building to 20 feet, and another front sweeps through this weekend.",
+  "coast": "A Coastal Flood Advisory runs until 1 PM today for the eastern Strait of Juan de Fuca shore (including the Sequim–Port Angeles area) and the Grays Harbor County coast. A new King Tide cycle (the year's highest tides) begins Wednesday, and wind and low pressure from the passing storms will push water levels higher through the period, with the worst coastal flooding expected on Christmas Eve and Christmas Day. On the water, strong onshore winds ease this afternoon: the Gale Warning for the coastal waters ends at 4 PM and gives way to a Small Craft Advisory until 4 AM Tuesday, which also covers the Grays Harbor Bar and the west entrance of the Strait. Seas stay elevated into Tuesday, then southerly winds increase Wednesday and Thursday with seas building to 20 feet, and another front sweeps through this weekend.",
   "watch_for": [
-    "Icy roads Tuesday morning as leftover moisture freezes under lows in the 20s",
-    "Heavy snow and tough driving over the Cascade passes from Wednesday night through the holiday weekend",
-    "King Tide coastal flooding, worst on Christmas Eve and Christmas Day, including along the Strait of Juan de Fuca"
+    "Icy roads Tuesday morning as lows drop into the 20s, the coldest of the season",
+    "Heavy Cascade pass snow and gusty winds Wednesday night into Thursday, with more pass snow through the holiday weekend",
+    "King Tide coastal flooding, worst Christmas Eve and Christmas Day, plus Skokomish River flooding from Thursday"
   ],
-  "confidence": "Forecasters are confident in today's showers, Tuesday's hard freeze and Thursday's wet, windy front with pass snow, while the timing and strength of the Christmas Day and Saturday-night systems are described only in general terms."
+  "confidence": "The discussion doesn't rate confidence explicitly; it is definite about today's tapering showers, Tuesday's cold and the Wednesday night–Thursday storm, with fewer details on the timing and strength of the Christmas Day and Saturday night systems."
 }

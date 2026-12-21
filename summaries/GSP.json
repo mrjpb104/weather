@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "49ce58cd-e59f-40d6-a957-801230ea7092",
-  "afd_issued": "2026-12-21T11:30:00Z",
-  "generated": "2026-12-21T16:26:41Z",
-  "headline": "Dry, mild weather today and Tuesday gives way to a strong storm Tuesday night through early Christmas Eve with heavy rain, likely flooding near the Blue Ridge Escarpment, a small chance of a strong storm Wednesday, and a dry but cold Christmas Day.",
+  "afd_id": "abeb1882-3f1d-47ba-876a-7956e629a076",
+  "afd_issued": "2026-12-21T19:17:00Z",
+  "generated": "2026-12-21T23:28:04Z",
+  "headline": "A strong storm Tuesday night through early Thursday brings heavy rain and a flooding threat, most likely 2 inches or more along the Blue Ridge Escarpment and along and north of I-85, plus a low chance of severe storms, before colder, drier weather arrives for Christmas.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Charlotte and the rest of the region stay dry with clear skies and a warming trend today. Winds are light from the southwest, going nearly calm by late afternoon and evening. Fog is limited to mountain valleys well west of Asheville this morning and again Tuesday morning."
+      "text": "Around Charlotte and across the region it stays dry and warmer than recent days through tonight, with mostly clear skies and light southwest winds this afternoon that go calm overnight. No watches or warnings are in effect."
     },
     {
       "title": "Short Term",
-      "text": "Tuesday starts dry before a strong storm moves in Tuesday night and lingers through early Thursday, pulling in unusually moist air from the east and southeast. The heaviest rain is expected along the Blue Ridge Escarpment and along and north of I-85, where the chance of more than 2 inches is over 80% and the chance of more than 4 inches is 60–70%; with soils and streams already normal to above normal there, flooding is increasingly likely, especially as a second wave moves through Wednesday into early Thursday. Severe weather looks unlikely, but a narrow window Wednesday afternoon and evening could support a strong storm, and strong, gusty winds are possible, especially in the mountains."
+      "text": "Tuesday stays dry and warmer, with some high clouds and light east to southeast winds ahead of a strong storm; rain begins Tuesday night and continues through early Thursday. Deep moisture, a wedge of cool air trapped against the mountains and winds pushing air up the slopes make heavy rain likely Wednesday and Wednesday night, especially along the Blue Ridge Escarpment and in areas along and north of I-85, where groups of computer model runs give better than an 80% chance of more than 2 inches and a 60–70% chance of more than 4 inches; already wet ground raises the flood risk, and Wednesday into Thursday morning travel could be hazardous with flooded roads. A low-end severe weather threat exists Wednesday afternoon if the cool wedge breaks down, and again with a final line of storms Wednesday evening into early Thursday, mainly along and south of I-85, capable of damaging gusts and perhaps an isolated tornado or two, so have a way to receive warnings that will wake you overnight. Rain tapers off Thursday (Christmas Eve) morning as drier air arrives, followed by strong, gusty winds, especially in the mountains, and a brief chance of light snow near the Tennessee border."
     },
     {
       "title": "Long Term",
-      "text": "Rain tapers off Thursday morning, Christmas Eve, though some light rain may return for a time that day. Christmas Day and early Saturday look cold, mostly clear and dry. A brief round of mountain snow behind the storm is a low-confidence possibility with little to no accumulation, so no white Christmas is expected."
+      "text": "A much quieter pattern begins Christmas Day as colder, drier air settles in for the weekend, with mostly clear, dry weather on Christmas Day and Saturday. A weak disturbance may cross the area Sunday."
     }
   ],
   "watch_for": [
-    "Heavy rain and flooding Tuesday night into early Thursday, especially along the Blue Ridge Escarpment and along and north of I-85",
-    "A possible strong storm Wednesday afternoon or evening",
-    "Strong, gusty winds in the mountains with the storm"
+    "Flooding from heavy rain Wednesday into early Thursday, especially near creeks and streams and along the Blue Ridge Escarpment",
+    "A low chance of severe storms with damaging winds or an isolated tornado, possibly overnight Wednesday",
+    "Strong, gusty winds behind the front on Christmas Eve, especially in the mountains"
   ],
-  "confidence": "Forecasters' confidence in widespread heavy rain and some flooding is increasing, with models consistent for several days, while confidence in severe storms and any post-storm mountain snow is low."
+  "confidence": "Confidence is increasing in a significant heavy-rain event Tuesday night through early Thursday as models stay consistent, while confidence in severe storms remains low; Christmas Day and the weekend look quiet."
 }

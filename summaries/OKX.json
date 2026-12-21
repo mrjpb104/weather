@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "ce1ece17-724e-4d0a-b18b-7d0ea4b11b85",
-  "afd_issued": "2026-12-21T14:36:00Z",
-  "generated": "2026-12-21T16:26:41Z",
-  "headline": "A dry, gusty Monday and calm Tuesday precede a potent storm Wednesday night through Christmas Eve that brings 2–3 inches of rain, damaging-strength coastal wind gusts, coastal flooding and near-record warmth in the 60s, before a mostly dry, colder Christmas Day.",
+  "afd_id": "17b1a747-c6bf-4887-a49a-e16f287b523f",
+  "afd_issued": "2026-12-21T20:00:00Z",
+  "generated": "2026-12-21T23:28:04Z",
+  "headline": "After a dry, mild Tuesday, a powerful storm late Wednesday into Christmas morning brings widespread 3 to 3.5 inches of rain, strong and possibly damaging coastal winds, near-record warmth and coastal flooding, with the worst on Christmas Eve.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Any light rain or wet snow, mainly over southern Connecticut, ends around sunrise, and the rest of Monday is dry in New York City and the region. West winds gust 25 to 30 mph much of the day, peaking near 35 mph for a few hours late morning into early afternoon, and highs reach about 50, a few degrees milder than recent days. Gusts die down this evening (roughly 7 to 10 PM), skies clear, and lows drop to the low to mid 30s in the NYC metro and the 20s elsewhere."
+      "text": "Around New York City, gusty west-northwest winds (gusts around 30–35 mph) ease this evening and should end by about 7–10 PM as high pressure builds in. It stays dry tonight, and winds turn light by early Tuesday. No watches or warnings are in effect on land."
     },
     {
       "title": "Short Term",
-      "text": "Tuesday is dry and calm under high pressure. Rain develops and spreads east Wednesday afternoon and evening, with southeast gusts around 25–35 mph Wednesday afternoon and around 40–45 mph near the coast Wednesday night; the heaviest, steadiest rain falls Thursday, Christmas Eve, from morning through afternoon, with a slight chance of thunderstorms. Rain totals of 2 to 3 inches are expected by Christmas Day, locally up to 4 inches inland, under a marginal (low-end) risk of excessive rain Wednesday and Thursday: pockets of heavier rain could cause localized flash flooding and push fast-rising creeks and small rivers out of their banks. South winds peak Christmas Eve, strongest on eastern Long Island and southeastern Connecticut, with gusts around 40–50 mph possible (a similar setup last week produced 45–50 mph gusts) and wind alerts possible, and it will be unusually warm, with highs in the low to mid 60s, about 20 degrees above normal and close to records (Central Park's record for December 24 is 72, set in 2015)."
+      "text": "Tuesday is dry and slightly warmer than average. Rain spreads from west to east Wednesday afternoon and evening, with southeast winds gusting about 25–35 mph in the afternoon and possibly 40–45 mph Wednesday night, strongest near the coast. The heaviest, steadiest rain falls from early Thursday (Christmas Eve) morning through the afternoon, for storm totals of 3 to 3.5 inches widely (near 4 inches in southern Connecticut), with widespread minor street flooding, isolated flash flooding, minor to locally moderate river flooding and a slight chance of thunder. Christmas Eve is also the peak for wind, with south gusts around 40–50 mph and at least advisory-level winds expected along the coast (strongest on eastern Long Island and southeast Connecticut; damaging winds can't be ruled out), while temperatures soar into the low to mid 60s, about 20 degrees above normal and near records (Central Park's Christmas Eve record high is 72, set in 2015)."
     },
     {
       "title": "Long Term",
-      "text": "Steadier rain could linger into early Christmas morning, but most of Christmas Day (Friday) looks dry apart from a few passing showers. Winds turn west behind the storm, gusting 25 to 35 mph on Christmas Day. Temperatures fall back, with afternoon highs in the 40s for the rest of the week."
+      "text": "Steady rain could linger into early Christmas morning (Friday) if the storm's upper-level energy lags behind the cold front, but the second half of Christmas Day looks mostly dry apart from a few passing showers, with west winds gusting about 30–35 mph. Saturday looks quieter, with southwest gusts around 25–30 mph."
     }
   ],
-  "coast": "Coastal flooding and beach impacts are likely with the midweek storm, helped by the December 23 full moon and its extra-high tides. Wednesday morning's high tide could bring localized flooding in the most vulnerable spots along the South Shore back bays and the Fairfield County shore of western Long Island Sound. The biggest concern is the morning-to-early-afternoon high tide on Christmas Eve, when widespread minor to locally moderate coastal flooding is possible as the strongest storm-driven water rise may coincide with high tide; the late-night Christmas Eve high tide is much lower, so impacts then may be limited. Large south-southeast swells could produce breaking surf of 10 feet or more and beach and dune erosion, peaking Christmas Eve afternoon. For boaters, Small Craft Advisories cover all waters today, with a Gale Warning on the ocean from Moriches Inlet to Montauk Point out 20 nautical miles and from Fire Island Inlet to Montauk Point 20 to 60 nautical miles until 6 PM; conditions calm Tuesday, return to Small Craft Advisory levels Wednesday, then gales are increasingly likely on all waters from late Wednesday night, with storm-force gusts possible on the ocean Christmas Eve and seas of 15 to 20 feet that may stay above 5 feet through the weekend.",
+  "coast": "The Christmas Eve morning high tide looks most affected, coming just after the December 23 full moon, with widespread minor to locally moderate coastal flooding; minor flooding in the eastern bays around Christmas morning is possible if west winds hold at 20–25 knots Thursday night, though that isn't currently expected. Ocean swells grow to around 20 feet and are aimed almost straight at the shore, producing breaking waves of at least 10 feet (possibly higher, especially in eastern Suffolk County), largest Christmas Eve afternoon into evening, with dune erosion possible along all ocean beaches. For boaters, Small Craft Advisories and a Gale Warning on the eastern ocean waters run through this evening (some advisories into early Tuesday), followed by a lull through early Wednesday; winds and waves then build to a peak Christmas Eve afternoon and evening, with storm-force gusts (55 mph or more) possible on the ocean, gale to storm force on the bays, harbor and Long Island Sound, ocean seas near 20 feet, and waves up to 7 feet on the Connecticut side of the Sound and 10 feet in the eastern Sound. Watches will likely be issued over the next couple of forecast updates.",
   "watch_for": [
-    "Heavy rain and possible localized flash flooding on Christmas Eve, with 2–4 inches in total",
-    "Strong south wind gusts on Christmas Eve, especially eastern Long Island and southeastern Connecticut",
-    "Coastal flooding at the Christmas Eve midday high tide, plus 10-foot-plus surf and beach erosion"
+    "Timing of the heaviest rain: expected Christmas Eve morning through afternoon, but it could shift or linger into Christmas morning",
+    "How much of the strong wind aloft reaches the ground on Christmas Eve: at least advisory-level along the coast, possibly damaging",
+    "Street, flash and river flooding from 3–4 inches of rain, plus coastal flooding and dune erosion"
   ],
-  "confidence": "Confidence keeps growing that a potent storm hits Wednesday night through Christmas Eve, but its exact timing, rainfall rates and how strong the winds get at ground level remain uncertain, with more detail expected in the next day or two."
+  "confidence": "Confidence is increasing in a high-impact storm with the worst on Christmas Eve, but the exact timing, rain intensity and how much of the strong winds aloft mix down to the ground are still being fine-tuned, so no wind headlines have been issued yet."
 }
