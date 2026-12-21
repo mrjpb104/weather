@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "d806acad-c711-4c33-8277-2a6c1daf2a99",
-  "afd_issued": "2026-12-20T20:02:00Z",
-  "generated": "2026-12-20T22:26:10Z",
-  "headline": "Damaging winds give way to heavy Sierra snow Sunday evening (2–8 inches along US-395 in Mono County, 8–18 inches on the crest) and icy roads Monday and Tuesday, and two more winter storms threaten holiday travel from Christmas Eve through December 28.",
+  "afd_id": "c1821e91-91a4-4594-a1cb-693d9b02e760",
+  "afd_issued": "2026-12-21T10:53:00Z",
+  "generated": "2026-12-21T16:26:41Z",
+  "headline": "Light snow showers and icy roads today lead to a bitterly cold, clear Tuesday and Wednesday (as low as -5 to -15 in Long Valley), then a light snowstorm Christmas Eve into Christmas morning and a warmer, wetter storm on December 26–27 could affect holiday travel.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Strong winds Sunday have gusted 40–60 mph in the valleys and foothills and 70–80 mph in canyons along US-395 in Mono County, with ridgetop gusts over 100 mph, under a Red Flag Warning for fire danger until 7 PM in parts of Mono, Lyon and Mineral counties. Snow begins in the Eastern Sierra around 4–8 PM, reaching the Mammoth Lakes area around 8–9 PM, and falls heavily at 2–3 inches per hour Sunday evening with whiteouts and long travel delays possible; totals reach 2–8 inches around Lake Tahoe and along US-395 in Mono County and 8–18 inches above 7,000 feet along the Sierra Crest, under Winter Storm Warnings from 4 PM Sunday to 10 AM Monday. In western Nevada, a cold front between 4 PM and midnight brings rain changing to snow as snow levels crash below 4,000 feet, with 1–2 inches on valley floors and 2–4 inches in foothills above 5,000–5,500 feet and Virginia City; strong winds may also kick up a large dust cloud off the Carson Sink, cutting visibility below a mile, before winds ease overnight."
+      "text": "Light to locally moderate snow showers continue across the eastern Sierra, including Mammoth Lakes and Mono County, this morning, with banded snow in Mono County mostly winding down by midday and scattered showers this afternoon. Additional amounts are mostly a trace to 1 inch, with 2 to 4 inches locally under persistent snow bands; ridgetop west winds gust 40 to 60 mph this morning, easing to 20 to 40 mph this afternoon. Roads are already icy, wind chills are as low as -15 to -20 in the high Sierra and 0 to 15 elsewhere, and highs stay in the 20s in Sierra communities and 30s in western Nevada, including Reno, where a few snow showers are possible. Winter Storm Warnings and Winter Weather Advisories end at 10 AM, and skies clear tonight with light winds."
     },
     {
       "title": "Short Term",
-      "text": "Cold temperatures Sunday night keep roads icy through the Monday morning commute, and light snow showers linger into Monday afternoon, with brief heavier bursts near Tahoe, Pyramid and Walker lakes. Winds turn north to northwest Monday at 15–25 mph, with Sierra ridgetop gusts easing to 40–60 mph. Monday and Tuesday stay cold with icy Sierra roads, Tuesday is dry, and the much colder air lingers through Wednesday."
+      "text": "Tuesday and Wednesday are clear and cold. Tuesday morning is the coldest, with single digits in the Sierra, teens in western Nevada valleys, and -5 to -15 in the coldest spots such as Long Valley, Bridgeport and Bodie. Highs through Wednesday stay in the 20s in the Sierra and 30s in western Nevada, and freezing fog is likely around Truckee Tuesday morning and again late Tuesday night into Wednesday morning."
     },
     {
       "title": "Long Term",
-      "text": "The first of two holiday storms arrives Christmas Eve, so the good travel window in the Sierra ends Christmas Eve afternoon; with snow levels no higher than 5,000–5,500 feet and the heaviest snow overnight into Christmas morning, it should fall as nearly all snow, with a 30–50% chance of 12 inches along the Sierra Crest and a 15–25% chance of an inch on western Nevada valley floors. A warmer second storm may arrive during the day December 26 and clear out December 27, fed by an atmospheric river (a long plume of Pacific moisture), with snow levels of 5,500–6,500 feet, moderate to strong south winds ahead of it, and 1–2 inches of melted precipitation along the Sierra Crest (a 20–30% chance of more than 2 inches). Forecasters stress that even light snow can mean long delays on the way to the Tahoe and Mammoth resort areas, and the second storm could bring heavier snow and bigger travel problems over mountain passes."
+      "text": "The next storm arrives Thursday afternoon, Christmas Eve, and lasts into Christmas morning as mostly snow, though amounts look light: a 10–40% chance of at least 6 inches along the Sierra crest in Mono County, a 30–60% chance from the Tahoe Basin north into western Lassen County, and in western Nevada a 10% chance of an inch on valley floors and 20–50% in the foothills. Another storm arrives during the day Saturday, December 26, into Sunday morning; it looks warmer, fed by an atmospheric river (a long plume of moisture from the Pacific), with moderate to strong south winds ahead of it. The active pattern continues with more rain and snow into 2027."
     }
   ],
   "watch_for": [
-    "Whiteouts and heavy snow at 2–3 inches per hour Sunday evening, with icy roads into Monday morning",
-    "Christmas Eve storm ending the good Sierra travel window that afternoon",
-    "Snow amounts and pass impacts from the warmer, wetter December 26–27 storm"
+    "Icy roads and dangerously cold wind chills today, and lows down to -5 to -15 around Long Valley Tuesday morning",
+    "Light snow on Christmas Eve into Christmas morning affecting holiday travel over the Sierra",
+    "A warmer, windier atmospheric-river storm on December 26–27"
   ],
-  "confidence": "Forecasters say Sunday's wind and snow forecast is on track, while the two holiday storms are newer, bigger changes to the forecast and their amounts are still given only as chances."
+  "confidence": "Forecasters are confident in today's light snow and the cold, clear Tuesday and Wednesday, but where today's snow bands set up is uncertain, Christmas Eve totals are given only as probabilities, and the December 26–27 storm's details are still taking shape."
 }
