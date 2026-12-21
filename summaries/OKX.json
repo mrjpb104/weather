@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "649edf3c-f4f5-432e-8829-ec2afa409aef",
-  "afd_issued": "2026-12-20T23:59:00Z",
-  "generated": "2026-12-21T01:26:51Z",
-  "headline": "After a quiet, mild Monday and Tuesday, a strong, unusually warm storm likely brings 2 or more inches of rain, strong south winds, possible record warmth near 70 and coastal flooding late Wednesday into early Christmas Day, with the worst on Christmas Eve.",
+  "afd_id": "0cf39436-c732-4ad5-a0ec-1427ae9f6c6c",
+  "afd_issued": "2026-12-21T05:39:00Z",
+  "generated": "2026-12-21T06:27:11Z",
+  "headline": "A strong, unusually warm storm is likely to bring 2 to 3+ inches of rain, strong south winds and coastal flooding late Wednesday through Christmas Eve, with possible record highs near 70 in New York City, before it moves offshore early Christmas Day.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A fast-moving weak storm (a 'clipper') drags a front across the area tonight with a chance of light showers; in New York City and the southern half of the area, anything that falls will be light rain, mostly a trace to a few hundredths of an inch. Farther north, especially on higher ground in northern Orange and Putnam counties and southern Connecticut, some wet snowflakes may mix in and a few spots could see a light dusting, but no significant impacts are expected. South winds ahead of the front may nudge temperatures up a bit this evening, and any showers end before sunrise Monday."
+      "text": "A fast-moving system crossing early this morning may bring a few light showers to New York City before sunrise (with some wet snowflakes possible in higher spots of northern Orange and Putnam Counties and southern Connecticut), but most places see only a trace and no impacts are expected. Monday turns breezy and dry, with west-northwest winds gusting 30–35 mph in the late morning and early afternoon, and highs in the mid to upper 40s, above normal, with some spots in the NYC metro and northeast New Jersey touching 50. Gusts fade Monday evening and winds turn lighter from the northwest overnight."
     },
     {
       "title": "Short Term",
-      "text": "Monday turns gusty with west-northwest winds gusting 30–35 mph at times in the late morning and early afternoon, and temperatures climb above normal into the mid to upper 40s, with New York City and northeast New Jersey possibly touching 50. Tuesday stays dry under high pressure with similar temperatures, a couple of degrees cooler. Rain from the next storm starts spreading in Wednesday afternoon and evening as temperatures surge into the upper 50s to low-to-mid 60s, close to the December 23 records of 66 at Central Park and LaGuardia and 67 at Newark."
+      "text": "Tuesday stays dry and mild under high pressure, a couple of degrees cooler than Monday. A strong storm approaches Wednesday, when highs climb into the upper 50s to mid 60s (near the NYC record of 66 for December 23), rain spreads in Wednesday afternoon and evening, and southeast winds gust 25–35 mph in the afternoon and 40–45 mph at night near the coast. The heaviest rain is most likely Christmas Eve (Thursday) morning and afternoon, fed by an unusually moist stream of air from the Gulf and western Atlantic carrying 3½ to 4½ times the normal moisture for late December: there's an 80–95% chance of more than 2 inches in total and a 50–75% chance of more than 3 inches (highest inland), enough for at least minor flooding of streets and poor-drainage areas, plus a slight chance of thunderstorms. South winds peak Christmas Eve, possibly reaching advisory levels near the coast (a similar setup on December 14 brought 45–50 mph gusts), while highs run well into the 60s and could reach 70 in northeast New Jersey and possibly NYC, close to Central Park's record of 72 from 2015."
     },
     {
       "title": "Long Term",
-      "text": "The storm peaks on Christmas Eve (Thursday), when a surge of tropical moisture from the Gulf and western Atlantic, near record levels for late December, brings the heaviest rain from morning through afternoon, with steady rain possibly lasting until early Christmas morning; there's an 80–95% chance of more than 2 inches in total and a 50–75% chance of more than 3 inches (highest inland), enough for at least minor flooding in urban and poor-drainage areas. Strong south winds are possible late Wednesday night and especially Christmas Eve, and advisory-level gusts aren't ruled out near the coast (a similar setup on December 14 produced 45–50 mph gusts), though warm air flowing over the cooler ocean may keep the strongest winds from reaching the ground. Christmas Eve highs run well into the 60s, and parts of northeast New Jersey and possibly New York City could reach 70, approaching the records of 72 at Central Park and LaGuardia and 71 at Newark. Rain chances on Christmas Day have dropped and the afternoon may be dry, with west winds gusting 25–35 mph; temperatures cool to end the week and into next weekend but stay above normal."
+      "text": "The cold front pushes offshore early Christmas Day; steady rain may linger into early Christmas morning, but rain chances later in the day have dropped and the afternoon may be dry. West winds gust 25–35 mph behind the storm on Christmas Day. Temperatures cool to end the week and into next weekend but will likely stay above normal."
     }
   ],
-  "coast": "Coming off the December 23 full moon and its extra-high tides, minor to moderate coastal flooding is possible, mainly on Christmas Eve when strong south winds push the most water ashore; any flooding Wednesday should be localized at worst. Large south-southeast swells hitting the coast nearly head-on could bring breaking surf over 10 feet and beach and dune erosion, peaking Christmas Eve afternoon. For boaters, Small Craft Advisories start at midnight tonight for all waters, with a Gale Warning from 4 AM to 6 PM Monday for the ocean from Moriches Inlet to Montauk Point out 20 nautical miles and the waters 20 to 60 nautical miles out from Fire Island Inlet to Montauk Point. After a lull Tuesday, gales are possible late Wednesday night and especially Christmas Eve, with a chance of storm-force gusts on the ocean and seas peaking near 20 feet late Christmas Eve.",
+  "coast": "Coming off a full moon on December 23 with extra-high tides, minor to moderate coastal flooding is possible, mainly on Christmas Eve when strong south winds push the most water toward shore; any flooding Wednesday should be localized at worst. Large south-southeast swells hitting the coast nearly head-on could produce breaking surf of 10 feet or more and beach and dune erosion, peaking Christmas Eve afternoon. For boaters, Small Craft Advisories cover all waters today, with a Gale Warning from 4 AM to 6 PM Monday for the ocean from Moriches Inlet to Montauk Point and the offshore waters from Fire Island Inlet to Montauk Point. After a brief lull Tuesday, gales are possible late Wednesday night and especially Christmas Eve, with a chance of storm-force gusts on the ocean and seas peaking around 20 feet late Christmas Eve.",
   "watch_for": [
-    "Christmas Eve rain totals and flooding risk: 2+ inches likely, 3+ inches possible",
-    "Strong south wind gusts late Wednesday night and Christmas Eve, especially near the coast",
-    "Coastal flooding and beach erosion around Christmas Eve's high tides"
+    "How heavy Christmas Eve's rain gets; forecasters expect more confidence in peak rainfall rates early this week",
+    "Whether the strong south winds reach the ground as advisory-level gusts near the coast on Christmas Eve",
+    "Coastal flooding and beach and dune erosion on Christmas Eve"
   ],
-  "confidence": "Forecasters are confident in a quiet Monday and Tuesday and increasingly agree the heavy rain and wind will focus on Christmas Eve, but exact rainfall rates, wind strength and coastal impacts remain uncertain and should come into focus early this week."
+  "confidence": "Forecasters are confident in a dry, breezy Monday and Tuesday and increasingly confident in a very wet, warm Christmas Eve, but still unsure about peak rain rates, how strong the winds get at ground level, and coastal impacts; Christmas Day is trending drier."
 }
