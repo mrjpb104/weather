@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "da13ba5d-23b8-4b1a-b72a-90b4eb941764",
-  "afd_issued": "2026-12-22T11:16:00Z",
-  "generated": "2026-12-22T11:26:18Z",
-  "headline": "A strong storm brings soaking rain from Tuesday night through early Thursday—1 to 3 inches for most areas and up to 4–6 inches along the Blue Ridge Escarpment—with a risk of flash flooding, hazardous holiday travel and a few strong storms Wednesday night, before cold, dry weather returns for Christmas.",
+  "afd_id": "237a4d40-d337-4299-8a46-52c9bde5d3b6",
+  "afd_issued": "2026-12-22T16:15:00Z",
+  "generated": "2026-12-22T20:26:17Z",
+  "headline": "A strong storm brings widespread heavy rain from late Tuesday night through Thursday morning, with a Flood Watch for the mountains, foothills, northeast Georgia and the northern Upstate and a small risk of severe storms around Charlotte Wednesday night, before cold, dry weather returns for Christmas.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Tuesday starts clear and calm around Charlotte, with light east to southeast breezes as moisture begins streaming in from the south. Clouds thicken quickly this evening, and the first rain could arrive after 8 PM, becoming steady across most of the area after midnight as easterly winds pick up. In the mountains, a Wind Advisory runs from 7 PM Tuesday to 1 PM Wednesday for elevations above 3,500 feet along the Tennessee/North Carolina border, with gusts of 40–50 mph possible."
+      "text": "Tuesday stays clear and dry around Charlotte through sunset, with light east winds. Clouds thicken quickly late this evening, and steady rain is likely to set in around midnight to 4 AM Wednesday, with east to southeast winds strengthening overnight. A Flood Watch begins late tonight for extreme northeast Georgia, Upstate South Carolina north of I-85 to Spartanburg County, and the North Carolina mountains and foothills, where a Wind Advisory also runs from 7 PM tonight to 1 PM Wednesday for gusts of 40–50 mph above 3,500 feet along the Tennessee border."
     },
     {
       "title": "Short Term",
-      "text": "Widespread showers are likely by sunrise Wednesday, followed by a short lull before the main round of heavy rain arrives Wednesday afternoon and continues Wednesday night into early Thursday (Christmas Eve). Rain totals of 1–3 inches are likely across most of the area, including the region east of the mountains, with 2–4 inches along and north of I-85 up to the Blue Ridge Escarpment, a bullseye of 4–6 inches possible in Transylvania and southern Jackson counties and nearby foothills, and locally higher amounts wherever thunderstorms form. There is a low (level 1 of 5) risk of severe storms Wednesday evening into the overnight south of I-85 and in northeast Georgia, where isolated damaging winds or a brief, weak tornado can't be ruled out. Flash flooding of streams and urban areas is possible, so holiday travelers Wednesday into Thursday morning should expect flooded roads; some light rain may return Thursday afternoon or evening, and mountain gusts of 40–50 mph are likely again Thursday night as the cold front passes."
+      "text": "Rain continues through Wednesday with gusty southeast winds and only slow improvement expected, and parts of the Flood Watch expand Wednesday morning. The heaviest rain moves through Wednesday night, when isolated damaging winds or a brief, weak tornado can't be ruled out in parts of northeast Georgia, Upstate South Carolina and the Charlotte metro area (a level 1 of 5 risk south of I-85 and into northeast Georgia). Flash flooding is the main concern in the mountains, northeast Georgia and along the Blue Ridge Escarpment near the North Carolina–South Carolina line, where forecasters see a Moderate Risk of flooding rain on ground still wet from last week's storm; the Flood Watch runs through Thursday afternoon and could be expanded. Rain ends Thursday morning, though some light rain could return Thursday afternoon or evening (Christmas Eve), and another round of 40–50 mph gusts is likely in the mountains Thursday night as the cold front passes."
     },
     {
       "title": "Long Term",
-      "text": "Christmas Day (Friday) and Saturday are cold, mostly clear and dry under strong high pressure. On Sunday, a fast-moving system passing to the north could bring a brief, low-confidence chance of snow showers along the North Carolina/Tennessee border and gusty mountain winds, but no impactful weather is expected elsewhere through early next week, with temperatures closer to normal."
+      "text": "Christmas Day and Saturday look cold, mostly clear and dry under strong high pressure. A weak, fast-moving system passing to the north on Sunday could bring a brief, low chance of snow along the North Carolina–Tennessee border and gusty mountain winds, but confidence is low. Otherwise, no impactful weather is expected through Monday, with temperatures closer to normal."
     }
   ],
   "watch_for": [
-    "Flash flooding and flooded roads Wednesday into Thursday morning, especially along the Blue Ridge Escarpment",
-    "A few strong to severe storms Wednesday night south of I-85 and in northeast Georgia",
-    "Gusty mountain winds Tuesday night–Wednesday and again Thursday night"
+    "Flash flooding in the mountains, foothills, northeast Georgia and the northern Upstate Wednesday into Thursday; the Flood Watch may expand",
+    "Isolated damaging winds or a brief tornado around Charlotte and areas south of I-85 Wednesday night",
+    "Gusty mountain winds Thursday night and a low chance of border snow Sunday"
   ],
-  "confidence": "Forecasters are increasingly confident in a heavy-rain event Tuesday night through early Thursday, though the exact arrival time could shift; confidence in severe storms and in Sunday's mountain snow chance is low."
+  "confidence": "Forecasters' confidence in heavy, flooding rain keeps increasing, though storms passing to the south could cut into rain totals farther north; confidence in severe storms Wednesday night and in Sunday's mountain snow chance is low, while a dry Christmas weekend looks likely."
 }

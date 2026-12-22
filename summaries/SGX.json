@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "7efc6535-297d-4e40-a999-3eef34bfd232",
-  "afd_issued": "2026-12-22T10:58:00Z",
-  "generated": "2026-12-22T11:26:18Z",
-  "headline": "Tuesday is the coldest day of the week and tonight and Wednesday night bring frost to colder inland valleys, then dry weather warms to above normal by Sunday, while record-high King Tides bring moderate to locally major coastal flooding each morning Wednesday through Friday.",
+  "afd_id": "1ec8e1d4-e4e6-45b3-80b4-29c3162c15ff",
+  "afd_issued": "2026-12-22T17:52:00Z",
+  "generated": "2026-12-22T20:26:17Z",
+  "headline": "Tuesday is the coldest day of the week with frost tonight and Wednesday night in sheltered inland valleys, then dry weather warms to about 5 degrees above normal by Sunday, while King Tides bring moderate to major coastal flooding each morning Wednesday through Friday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Monday's storm is moving east and the winds are dying down, leaving a sunny but chilly Tuesday that is the coldest day of the week for many areas: highs reach the lower 60s along the coast around Carlsbad and only the lower 50s in the far inland valleys, while light offshore breezes (gusts around 15–25 mph) pick up across the inland valleys later this morning. Mountain highs are 15–20 degrees below average, in the 20s to lower 40s, with mid to upper 40s in the high desert and lower to mid 60s in the lower deserts. Tonight is one of the two coldest nights of the week: colder, wind-sheltered spots in the valleys and lower deserts drop to the mid 20s to lower 30s with areas of frost, and the high desert falls to the upper teens to mid 20s."
+      "text": "Monday's storm is moving east, leaving a sunny, chilly Tuesday that is the coldest day of the week for many areas: highs in the lower 60s along the coast around Carlsbad and only the lower 50s in the far inland valleys. Gusty north to north-northeast winds of 20–30 mph blow over the coastal foothills, the eastern Inland Empire and the deserts this morning and afternoon, ease this evening, then turn east to northeast tonight with gusts of 20–35 mph from the coastal foothills into the inland valleys. Tonight is one of the two coldest nights of the week, with colder, wind-sheltered spots in the valleys and lower deserts dropping to the mid 20s to lower 30s with areas of frost. In the mountains, highs today are 15–20 degrees below average (20s to lower 40s), with the high desert in the mid to upper 40s by day and upper teens to mid 20s tonight, and the lower deserts in the lower to mid 60s."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday stays dry and cool with weak offshore breezes lingering, and Wednesday night is about as cold as tonight, perhaps slightly milder, with frost again possible in sheltered inland valleys. The cool days and cold nights begin to ease on Thursday (Christmas Eve) as dry weather continues."
+      "text": "Wednesday stays dry and cool, and Wednesday night is about as cold as tonight or slightly milder, so frost is again possible in sheltered valleys and lower deserts. The cool days and cold nights begin to ease on Thursday (Christmas Eve) under continued dry skies."
     },
     {
       "title": "Long Term",
       "text": "Dry weather and a warming trend continue Friday (Christmas) through the weekend, with Sunday highs about 5 degrees above average: lower to mid 70s from inland coastal areas into the western valleys, mid to upper 60s in the far inland valleys, lower 40s to lower 60s in the mountains, mid to upper 50s in the high desert and lower 70s in the lower deserts. A stormier pattern is expected to set up next week and continue into January, with the first storm arriving around Monday, December 28. Chances of at least half an inch of rain from the coast to the mountains range from about 50% near the Los Angeles County line to about 35% in southern San Diego County."
     }
   ],
-  "coast": "Leftover swell from Monday's storm (8–11 feet from the west-northwest) keeps surf high and swimming dangerous this morning, with a High Surf Advisory until 2 PM Tuesday for San Diego County beaches (8 AM for Orange County); surf eases through the day and is much lower Wednesday and Thursday, then a new swell brings 3–6 foot surf on Friday. The King Tides (the year's highest tides) peak Thursday, December 24: morning high tides Wednesday through Friday will likely top 8 feet, likely breaking all-time tide records on Thursday (records set just this November and October) and possibly as early as Wednesday, before easing to about 7.5 feet Saturday. Even with smaller surf, these tides will bring moderate to locally major coastal flooding at each morning high tide through Friday, and a Coastal Flood Warning is in effect for the Orange and San Diego County coasts until 3 PM Friday. For boaters, a Gale Warning runs until 10 AM Tuesday with north-northwest gusts of 30–35 knots (isolated 40 knots) and seas over 10 feet, followed by a Small Craft Advisory until 4 AM Wednesday as winds ease but seas stay rough.",
+  "coast": "King Tides (the year's highest tides) combined with elevated surf will bring moderate to major coastal flooding around the high tides, with the tides peaking during the mornings of Wednesday through Friday; a Coastal Flood Warning covers the Orange and San Diego County coasts until 3 PM Friday. A High Surf Advisory remains in effect for San Diego County beaches until 2 PM Tuesday. Offshore, north winds gusting 20–25 knots (mainly in the outer waters) weaken this afternoon and evening, but seas stay rough, and a Small Craft Advisory runs until 4 AM Wednesday.",
   "watch_for": [
-    "Frost in colder, sheltered inland valleys tonight and Wednesday night",
-    "Moderate to locally major coastal flooding at morning high tides Wednesday through Friday, likely record-high on Thursday (Christmas Eve)",
+    "Frost in colder, sheltered valleys and lower deserts tonight and Wednesday night",
+    "Moderate to major coastal flooding at morning high tides Wednesday through Friday",
     "The first storm of a wetter pattern around Monday, December 28"
   ],
-  "confidence": "Forecasters are confident in the cold, dry stretch through Thursday, the warming trend into the weekend and the record King Tides; the timing and rain totals of next week's stormier pattern are less certain."
+  "confidence": "Forecasters are confident in the cold, dry stretch through Wednesday night and the warming trend into the weekend; the arrival of next week's stormier pattern is expected but rain amounts are still uncertain, with only about a 35–50% chance of half an inch or more."
 }

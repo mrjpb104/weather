@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "05af381b-2329-493d-a98f-b3877e1fce57",
-  "afd_issued": "2026-12-22T03:59:00Z",
-  "generated": "2026-12-22T11:26:18Z",
-  "headline": "A cold, clear night with possible icy roads and freezing fog gives way to a quiet Tuesday, then a strong storm arrives Wednesday afternoon and night with rain, mountain snow and gusty south winds as high tides raise the coastal flooding threat December 23–25.",
+  "afd_id": "927cf9da-41ad-4625-8210-1433515ba5b7",
+  "afd_issued": "2026-12-22T11:38:00Z",
+  "generated": "2026-12-22T20:26:17Z",
+  "headline": "After an icy, foggy start Tuesday, a strong storm arrives Wednesday night into Thursday with soaking lowland rain, gusty winds, 12–18 inches of snow in the Cascades and possible moderate to major coastal flooding, followed by more systems on Christmas and Saturday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Skies clear Monday night as high pressure settles in, making for a much colder night: lows Tuesday morning fall to the low to mid 20s across the lowlands, including the north Olympic Peninsula and Puget Sound, and the upper teens in the Cascades. Leftover snow on the ground can refreeze into hard-to-see ice, including on roads, so use extra care traveling Tuesday morning; freezing fog is also possible in the south Sound and from Olympia south through the Chehalis Valley, though the chances have come down. Tuesday is dry with highs only in the upper 30s, light southeast winds, and high clouds streaming in during the afternoon."
+      "text": "Tuesday starts in the mid 20s to lower 30s with patches of freezing fog (mainly in the southwest interior) and slick spots on less-traveled roads, while some low clouds linger around central Puget Sound. Most places, including the north Olympic Peninsula, turn sunny by afternoon before high clouds move in ahead of the next storm, with cool highs in the mid 30s to lower 40s. Clouds tonight keep it a little milder than this morning, though many spots still drop to near freezing."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday is cloudy and a few degrees milder, with highs in the low 40s. Rain reaches the coast Wednesday afternoon and spreads inland Wednesday night into Thursday, with snow in the mountains and temperatures in the upper 30s to low 40s in the lowlands. Gusty south winds are strongest Wednesday afternoon and evening along the Pacific coast and in the north interior (San Juan Islands, Whidbey Island and western Skagit and Whatcom counties), stay elevated across the lowlands into Thursday morning, then ease Thursday afternoon. Along Hood Canal in western Kitsap County, trapped cold air could allow a little lowland snow when precipitation first arrives before it turns to rain, though the chance is low."
+      "text": "On Wednesday a warm front brushes by with rain on the coast and a chance of rain inland in the afternoon, highs in the lower 40s. Rain spreads over the whole region by about 4 AM Thursday, with southeast winds gusting 40–50 mph in the Northwest Interior (Wind Advisories likely) and breezy east winds in the Cascade foothills; lows stay near 40. The cold front sweeps through Thursday with a wet, windy morning and highs in the mid 40s to lower 50s, while snow levels stay below the passes and 12–18 inches of new snow falls in the Cascades from late Wednesday night through Thursday afternoon, making pass travel tough. Heavy rain on the south slopes of the Olympics will push the already high Skokomish River above flood stage Thursday, and the landslide risk is being watched on saturated ground."
     },
     {
       "title": "Long Term",
-      "text": "From Wednesday morning to Thursday morning, 6 inches or more of snow is most likely in the North Cascades, around Mount Rainier and in the Olympics, with about a 20% chance at Stevens Pass and 10% at Snoqualmie Pass; light accumulations of an inch or so are possible at lower elevations along US 2 from Baring to Skykomish, while the western Cascade foothills see mostly rain. The Skokomish River could rise into minor flood stage Thursday evening into Friday, and the landslide threat is being watched as more rain falls on soaked ground. Showers linger into Friday (Christmas) with a weak follow-up system, and the weekend is uncertain, with computer models split between more unsettled weather and drier high pressure."
+      "text": "Showers follow Thursday night, then a weaker system brings more rain on Christmas Day before moving east by Friday night. Another front approaches Saturday and could produce strong east winds in the Cascade foothills before moving through Saturday night. Sunday may dry out somewhat as high pressure tries to build, but a slight chance of rain remains; highs stay in the mid to upper 40s with lows in the upper 30s to mid 40s through Monday."
     }
   ],
-  "coast": "Coastal Flood Advisories are in effect Tuesday from 9 AM to 2 PM for the eastern Strait of Juan de Fuca shore (including the Sequim and Port Angeles area) and 8 AM to 1 PM for the Grays Harbor County coast. Coastal flooding concerns grow through the end of the week with the next round of very high tides, worst from December 23 to 25, and lower air pressure, strong winds and rain from Wednesday's storm could make it worse locally; another set of high tides follows December 28–30. On the water, winds ease and seas drop from 14–16 feet to 8–10 feet by late Tuesday morning, but Wednesday into Thursday brings an 85–95% chance of gales on the coastal waters and the east entrance of the Strait, with a 40–60% chance of storm-force gusts (48 knots or more) in the eastern Strait and 35–45% over parts of the southern coastal waters; seas build above 20 feet Wednesday evening, with a 40–60% chance of topping 25 feet. Seas ease to 12–14 feet Thursday into Friday before winds and seas pick up again Friday night into Saturday.",
+  "coast": "The current cycle of very high (king) tides brings possible minor coastal flooding Tuesday and again Wednesday, with Coastal Flood Advisories Tuesday for the eastern Strait of Juan de Fuca shore (including the Sequim–Port Angeles area, 9 AM–2 PM) and the Grays Harbor County coast (8 AM–1 PM). On Thursday, low pressure and strong winds could push coastal flooding to moderate or major levels along the outer coast, with minor flooding along the inland waters; minor flooding remains possible into early next week. For boaters, seas near 10 feet keep a Small Craft Advisory on the coastal waters until noon Tuesday, and a Gale Watch covers the coastal waters and the eastern Strait Wednesday, with an 80%+ chance of gales, about a 45% chance of storm-force gusts, and seas building to 20 feet (about a 50% chance of 25 feet); conditions ease later in the week before another disturbance late Friday stirs things up again into the weekend.",
   "watch_for": [
-    "Refreezing ice on roads and patchy freezing fog Tuesday morning",
-    "Coastal flooding at the high tides of December 23–25, made worse by Wednesday night's storm",
-    "Possible minor flooding on the Skokomish River Thursday night into Friday and mountain pass snow"
+    "Possible Wind Advisories in the Northwest Interior Wednesday night and strong east winds in the foothills Saturday",
+    "Difficult travel over the Cascade passes Thursday with 12–18 inches of new snow",
+    "Moderate to major coastal flooding along the outer coast Thursday; Skokomish River flooding"
   ],
-  "confidence": "Forecasters are confident in the cold, quiet weather through Tuesday and Wednesday night's storm, less sure about freezing fog and Hood Canal snow, and uncertain about the weekend."
+  "confidence": "Forecasters are fairly confident in the timing of the Wednesday–Thursday storm, its pass snow and river flooding on the Skokomish, while the strength of Thursday's winds, Saturday's foothill winds and how dry Sunday turns out remain less certain."
 }
