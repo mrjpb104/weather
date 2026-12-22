@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "fca62ab7-df98-43cc-8e79-c9e8b9ab3967",
-  "afd_issued": "2026-12-21T22:37:00Z",
-  "generated": "2026-12-21T23:28:04Z",
-  "headline": "Cold, mostly dry weather holds through Wednesday after last night's snow, then a Christmas Eve night storm brings more Sierra snow, so finish mountain travel before late Thursday afternoon, with more storms likely Saturday and into New Year's.",
+  "afd_id": "473f2283-9afc-4bdc-8db3-a3b7de57021b",
+  "afd_issued": "2026-12-22T10:34:00Z",
+  "generated": "2026-12-22T11:26:18Z",
+  "headline": "Bitter cold and mostly dry weather holds through Wednesday, then a storm brings Sierra snow and gusty winds from Christmas Eve afternoon into Christmas morning, kicking off an active stormy stretch that may disrupt holiday travel through New Year's.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Last night's storm dropped 8 to 18 inches of snow in the eastern Sierra, including parts of the Truckee and Tahoe areas, and lingering light snow showers across the Sierra, including the Mammoth Lakes area, fade this evening with only minor additional accumulation; gusty northwest winds at Mammoth (gusts about 25–30 mph) ease around 5 PM. After sunset, untreated roads can turn icy again as temperatures quickly drop below freezing. Clouds decrease overnight but may not fully clear, and there's a 20–40% chance of freezing fog around Truckee and South Lake Tahoe by Tuesday morning. Lows tonight fall to the single digits in the Sierra and the teens in western Nevada valleys, and to 5 to 15 below zero in the coldest Sierra valleys such as Bridgeport and Bodie."
+      "text": "Very cold air has settled in behind the last storm: at 1 AM it was already in the single digits to low teens across the eastern Sierra, including the Mammoth Lakes area, with colder valleys below zero, and Tuesday morning lows will drop another 5 to 10 degrees, with wind chills of 10 to 20 below zero in the Sierra. Tuesday highs reach only the 20s in the Sierra and the 30s in western Nevada; around Mammoth, northwest breezes gust near 20–25 mph this afternoon. A weak passing disturbance keeps some low clouds and a few isolated flurries over the basins and ranges east of the Sierra, while freezing fog near Truckee could briefly reduce visibility this morning. Tonight stays clear and very cold."
     },
     {
       "title": "Short Term",
-      "text": "Tuesday brings a layer of low clouds with a few brief snow flurries as a weak disturbance drops in, gusty northwest winds return at Mammoth from mid-morning, and another bitterly cold night follows with similar lows. Highs through Wednesday stay below average, in the 20s in the Sierra and 30s in western Nevada, with higher clouds building Wednesday. The best window for Sierra travel before Christmas ends late Thursday afternoon: snow arrives by early Thursday evening (Christmas Eve) and continues overnight into Christmas morning, with a 25–50% chance of at least 6 inches at passes south of Tahoe and at Tahoe lake level, 40–60% at main passes from Tahoe north, and close to a foot along the crest, though snowfall rates should be lighter than last night's. Winds increase Christmas Eve with gusts of 30–40 mph along US-395/I-580 and up to 75 mph on Sierra ridges, and around Reno–Carson City there's a 10–25% chance of at least an inch of snow in the valleys and 25–50% in foothills above 5,000 feet."
+      "text": "Wednesday stays dry and cold, with similar frigid lows Wednesday night. The next storm arrives late Thursday afternoon (Christmas Eve) and continues into Christmas morning, with snow likely (over 70% chance) in the eastern Sierra and western Nevada. In southern Mono County, including the Mammoth Lakes area, there is a 20–50% chance of at least 6 inches on the crests, while northern Mono County northward to western Lassen County has a better than 80% chance of 6 inches or more. Along the Sierra Front, including Reno, there's a 10–30% chance of an inch or more on the valley floors and a 40–70% chance in the foothills, with gusts of 30–40 mph along the US-395/I-580 corridor and Sierra ridgetop gusts up to 75 mph on Christmas Eve."
     },
     {
       "title": "Long Term",
-      "text": "After the snow ends Christmas morning there's only a short break before the next storm arrives by Saturday, bringing more Sierra snow and gusty winds; it's a bit warmer in western Nevada, with rain in the valleys and a rain-snow mix in the foothills. Next week, models favor a series of atmospheric river–type storms (long plumes of Pacific moisture); the first could arrive as soon as early in the week, and the threat increases by mid to late week, raising the risk of significant Sierra travel problems around New Year's."
+      "text": "The active pattern continues with another storm from Saturday, December 26, into Sunday morning, followed by a brief break Sunday into Monday. Computer models then show a series of storms moving into the region from Tuesday, December 29, into the first week of January, so expect an active winter stretch heading into New Year's that could affect holiday travel."
     }
   ],
   "watch_for": [
-    "Snow amounts and timing for the Christmas Eve night storm; plan Sierra trips to finish before late Thursday afternoon",
-    "Icy roads after sunset and freezing fog around Truckee and South Lake Tahoe",
-    "Stronger, wetter storms Saturday and next week that could disrupt New Year's travel"
+    "Dangerously cold mornings and wind chills of 10–20 below zero in the Sierra through midweek",
+    "Christmas Eve into Christmas morning snow and strong ridgetop winds affecting Sierra travel",
+    "Additional storms December 26–27 and from December 29 into early January"
   ],
-  "confidence": "Forecasters are confident in cold, mostly dry weather through Wednesday and give probabilities for the Christmas Eve storm, which should bring lighter snowfall rates than last night's; the timing and strength of next week's storms are less certain, though the threat grows toward New Year's."
+  "confidence": "Forecasters are confident in the cold, dry weather through Wednesday and that snow is likely on Christmas Eve, with amounts less certain in southern Mono County; the timing of the later storms is a broader model signal."
 }

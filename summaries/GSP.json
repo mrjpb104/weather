@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "030585f8-5f64-4701-a335-c25cc2725ca0",
-  "afd_issued": "2026-12-21T23:52:00Z",
-  "generated": "2026-12-22T04:26:36Z",
-  "headline": "A strong storm Tuesday night through early Thursday brings heavy rain and a flooding threat, with more than 2 inches very likely along the Blue Ridge Escarpment and along and north of I-85, plus a low chance of severe storms, before cold, dry weather arrives for Christmas.",
+  "afd_id": "da13ba5d-23b8-4b1a-b72a-90b4eb941764",
+  "afd_issued": "2026-12-22T11:16:00Z",
+  "generated": "2026-12-22T11:26:18Z",
+  "headline": "A strong storm brings soaking rain from Tuesday night through early Thursday—1 to 3 inches for most areas and up to 4–6 inches along the Blue Ridge Escarpment—with a risk of flash flooding, hazardous holiday travel and a few strong storms Wednesday night, before cold, dry weather returns for Christmas.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around Charlotte and across the region it stays dry and mild tonight under mostly clear skies with a few thin high clouds. Light south to southwest winds go calm by late evening, and the air is too dry for fog. No watches or warnings are in effect."
+      "text": "Tuesday starts clear and calm around Charlotte, with light east to southeast breezes as moisture begins streaming in from the south. Clouds thicken quickly this evening, and the first rain could arrive after 8 PM, becoming steady across most of the area after midnight as easterly winds pick up. In the mountains, a Wind Advisory runs from 7 PM Tuesday to 1 PM Wednesday for elevations above 3,500 feet along the Tennessee/North Carolina border, with gusts of 40–50 mph possible."
     },
     {
       "title": "Short Term",
-      "text": "Tuesday stays dry and warmer, with light east to southeast winds and high clouds thickening in the afternoon; around Charlotte, lower clouds and showers develop Tuesday evening, and widespread rain arrives by early Wednesday and lasts into early Thursday. Deep, unusually moist air, a wedge of cool air trapped against the mountains and winds pushing air up the slopes make heavy rain likely Wednesday and Wednesday night, especially along the Blue Ridge Escarpment and along and north of I-85, where groups of computer model runs give better than an 80% chance of more than 2 inches and a 60–70% chance of more than 4 inches; already wet ground raises the flood risk, and holiday travel Wednesday into Thursday morning could be hazardous with flooded roads. There is also a low-end chance of severe storms Wednesday afternoon if the cool wedge breaks down, and again with a final line of storms Wednesday evening into early Thursday, mainly along and south of I-85, capable of damaging gusts and perhaps an isolated tornado or two, so have a way to get warnings that will wake you overnight. Rain tapers off Thursday (Christmas Eve) morning as drier air arrives, though some light rain could return for a time Thursday afternoon or evening, with strong, gusty winds (especially in the mountains) and a brief chance of light snow near the Tennessee border."
+      "text": "Widespread showers are likely by sunrise Wednesday, followed by a short lull before the main round of heavy rain arrives Wednesday afternoon and continues Wednesday night into early Thursday (Christmas Eve). Rain totals of 1–3 inches are likely across most of the area, including the region east of the mountains, with 2–4 inches along and north of I-85 up to the Blue Ridge Escarpment, a bullseye of 4–6 inches possible in Transylvania and southern Jackson counties and nearby foothills, and locally higher amounts wherever thunderstorms form. There is a low (level 1 of 5) risk of severe storms Wednesday evening into the overnight south of I-85 and in northeast Georgia, where isolated damaging winds or a brief, weak tornado can't be ruled out. Flash flooding of streams and urban areas is possible, so holiday travelers Wednesday into Thursday morning should expect flooded roads; some light rain may return Thursday afternoon or evening, and mountain gusts of 40–50 mph are likely again Thursday night as the cold front passes."
     },
     {
       "title": "Long Term",
-      "text": "A much quieter pattern begins Christmas Day as colder, drier air settles in, with cold, mostly clear and dry weather on Christmas Day and Saturday. A weak disturbance may cross the area Sunday."
+      "text": "Christmas Day (Friday) and Saturday are cold, mostly clear and dry under strong high pressure. On Sunday, a fast-moving system passing to the north could bring a brief, low-confidence chance of snow showers along the North Carolina/Tennessee border and gusty mountain winds, but no impactful weather is expected elsewhere through early next week, with temperatures closer to normal."
     }
   ],
   "watch_for": [
-    "Flooding from heavy rain Wednesday into early Thursday, especially near creeks and streams, along the Blue Ridge Escarpment and along and north of I-85",
-    "A low chance of severe storms with damaging winds or an isolated tornado, possibly overnight Wednesday",
-    "Strong, gusty winds behind the front on Christmas Eve, especially in the mountains"
+    "Flash flooding and flooded roads Wednesday into Thursday morning, especially along the Blue Ridge Escarpment",
+    "A few strong to severe storms Wednesday night south of I-85 and in northeast Georgia",
+    "Gusty mountain winds Tuesday night–Wednesday and again Thursday night"
   ],
-  "confidence": "Confidence is increasing in a significant heavy-rain event Tuesday night through early Thursday as models stay consistent, while confidence in severe storms remains low; Christmas Day and the weekend look quiet."
+  "confidence": "Forecasters are increasingly confident in a heavy-rain event Tuesday night through early Thursday, though the exact arrival time could shift; confidence in severe storms and in Sunday's mountain snow chance is low."
 }
