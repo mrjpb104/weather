@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "b03bec58-fa07-4365-9eb1-5010764aa032",
-  "afd_issued": "2026-12-21T17:43:00Z",
-  "generated": "2026-12-21T23:28:04Z",
-  "headline": "Lingering snow showers end today and Tuesday morning brings the coldest temperatures of the season with icy roads, then a stronger storm Wednesday night into Thursday brings lowland rain, heavy Cascade pass snow and wind, with King Tide coastal flooding worst on Christmas Eve and Christmas Day.",
+  "afd_id": "c78213f7-9112-4df6-9d73-637a5e5c306d",
+  "afd_issued": "2026-12-21T23:50:00Z",
+  "generated": "2026-12-22T04:26:36Z",
+  "headline": "A clear, cold night drops lows into the 20s with icy roads and possible freezing fog Tuesday morning, then a vigorous storm Wednesday night into Thursday brings lowland rain, mountain snow, strong south winds (likely gales on the eastern Strait of Juan de Fuca) and coastal flooding during the December 23–25 high tides.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A band of showers parked over Snohomish and Skagit counties (and possibly eastern Clallam County, which includes the Sequim–Port Angeles area) keeps adding light lowland snow this morning, with a Winter Weather Advisory until 1 PM for Everett, Marysville and the western Skagit/northwest Snohomish lowlands; it drifts south, weakens and shifts mainly into the Cascades this afternoon. Elsewhere around Puget Sound and the coast, scattered showers could briefly turn to snow or ice pellets this morning, with highs near 40. Showers taper this evening and skies clear, setting up the coldest morning of the season Tuesday with lows in the 20s, and leftover moisture will freeze into icy patches, especially on less-traveled roads."
+      "text": "Skies clear tonight as high pressure takes over, making for a much colder night: Tuesday morning lows reach the low to mid 20s across the lowlands, including the Sequim–Port Angeles area and the Puget Sound lowlands, and the upper teens in the Cascades. Freezing fog is possible in the south Sound and from Olympia south through the Chehalis Valley (the most likely spot is around Olympia), while it is a toss-up for Seattle–Tacoma. Wherever snow is still on the ground, meltwater will refreeze into ice that can be hard to see, so take extra care on roads Tuesday morning."
     },
     {
       "title": "Short Term",
-      "text": "Tuesday is sunny but cold, with highs only in the mid 30s to lower 40s. Tuesday night stays cold, with lows in the mid 20s to lower 30s as high clouds move in ahead of the next system. On Wednesday a warm front (the leading edge of milder air) brushes the area, bringing a chance of rain to the interior, rain on the coast and highs in the mid 40s."
+      "text": "Tuesday stays cold, with highs in the upper 30s, a light southeast breeze and high clouds streaming in during the afternoon. Wednesday is cloudy and a few degrees warmer, with highs in the low 40s. South winds pick up Wednesday afternoon and evening, gustiest along the Pacific coast and in the north interior (San Juan Islands, Whidbey Island and western Skagit and Whatcom counties). Rain reaches the coast Wednesday afternoon and spreads inland overnight into Thursday, with snow in the mountains."
     },
     {
       "title": "Long Term",
-      "text": "A cold front brings lowland rain and mountain snow Wednesday night into Thursday, with snow levels below pass level making for significant Cascade snow and difficult driving over the passes; winds pick up over the northwest interior to at least Wind Advisory strength, and the front may move through slowly. A weaker system arrives Christmas Day and a stronger one Saturday night, with snow levels at or below 3,000 feet keeping the passes snowy through the holiday weekend. Heavy rain on the south slopes of the Olympics will likely push the Skokomish River back above flood stage Thursday and keep it near flood stage through the weekend (no other river flooding is forecast), and forecasters are watching the landslide risk as more rain falls on saturated ground."
+      "text": "Temperatures stay in the upper 30s to low 40s as the storm arrives Wednesday night into Thursday, so most lowlands get rain, though western Kitsap County along Hood Canal has a low chance of a little snow at the start before it turns to rain. South winds stay elevated in the lowlands through Thursday morning before easing in the afternoon. The best chances for 6 inches or more of snow from Wednesday morning to Thursday morning are in the North Cascades, around Mount Rainier and in the Olympics, with about a 20% chance at Stevens Pass and 10% at Snoqualmie Pass and some light accumulation possible along US 2 from Baring to Skykomish. Rain lingers into Friday (Christmas) with a weaker system, the weekend is uncertain, the Skokomish River could reach minor flood stage Thursday evening into Friday, and forecasters are watching the landslide risk as more rain falls on saturated ground."
     }
   ],
-  "coast": "A Coastal Flood Advisory runs until 1 PM today for the eastern Strait of Juan de Fuca shore (including the Sequim–Port Angeles area) and the Grays Harbor County coast. A new King Tide cycle (the year's highest tides) begins Wednesday, and wind and low pressure from the passing storms will push water levels higher through the period, with the worst coastal flooding expected on Christmas Eve and Christmas Day. On the water, strong onshore winds ease this afternoon: the Gale Warning for the coastal waters ends at 4 PM and gives way to a Small Craft Advisory until 4 AM Tuesday, which also covers the Grays Harbor Bar and the west entrance of the Strait. Seas stay elevated into Tuesday, then southerly winds increase Wednesday and Thursday with seas building to 20 feet, and another front sweeps through this weekend.",
+  "coast": "High astronomical tides will bring coastal flooding to vulnerable shorelines through the end of the week, most significantly December 23–25, and low pressure, strong winds and rain from Wednesday night's storm could make it worse locally; another round of high tides follows December 28 and 30. On the water, a Small Craft Advisory runs until 4 AM Tuesday for the coastal waters and the western Strait of Juan de Fuca, with seas of 14–16 feet easing to 8–10 feet by late Tuesday morning. Wednesday into Thursday brings an 85–95% chance of gales on the coastal waters and the eastern entrance of the Strait (off Port Angeles and Sequim), with a 40–60% chance of storm-force winds (48 knots) on the eastern Strait and 35–45% on parts of the southern coastal waters; seas build above 20 feet Wednesday evening, with a 40–60% chance of topping 25 feet. Winds ease later Thursday into Friday and seas drop to 12–14 feet, but both pick up again Friday night into Saturday with the next system.",
   "watch_for": [
-    "Icy roads Tuesday morning as lows drop into the 20s, the coldest of the season",
-    "Heavy Cascade pass snow and gusty winds Wednesday night into Thursday, with more pass snow through the holiday weekend",
-    "King Tide coastal flooding, worst Christmas Eve and Christmas Day, plus Skokomish River flooding from Thursday"
+    "Hard-to-see ice on roads and possible freezing fog Tuesday morning, with lows in the 20s",
+    "Strong south winds and likely gales on the eastern Strait and coast Wednesday into Thursday, plus pass snow (about 20% chance of 6+ inches at Stevens Pass)",
+    "Coastal flooding during the December 23–25 high tides, and Skokomish River flooding Thursday evening into Friday"
   ],
-  "confidence": "The discussion doesn't rate confidence explicitly; it is definite about today's tapering showers, Tuesday's cold and the Wednesday night–Thursday storm, with fewer details on the timing and strength of the Christmas Day and Saturday night systems."
+  "confidence": "Forecasters are confident in tonight's cold and Wednesday night's storm (85–95% odds of gales offshore), less sure whether freezing fog forms Tuesday morning, and the weekend is unclear because computer model runs disagree on whether stormy weather or high pressure wins out."
 }
