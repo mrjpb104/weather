@@ -1,29 +1,29 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "200e66ab-f286-4b9a-9b80-3c21c5a4e766",
-  "afd_issued": "2026-12-22T11:20:00Z",
-  "generated": "2026-12-22T20:26:17Z",
-  "headline": "Strong north winds ease Tuesday evening ahead of the coldest night of the season, then a slow warm-up brings above-normal temperatures by Sunday while King Tides cause coastal flooding each morning through Saturday and a stormier pattern looms for next week.",
+  "afd_id": "f9c282d2-9339-4314-988b-aea3cda2fd28",
+  "afd_issued": "2026-12-22T21:58:00Z",
+  "generated": "2026-12-22T23:26:48Z",
+  "headline": "Cold nights with freezing temperatures in the valleys continue through Thursday morning, and a much wetter pattern next week could bring 4–8 inches of rain sometime between New Year's Eve and January 2.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Tuesday starts with freezing or near-freezing temperatures in many interior valleys and turns breezy and cool, with gusty north winds around Burbank and Glendale and highs only in the mid 50s to lower 60s, 5 to 10 degrees below normal. Wind Advisories and High Wind Warnings remain in effect for parts of the region until 6 PM, and snow showers and whiteout conditions in the northern Ventura County mountains and along the I-5 corridor (Winter Storm Warning until 9 AM) improve by mid-morning. Clear skies and calm winds make tonight the coldest of the season: lows in the mid to upper 30s are common in the coastal areas and valleys south of Point Conception, 15 to 25 degrees across the far interior, 30 to 32 on much of the Central Coast and near 25 in the Santa Ynez Valley, and Freeze Watches will likely be upgraded to Freeze Warnings."
+      "text": "Gusty north to northeast winds continue Tuesday, with Wind Advisories and High Wind Warnings in parts of the area until 6 PM. Tonight is very cold: the mountains and Antelope Valley drop into the teens and locally single digits, some valleys fall to the mid 20s, and even coastal areas away from the beaches reach the 30s, though breezy spots may stay a bit milder. A Freeze Warning runs from 10 PM tonight to 8 AM Thursday for parts of the area, and an Extreme Cold Warning is in effect for one zone from 10 PM tonight to 9 AM Wednesday."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday is sunny and 3 to 5 degrees warmer, with highs mostly in the 60s but still well below normal and light offshore breezes. Thursday morning (Christmas Eve) is a touch milder but still at or below freezing in many areas, then clouds gradually increase, mostly in San Luis Obispo and northern Santa Barbara counties, with highs staying in the 60s on the coast and in the valleys."
+      "text": "High pressure builds Wednesday into Thursday (Christmas Eve), bringing some warming, but highs stay mostly in the 60s at lower elevations and temperatures remain well below normal through Thursday, with another freezing night in the valleys. On Friday (Christmas), the tail end of a weak northern California storm brushes the Central Coast with mostly under a quarter inch of rain, while Los Angeles County and areas south of Point Conception have only a 5–15% chance of sprinkles that probably won't even measure."
     },
     {
       "title": "Long Term",
-      "text": "Christmas Day highs reach the lower to mid 60s, warming to the mid 60s to lower 70s by Sunday, about 3 to 5 degrees above normal. Los Angeles County should stay dry through the weekend under partly cloudy skies, while the Central Coast stays mostly cloudy with a 20–30% chance of light rain in any six-hour period: under a quarter inch in total (up to half an inch north of Morro Bay), and at most a tenth of an inch from southern Santa Barbara County through Ventura County Saturday night and Sunday morning. A new storm on Monday makes rain likely on the Central Coast in the afternoon with a chance reaching into LA County, and storms are possible almost daily after that, with the potential for a moderate or stronger storm around New Year's Eve or New Year's Day."
+      "text": "Another weak system could bring a few light showers later Saturday into early Sunday, with very light amounts and little impact. Next week turns very wet into at least the first couple of days of 2027: computer models have consistently shown 4–8 inches of rain area-wide, with a 60–80% chance of significant rain sometime between New Year's Eve and January 2, though exact timing is impossible this far out. Forecasters urge anyone near sensitive terrain to start preparing now for very heavy rain, flooding, mudslides and possible debris flows; snow levels stay mostly above 8,000 feet, so snow is limited to the highest ski areas."
     }
   ],
-  "coast": "A large northwest swell keeps elevated to high surf on west- and northwest-facing beaches through tonight, with High Surf Advisories through 9 PM Tuesday for some beaches and until 3 AM Wednesday for others, before surf drops sharply; another west-northwest swell could bring high surf again as early as Thursday. King Tides peaking at 8.0 to 8.5 feet each morning through Friday (slightly lower Saturday) will cause coastal flooding, with Coastal Flood Advisories for all coastal areas until noon Saturday. For boaters, gale-force gusts of 35–40 knots and seas of 13–18 feet in the outer waters ease through Tuesday, and gale warnings also cover the inner waters south of Point Conception this morning with rough 10–12 foot seas; small craft conditions linger tonight, with locally strong northeast winds from Ventura to Santa Monica and the San Pedro Channel late tonight into Wednesday morning. Calmer conditions follow Wednesday through Friday, though seas build again Thursday night north of Point Sal, and small craft conditions return to much of the waters Saturday.",
+  "coast": "A large northwest swell keeps elevated to high surf on west- and northwest-facing beaches through tonight under High Surf Advisories, and another west-northwest swell could bring high surf again as early as Thursday. King Tides peak at 8.0–8.5 feet each morning through Friday, slightly lower Saturday, and Coastal Flood Advisories cover all coastal areas until noon Saturday for flooding around those morning high tides. Offshore, small craft to low-end gale conditions continue this afternoon (Gale Warning for the outer waters until 6 PM), easing tonight, but there is a 30–50% chance of small-craft-strength Santa Ana winds Wednesday from 5 AM to 1 PM in the inner waters from Malibu to Ventura and south of Long Beach. Rough seas return to the northern and outer waters Thursday and last through at least the weekend.",
   "watch_for": [
-    "Hard freeze tonight and frost again Wednesday night in interior valleys and the Central Coast",
-    "Coastal flooding with each morning's King Tide through Saturday",
-    "Storms possible almost daily next week, with a potentially stronger storm around New Year's"
+    "Freezing overnight temperatures in the valleys through Thursday morning",
+    "Very heavy rain, flooding and debris flows possible around New Year's Eve to January 2",
+    "Morning King Tide coastal flooding through Saturday"
   ],
-  "confidence": "Forecasters are confident in tonight's season-low temperatures, the gradual warm-up and a dry weekend for Los Angeles County; the light weekend rain on the Central Coast is not expected to be significant, and details of next week's storms are still uncertain."
+  "confidence": "Forecasters are confident in the cold, dry weather through Thursday and in very light amounts from the Christmas and weekend systems; computer models have consistently shown a very wet stretch around New Year's, but its exact timing remains uncertain."
 }

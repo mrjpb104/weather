@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "9a23a2d1-f14d-4901-b962-754ef376bef8",
-  "afd_issued": "2026-12-22T17:29:00Z",
-  "generated": "2026-12-22T20:26:17Z",
-  "headline": "A powerful storm brings a soaking 2 to 4 inches of rain (locally up to 6), damaging wind gusts of 50–60 mph and record-challenging warmth on Christmas Eve, with a Flood Watch for the whole area from Wednesday evening into Friday morning.",
+  "afd_id": "c27ba7ba-9548-4179-b6e5-9b18cf01f0e6",
+  "afd_issued": "2026-12-22T20:33:00Z",
+  "generated": "2026-12-22T23:26:48Z",
+  "headline": "A major storm on Thursday (Christmas Eve) brings 2–4 inches of rain (locally up to 6), widespread flooding, wind gusts of 45–60 mph and near-record warmth in the low to mid 60s, before drier, cooler air arrives Christmas Day.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "High pressure keeps Tuesday quiet in New York City and the surrounding area, with light winds and dry weather. The high slides offshore tonight, setting the stage for the storm."
+      "text": "High pressure moves offshore Tuesday evening, keeping New York City and the region dry and quiet tonight with light southerly to east-southeasterly breezes."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday stays mostly dry, though a few showers are possible in the afternoon in the Lower Hudson Valley, as southeast winds pick up and temperatures climb well above normal. Steady rain spreads from west to east around and after midnight Wednesday night and continues, moderate to heavy at times, through at least Thursday afternoon (Christmas Eve), with 2 to 4 inches expected widely and pockets up to 6 inches possible — potentially the wettest Christmas Eve on record and one of the wettest December days locally. A Flood Watch covers the entire area from Wednesday evening through Friday morning for flash flooding, rising rivers and streams, and likely nuisance flooding in cities and poor-drainage areas; a few rumbles of thunder are possible, with a low (level 1 of 5) risk of damaging gusts in the western half. South winds peak Thursday morning with gusts around 50–55 mph in New York City, Long Island and coastal Connecticut (possibly near 60 mph), easing by mid to late afternoon, and Christmas Eve highs in the low to mid 60s, about 20 degrees above normal, could rival the mildest on record (the Central Park record for December 24 is 72°F from 2015)."
+      "text": "Southeast winds pick up Wednesday, gusting around 25–30 mph by midday in the city, with a few showers possible in New Jersey by evening and rain spreading across the whole area after midnight Wednesday night. Thursday (Christmas Eve) brings periods of moderate to heavy rain for much of the day, with a chance of thunderstorms and a small (marginal) risk of severe storms capable of damaging wind gusts; widespread totals of 2–4 inches, with pockets up to 6 inches, could make it the wettest Christmas Eve on record and one of the wettest December days locally. A Flood Watch covers the entire area from Wednesday evening through Friday morning: many rivers, creeks and streams are likely to overflow, urban and poor-drainage flooding is likely, and the Saddle River at Lodi, NJ is forecast to reach moderate (possibly major) flood stage. Wind Advisories for NYC, Nassau County, southern Westchester and southern Connecticut call for gusts of 45–55 mph, and High Wind Watches for Suffolk County and New London County call for gusts up to 60 mph, peaking Thursday morning through mid-to-late afternoon; it will also be unusually warm, with highs in the low to mid 60s, about 20 degrees above normal and near records (NYC's Christmas Eve record is 72, set in 2015)."
     },
     {
       "title": "Long Term",
-      "text": "Conditions improve on Christmas Day as drier, cooler air arrives, though eastern areas may not dry out until later in the afternoon, a few wet snowflakes could mix in as the rain ends (no accumulation expected), and it stays gusty. Saturday looks dry with breezy southwest winds, and a few showers are possible again Sunday evening and night."
+      "text": "Christmas Day (Friday) turns drier and cooler as the rain tapers in the morning, though eastern areas may not dry out until later in the afternoon, and a few wet snowflakes could mix in at the end without accumulating. Gusty west winds of roughly 25–35 mph continue through the day, and slow-responding rivers may stay in flood into Christmas Day. Saturday looks dry with breezy southwest winds, and showers are possible Sunday evening into Sunday night."
     }
   ],
-  "coast": "Thanks to the recent full moon, the early Thursday morning high tide is the main coastal flood threat: a storm surge of about 1 to 1.5 feet will likely cause widespread minor coastal flooding, with moderate flooding possible in the South Shore Bays of southern Nassau and southwest Suffolk (Freeport and East Rockaway may reach moderate levels). Long-period south swells of 15 to 20 feet will break nearly full height on the ocean beaches, bringing widespread dune erosion along Long Island's south shore from late Wednesday night through Thursday night, with some leftover high surf into the weekend. A Storm Watch covers the ocean waters, the eastern and south shore back bays of Long Island and Long Island Sound east of the Connecticut River, with a Gale Watch for the rest of the Sound and New York Harbor, from late Wednesday night through late Thursday night: south-southeast winds of 30–40 knots with gusts near 50 knots, ocean seas over 15 feet (peaking just over 20), waves up to 7 feet along the Connecticut shore and 10 feet in the eastern Sound. Small craft conditions likely linger through Christmas Day, and ocean seas stay above 5 feet into Sunday.",
+  "coast": "The recent full moon and very high tides combine with a 1–1.5 foot storm surge to bring widespread minor and locally moderate coastal flooding around the early Thursday morning high tide, worst in the South Shore Bays of southern Nassau and southwest Suffolk (Freeport and East Rockaway may reach moderate flooding); Coastal Flood Watches and Advisories are posted along the coastline, and that Thursday morning tide looks like the only problem cycle. Large southerly swells of 15–20 feet will hit Long Island's south shore late Wednesday night through Thursday night, causing widespread dune erosion and some overwash, with leftover high surf into the weekend. On the water, a Storm Watch covers the ocean, the Long Island south shore back bays and the central and eastern Long Island Sound from late Wednesday night through late Thursday night (Gale Watch for the rest of the Sound and New York Harbor), with south-southeast winds of 30–40 knots gusting near 50, ocean seas over 15 feet and peaking just above 20, and waves to 7 feet along the Connecticut shore and 10 feet in the eastern Sound. Small craft conditions persist through Christmas Day, winds ease Saturday morning, and ocean seas stay above 5 feet into Sunday.",
   "watch_for": [
-    "Flash flooding and rising streams during heavy rain Wednesday night through Thursday",
-    "Possible Wind Advisory or High Wind Warning for damaging gusts Thursday morning, especially near the coast",
-    "Minor to moderate coastal flooding at the early Thursday high tide and beach erosion on Long Island's south shore"
+    "Flash flooding and river flooding Christmas Eve, especially in northeast New Jersey",
+    "Damaging wind gusts Thursday, strongest on eastern Long Island and southeast Connecticut",
+    "How quickly rain and wind clear on Christmas Day"
   ],
-  "confidence": "Forecasters' confidence continues to grow in a soaking, multi-hazard storm Wednesday night through Christmas Eve; how much of the strong winds just above the ground reach the surface and when the rain ends on Christmas Day are the main uncertainties."
+  "confidence": "Forecasters are confident in a widespread heavy-rain and wind event on Christmas Eve, with exact rainfall totals, the timing of clearing on Christmas Day and the final coastal flood details still somewhat uncertain."
 }

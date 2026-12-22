@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "473f2283-9afc-4bdc-8db3-a3b7de57021b",
-  "afd_issued": "2026-12-22T10:34:00Z",
-  "generated": "2026-12-22T11:26:18Z",
-  "headline": "Bitter cold and mostly dry weather holds through Wednesday, then a storm brings Sierra snow and gusty winds from Christmas Eve afternoon into Christmas morning, kicking off an active stormy stretch that may disrupt holiday travel through New Year's.",
+  "afd_id": "54a5f86f-57c4-4dc1-9a28-817ee97493d9",
+  "afd_issued": "2026-12-22T21:55:00Z",
+  "generated": "2026-12-22T23:26:48Z",
+  "headline": "Dry and cold through Thursday, then a Christmas Eve night–Christmas Day storm brings snow and strong winds to the Sierra, with 4–8 inches in the Eastern Sierra mountains but only light accumulation near Mammoth's lower elevations, followed by more storms Saturday and around New Year's.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Very cold air has settled in behind the last storm: at 1 AM it was already in the single digits to low teens across the eastern Sierra, including the Mammoth Lakes area, with colder valleys below zero, and Tuesday morning lows will drop another 5 to 10 degrees, with wind chills of 10 to 20 below zero in the Sierra. Tuesday highs reach only the 20s in the Sierra and the 30s in western Nevada; around Mammoth, northwest breezes gust near 20–25 mph this afternoon. A weak passing disturbance keeps some low clouds and a few isolated flurries over the basins and ranges east of the Sierra, while freezing fog near Truckee could briefly reduce visibility this morning. Tonight stays clear and very cold."
+      "text": "Chilly weather continues Tuesday, with afternoon clouds clearing this evening; a few flurries may linger in far northwest and west-central Nevada but won't accumulate. Northwest winds gusting around 25 mph near Mammoth ease after about 5 PM. Tonight's lows are mainly in the teens, with single digits to a few degrees below zero in the colder Sierra valleys."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday stays dry and cold, with similar frigid lows Wednesday night. The next storm arrives late Thursday afternoon (Christmas Eve) and continues into Christmas morning, with snow likely (over 70% chance) in the eastern Sierra and western Nevada. In southern Mono County, including the Mammoth Lakes area, there is a 20–50% chance of at least 6 inches on the crests, while northern Mono County northward to western Lassen County has a better than 80% chance of 6 inches or more. Along the Sierra Front, including Reno, there's a 10–30% chance of an inch or more on the valley floors and a 40–70% chance in the foothills, with gusts of 30–40 mph along the US-395/I-580 corridor and Sierra ridgetop gusts up to 75 mph on Christmas Eve."
+      "text": "It warms slightly Wednesday and Thursday, with highs reaching the mid to upper 40s on Thursday before the next storm. Snow and gusty winds reach the Sierra and northeast California Thursday evening (Christmas Eve), peaking overnight through Christmas morning, with Winter Storm Watches for northeast California and the Tahoe area from Thursday afternoon to Friday afternoon. In Mono County, the best chance of 6 inches or more by Christmas morning is along the Sierra crest near Sonora Pass (70–90%), dropping below 40% from Tioga Pass south, with less snow east toward US-395; the Eastern Sierra mountains are forecast to get 4–8 inches (locally 10), the Tahoe-area Sierra 10–16 inches, ridgetop gusts reach 60–80 mph, and Mammoth's lower elevations see snow or a rain-snow mix arriving Christmas morning with 1 inch or less. For travel over the Sierra and in northeast California, finish trips before late Thursday afternoon; around Reno–Carson City, 30–40 mph winds and a later start cut the chance of 1 inch on valley floors to 15% or less, while the foothills have a 40–70% chance of at least 1 inch."
     },
     {
       "title": "Long Term",
-      "text": "The active pattern continues with another storm from Saturday, December 26, into Sunday morning, followed by a brief break Sunday into Monday. Computer models then show a series of storms moving into the region from Tuesday, December 29, into the first week of January, so expect an active winter stretch heading into New Year's that could affect holiday travel."
+      "text": "Snow showers could either clear quickly after Christmas morning or continue into Friday night, depending on how the storm evolves. Another quick round of Sierra snow follows Saturday afternoon into early Sunday morning, then a short break is possible late Sunday through Monday afternoon, though its timing could shift. By the middle to end of next week, longer-range forecasts favor a longer, stronger series of storms that could bring more significant Sierra travel problems around New Year's."
     }
   ],
   "watch_for": [
-    "Dangerously cold mornings and wind chills of 10–20 below zero in the Sierra through midweek",
-    "Christmas Eve into Christmas morning snow and strong ridgetop winds affecting Sierra travel",
-    "Additional storms December 26–27 and from December 29 into early January"
+    "Snow and wind timing for Christmas Eve night travel over the Sierra",
+    "Snow totals around Mammoth, where amounts drop off sharply east of the crest",
+    "A stronger series of storms around New Year's"
   ],
-  "confidence": "Forecasters are confident in the cold, dry weather through Wednesday and that snow is likely on Christmas Eve, with amounts less certain in southern Mono County; the timing of the later storms is a broader model signal."
+  "confidence": "Forecasters are confident in dry, cold weather through Thursday and in the Christmas Eve night storm's arrival, but there is more spread in how long it lingers on Friday, and the timing of breaks between later storms is uncertain."
 }
