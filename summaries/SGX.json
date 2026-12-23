@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "5efaa4ca-f5bc-4374-a724-39059a1bde6f",
-  "afd_issued": "2026-12-23T08:59:00Z",
-  "generated": "2026-12-23T11:26:04Z",
-  "headline": "Near-record King Tides bring moderate to locally major coastal flooding with each morning high tide through Friday, while the cold snap slowly eases into a warm weekend before a wetter pattern starts Monday night or Tuesday.",
+  "afd_id": "4cbc63f9-0c23-4a03-bc92-a34fca65ec47",
+  "afd_issued": "2026-12-23T10:50:00Z",
+  "generated": "2026-12-23T20:27:04Z",
+  "headline": "Near-record King Tides bring moderate to locally major coastal flooding with each morning high tide through Christmas Day, while cold nights slowly give way to a warm, dry weekend before a wetter pattern starts Monday night or Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Santa Ana winds (dry northeast winds blowing from the land toward the coast) gust 35–45 mph this morning along and below the coastal slopes of the mountains, then die down this afternoon. This morning is the coldest of the week for many places, with the colder wind-sheltered valleys in the 20s and lower 30s and areas of frost; a Cold Weather Advisory runs until 9 AM for the San Diego County valleys, the Inland Empire, the San Bernardino and Riverside County valleys, the Coachella Valley and the San Diego County deserts, and an Extreme Cold Warning covers Apple and Lucerne Valleys until 9 AM. Afternoon highs begin to warm today along the coast, valleys and mountains, while the lower deserts run about 5 degrees cooler than Tuesday. Skies stay clear and dry."
+      "text": "Santa Ana winds (dry northeast winds blowing from inland toward the coast) gust 35–45 mph this morning along and below the coastal slopes of the mountains, then die down this afternoon. This morning is the coldest of the week for many places, with the colder wind-sheltered valleys in the 20s and lower 30s; a Cold Weather Advisory runs until 9 AM for the San Diego County valleys, the Inland Empire, the San Bernardino and Riverside County valleys, the Coachella Valley and the San Diego County deserts, and an Extreme Cold Warning covers Apple and Lucerne Valleys until 9 AM. Afternoon highs begin to warm today at the coast, in the valleys and in the mountains, while the lower deserts run about 5 degrees cooler than Tuesday. Skies stay mostly clear and dry."
     },
     {
       "title": "Short Term",
-      "text": "Thursday (Christmas Eve) and Friday (Christmas) stay dry, with cold nights and mornings and areas of frost in parts of the valleys and deserts. Nights slowly get less cold, and daytime highs keep warming a little each day."
+      "text": "Thursday (Christmas Eve) and Friday (Christmas Day) stay dry, with cold nights and mornings and areas of frost in parts of the valleys and deserts. Nights slowly get less cold, and daytime highs keep warming a little each day."
     },
     {
       "title": "Long Term",
-      "text": "Warming continues through Sunday, when highs reach about 4–8 degrees above average: mostly 70s for the coast and valleys (warmest in the inland San Diego County valleys and inland Orange County), 40s to lower 60s in the mountains, upper 50s in the high desert and lower 70s in the lower deserts. Monday turns slightly cooler with increasing clouds, and a wetter pattern is likely to begin Monday night or Tuesday and continue into January. Any flooding through next Wednesday would most likely be limited to poor-drainage areas, but stronger storms with heavy rain and strong winds could arrive around New Year's Eve, which could sharply raise the risk of more serious flooding into early January, especially from the coast to the mountains."
+      "text": "Warming continues through Sunday, when highs reach about 4–8 degrees above average: mostly 70s for the coast and valleys (warmest in the inland San Diego County valleys and inland Orange County), 40s to lower 60s in the mountains, upper 50s in the high desert and lower 70s in the lower deserts. Monday turns slightly cooler with increasing clouds, and a wetter pattern is likely to begin Monday night or Tuesday and continue into January. Any flooding through next Wednesday would most likely be limited to poor-drainage areas, but stronger storms with heavy rain and strong winds could arrive around New Year's Eve, sharply raising the risk of more serious flooding into early January, especially from the coast to the mountains."
     }
   ],
-  "coast": "King Tides (the year's highest tides) peak on Thursday, December 24: morning high tides Wednesday through Friday will likely top 8 feet and may break the all-time tide records (set just this November and October) on Thursday, possibly as early as today, before easing to about 7.5 feet by Saturday. Even with lower surf, these near-record tides will bring moderate to locally major coastal flooding with each morning high tide through Friday, and a Coastal Flood Warning covers the Orange and San Diego County coasts until 3 PM Friday. Surf stays much lower today and Thursday; a small swell on Friday brings surf up to 3–6 feet at west-facing beaches. Offshore, north winds are weakening and a Small Craft Advisory for rough seas ends at 4 AM today.",
+  "coast": "King Tides (the year's highest tides) peak on Thursday, December 24: morning high tides Wednesday through Friday will likely top 8 feet and will likely break the all-time tide records (set just this November, and before that in October) on Thursday, before easing to about 7.6 feet by Saturday. Even with low surf, these tides will bring moderate to locally major coastal flooding with each morning high tide through Friday, and a Coastal Flood Warning covers the Orange and San Diego County coasts until 3 PM Friday. A small swell arrives Friday, bringing surf up to 3–6 feet at west-facing beaches through the weekend. Offshore, seas have dropped below 10 feet and the Small Craft Advisory ended early; no hazardous marine conditions are expected through Sunday.",
   "watch_for": [
-    "Record-challenging morning high tides and coastal flooding today through Friday",
+    "Record-challenging morning high tides and coastal flooding today through Christmas Day",
     "Frost in sheltered valleys and deserts on the cold mornings through Friday",
     "Wetter pattern starting Monday night or Tuesday, with possibly stronger storms, heavy rain and flooding risk around New Year's Eve"
   ],
-  "confidence": "Forecasters are confident in the dry, slowly warming stretch through the weekend; a wetter pattern next week is likely, but the timing and strength of the bigger storms around New Year's Eve are still uncertain."
+  "confidence": "The dry, slowly warming stretch through the weekend is a confident forecast; a wetter pattern starting Monday night or Tuesday is called likely, while the stronger storms around New Year's Eve are still only a possibility."
 }
