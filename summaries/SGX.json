@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "0dcb3853-0d58-4159-a03b-3bffdca3d7d3",
-  "afd_issued": "2026-12-22T23:56:00Z",
-  "generated": "2026-12-23T05:26:36Z",
-  "headline": "Frosty nights continue through Friday, with a 20–50% chance of lows below 36 degrees on the North County coast tonight, while near-record King Tides bring moderate to locally major coastal flooding each morning Wednesday through Friday.",
+  "afd_id": "5efaa4ca-f5bc-4374-a724-39059a1bde6f",
+  "afd_issued": "2026-12-23T08:59:00Z",
+  "generated": "2026-12-23T11:26:04Z",
+  "headline": "Near-record King Tides bring moderate to locally major coastal flooding with each morning high tide through Friday, while the cold snap slowly eases into a warm weekend before a wetter pattern starts Monday night or Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "North to northeast winds gusting 20–30 mph over the coastal foothills, the eastern Inland Empire and the deserts ease briefly this evening, then turn east to northeast tonight and strengthen, gusting 20–35 mph from the coastal foothills into the inland valleys. Tonight is colder than last night: wind-sheltered spots in the valleys and lower deserts drop to the mid 20s to lower 30s with areas of frost, and there is a 20–50% chance of lows below 36 degrees in parts of coastal San Diego County, highest along the North County coast. A Cold Weather Advisory runs from 11 PM tonight to 9 AM Wednesday for the San Diego County valleys, the Inland Empire, the San Bernardino and Riverside County valleys, the Coachella Valley and the San Diego County deserts, and an Extreme Cold Warning covers Apple and Lucerne Valleys, where the high desert falls to the upper teens to mid 20s."
+      "text": "Santa Ana winds (dry northeast winds blowing from the land toward the coast) gust 35–45 mph this morning along and below the coastal slopes of the mountains, then die down this afternoon. This morning is the coldest of the week for many places, with the colder wind-sheltered valleys in the 20s and lower 30s and areas of frost; a Cold Weather Advisory runs until 9 AM for the San Diego County valleys, the Inland Empire, the San Bernardino and Riverside County valleys, the Coachella Valley and the San Diego County deserts, and an Extreme Cold Warning covers Apple and Lucerne Valleys until 9 AM. Afternoon highs begin to warm today along the coast, valleys and mountains, while the lower deserts run about 5 degrees cooler than Tuesday. Skies stay clear and dry."
     },
     {
       "title": "Short Term",
-      "text": "Offshore winds (blowing from the land toward the ocean) peak early Wednesday, with local northeast gusts of 35–45 mph below passes and canyons and along the mountain foothills, before weakening late Wednesday morning. Wednesday night brings little change or slight warming, so frost is again possible in sheltered valleys and deserts; protect outdoor pets and sensitive plants. On Thursday (Christmas Eve) the winds turn weakly onshore, with light offshore breezes overnight and in the early mornings and westerly sea breezes in the afternoons, and cold nights and mornings continue through Friday (Christmas)."
+      "text": "Thursday (Christmas Eve) and Friday (Christmas) stay dry, with cold nights and mornings and areas of frost in parts of the valleys and deserts. Nights slowly get less cold, and daytime highs keep warming a little each day."
     },
     {
       "title": "Long Term",
-      "text": "Temperatures warm gradually through the weekend, with nights turning milder, and Sunday highs reach about 5 degrees above average. The pattern turns stormier next week and is expected to stay that way into January, with the next chance of rain and stronger winds arriving late Monday into Tuesday (December 28–29). Forecasters say more details will come in the next few days."
+      "text": "Warming continues through Sunday, when highs reach about 4–8 degrees above average: mostly 70s for the coast and valleys (warmest in the inland San Diego County valleys and inland Orange County), 40s to lower 60s in the mountains, upper 50s in the high desert and lower 70s in the lower deserts. Monday turns slightly cooler with increasing clouds, and a wetter pattern is likely to begin Monday night or Tuesday and continue into January. Any flooding through next Wednesday would most likely be limited to poor-drainage areas, but stronger storms with heavy rain and strong winds could arrive around New Year's Eve, which could sharply raise the risk of more serious flooding into early January, especially from the coast to the mountains."
     }
   ],
-  "coast": "King Tides (the year's highest tides) peak on Thursday, December 24: morning high tides Wednesday through Friday will likely top 8 feet and could break the all-time tide records (set just this November and October) on Thursday, possibly as early as Wednesday, before easing to about 7.5 feet by Saturday. Even with the surf dropping, these near-record tides will bring moderate to locally major coastal flooding with each morning high tide through Friday, and a Coastal Flood Warning covers the Orange and San Diego County coasts until 3 PM Friday. Surf keeps easing this evening and stays much lower Wednesday and Thursday; a small swell on Friday brings 3–6 foot surf to west-facing beaches. Offshore, north winds are weakening, but rough seas keep a Small Craft Advisory in place until 4 AM Wednesday.",
+  "coast": "King Tides (the year's highest tides) peak on Thursday, December 24: morning high tides Wednesday through Friday will likely top 8 feet and may break the all-time tide records (set just this November and October) on Thursday, possibly as early as today, before easing to about 7.5 feet by Saturday. Even with lower surf, these near-record tides will bring moderate to locally major coastal flooding with each morning high tide through Friday, and a Coastal Flood Warning covers the Orange and San Diego County coasts until 3 PM Friday. Surf stays much lower today and Thursday; a small swell on Friday brings surf up to 3–6 feet at west-facing beaches. Offshore, north winds are weakening and a Small Craft Advisory for rough seas ends at 4 AM today.",
   "watch_for": [
-    "Near-freezing lows possible on the North County coast tonight, with frost in sheltered valleys and deserts through Friday",
-    "Record-challenging morning high tides and coastal flooding Wednesday through Friday",
-    "Next week's first storm, with rain and wind late Monday into Tuesday"
+    "Record-challenging morning high tides and coastal flooding today through Friday",
+    "Frost in sheltered valleys and deserts on the cold mornings through Friday",
+    "Wetter pattern starting Monday night or Tuesday, with possibly stronger storms, heavy rain and flooding risk around New Year's Eve"
   ],
-  "confidence": "Forecasters are confident in the cold, dry stretch through Friday and the weekend warming; next week's turn to stormier weather is expected, but its details are still being worked out."
+  "confidence": "Forecasters are confident in the dry, slowly warming stretch through the weekend; a wetter pattern next week is likely, but the timing and strength of the bigger storms around New Year's Eve are still uncertain."
 }

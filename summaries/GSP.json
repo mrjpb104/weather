@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "f57a2569-fd49-4e35-9106-a8d84fb7e250",
-  "afd_issued": "2026-12-23T00:12:00Z",
-  "generated": "2026-12-23T05:26:36Z",
-  "headline": "Heavy rain arrives overnight and falls in two rounds through early Thursday (Christmas Eve), bringing a growing flash-flood threat and a small chance of damaging storms around Charlotte Wednesday night, before much colder, dry weather on Christmas Day.",
+  "afd_id": "2c23200e-3c75-4c04-bf87-dec855bcfb94",
+  "afd_issued": "2026-12-23T06:56:00Z",
+  "generated": "2026-12-23T11:26:04Z",
+  "headline": "Heavy rain of 2–3 inches (4 or more along the Blue Ridge Escarpment) today and tonight brings a flash-flood threat and hazardous holiday travel, with a small chance of damaging storms around Charlotte tonight before colder, dry air arrives for Christmas.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Light showers spread from south to north across the region, including Charlotte, through the mid to late evening, with clouds lowering quickly once rain begins. Rain becomes steady overnight and likely to near-certain in most places by daybreak Wednesday, getting heavier toward dawn with patchy fog and possibly a few embedded thunderstorms, while east-northeast winds pick up before dawn. A Wind Advisory covers elevations above 3,500 feet in the North Carolina mountains through 1 PM Wednesday, with ridgetop gusts up to 50 mph."
+      "text": "Rain spreads north across the region this morning, with the heaviest rain this afternoon and evening, a short break, then a second heavy round overnight as the cold front approaches; widespread totals of 2–3 inches are expected, especially east of the mountains including the Charlotte area, though recent model runs have trended slightly lower. Southeast winds pushing moist air up the Blue Ridge Escarpment could produce 4 inches or more there, and a Flood Watch runs through Thursday afternoon for parts of northeast Georgia, the Upstate and much of the North Carolina mountains and foothills, so expect flooded roads during holiday travel and keep a way to receive warnings overnight. A few thunderstorms are possible, and there is a small, narrow chance this evening and overnight for a strong to severe storm with damaging gusts (or a brief, weak tornado) in northeast Georgia, the Upstate and the Charlotte metro, though confidence in that threat keeps dropping. East-southeast winds increase through the day, with gusts of roughly 20–30 mph across the North Carolina Piedmont from late morning, and a Wind Advisory covers parts of western North Carolina until 1 PM."
     },
     {
       "title": "Short Term",
-      "text": "The first round of heavy rain Wednesday morning into early afternoon may stream repeatedly over areas along and east of the Blue Ridge Escarpment that are still wet from last week and could cause flash flooding on its own; after a lull in the late afternoon and early evening, a second, more dangerous round crosses mainly before dawn Thursday ahead of the cold front. A Flood Watch runs from early Wednesday through Thursday afternoon for northeast Georgia, the Upstate along and north of I-85, and most of the North Carolina mountains and foothills, forecasters note urban flooding could be an issue in the Charlotte metro, and holiday travel Wednesday into Thursday morning may be hazardous on flooded roads. Wednesday night into early Thursday there is a small risk of severe storms, mainly along and south of I-85 (northeast Georgia, the Upstate and the Charlotte area), with damaging wind gusts the main threat and an isolated tornado possible. The front clears by mid to late morning Thursday, after which temperatures fall all afternoon (mountains drop into the 30s), and lingering showers over the mountains may change to light snow, with up to an inch mainly in the northern mountains before ending around midnight; outside the mountains any wintry flakes would not accumulate."
+      "text": "On Thursday (Christmas Eve), a last burst of rain adds a few tenths of an inch, mainly in the far eastern areas and along and south of I-85, before the cold front passes, followed by strong gusty winds and much colder air. Lingering moisture over the mountains could turn to snow Thursday afternoon and evening, with a 20–30% chance of more than half an inch along the North Carolina–Tennessee border; east of the mountains, including Charlotte, accumulation chances are dropping, though a brief flurry is possible as the front passes. Christmas Day (Friday) is cold, mostly clear and dry."
     },
     {
       "title": "Long Term",
-      "text": "Christmas Day is cold, mostly clear and dry, with highs 5–10 degrees below normal. Temperatures return to normal by Saturday. The next system may arrive Sunday into Sunday night, possibly with strong winds in the high mountains and light snow that could accumulate near the Tennessee border, followed by dry weather early next week."
+      "text": "Strong high pressure keeps Saturday dry and quiet, with temperatures closer to normal through the weekend. A low-pressure system skirts by to the north on Sunday, bringing a low, brief chance of light snow in the mountains and only a slight chance of light rain east of the mountains, plus some gusty winds in the mountains. Quiet weather then continues into next week."
     }
   ],
   "watch_for": [
-    "Flash flooding Wednesday and Wednesday night, with tweaks to the Flood Watch possible",
-    "Isolated damaging storms or a brief tornado Wednesday night, mainly along and south of I-85",
-    "Travel on flooded roads Wednesday into Thursday morning"
+    "Flash flooding and flooded roads today into Thursday morning, especially in northeast Georgia, the northern Upstate and the North Carolina mountains and foothills",
+    "Small chance of damaging wind gusts or a brief tornado around the Upstate and Charlotte tonight",
+    "Light mountain snow Thursday afternoon and evening, and whether any flurries reach east of the mountains"
   ],
-  "confidence": "Confidence in excessive rainfall and flash flooding is slowly increasing, though the heaviest storms could track farther south and the last event produced more rain than expected; the severe-storm risk is limited by weak instability, and the weather after Christmas Eve looks fairly quiet."
+  "confidence": "Forecasters have medium to high confidence in widespread heavy rain today and tonight, low confidence in severe storms, split computer models on Christmas Eve mountain snow, and low confidence in Sunday's light snow or rain chances."
 }
