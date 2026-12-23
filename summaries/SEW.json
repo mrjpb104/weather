@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "20b851ce-9d5e-466b-bf35-a152f9ca6dac",
-  "afd_issued": "2026-12-22T19:22:00Z",
-  "generated": "2026-12-22T23:26:48Z",
-  "headline": "A wet, windy cold front on Thursday (Christmas Eve) brings lowland rain, 12–18 inches of new snow over the Cascade passes and possible moderate to major coastal flooding, with more storms Christmas Day and Saturday.",
+  "afd_id": "ad05725d-12ab-444c-8143-3943a605cf22",
+  "afd_issued": "2026-12-23T00:24:00Z",
+  "generated": "2026-12-23T05:26:36Z",
+  "headline": "A strong storm Wednesday night into Thursday (Christmas Eve) brings lowland rain, 40–50 mph gusts north of Everett and on the coast, 12–16 inches of mountain snow and moderate to major coastal flooding, with more storms through the weekend and next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Tuesday brings a mix of low clouds and fog around Puget Sound and the lowlands into the afternoon, with some spots seeing sun before high clouds move in ahead of the next system. Highs are cool, in the mid 30s to lower 40s. High clouds tonight keep lows warmer than this morning, but many places still dip to near freezing."
+      "text": "Tuesday evening stays mostly dry across the interior, including the Strait and Puget Sound shores, with a few scattered showers on the coast as high clouds stream in ahead of Wednesday's storm. Those clouds keep tonight a bit warmer than last night, but most areas still dip into the low to mid 30s, so wet spots on roads may refreeze into icy patches for the Wednesday morning commute. Low clouds and fog are likely across the interior lowlands overnight."
     },
     {
       "title": "Short Term",
-      "text": "A warm front brushes the area Wednesday with rain on the coast and a chance of rain inland in the afternoon; highs are in the lower 40s, and southeast winds gust 25–35 mph along the coast and across the north interior in the afternoon. Rain spreads over the whole area Wednesday night and is everywhere by about 4 AM Thursday, with southeast winds gusting 40–50 mph likely over the Northwest Interior (Wind Advisories are likely to be issued), breezy east winds in the Cascade foothills, and lows near 40. The cold front crosses Thursday with a wet, windy morning and highs in the mid 40s to lower 50s, while snow levels stay below the passes and the Cascades pick up 12–18 inches of new snow from late Wednesday night through Thursday afternoon, making pass travel tough; Winter Storm Watches cover the Olympics (Wednesday morning–Friday morning) and the Cascades (Wednesday afternoon–Friday afternoon). Heavy rain on the south side of the Olympics will push the already high Skokomish River above flood stage Thursday, and the landslide risk is being watched on soaked soils."
+      "text": "Rain reaches the coast Wednesday afternoon and spreads across the interior, including the north Olympic Peninsula and Puget Sound, by Wednesday evening, totaling 0.5–1.5 inches in the interior and 2–3 inches on the coast through Friday morning. Southeast winds pick up Wednesday afternoon and peak Wednesday night, gusting 40–50 mph on the coast and north of Everett and 25–35 mph elsewhere in the interior lowlands, then ease Thursday morning. In the mountains, snow starts in the Olympics late Wednesday morning and the Cascades late Wednesday afternoon, heaviest Wednesday night into Thursday morning (bad timing for holiday pass travel), with 12–16 inches possible into Friday under Winter Storm Watches; snow levels climb to 5,000–6,000 feet in the Olympics, but cold east winds keep snow below pass level in the Cascades. A weaker system keeps lowland rain and mountain snow showers going on Friday (Christmas) before they taper Friday night, and the Skokomish River in Mason County is expected to rise above flood stage Thursday morning (Flood Watch)."
     },
     {
       "title": "Long Term",
-      "text": "Showers follow Thursday night, and a weaker system brings more rain on Christmas Day (Friday) before moving east Friday night. Another front arrives Saturday and Saturday night, and the pressure difference across the Cascades could produce strong east winds in the foothills. High pressure may try to build Sunday, but a slight chance of showers remains. Highs stay in the mid to upper 40s with lows in the upper 30s to mid 40s through Monday."
+      "text": "Another system arrives Saturday, with strong east winds possible through the Cascade gaps and along the foothills Saturday morning, and its front crosses Saturday night into early Sunday. A brief break follows later Sunday before another system moves in Monday night into Tuesday. The Skokomish River stays near flood stage through the weekend, and forecasters are watching the landslide risk as more rain falls on saturated soils."
     }
   ],
-  "coast": "This week's king tides bring possible minor coastal flooding today and again Wednesday; a Coastal Flood Advisory covers the eastern Strait of Juan de Fuca shoreline (including the Sequim–Port Angeles area) until 2 PM today and the Grays Harbor County coast until 1 PM. On Thursday, lower air pressure plus strong winds could bring moderate to major coastal flooding along the outer coast and minor flooding along the inland waters, and minor coastal flooding stays possible into early next week. A High Surf Advisory covers the Grays Harbor and northern Washington coasts from 4 PM Wednesday to 1 PM Thursday. Winds rise to gale force ahead of Thursday's front over the coastal waters, the entrances to the Strait and nearby waters (Gale Watch Wednesday, including the east entrance of the Strait), with coastal seas jumping to 17–22 feet Wednesday night into early Thursday and staying above 10 feet afterward; the Christmas Day system likely keeps advisories going, and the weekend system's strength and track are still uncertain.",
+  "coast": "Coastal Flood Advisories cover the eastern Strait of Juan de Fuca shoreline (including the Sequim–Port Angeles area) from 9 AM to 3 PM Wednesday and the northern Washington coast from 8 AM to 2 PM Wednesday, with a Coastal Flood Warning for the Grays Harbor County coast over the same hours. Lower air pressure and gusty winds could worsen flooding Wednesday into Thursday, bringing moderate to major coastal flooding on the outer coast and minor flooding spreading to the inland shorelines by Thursday, with significant beach erosion possible in spots; coastal flooding continues through the weekend into early next week. Large waves build on the Pacific coast Wednesday night into Thursday (High Surf Advisory 4 PM Wednesday to 1 PM Thursday for the Grays Harbor and northern coasts) and can run far up beaches, so keep a safe distance from the water. On the water, Gale Warnings cover the coastal waters, the U.S. side of the Strait, Admiralty Inlet and the northern inland waters including the San Juans on Wednesday into early Thursday, a Small Craft Advisory covers Puget Sound and Hood Canal from noon Wednesday to 4 AM Thursday, and coastal seas jump to 18–24 feet Wednesday night before staying in double digits; the Christmas Day system likely keeps advisories going, and the weekend system's strength and track are uncertain.",
   "watch_for": [
-    "Wind Advisories for the Northwest Interior Wednesday night and Thursday",
-    "Moderate to major coastal flooding Thursday, with minor flooding along the Strait and Puget Sound",
-    "Strong east winds in the Cascade foothills Saturday"
+    "Icy spots on roads for the Wednesday morning commute",
+    "Heavy Cascade pass snow Wednesday night into Thursday morning for holiday travel",
+    "Coastal flooding along the Strait and outer coast Wednesday and Thursday"
   ],
-  "confidence": "Forecasters are fairly confident in Thursday's front and its rain, mountain snow and wind, less so in the details of the Christmas Day system, and confidence in the strength and path of the weekend system is low."
+  "confidence": "Forecasters are confident in Wednesday night and Thursday's rain, wind, mountain snow and coastal flooding; more storms are expected over the weekend, but confidence in their strength and exact track is low."
 }

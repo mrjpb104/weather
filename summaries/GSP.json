@@ -1,18 +1,18 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "7f85c1a1-1c28-4610-942a-fb2fe0640d4f",
-  "afd_issued": "2026-12-22T20:15:00Z",
-  "generated": "2026-12-22T23:26:48Z",
-  "headline": "Heavy rain arrives late tonight and falls in two rounds through early Thursday (Christmas Eve), bringing a growing flash-flood threat and a small chance of damaging storms around Charlotte Wednesday night, before much colder, dry weather on Christmas Day.",
+  "afd_id": "f57a2569-fd49-4e35-9106-a8d84fb7e250",
+  "afd_issued": "2026-12-23T00:12:00Z",
+  "generated": "2026-12-23T05:26:36Z",
+  "headline": "Heavy rain arrives overnight and falls in two rounds through early Thursday (Christmas Eve), bringing a growing flash-flood threat and a small chance of damaging storms around Charlotte Wednesday night, before much colder, dry weather on Christmas Day.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Tuesday evening starts dry, then moisture surges in from the south and the first showers reach Charlotte between about 9 PM and 1 AM. Rain becomes likely to near-certain across most of the region by daybreak Wednesday. A Wind Advisory covers elevations above 3,500 feet in the North Carolina mountains from 7 PM tonight to 1 PM Wednesday, with ridgetop gusts up to 50 mph."
+      "text": "Light showers spread from south to north across the region, including Charlotte, through the mid to late evening, with clouds lowering quickly once rain begins. Rain becomes steady overnight and likely to near-certain in most places by daybreak Wednesday, getting heavier toward dawn with patchy fog and possibly a few embedded thunderstorms, while east-northeast winds pick up before dawn. A Wind Advisory covers elevations above 3,500 feet in the North Carolina mountains through 1 PM Wednesday, with ridgetop gusts up to 50 mph."
     },
     {
       "title": "Short Term",
-      "text": "The first round of heavy rain Wednesday morning into early afternoon may stream repeatedly over the areas along and east of the Blue Ridge Escarpment, which are still wet from last week, and could cause flash flooding on its own; after a lull in the late afternoon and early evening, a second, more dangerous round crosses mainly before dawn Thursday ahead of the cold front. A Flood Watch runs from early Wednesday through Thursday afternoon for northeast Georgia, the Upstate along and north of I-85, and most of the North Carolina mountains and foothills, and forecasters note urban flooding could also be an issue in the Charlotte metro; holiday travel Wednesday into Thursday morning may be hazardous with flooded roads. Wednesday night into early Thursday there is a small risk of severe storms, mainly along and south of I-85 (including northeast Georgia, the Upstate and the Charlotte area), with damaging wind gusts the main threat and an isolated tornado possible. The front clears by mid to late morning Thursday, after which temperatures fall all afternoon (mountains drop into the 30s), and lingering showers over the mountains may change to light snow, with up to an inch mainly in the northern mountains before ending around midnight; outside the mountains any wintry flakes would not accumulate."
+      "text": "The first round of heavy rain Wednesday morning into early afternoon may stream repeatedly over areas along and east of the Blue Ridge Escarpment that are still wet from last week and could cause flash flooding on its own; after a lull in the late afternoon and early evening, a second, more dangerous round crosses mainly before dawn Thursday ahead of the cold front. A Flood Watch runs from early Wednesday through Thursday afternoon for northeast Georgia, the Upstate along and north of I-85, and most of the North Carolina mountains and foothills, forecasters note urban flooding could be an issue in the Charlotte metro, and holiday travel Wednesday into Thursday morning may be hazardous on flooded roads. Wednesday night into early Thursday there is a small risk of severe storms, mainly along and south of I-85 (northeast Georgia, the Upstate and the Charlotte area), with damaging wind gusts the main threat and an isolated tornado possible. The front clears by mid to late morning Thursday, after which temperatures fall all afternoon (mountains drop into the 30s), and lingering showers over the mountains may change to light snow, with up to an inch mainly in the northern mountains before ending around midnight; outside the mountains any wintry flakes would not accumulate."
     },
     {
       "title": "Long Term",
@@ -24,5 +24,5 @@
     "Isolated damaging storms or a brief tornado Wednesday night, mainly along and south of I-85",
     "Travel on flooded roads Wednesday into Thursday morning"
   ],
-  "confidence": "Confidence in excessive rainfall is slowly increasing, though forecasters note the heaviest storms could track farther south, the last event produced more rain than expected, and the severe-storm risk depends on how much instability develops; the weather after Christmas Eve looks fairly quiet."
+  "confidence": "Confidence in excessive rainfall and flash flooding is slowly increasing, though the heaviest storms could track farther south and the last event produced more rain than expected; the severe-storm risk is limited by weak instability, and the weather after Christmas Eve looks fairly quiet."
 }
