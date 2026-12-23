@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "fab2f02f-1c2f-4f5a-b095-19703734d57b",
-  "afd_issued": "2026-12-23T11:13:00Z",
-  "generated": "2026-12-23T20:27:04Z",
-  "headline": "Heavy rain of 2–3 inches through tonight brings flooding concerns and a small chance of damaging storms around Charlotte, followed by colder, gusty air and possible mountain snow on Christmas Eve, then a mostly dry, cold Christmas and weekend.",
+  "afd_id": "b6d35b35-790c-4796-a50d-9073e6c853e7",
+  "afd_issued": "2026-12-23T19:33:00Z",
+  "generated": "2026-12-23T23:26:28Z",
+  "headline": "Heavy rain, a flash flooding threat in the mountains and foothills, and a small chance of damaging storm winds near Charlotte continue tonight before a cold front brings a chilly, dry Christmas.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Widespread heavy rain of 2–3 inches is expected through tonight, especially east of the mountains, with the heaviest rain this afternoon into evening, a short break, and then a second, possibly heavy round overnight as the cold front approaches. The main flash flooding threat is in northeast Georgia, the northern Upstate and the North Carolina mountains and foothills, where a Flood Watch runs through Thursday afternoon and the Blue Ridge Escarpment could see 4 inches or more; flooded roads could make holiday travel hazardous. There is a narrow chance of severe storms this evening and possibly overnight across northeast Georgia, the Upstate and the Charlotte metro, mainly damaging wind gusts with a brief, weak tornado not ruled out (a level 1 of 5 risk, with confidence decreasing). Gusty east-southeast winds develop today, with gusts of 25–30 knots (roughly 30–35 mph) possible around Charlotte late this morning and this afternoon, and a Wind Advisory runs until 1 PM for parts of the North Carolina mountains."
+      "text": "Rain continues across the Charlotte area this afternoon, though expected totals have been lowered and a lull is likely before a second round of showers and possible thunderstorms moves through with the cold front overnight. There is a narrow chance of severe storms this evening and tonight from northeast Georgia and Upstate South Carolina into the Charlotte metro, mainly damaging wind gusts with a brief, isolated tornado not ruled out; that threat ends around daybreak east of I-77. The biggest flash flooding risk is in northeast Georgia, the northern Upstate and the North Carolina mountains and foothills, which are under a Flood Watch through Thursday afternoon, and holiday travelers today into Thursday morning should be ready for flooded roads."
     },
     {
       "title": "Short Term",
-      "text": "Conditions start improving around daybreak Thursday (Christmas Eve) as drier air arrives, though one last burst of rain could add a few tenths of an inch, mainly in the eastern areas and along and south of I-85, before the front passes. Behind it come strong, gusty winds and much colder air, and lingering moisture over the mountains could turn to snow Thursday afternoon and evening, with a 20–30% chance of more than half an inch along the North Carolina–Tennessee border. East of the mountains, including Charlotte, chances of any accumulation are dropping — perhaps a brief flurry as the front passes. Christmas Day and Saturday look cold, mostly clear and dry."
+      "text": "The cold front moves through early Thursday (Christmas Eve), so the day's highest temperature comes in the morning, temperatures fall through the afternoon, and the clouds break up by late morning. Another round of light rain is likely Thursday afternoon and evening, mainly across the western Piedmont and eastern Upstate, staying all rain outside the mountains; in the mountains there is a 30–40% chance it changes to light snow Thursday evening, with generally less than an inch along the Tennessee border and northern mountains, ending before daybreak Christmas. Christmas Day and Saturday are cold, mostly clear and dry, with Christmas about 5–10 degrees below normal."
     },
     {
       "title": "Long Term",
-      "text": "Strong high pressure keeps things quiet into Saturday, then a low-pressure system passes to the north on Sunday. That brings a brief, low-confidence chance of snow showers on the mountains' northwest-facing slopes, with little if any accumulation, and only a slight chance of light rain east of the mountains, along with gusty mountain winds. After that, the weather stays quiet into next week with temperatures closer to normal."
+      "text": "A weaker, fast-moving system brings another round of rain early Sunday east of the mountains, including the Charlotte area. Elevations above 3,500 feet should see mostly light snow, but more than an inch is very unlikely and would be limited to the Smokies and northern mountains. The rest of next week looks quiet with near-normal temperatures, aside from a slight chance of light precipitation along the Tennessee border Tuesday."
     }
   ],
   "watch_for": [
-    "Flash flooding and flooded roads through tonight, especially in the mountains, foothills and northern Upstate",
-    "A small chance of damaging wind gusts or a brief tornado around Charlotte this evening",
-    "Possible light snow in the mountains — and a slim chance of flurries elsewhere — on Christmas Eve"
+    "Flash flooding tonight in the mountains, foothills, northern Upstate and northeast Georgia",
+    "A small chance of damaging wind gusts or a brief tornado near Charlotte tonight",
+    "Light mountain snow Thursday evening and again Sunday"
   ],
-  "confidence": "Forecasters have medium to high confidence in widespread heavy rain, decreasing confidence in severe storms, and low confidence in Christmas Eve snow east of the mountains and Sunday's mountain snow chance."
+  "confidence": "Forecasters are fairly confident in tonight's front and the cold, dry Christmas, though the flooding and severe storm threats are trending lower and remain uncertain; Sunday's system looks weak and confidence is reasonable that next week stays mostly quiet."
 }

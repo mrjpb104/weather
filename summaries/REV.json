@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "d46a5bf5-11e8-42c0-8e92-3943151f4b93",
-  "afd_issued": "2026-12-23T10:53:00Z",
-  "generated": "2026-12-23T20:27:04Z",
-  "headline": "A Christmas Eve night storm brings snow to the Sierra — about 3–6 inches on the crests near Mammoth and 1–4 inches along US-395 — with crest gusts of 70–100 mph, followed by more storms that could affect travel through New Year's Eve.",
+  "afd_id": "340e0129-13f6-4bc6-ad62-e413b88b4f35",
+  "afd_issued": "2026-12-23T21:48:00Z",
+  "generated": "2026-12-23T23:26:28Z",
+  "headline": "A very active stormy pattern begins: a quick storm brings Sierra snow and strong winds Christmas Eve night into Christmas morning, a wetter one follows Saturday, and a possibly prolonged major storm could hit from Tuesday night through New Year's weekend.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "After a very cold start, today feels like winter, with highs mostly in the 30s and in the 20s at the higher elevations of the eastern Sierra. Mid- and high-level clouds increase this afternoon ahead of the next storm. Otherwise it's dry and a good day to travel or get out and enjoy the recent snow."
+      "text": "After a cold, calm start, this afternoon and tonight stay dry with increasing high and mid-level clouds and light winds. Today through Thursday afternoon is the best window for Christmas travel over the Sierra. Winds a few thousand feet up begin strengthening late tonight ahead of the first storm."
     },
     {
       "title": "Short Term",
-      "text": "Thursday (Christmas Eve) stays mostly dry and slightly warmer, but southwest winds strengthen in the afternoon and evening, gusting 30–40 mph in western Nevada from 4 PM to 4 AM. Snow reaches northern Mono County around 10 PM to midnight and southern Mono County, including the Mammoth area, around 1–3 AM Friday, with the heaviest snow from midnight to 8 AM Christmas Day; Mono County has a 15–30% chance of snow falling an inch an hour, with 4–10 inches on the northern Mono crests, 3–6 inches on the southern Mono crests and 1–4 inches along US-395, and gusts of 45–55 mph along US-395 in Mono County and 70–100 mph on the crests. Farther north, snow arrives in Lassen and eastern Plumas Counties by 4–6 PM and the Tahoe Basin by 7–9 PM, with a 50–80% chance of inch-an-hour snowfall, 6–14 inches on crests above 7,000 feet, 4–8 inches at lake level (most on the west side) and Winter Storm Watches for the Tahoe area and northeastern California from Thursday afternoon or evening through Friday morning. In western Nevada, a quick 2–5 hour band of snow reaches the Reno area around 2–4 AM Christmas morning, with only a 10–15% chance of an inch on the valley floors, a 40–70% chance in the foothills above 5,000 feet, and locally 1–3 inches possible under the band."
+      "text": "Winds pick up Thursday (Christmas Eve), with gusts around 25 mph near Mammoth Thursday afternoon and choppy water on Lake Tahoe starting as soon as late Thursday morning; snow reaches the Tahoe area Thursday evening and the Mammoth area after midnight, with 2–6 inches near the Sierra crest in Mono County and up to 2 inches along US-395 from early Friday morning through midday. Around Tahoe and northeast California, a Winter Weather Advisory runs from 4 PM Thursday to 10 AM Friday, with 6–10 inches near the crest falling mostly between 10 PM and 7 AM; in Reno-Carson City a quick band of snow early Christmas morning (roughly 2–6 AM) should leave only a trace to half an inch on valley floors, wind gusts near 50 mph are expected on wind-prone parts of I-580/US-395 (a brief 60–70 mph burst Thursday night can't be ruled out), and Sierra ridgetops could gust 70–90 mph. After a short break Christmas afternoon and evening, a faster, wetter storm brings snow to the Sierra by early to mid Saturday morning, under a Winter Storm Watch from late Friday night through late Saturday night that includes Mono County: about 3–7 inches is expected in the eastern Sierra backcountry around Mammoth, 6–12 inches farther north toward Bridgeport and 10–16 inches near Tahoe, with snowfall rates up to 1–2 inches per hour. In western Nevada, snow levels rise Saturday, then drop to the valley floors by late afternoon for another short burst of accumulating snow, and winds could be even stronger than with the Christmas storm."
     },
     {
       "title": "Long Term",
-      "text": "Another storm moves in Saturday afternoon into early Sunday morning with another round of Sierra snow. A short break is expected late Sunday into Monday, though that could change with storm timing. By the end of the week, a stormy pattern sets up over the eastern Pacific and could cause travel problems heading into New Year's."
+      "text": "Sunday through Monday morning look mainly dry between storms, with highs near late-December normal in the low to mid 40s. Another storm arrives late Monday into Monday night. From Tuesday night through the New Year's holiday weekend, a possibly prolonged stretch of storms could bring multiple feet of snow and strong winds to the Sierra in the more aggressive scenarios, with short or no breaks; western Nevada could see heavy rain, some snow, strong gusty winds and possible flooding of rivers, small streams and recent burn scars. Snow levels could range anywhere from below 4,000 feet to above 7,000 feet, so details are far from settled, but forecasters say to be ready for major storm impacts as 2026 ends."
     }
   ],
   "watch_for": [
-    "Christmas Eve night snow and 70–100 mph crest winds — hazardous Sierra travel early Christmas Day",
-    "A possible quick burst of snow in Reno and western Nevada around 2–4 AM Christmas morning",
-    "More storms Saturday into Sunday and again toward New Year's Eve"
+    "Snow and strong winds on Sierra passes and US-395 Christmas Eve night into Christmas morning, and again Saturday",
+    "Damaging wind gusts on I-580/US-395 Thursday night and Saturday",
+    "A possible prolonged major storm from Tuesday night through New Year's weekend, with feet of Sierra snow and flooding risk in western Nevada"
   ],
-  "confidence": "Forecasters say the Christmas Eve storm is on track, though a weak disturbance in the flow could boost snowfall rates and needs more review; the break late Sunday into Monday and the storms toward New Year's are less certain."
+  "confidence": "Forecasters are fairly confident in the two quick holiday storms, though the timing of both has shifted faster and could shift again; confidence is low on the details (snow levels, timing, breaks between storms) of the potentially major storm period around New Year's."
 }
