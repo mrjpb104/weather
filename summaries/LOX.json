@@ -1,29 +1,29 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "1e0d4245-9059-4720-9cda-150d3cf1ac98",
-  "afd_issued": "2026-12-24T05:35:00Z",
-  "generated": "2026-12-24T11:26:37Z",
-  "headline": "Dry, slowly warming weather with cold mornings lasts through Monday around Los Angeles while King Tides cause coastal flooding each morning, before a wetter pattern starts Tuesday that could total 3–6 inches of rain from December 29 to January 4.",
+  "afd_id": "aa98baea-6e8f-4ea8-8439-0d6e4bd6eee7",
+  "afd_issued": "2026-12-24T10:31:00Z",
+  "generated": "2026-12-24T17:26:38Z",
+  "headline": "Dry and mild for Christmas around Los Angeles with Sunday the warmest day (upper 60s to mid 70s), then the storm door swings open next week with 3 to 6 inches of rain possible Tuesday through Saturday, heaviest around Wednesday and Thursday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Thursday (Christmas Eve) stays sunny and dry around Glendale and the Los Angeles basin, continuing a slow warming trend after Wednesday's highs in the 60s for the coast and valleys and 40s to 50s inland. Mornings stay cold under clear skies and light winds, with Freeze Warnings until 8 AM Thursday for the Antelope and Ojai valleys and the Calabasas/Agoura Hills area. Light rain reaches the Central Coast (San Luis Obispo and Santa Barbara counties) Thursday night."
+      "text": "Thursday (Christmas Eve) starts cold under clear skies, with Freeze Warnings until 8 AM for the Antelope and Ojai valleys and the Calabasas/Agoura Hills area. Skies start mostly sunny and turn increasingly cloudy through the day, with highs similar to Wednesday, in the mid 60s for the coast and valleys including the Glendale area. A weak disturbance brings a chance of rain to San Luis Obispo County overnight, and the clouds keep Thursday night warmer than recent nights."
     },
     {
       "title": "Short Term",
-      "text": "Two weakening cold fronts brush the area Friday (Christmas Day) and again later Saturday, with combined rain of a quarter inch or less focused on San Luis Obispo and Santa Barbara counties, and possibly over a quarter inch in the Santa Lucia Mountains. Los Angeles and Ventura counties get more clouds and maybe a few sprinkles, with little if any impact. Highs reach about normal by Friday and possibly a bit above normal Saturday and Sunday, especially south of Point Conception, while nights stay chilly."
+      "text": "On Friday (Christmas Day) rain falls mainly north of Point Conception, especially in the morning, with a 20–30% chance of light rain in southern Santa Barbara County; Los Angeles County stays dry. Amounts are mostly under a quarter inch (many places under a tenth), locally more north of Morro Bay, and highs rise into the mid to upper 60s for most coast and valley areas, with dry weather Christmas evening and night. Saturday is nearly a repeat: light rain of 0.10 to 0.25 inch over most of San Luis Obispo and Santa Barbara counties while Ventura and Los Angeles counties stay dry, with highs in the 60s, within a couple of degrees of normal."
     },
     {
       "title": "Long Term",
-      "text": "Sunday and Monday are quiet, sunny and mild. Rain returns Tuesday and the stormy pattern continues into 2027, though Tuesday's first system should not be very impactful and amounts should stay light until at least Wednesday or Thursday, with off-and-on rain but so far no clear periods of extremely heavy rain. Total rain from December 29 to January 4 is still forecast in the 3–6 inch range, but the exact timing, including whether it rains on New Year's Eve and New Year's morning, is still unclear."
+      "text": "Sunday is dry and pleasant and the warmest day of the next 10, with highs in the upper 60s to mid 70s for the coast and valleys south of Point Conception (mid to upper 60s on the Central Coast) and offshore winds near advisory strength in the morning. A major pattern change on Monday brings clouds, 2 to 4 degrees of cooling and a chance of afternoon rain on the Central Coast (about 20% in southern Santa Barbara County). A series of storms follows Monday night through Saturday; rain is possible any day or night mainly because the timing is uncertain, with dry breaks in between, and Wednesday and Thursday currently look wettest. Rain totals for Tuesday through Saturday are forecast at 3 to 6 inches, with snow only at or above about 8,000 feet, though timing, amounts and intensity could still change a lot."
     }
   ],
-  "coast": "King Tides (the year's highest tides) peak at 8.0–8.3 feet through Christmas Day, then lower starting Saturday; Coastal Flood Advisories cover all coastal areas until noon Saturday, focused on the very high tides each morning. A large swell reaches the Central Coast Thursday, with a High Surf Advisory there from 9 AM Thursday to 10 PM Saturday for 10–15 foot breaking waves; it will likely be extended into Sunday and beyond, possibly upgraded to a warning with surf up to 20 feet, and more surf alerts are likely later this week into the weekend for beaches south of Point Conception, with elevated to high surf continuing much of next week. Offshore and north of Point Sal, small-craft-advisory winds and/or seas come in periods from Thursday night or Friday through at least Monday night; south of Point Conception conditions stay below advisory levels except a 40–50% chance of advisory-level northeast gusts from south of Ventura to Santa Monica Sunday night into Monday morning.",
+  "coast": "Hazardous beach conditions and areas of coastal flooding are expected through next weekend. A Coastal Flood Advisory is in effect for coastal areas until noon Saturday, and a High Surf Advisory runs for some beaches from 9 AM Thursday to 10 PM Saturday. Offshore, Small Craft Advisories run from Thursday afternoon or evening (Friday morning for some inner waters) until 4 AM Saturday, with periods of small-craft-level winds or seas continuing through at least Monday night in the outer waters and the inner waters north of Point Sal. The inner waters south of Point Conception stay below advisory levels through Monday night, except for a 40–50% chance of strong northeast gusts from south of Ventura to Santa Monica Sunday night into Monday morning.",
   "watch_for": [
-    "Coastal flooding with the very high morning tides through Saturday",
-    "Building high surf on the Central Coast and later south of Point Conception",
-    "Timing of next week's rain, including New Year's Eve and New Year's Day"
+    "Timing and totals of next week's storms (3 to 6 inches possible Tuesday–Saturday, heaviest around Wednesday–Thursday)",
+    "Gusty offshore winds Sunday morning",
+    "Ongoing coastal flooding and high surf through the holiday weekend"
   ],
-  "confidence": "Forecasters are highly confident in the dry, slowly warming weather through Monday; confidence is low on the timing and heaviest periods of next week's rain, which is still a week or more away."
+  "confidence": "Forecasters are confident in the dry, mild weather through Sunday and in a wet pattern next week, but say the timing, amounts and strength of next week's storms are still quite uncertain."
 }

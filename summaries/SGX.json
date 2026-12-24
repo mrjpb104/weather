@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "7aa31725-192f-4fd9-ae28-d3c30be735ee",
-  "afd_issued": "2026-12-24T09:28:00Z",
-  "generated": "2026-12-24T11:26:37Z",
-  "headline": "King Tides keep bringing coastal flooding with each morning high tide through Christmas Day, then a warm, dry weekend (70s on Sunday) gives way to light showers Monday night into Tuesday and a series of stronger storms starting around New Year's.",
+  "afd_id": "a6da9559-09f8-435d-bfd8-52fda49b3c23",
+  "afd_issued": "2026-12-24T10:42:00Z",
+  "generated": "2026-12-24T17:26:38Z",
+  "headline": "King Tides flood low-lying coastal spots with each morning high tide through Christmas Day, then a warm, dry weekend (70s at the coast and valleys on Sunday) gives way to light showers late Monday into Tuesday and a series of stronger storms starting around New Year's.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Thursday (Christmas Eve) stays dry and turns a bit warmer than Wednesday: a few degrees warmer near the coast and as much as 8 to 12 degrees warmer in the mountains. Mornings and nights remain cold, with areas of frost in parts of the valleys and deserts through Friday morning, and a Cold Weather Advisory runs until 8 AM Thursday for Apple and Lucerne Valleys. Thursday night is another chilly one."
+      "text": "Thursday (Christmas Eve) is sunny and clear, a few degrees warmer near the coast than Wednesday and as much as 8 to 12 degrees warmer in the mountains. Mornings and nights stay cold, with areas of frost in parts of the valleys and deserts through Friday morning; a Cold Weather Advisory for Apple and Lucerne Valleys ends at 8 AM Thursday. Thursday night is another chilly, clear one."
     },
     {
       "title": "Short Term",
-      "text": "Friday (Christmas Day) cools slightly along the coast and in the valleys as a weak storm system moves inland through California, without bringing rain here. High pressure then strengthens for Saturday, warming the valleys, inland coastal areas and coastal mountain slopes by 4 to 8 degrees to about 5 degrees above average: upper 60s to mid 70s for the coast and valleys, mid 40s to mid 60s in the mountains, around 60 in the high desert and around 70 in the lower deserts. Nights slowly warm but stay below average in sheltered, low-lying spots."
+      "text": "Friday (Christmas Day) cools slightly along the coast and in the valleys as a weak storm system passes inland through California, with no rain mentioned for our area. High pressure then builds for Saturday, warming the valleys, inland coastal areas and coastal mountain slopes by 4 to 8 degrees to about 5 degrees above average: upper 60s to mid 70s at the coast and valleys, mid 40s to mid 60s in the mountains, around 60 in the high desert and around 70 in the lower deserts. Nights slowly warm but stay below average in sheltered, low-lying spots."
     },
     {
       "title": "Long Term",
-      "text": "Sunday is the warmest day, 5 to 10 degrees above average with mostly 70s for the coast and valleys, then Monday is a few degrees cooler as the sea breeze returns. A storm system moving across Southern California brings showers sometime late Monday into Tuesday, with mostly light amounts: only a 15–20% chance of half an inch or more from the coast to the mountains, and some more mostly light rain possible through Wednesday. The chance of an inch or more through Wednesday night ranges from about 40% near the Los Angeles County line to about 10% in southern San Diego County, so flooding should be limited to minor ponding in poor-drainage areas. Starting around December 31 or January 1, a series of stronger storms with heavy rain and strong winds could hit Southern California through the first week of January, with a rising risk of more significant flooding."
+      "text": "Sunday is the warmest day, 5 to 10 degrees above average with mostly 70s at the coast and valleys, then Monday is a few degrees cooler as the sea breeze returns. A storm system crossing Southern California brings showers sometime late Monday into Tuesday, mostly light: only a 15–20% chance of half an inch or more from the coast to the mountains, with more mostly light rain possible through Wednesday. The chance of an inch or more through Wednesday night ranges from about 40% near the Los Angeles County line to about 10% in southern San Diego County, so flooding should be limited to water pooling in poor-drainage areas. Starting around December 31 or January 1, a series of stronger storms with heavy rain and strong winds could hit Southern California through the first week of January, with a growing risk of more significant flooding."
     }
   ],
-  "coast": "King Tides (the year's highest tides) peak on Thursday, December 24, when high tides could reach or slightly top 8 feet, easing to about 7.5 feet by Saturday; the chance of breaking all-time tide records has dropped. Even with low surf, these tides will cause coastal flooding with each morning high tide through Friday wherever flood-prevention steps weren't taken, and a Coastal Flood Warning covers the Orange and San Diego County coasts until 3 PM Friday. A new west-northwest swell arrives Friday, raising surf to 3–6 feet with sets to 7 feet, highest on west-facing beaches, and it keeps building into Sunday with a rising chance of elevated to high surf; high tides above 6 feet on Saturday and Sunday plus the bigger surf keep a coastal flooding risk going through the weekend. Offshore, no hazardous boating conditions are expected through Sunday, then there is a 30–60% chance of wind gusts over about 24 mph Monday evening into Tuesday morning.",
+  "coast": "King Tides (the year's highest tides) peak with Thursday morning's high tide around 8:30 AM, which could reach or slightly top 8 feet, easing to about 7.2–7.4 feet by Saturday; the odds of breaking all-time tide records have dropped. Even with low surf, these tides will cause coastal flooding with each morning high tide through Friday wherever flood-prevention steps weren't taken, and a Coastal Flood Warning covers the Orange and San Diego County coasts until 3 PM Friday. A new west-northwest swell arrives late Friday into Saturday, raising surf to 3–6 feet with sets to 7 feet, highest on west-facing beaches, and a larger swell on Sunday raises the chance of elevated to high surf; high tides above 6 feet on Saturday and Sunday plus the bigger surf keep a coastal flooding risk going through the weekend. Offshore, no hazardous boating conditions are expected through Sunday, then there is a 40–70% chance of wind gusts over about 24 mph Monday evening into Tuesday morning.",
   "watch_for": [
-    "Coastal flooding with each morning high tide through Christmas Day, and again possible over the weekend as surf builds",
+    "Coastal flooding with each morning high tide through Christmas Day, and possibly again over the weekend as surf builds",
     "Showers late Monday into Tuesday, mostly light",
     "A series of stronger storms with heavy rain, strong winds and flooding risk starting around New Year's Eve or New Year's Day"
   ],
-  "confidence": "Forecasters are confident in the dry, warming stretch through Sunday and in mostly light rain early next week; the timing and strength of the stronger storms around New Year's are less certain."
+  "confidence": "Forecasters are confident in clear, dry, warming weather through Sunday and in mostly light rain early next week; the timing and strength of the stronger storms around New Year's are still uncertain."
 }
