@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "3ba125c6-b9bb-43a2-a605-5b163cbfa818",
-  "afd_issued": "2026-12-23T20:55:00Z",
-  "generated": "2026-12-23T23:26:28Z",
-  "headline": "King Tides keep bringing coastal flooding with each morning high tide through Christmas Day, while cold mornings give way to a warm, dry weekend in the 70s before Santa Ana winds Sunday night and a cooler, unsettled pattern next week.",
+  "afd_id": "3e2b17fa-50c5-473a-889a-25a22d660877",
+  "afd_issued": "2026-12-24T00:12:00Z",
+  "generated": "2026-12-24T08:26:51Z",
+  "headline": "King Tides peak on Christmas Eve and keep bringing coastal flooding with each morning high tide through Christmas Day, while cold mornings give way to a dry, warm weekend in the 70s before Santa Ana winds Sunday night and a wetter pattern starting next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Skies stay clear and dry this afternoon and tonight, and tonight will be another very cold night as the cold air lingers. By sunrise Thursday, lows should be in the upper 30s to low 40s for San Diego County west of the mountains, near 30 to around 40 in the Inland Empire, and in the low to mid 20s in the High Desert. Pockets of frost are likely in the Perris Valley, and a Cold Weather Advisory runs from midnight to 8 AM Thursday for Apple and Lucerne Valleys."
+      "text": "Thursday (Christmas Eve) starts very cold: pre-dawn lows in the upper 30s to low 40s for San Diego County west of the mountains, near 30 to around 40 in the Inland Empire, and the low to mid 20s in the High Desert, with pockets of frost likely in the Perris Valley and a Cold Weather Advisory until 8 AM for Apple and Lucerne Valleys. Thursday afternoon stays dry but cool, with highs about 3–6 degrees below normal as high clouds drift in from the north and limit the warming. Thursday night is another chilly night, and frost is possible again in the Perris Valley by Friday morning."
     },
     {
       "title": "Short Term",
-      "text": "Thursday (Christmas Eve) stays cool, with highs about 3–6 degrees below normal and high clouds drifting in from the north during the morning and afternoon. Friday (Christmas Day) turns sunnier and a few degrees warmer, though frost is possible again Friday morning in the Perris Valley; a weather system passing well to the north will bring gusty winds to the deserts and desert mountain slopes Friday afternoon but no rain. A stronger area of high pressure then takes over, and Saturday turns warmer than normal, with highs in the 70s for most population centers."
+      "text": "Friday (Christmas Day) turns sunnier and a few degrees warmer than Thursday; a weather system passing across Northern California brings gusty winds to the deserts and desert mountain slopes Friday afternoon, but it stays too far north to bring any rain. A stronger area of high pressure then builds in, and Saturday and Sunday turn warmer than normal, with highs in the 70s for most population centers. Dry weather continues into early next week."
     },
     {
       "title": "Long Term",
-      "text": "Sunday stays warm, with highs in the 70s for most cities. A fast-moving disturbance brings stronger Santa Ana winds (dry northeast winds blowing from inland toward the coast) Sunday night into Monday, strongest in the coastal mountain foothills, the mountain passes and the Inland Empire. A deep, cold storm from Alaska then brings colder air and some moisture around Tuesday, but recent forecasts show it fairly dry: rain should be light with little if any impact, and the higher northern mountains have about a 30% chance of a dusting to an inch of snow Tuesday. A stronger storm could arrive around New Year's Eve or New Year's Day with much colder air and rain, but it is unclear how far south it will reach."
+      "text": "A fast-moving disturbance pushes the warm weather out late Sunday and brings stronger Santa Ana winds (dry northeast winds blowing from inland toward the coast) Sunday night into Monday, strongest in the coastal mountain foothills, the mountain passes and the Inland Empire. A deep, cold storm reaching from Alaska to Baja then brings colder air and some moisture Monday night into Tuesday; it is trending drier, so rain should be light with little if any impact, and the higher northern mountains have about a 30% chance of a dusting to an inch of snow Tuesday. The wetter pattern is expected to continue into January, and a stronger, colder storm with heavier rain and stronger winds could arrive around New Year's Eve or New Year's Day, though how far south it reaches is still very uncertain."
     }
   ],
-  "coast": "King Tides (the year's highest tides) peak on Thursday, December 24, when morning high tides could reach or slightly top 8 feet before easing to about 7.5 feet by Saturday; the chance of breaking all-time tide records has dropped. Even with low surf through midweek, these tides will cause coastal flooding with each morning high tide through Friday wherever flood-prevention steps weren't taken, and a Coastal Flood Warning covers the Orange and San Diego County coasts until 3 PM Friday. A new west-northwest swell on Friday raises surf to 3–6 feet with sets to 7 feet, highest on west-facing beaches, and the swell keeps building into Sunday, raising the chance of elevated to high surf; high tides above 6 feet with bigger surf keep a coastal flooding risk going through the weekend. Offshore, no hazardous marine conditions are expected through Sunday, then there is a 50–60% chance of wind gusts over about 24 mph Monday and a 60% chance Tuesday.",
+  "coast": "King Tides (the year's highest tides) peak on Thursday, December 24, when high tides could reach or slightly top 8 feet before easing to about 7.5 feet by Saturday; the chance of breaking all-time tide records has dropped. Even with low surf, these tides will cause coastal flooding with each morning high tide through Friday wherever flood-prevention steps weren't taken, and a Coastal Flood Warning covers the Orange and San Diego County coasts until 3 PM Friday. A new west-northwest swell arrives Friday, raising surf to 3–6 feet with sets to 7 feet, highest on west-facing beaches, and it keeps building into Sunday with a rising chance of elevated to high surf; high tides above 6 feet plus the bigger surf keep a coastal flooding risk going through the weekend. Offshore, no hazardous boating conditions are expected through Sunday, then there is a 30–60% chance of wind gusts over about 24 mph Monday evening into Tuesday morning.",
   "watch_for": [
     "Coastal flooding with each morning high tide through Christmas Day, and again possible over the weekend as surf builds",
     "Strong Santa Ana winds Sunday night into Monday in the foothills, passes and Inland Empire",
     "A possible stronger, colder storm around New Year's Eve or New Year's Day"
   ],
-  "confidence": "Forecasters are confident in the dry, slowly warming stretch through the weekend and the Friday desert winds; next Tuesday's storm is trending drier, and confidence is low on whether a stronger storm around New Year's reaches Southern California."
+  "confidence": "Forecasters are confident in the dry, slowly warming stretch through the weekend and the Friday desert winds; next Tuesday's storm is trending drier, and confidence is low on how far south a stronger storm around New Year's will reach."
 }
