@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "dbe938cc-2bfc-4e58-b534-3daa5861bb26",
-  "afd_issued": "2026-12-24T01:38:00Z",
-  "generated": "2026-12-24T08:26:51Z",
-  "headline": "Heavy rain, flooding and a small chance of damaging thunderstorms continue overnight into Christmas Eve morning, followed by colder, dry weather for Christmas Day and Saturday and a chance of mountain snow on Sunday.",
+  "afd_id": "b0355bae-9b2f-4dae-81dc-c16f223f682e",
+  "afd_issued": "2026-12-24T06:12:00Z",
+  "generated": "2026-12-24T11:26:37Z",
+  "headline": "A cold front sweeps through Charlotte on Christmas Eve morning with a last round of rain (up to another quarter inch) later in the day, then Christmas Day and Saturday turn cold and dry before a quick system brings mountain snow chances Sunday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Another round of rain spreads northeast across the area Wednesday night ahead of a cold front, keeping the threat of rising streams and localized flash flooding going on already-saturated ground; a Flood Watch runs through Thursday afternoon for northeast Georgia, the northern Upstate and the North Carolina mountains and foothills, and a couple of flood advisories were issued earlier for metro Charlotte. A narrow chance of severe storms exists overnight for northeast Georgia, the Upstate and the Charlotte area, mainly damaging wind gusts or marginally severe hail, though a brief, isolated tornado can't be ruled out; this threat is most likely in the eastern half of the area and ends around daybreak Thursday east of I-77. The front passes Thursday (Christmas Eve) morning, so the day's high comes in the morning and temperatures fall during the afternoon, with another round of light rain Thursday afternoon and evening mainly in the western Piedmont and eastern Upstate. In the mountains, there is a 30–40% chance that lingering precipitation changes to light snow Thursday evening, with generally less than an inch along the Tennessee border and northern mountains before it ends late evening; no advisory is expected."
+      "text": "Light rain continues around Charlotte early Thursday (Christmas Eve) ahead of a cold front that pushes through between about 4 and 10 AM, bringing gusty southwest winds and quickly clearing skies; a Flood Watch for parts of the Carolinas runs until 1 PM, though heavier rain has stayed to the southeast and the flash flood threat is slowly dropping, with isolated flash flooding and rising streams still possible mainly east of I-85. One last round of rain is likely late afternoon into evening as a strong upper-level disturbance sweeps across, most likely in the North Carolina Piedmont, with up to another quarter inch along and east of I-77; a few snowflakes could mix in, but it should be mostly rain and end around midnight. Strong storms are unlikely but can't be fully ruled out. In the mountains, winds gust 35–45 mph behind the front (a Wind Advisory may be needed), and there's a 30–40% chance of light snow accumulation at the higher elevations along the NC/TN border Thursday afternoon and night, ending by daybreak Christmas Day."
     },
     {
       "title": "Short Term",
-      "text": "Friday (Christmas Day) and Saturday turn cold, mostly clear and dry, with Christmas Day temperatures about 5–10 degrees below normal. Holiday travelers should still be ready for flooded roads early Thursday before conditions improve."
+      "text": "Christmas Day (Friday) and Saturday are cold, mostly clear and dry, with highs on Christmas Day in the 40s outside the mountains and in the 20s and 30s in the mountains. Another dip in the jet stream arrives Saturday night, setting up the next system."
     },
     {
       "title": "Long Term",
-      "text": "A weaker storm system crosses the region Sunday and Sunday night, likely bringing some snow to the mountains: the North Carolina–Tennessee border has about a 20–30% chance of an inch or more, a chance that has been rising, and lower elevations away from the high mountains could see a few tenths of an inch. Amounts could go up if the system strengthens or down if it weakens or tracks farther north. Mostly dry weather returns for next week."
+      "text": "A quick-moving storm crosses the region Sunday and Sunday night, bringing light rain or snow; the NC/TN border has a 20–30% chance of at least an inch of snow, up from yesterday, and lower elevations could see a few tenths of an inch. Snow amounts could rise if the system strengthens, or fall if it weakens or shifts. Mostly dry weather returns Monday and for the rest of next week."
     }
   ],
   "watch_for": [
-    "Flooded roads and rising streams overnight into Thursday morning, especially near creeks",
-    "A brief window for damaging wind gusts or an isolated tornado overnight, ending around daybreak east of I-77",
-    "Light snow chances in the mountains Thursday evening and again Sunday"
+    "Isolated flash flooding and rising streams through Thursday, mainly east of I-85",
+    "Last round of rain Thursday late afternoon and evening, mainly along and east of I-77",
+    "Mountain snow chances Sunday and Sunday night"
   ],
-  "confidence": "Forecasters are fairly confident in the flooding risk easing through Thursday, though some streams could rise again overnight; the severe storm risk is low, and Sunday's mountain snow depends on the storm's strength and track."
+  "confidence": "Confidence is decreasing in the flash flood and severe storm threats Thursday as heavier rain stays southeast; confidence is good in dry weather Christmas Day and Saturday, and moderate on Sunday's snow, which depends on how strong the storm becomes."
 }
