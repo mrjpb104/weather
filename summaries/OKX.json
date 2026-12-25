@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": null,
-  "afd_issued": "2026-12-24T22:02:00Z",
-  "generated": "2026-12-25T02:26:33Z",
-  "headline": "A record-wet Christmas Eve storm keeps flood warnings going into Christmas morning, with another 1–2 inches of rain possible tonight before a dry, breezy Christmas afternoon and a possible new coastal storm Sunday night into Monday.",
+  "afd_id": "d9cd57bd-0907-46ea-b355-7e0aff87fa45",
+  "afd_issued": "2026-12-25T01:54:00Z",
+  "generated": "2026-12-25T05:26:29Z",
+  "headline": "The record-setting Christmas Eve rainstorm winds down by Friday morning with 1–2 more inches possible and rivers still cresting tonight, then Christmas Day turns dry and windy before a possible new coastal storm early next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "All six of the area's main weather stations, including Central Park, set daily rainfall records for December 24, with totals so far of about 2 inches to locally over 5 inches. After a brief lull, steady rain redevelops tonight across the New York City area, generally lighter than earlier (around a quarter inch per hour, briefly up to half an inch), with another 1–2 inches possible and locally more; several rivers and streams are above their banks and may not crest until late tonight, and river flood and flash flood warnings remain in effect with a Flood Watch through Friday morning. Winds shift to the west around 9–11 PM in the city; the only remaining High Wind Warning is for eastern Suffolk and New London Counties until midnight, where gusts may peak around 50 mph (a few up to 60) and heavy rain could fall at up to an inch per hour this evening."
+      "text": "The damaging winds have eased around New York City and the High Wind Warning has been cancelled, but light to moderate rain continues overnight into Christmas morning, with pockets of heavy rain. All six of the area's main weather stations set daily rainfall records for December 24, with 2 to over 5 inches so far; another 1–2 inches is possible (locally more), with rain rates overnight mostly around a quarter inch per hour and briefly up to a half inch, and some sites could have their wettest December day on record. A Flood Watch covers New York City, Long Island, northeast New Jersey and southern Connecticut until 7 AM Friday; several rivers and streams are over their banks and may not crest until late tonight, with river and flash flood warnings in effect. Winds shift to the west around 9–11 PM in the city, and the rain may briefly mix with or end as wet snow Friday morning northwest of NYC."
     },
     {
       "title": "Short Term",
-      "text": "Rain may briefly mix with or end as wet snow Friday (Christmas Day) morning, mainly northwest of New York City, before skies clear by late morning around 10 AM to noon. Christmas afternoon and evening turn breezy with west winds gusting around 30–40 mph, easing to around 20–25 mph at night; some rivers and streams may not drop below flood stage until Friday night. Saturday is dry with lighter west-southwest gusts of about 15–20 mph, and Sunday daytime stays dry."
+      "text": "Christmas Day (Friday) clears out by late morning as high pressure builds in, but west winds turn gusty, about 30–40 mph in the afternoon and evening before easing Friday night; some rivers may not drop below flood stage until Friday night. Saturday is dry with lighter breezes, gusts around 17–23 mph. Sunday starts dry, then rain moves in Sunday night, possibly mixed with snow well inland, with northeast winds picking up late."
     },
     {
       "title": "Long Term",
-      "text": "A deepening coastal storm is expected to pass offshore early next week, with rain arriving Sunday night — possibly mixed with snow well inland — and northeast gusts around 30–35 mph late. Monday looks rainy with north winds gusting about 35–45 mph, and Tuesday should be mainly dry. Models agree on the storm forming but still differ on its track, timing and strength, so details should become clearer by the end of this week, though the potential is there for another storm with multiple hazards."
+      "text": "A coastal storm is expected to develop and strengthen off the Mid-Atlantic and pass offshore early next week, as energy reaching the West Coast Friday dives into the Southeast and then turns north toward the area. Monday looks rainy with strong north wind gusts of roughly 35–45 mph, then conditions improve Tuesday. Computer models agree on the storm but still differ on its track, timing and strength, so another impactful storm with multiple hazards is possible; details should become clearer by the end of the week."
     }
   ],
-  "coast": "Long-period ocean swells of around 20 feet arriving from the south are producing breaking waves of 15–20 feet along Long Island's ocean beaches, bringing widespread dune erosion and localized overwash through Friday morning's high tide. Swells and storm surge ease Christmas Day into the weekend as winds turn westerly, but some leftover high surf is possible on ocean beaches. On the water, ocean seas run 15–20 feet and Long Island Sound 4–8 feet, with near 5 feet possible in eastern New York Harbor and nearby bays; Storm Warnings for the ocean east of Moriches Inlet, the eastern Long Island bays and eastern Long Island Sound run until 1 AM Friday, and Gale Warnings cover the other waters until 6 PM Friday. Conditions ease to Small Craft Advisory levels early this weekend, with a brief calmer spell before winds and seas build again late in the weekend with the next possible coastal storm.",
+  "coast": "Long-period ocean swells around 20 feet are driving breaking waves as high as 15–20 feet along Long Island's ocean beaches, bringing widespread dune erosion and localized overwash (waves washing over dunes) through Friday morning's high tide. Surf and storm surge ease Christmas Day into the weekend as winds turn westerly, though some high surf may linger on ocean beaches. For boaters, Storm Warnings remain until 1 AM Friday for the ocean east of Moriches Inlet, the eastern Long Island bays and eastern Long Island Sound, with Gale Warnings (winds roughly 39–54 mph) elsewhere until 6 PM Friday; ocean seas run 15–20 feet, Long Island Sound 4–8 feet, and eastern New York Harbor and nearby bays near 5 feet. Conditions ease to small-craft-advisory levels early in the weekend, with a brief calmer lull before winds and seas ramp up again late in the weekend ahead of the possible coastal storm.",
   "watch_for": [
-    "Rivers and streams that may not crest until late tonight and may stay above flood stage until Friday night",
-    "Wet snow mixing in Friday morning northwest of the city",
-    "A possible coastal storm with rain and strong winds Sunday night into Monday"
+    "River and stream flooding overnight — some waterways may not crest until late tonight or drop below flood stage until Friday night",
+    "Gusty west winds of 30–40 mph Christmas Day afternoon and evening",
+    "Track and strength of a possible coastal storm Sunday night into Monday"
   ],
-  "confidence": "Forecasters are confident the storm winds down by Christmas morning and that the weekend starts dry; the early-next-week coastal storm is likely to form but its track, timing and strength remain uncertain."
+  "confidence": "Forecasters are confident the storm winds down by Friday morning and the weekend starts dry, but there is still plenty of uncertainty in the location, timing and intensity of next week's coastal storm."
 }
