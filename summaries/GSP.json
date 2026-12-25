@@ -1,27 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "5d2c7909-faca-4757-8939-fb6302441a92",
-  "afd_issued": "2026-12-24T14:56:00Z",
-  "generated": "2026-12-24T17:26:38Z",
-  "headline": "The heavy rain and flood threat is winding down around Charlotte Thursday, leaving light rain and gusty west winds, then a dry Christmas Day and Saturday before a quick system Sunday brings a chance of mountain snow.",
+  "afd_id": "ddc6dc42-2b34-4eee-83e8-a41f5f855766",
+  "afd_issued": "2026-12-24T19:17:00Z",
+  "generated": "2026-12-25T02:26:33Z",
+  "headline": "The heavy rain is over: Christmas Day in Charlotte is sunny but cold (highs upper 30s to mid 40s, about 10 degrees below normal), followed by a quick, weaker system Sunday that could bring rain or a little snow and then a mostly dry week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around Charlotte, light rain lingers into Thursday (Christmas Eve) afternoon behind the cold front, with modest amounts and the severe thunderstorm threat now near zero, before skies clear late Thursday evening. West winds turn gusty, especially in the higher terrain, and forecasters are weighing a Wind Advisory because soaked ground could let trees fall. The southern half of the Flood Watch (including the French Broad Valley and southern NC foothills) has been cancelled, but it continues until 1 PM for parts of western North Carolina where some streams in the northern foothills haven't crested yet. In the mountains along the NC/TN border, lingering moisture could turn to snow Thursday afternoon and night with a 30–40% chance of more than a tenth of an inch, ending by daybreak Christmas Day; flurries are possible elsewhere with no accumulation."
+      "text": "The Flood Watch has expired as the heavy rain moved east, though creeks and streams in the North Carolina foothills stay high this afternoon. Around Charlotte, low clouds linger early and light rain is possible until a cold front and upper-level disturbance pass this evening, with a small chance of a brief mix of sleet or wet snow but little chance of any accumulation outside the mountains; skies clear well before Christmas morning, with gusty winds turning from southwest to west-northwest tonight. In the mountains, rain may change to snow late this afternoon through tonight, with less than an inch on the higher peaks (northern mountains most favored); a few trees could fall in soggy ground causing isolated power outages, and patchy black ice is possible early Christmas morning."
     },
     {
       "title": "Short Term",
-      "text": "Christmas Day (Friday) and Saturday are dry, with highs on Christmas in the 20s and 30s in the mountains and the 40s elsewhere. A fast-moving system crosses Sunday and Sunday night, bringing light precipitation and a chance of snow in the mountains: about a 20–30% chance of an inch or more along the NC/TN border (up from Wednesday's forecast) and possibly a few tenths of an inch at lower elevations. Amounts could go up if the system strengthens or down if it weakens or tracks farther north."
+      "text": "Christmas Day (Friday) is dry, sunny and cold as high pressure passes, with highs about 10 degrees below normal, in the upper 30s to mid 40s. Temperatures rebound toward normal Saturday as the high moves offshore, with dry weather through Saturday. A fast-moving, weaker low-pressure system brings rain or snow Sunday; in the Piedmont, including Charlotte, the type depends on timing, which matters most if precipitation starts near daybreak as one model suggests. Elevations above 3,500 feet could get 1–3 inches of snow from early Sunday into Monday morning if warmer air aloft doesn't turn too much of it to rain or sleet, with a small chance of an advisory-level event in the Smokies and along the Tennessee border; the system moves off by daybreak Monday."
     },
     {
       "title": "Long Term",
-      "text": "Dry weather returns Monday, and mostly dry conditions are expected for the rest of next week. The discussion gives no further details on temperatures for that period."
+      "text": "The rest of next week looks fairly quiet: dry, cool high pressure on Monday, then another upper-level low-pressure system in midweek that looks too dry to bring much precipitation. Temperatures should be close to normal."
     }
   ],
   "watch_for": [
-    "Gusty west winds Thursday that could topple trees in saturated soil (possible Wind Advisory)",
-    "Sunday's quick system and how much mountain snow it brings"
+    "Patchy black ice early Christmas morning, mainly where roads stay wet after dark",
+    "Timing and type of precipitation Sunday — rain vs. snow in the Piedmont, 1–3 inches of snow possible above 3,500 feet"
   ],
-  "confidence": "Forecasters are confident the heavy rain is over and that Christmas and Saturday stay dry, but have low confidence in tonight's mountain snow and say Sunday's snow amounts could shift either way."
+  "confidence": "Forecasters are confident in a dry, cold Christmas and a quiet week ahead; they are less certain about Sunday's system, which has trended weaker and whose timing will decide rain versus snow."
 }
