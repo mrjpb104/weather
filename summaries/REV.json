@@ -1,28 +1,27 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "9e7a654c-07ab-4dc5-8a4d-0deae540b4b9",
-  "afd_issued": "2026-12-24T20:58:00Z",
-  "generated": "2026-12-25T02:26:33Z",
-  "headline": "Two quick storms bring strong winds and snow to the Sierra — light snow around Mammoth on Christmas morning and a heavier, windier storm Saturday — followed by a break Sunday and Monday and a prolonged, potentially significant storm from late Tuesday through at least New Year's Day.",
+  "afd_id": "3e4a0541-de81-4077-bc6e-8010cc6d5d55",
+  "afd_issued": "2026-12-25T07:45:00Z",
+  "generated": "2026-12-25T11:27:29Z",
+  "headline": "Damaging winds and light snow hit Mono County early Christmas morning, a second, snowier storm arrives Saturday, and after a break Sunday and Monday, a prolonged, potentially significant storm with heavy Sierra snow and strong winds is expected from late Tuesday through at least New Year's Day.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Winds ramp up this evening and peak between 7 PM and 3 AM, with Sierra ridgetop gusts up to 90 mph, gusts to 55 mph around Lake Tahoe, and mostly 30–40 mph at lower elevations; a short burst of 50–60 mph gusts is possible late tonight in wind-prone areas near US-395 and I-580 from Lassen County south through Reno and Carson City to northern Mono County. Around Mammoth, light snow should start at the airport around 3–5 AM Christmas morning and pick up by about 7 AM, while near the Tahoe area snow begins after about 10 PM, with most of it falling between 10 PM and 6 AM under a Winter Weather Advisory (Tahoe Basin north to Lassen and Plumas Counties) until 10 AM Friday. In western Nevada, snow is most likely after midnight, with at most half an inch on valley floors and 0.5–2 inches in foothills above 5,000 feet west of Reno, Carson City and Minden."
+      "text": "A High Wind Warning runs until 6 AM for Mono County, where south to southeast winds of 25–35 mph with gusts over 70 mph are blowing along US-395 from Walker to Crowley Lake, and Sierra ridge gusts approach 100 mph ahead of a cold front. Snow then spreads into the Mammoth Lakes area early Christmas morning: Mono County sees 1–4 inches near the Sierra crest and up to 2 inches along US-395 between Walker and Bridgeport from early morning through midday, with the eastern Sierra backcountry getting 1–6 inches. Elsewhere, a Winter Weather Advisory continues until 10 AM for the Tahoe Basin, Lassen and Plumas Counties, and western Nevada valleys get at most a half inch (0.5–2 inches in foothills above 5,000 feet) after strong gusts of 35–60+ mph overnight. Snow tapers off Friday afternoon, though low clouds hang over the mountains and winds are lighter Friday into Friday night."
     },
     {
       "title": "Short Term",
-      "text": "In Mono County the snow band weakens, with 1–4 inches near the Sierra crest and up to 2 inches along US-395 between Walker and Bridgeport from early morning through midday Christmas Day, about 1–6 inches in the Eastern Sierra backcountry, and snow tapering off by Friday afternoon with lighter winds. A wetter, stronger storm Saturday brings heavy Sierra snow from about 10 AM to 4 PM with rates up to 2–3 inches per hour and ridgetop gusts of 70–90 mph; a Winter Storm Warning (4 AM–10 PM Saturday) covers the Tahoe Basin and northeast California with 8–18 inches (locally 2 feet near Yuba and Donner Passes), while Mono County is under a Winter Weather Advisory for the same hours with 3–12 inches in the Eastern Sierra backcountry and 2 inches or less expected at the Mammoth airport, plus a Winter Storm Watch Saturday evening into late Saturday night. In western Nevada, Saturday brings south to southwest gusts of 30–40 mph (locally over 50), rain or snow with snow levels near 5,000–5,500 feet in the afternoon, then snow down to most valley floors by late afternoon or early evening, with up to 1 inch below 5,000 feet and 1–3 inches in the foothills; roads may get slick Saturday evening as temperatures drop into the 20s, with lows in the teens by Sunday morning."
+      "text": "A second, wetter storm arrives Saturday morning and lasts into Saturday evening, with ridge gusts again reaching 70–90 mph around late morning and early afternoon. Mono County is under a Winter Weather Advisory from 4 AM to 10 PM Saturday and a Winter Storm Watch from Saturday evening through late Saturday night, though the snow band weakens as it moves south: the eastern Sierra backcountry could get 3–12 inches, with 2 inches or less at Mammoth's airport. Farther north, a Winter Storm Warning (4 AM–10 PM Saturday) covers the Tahoe Basin and northeast California for 8–18 inches, locally up to 2 feet between Yuba and Donner Passes and in Desolation Wilderness, with snow falling 2–3 inches per hour between 10 AM and 4 PM. In western Nevada, gusts of 30–40 mph (50+ in wind-prone spots) and rain turning to snow down to the valley floors by late afternoon could bring up to 1 inch below 5,000 feet and 1–3 inches in the foothills, with slick roads Saturday evening, temperatures in the 20s and lows in the teens Sunday morning; Sunday and Monday look like a break."
     },
     {
       "title": "Long Term",
-      "text": "Sunday and Monday still look like a break between storms, and another storm Monday night has been trending weaker. Starting late Tuesday and lasting through at least New Year's Day, forecast models consistently show a prolonged period of heavy Sierra snow, rain and snow in western Nevada, and gusty to strong winds. Exact amounts at each elevation aren't known yet, but forecasters have higher confidence in significant impacts for the Sierra and much of western Nevada."
+      "text": "Another storm may arrive Monday night, but it has been trending weaker. Models consistently show a prolonged period of heavy Sierra snow, rain and snow in western Nevada, and gusty to strong winds starting late Tuesday and continuing through at least New Year's Day. Amounts for different elevations are still to be determined, but that consistency gives forecasters higher confidence in significant impacts for the Sierra and much of western Nevada."
     }
   ],
   "watch_for": [
-    "Damaging gusts tonight, up to 90 mph on Sierra ridges and 50–60 mph in wind-prone spots along US-395",
-    "Heavy snow and strong winds making Sierra travel difficult Saturday, and slick roads Saturday night",
-    "A prolonged, potentially significant storm late Tuesday through New Year's Day"
+    "Saturday's snow and winds in Mono County (Winter Storm Watch Saturday night) — check before driving US-395 or Sierra passes",
+    "The prolonged storm from late Tuesday through at least New Year's Day; snow totals still to be determined"
   ],
-  "confidence": "Forecasters are fairly confident in both of this week's storms, though the snow bands keep weakening as they reach Mono County; the late-Tuesday-through-New-Year's storm is consistently forecast, giving higher confidence in significant impacts even though amounts are still uncertain."
+  "confidence": "Forecasters are confident in the Saturday storm, less certain how much snow its weakening band leaves in Mono County, see Monday night's storm trending weaker, and have growing confidence in significant impacts from the late-week storm though amounts remain uncertain."
 }
