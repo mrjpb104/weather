@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "d647ee74-5339-4c7f-8dfd-ec0cb0e74036",
-  "afd_issued": "2026-12-25T14:05:00Z",
-  "generated": "2026-12-25T17:26:46Z",
-  "headline": "After this morning's damaging winds in Mono County, a fast, snowy storm Saturday brings another 6–12 inches to the Eastern Sierra around Mammoth (1–2 feet near Tahoe) and hazardous pass travel, ahead of the strongest storms of the series next week into New Year's Day.",
+  "afd_id": "9c950e1a-4547-4f2b-9f8e-146da0ef8b8c",
+  "afd_issued": "2026-12-25T20:14:00Z",
+  "generated": "2026-12-25T23:26:13Z",
+  "headline": "A fast, windy storm brings heavy snow to the Sierra including Mammoth on Saturday, then after a short break the strongest series of storms arrives Tuesday night through New Year's Day with feet of Sierra snow and travel that may be virtually impossible for long stretches.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "The first storm is moving out. Very strong south-southeast winds overnight brought gusts of 50–80+ mph to several Mono County foothill and valley spots (the High Wind Warning ended at 6 AM), and ridgetop gusts of 70–100 mph peak this morning with another round late this afternoon. Lingering snow adds 1–6 inches in the Eastern Sierra around Mammoth this morning, ending by early afternoon, with about 1–2 inches at the Mammoth airport and poor visibility possible until about 10 AM. Around Tahoe, 3–8 inches (locally a foot) fall this morning under a Winter Weather Advisory until 10 AM, while Reno and the western Nevada valleys see light rain or a few flakes and gusty winds through midday."
+      "text": "After a White Christmas morning for some (a trace to 2 inches around Reno-Carson, 1–7 inches around Tahoe and up to 10 inches near the crest) and very strong overnight winds in parts of Mono County (gusts of 60–80 mph and a 104 mph report at a wind-prone sensor south of Walker), the rest of Christmas Day stays dry. Winds stay light tonight before the next storm approaches quickly by Saturday morning."
     },
     {
       "title": "Short Term",
-      "text": "A quick-hitting storm Saturday brings heavy Sierra snow and gusty winds everywhere. Mono County is under a Winter Weather Advisory from 4 AM to 10 PM Saturday, with 6–12 inches in the Eastern Sierra backcountry, 2–4 inches at the Mammoth airport, snowfall rates of 1–3 inches per hour peaking Saturday afternoon and ridgetop gusts of 70–90 mph late morning into early afternoon. Tahoe, Lassen, Eastern Plumas and Eastern Sierra counties are under Winter Storm Warnings from 4 AM to 10 PM Saturday for 12–21 inches (locally 2 feet between Yuba and Donner passes and in Desolation Wilderness), with 2–3 inches per hour at times between 10 AM and 4 PM; western Nevada sees gusts of 30–40 mph (locally 50+), up to an inch of snow below 5,000 feet and 1–3 inches above. Expect long delays and possible closures on the passes, especially Saturday afternoon (consider waiting until Sunday), and patchy slick roads Saturday evening into Sunday morning."
+      "text": "In Mono County, a Winter Weather Advisory runs 10 AM–10 PM Saturday: snow falls at 1–2 inches per hour, locally 3 inches, between 1 and 8 PM along and west of US-395, with about 2–4 inches at the Mammoth airport by afternoon, 6–12 inches in the eastern Sierra backcountry (locally up to 15 inches west of June Lake), and snow ending by about midnight. Eastern Sierra and Tahoe gusts reach 50–60 mph (over 100 mph on ridgetops), while from Tahoe northward a Winter Storm Warning (4 AM–10 PM Saturday) covers 2–3 inch per hour snow rates, locally 4, between 10 AM and 4 PM and 8–18 inches (locally 2 feet near Yuba and Donner passes). In western Nevada, gusts of 40–50 mph (60+ in wind-prone spots) come late morning through mid-afternoon, and snow levels near 6,000 feet drop below the valley floors by evening for up to 1 inch below 5,000 feet and 1–3 inches in the foothills, with slick spots Saturday evening into Sunday morning as temperatures fall into the 20s and then the teens; Sunday through Monday morning offers the best travel window."
     },
     {
       "title": "Long Term",
-      "text": "Forecast models agree very well that a deep dip in the jet stream sets up off the West Coast next week, with a cold storm center near British Columbia steering several storms into the Sierra — the strongest of the series. Plan on a prolonged stretch of heavy Sierra snow, rain and snow in western Nevada and strong winds into New Year's Day, disrupting travel and recreation through much of the week."
+      "text": "Another, weaker round of snow may reach the Sierra and northeast California as soon as Monday afternoon and continue overnight, shrinking Monday's travel window. A much stronger series of storms ramps up as soon as Tuesday afternoon, with travel rapidly worsening Tuesday night and a prolonged period of heavy Sierra snow from midweek into New Year's Day: a 50–70% chance of 4 feet or more in the Tahoe basin and over 80% on the main passes, plus heavy rain and snow at times in western Nevada (15–40% chance of 6+ inches on the Reno-Carson valley floors, 50–80% in foothills above 5,000 feet). Gusty to strong winds at times could make travel virtually impossible for extended periods; forecasters urge preparing now, including alternate plans to avoid being stranded in life-threatening conditions."
     }
   ],
   "watch_for": [
-    "Saturday afternoon travel over Sierra passes — long delays or closures possible; Sunday is the better travel day",
-    "Strong ridgetop winds and heavy new snow raising backcountry avalanche danger",
-    "The stronger, longer storm series next week into New Year's Day"
+    "Heavy snow (1–3 inches per hour) around Mammoth and along US-395 Saturday afternoon and evening",
+    "Ridgetop gusts over 100 mph and 50–60 mph gusts in the eastern Sierra on Saturday",
+    "The Tuesday night–New Year's Day storm series: 4+ feet of Sierra snow likely and possibly impassable roads — plan travel now"
   ],
-  "confidence": "Forecasters are confident in Saturday's storm timing and impacts, and models are in excellent agreement on an active, stormy pattern next week, with some uncertainty about exactly where the storm track focuses."
+  "confidence": "Forecasters are confident in Saturday's storm and in a very active pattern into the New Year; Monday's added round of snow is a newer trend, and the exact totals for the midweek storms are still given as probabilities."
 }

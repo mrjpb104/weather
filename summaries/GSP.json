@@ -1,27 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "a77138b5-10a4-43d0-947a-9365ebda9605",
-  "afd_issued": "2026-12-25T13:05:00Z",
-  "generated": "2026-12-25T17:26:46Z",
-  "headline": "A chilly, dry and breezy Christmas in Charlotte (watch for patchy black ice early) gives way to a quick round of rain on Sunday, with a brief wintry mix possible only in the mountains, then a mostly dry week.",
+  "afd_id": "f60d6a05-6053-402c-9f28-9d46b9627c3c",
+  "afd_issued": "2026-12-25T19:37:00Z",
+  "generated": "2026-12-25T23:26:13Z",
+  "headline": "After a cold Christmas, a quick storm brings a brief rain–snow mix to much of the area including Charlotte on Sunday morning that should turn to plain rain by midday, with only the western North Carolina mountains likely to see 1–2 inches of snow.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Christmas Day is chilly and dry across the Charlotte area and the Piedmont, with any morning clouds clearing to sunny skies. Patchy black ice is possible on still-damp roads this morning across nearly the whole area, and a Special Weather Statement covers it through the morning. West winds turn gusty through the day — enough for crosswind issues at Charlotte's airport — shifting to west-southwest in the afternoon before easing by late afternoon. In the North Carolina mountains, leftover light snow showers or flurries fade within a few hours (under a tenth of an inch), and the gusty northwest winds there die down; tonight is clear."
+      "text": "Christmas Day is clear, breezy and chilly, 8–16 degrees below normal, with west to west-northwest winds gusting around 20–25 mph this afternoon. Winds ease toward sunset and turn light to calm tonight under clear skies."
     },
     {
       "title": "Short Term",
-      "text": "Dry high pressure keeps Saturday and Saturday night quiet and clear. A fast-moving storm brings precipitation starting around daybreak Sunday, spreading from west to east, and the Charlotte area and other lower elevations should see only rain. In the mountains — mainly the higher elevations of the Smokies and along the NC–Tennessee border — a brief burst of snow, or possibly sleet or freezing rain, is possible, though dry air near the ground could delay the start. The discussion does not give rain amounts."
+      "text": "Saturday is milder as high pressure moves off the coast and southerly winds develop, though temperatures stay a few degrees below normal. Saturday night turns cold under light winds until thicker clouds arrive, with a 40–60% chance of temperatures dropping below freezing in the Piedmont around Charlotte (lowest odds in the southern Piedmont), 60–80% in the foothills by midnight and near-certain in the higher mountains. Light precipitation now arrives closer to daybreak Sunday in the mountains and a bit later farther east, possibly starting as a brief mix of rain and wet snow across much of the area (freezing rain is no longer expected); around Charlotte and the rest of the Piedmont, little to no snow should accumulate as it turns to all rain by late morning or midday, tapering off late Sunday afternoon into early evening. The higher elevations of the western North Carolina mountains, especially northwest-facing slopes, could get 1–2 inches of snow through Sunday night, with some travel impacts there."
     },
     {
       "title": "Long Term",
-      "text": "The storm moves offshore by early Monday, ending the rain and bringing a dry stretch under weak high pressure. Another weak storm could form along the Gulf Coast Tuesday and move off the Atlantic coast Tuesday night or Wednesday, but it looks too weak and the air too dry for much, if any, rain here — about three-quarters of the long-range model runs show none. Temperatures stay near or just a bit below normal all week."
+      "text": "Colder, drier northwest winds behind the storm clear things out Sunday night, though some low clouds may linger overnight, mainly in the mountains. The discussion expects dry, fair conditions Monday through Wednesday and does not detail temperatures for that stretch."
     }
   ],
   "watch_for": [
-    "Patchy black ice on damp roads Christmas morning",
-    "Sunday's storm: timing of the rain and whether the mountains get a brief wintry mix"
+    "Timing of Sunday morning's onset — an earlier start would mean a wider and longer rain–snow mix",
+    "1–2 inches of snow and slick roads in the higher western NC mountains Sunday–Sunday night",
+    "Below-freezing temperatures Saturday night across the foothills and parts of the Piedmont"
   ],
-  "confidence": "Forecasters are confident in dry, chilly weather through Saturday and in rain for the lower elevations Sunday, but uncertainty is significant on the details of Sunday's storm, especially precipitation type in the mountains; next week looks mostly dry with fair confidence."
+  "confidence": "Forecasters are fairly confident in a mostly-rain event for Charlotte and the Piedmont, but the start time Sunday morning — and so how much wintry mix falls — remains somewhat uncertain."
 }
