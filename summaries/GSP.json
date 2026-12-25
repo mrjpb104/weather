@@ -1,27 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "b2bfa37a-b0e7-4e1f-8603-31bccfb3a4c2",
-  "afd_issued": "2026-12-25T06:24:00Z",
-  "generated": "2026-12-25T11:27:29Z",
-  "headline": "After patchy black ice early Christmas morning, Charlotte stays dry and chilly through Saturday before a quick round of rain on Sunday (with a brief wintry mix possible only in the mountains), then mostly dry with near-normal temperatures next week.",
+  "afd_id": "a77138b5-10a4-43d0-947a-9365ebda9605",
+  "afd_issued": "2026-12-25T13:05:00Z",
+  "generated": "2026-12-25T17:26:46Z",
+  "headline": "A chilly, dry and breezy Christmas in Charlotte (watch for patchy black ice early) gives way to a quick round of rain on Sunday, with a brief wintry mix possible only in the mountains, then a mostly dry week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Watch for patchy black ice early Christmas morning on still-wet roads across nearly the whole area, including Charlotte, under a special weather statement through Friday morning. Christmas Day is chilly, dry and clear in Charlotte, with gusty winds turning from west-northwest in the morning to west-southwest in the afternoon before easing by late afternoon. In the North Carolina mountains, leftover flurries and light sleet add under a tenth of an inch, and gusty winds there taper off after daybreak. Friday night stays clear and dry."
+      "text": "Christmas Day is chilly and dry across the Charlotte area and the Piedmont, with any morning clouds clearing to sunny skies. Patchy black ice is possible on still-damp roads this morning across nearly the whole area, and a Special Weather Statement covers it through the morning. West winds turn gusty through the day — enough for crosswind issues at Charlotte's airport — shifting to west-southwest in the afternoon before easing by late afternoon. In the North Carolina mountains, leftover light snow showers or flurries fade within a few hours (under a tenth of an inch), and the gusty northwest winds there die down; tonight is clear."
     },
     {
       "title": "Short Term",
-      "text": "Dry high pressure holds through Saturday night. The next system arrives Sunday, with rain starting around daybreak and spreading west to east across the area, including Charlotte, where an all-rain forecast is expected. The mountains — mainly the higher elevations of the Smokies and the North Carolina–Tennessee border — may see a brief shot of snow, sleet or freezing rain, though dry air near the ground could delay the start; details remain quite uncertain. The system moves offshore by early Monday, ending the rain, and Monday turns dry."
+      "text": "Dry high pressure keeps Saturday and Saturday night quiet and clear. A fast-moving storm brings precipitation starting around daybreak Sunday, spreading from west to east, and the Charlotte area and other lower elevations should see only rain. In the mountains — mainly the higher elevations of the Smokies and along the NC–Tennessee border — a brief burst of snow, or possibly sleet or freezing rain, is possible, though dry air near the ground could delay the start. The discussion does not give rain amounts."
     },
     {
       "title": "Long Term",
-      "text": "Some long-range models show another weak low forming over the Gulf Coast or Deep South Tuesday and possibly off the Atlantic coast Tuesday night or early Wednesday, but it looks too weak, and the air too dry, for much if any rain — about 75% of the latest long-range model runs show no rain here. Temperatures stay near or just a bit below normal through the week."
+      "text": "The storm moves offshore by early Monday, ending the rain and bringing a dry stretch under weak high pressure. Another weak storm could form along the Gulf Coast Tuesday and move off the Atlantic coast Tuesday night or Wednesday, but it looks too weak and the air too dry for much, if any, rain here — about three-quarters of the long-range model runs show none. Temperatures stay near or just a bit below normal all week."
     }
   ],
   "watch_for": [
-    "Black ice on untreated roads early Christmas morning",
-    "Sunday's timing and whether a brief wintry mix reaches the mountains"
+    "Patchy black ice on damp roads Christmas morning",
+    "Sunday's storm: timing of the rain and whether the mountains get a brief wintry mix"
   ],
-  "confidence": "Forecasters are confident in dry weather through Saturday and that Sunday brings mostly rain, but significant uncertainty remains on Sunday's details, and chances for rain midweek look low."
+  "confidence": "Forecasters are confident in dry, chilly weather through Saturday and in rain for the lower elevations Sunday, but uncertainty is significant on the details of Sunday's storm, especially precipitation type in the mountains; next week looks mostly dry with fair confidence."
 }
