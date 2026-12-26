@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "a44ad57e-b5da-42e3-aab6-4fd51d9a49bd",
-  "afd_issued": "2026-12-26T08:42:00Z",
-  "generated": "2026-12-26T17:26:03Z",
-  "headline": "A fast-moving storm brings heavy Sierra snow and strong winds Saturday, a short travel window follows Sunday into Monday morning, and then repeated storms from Monday evening through New Year's Day are expected to dump several feet of snow on the Sierra with whiteouts and near-impossible mountain travel from Tuesday night on.",
+  "afd_id": "36a2e89a-88b3-4ab2-9631-ad7485284c5b",
+  "afd_issued": "2026-12-26T20:51:00Z",
+  "generated": "2026-12-26T23:27:23Z",
+  "headline": "Tonight's snow and wind taper off, and Sunday through Monday morning is the best travel window of the week before a series of major atmospheric-river storms Tuesday through at least Thursday — peaking Wednesday — brings 5+ feet of snow along the Sierra crest, strong winds and prolonged travel disruptions into New Year's.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Saturday's storm brings heavy mountain snow, strong winds and rain mixing with snow in the lower valleys. In Mono County, including Mammoth Lakes, a Winter Weather Advisory runs 10 AM–10 PM, with snow falling at 1–2 inches per hour (locally 3) mainly between 1 and 8 PM; the eastern Sierra backcountry around Mammoth and June Lake gets 6–12 inches (locally up to 15 inches west of June Lake), while Mammoth's airport area expects 2–4 inches. Farther north, Winter Storm Warnings cover the Tahoe area and northeast California until 10 PM, with snow up to 2–3 inches per hour (locally 4) from 10 AM to 4 PM and 8–18 inches in the Tahoe-area backcountry (locally 2 feet between Yuba and Donner passes). Winds gust 50–60 mph in the eastern Sierra and Tahoe and 40–50 mph across western Nevada (60+ mph in wind-prone spots, with a Wind Advisory 7 AM–4 PM) with ridgetops at 90–110 mph; Reno and Carson City may see little or no snow until later in the day, foothills above 5,000 feet could get 1–3 inches by Saturday night, and roads turn slick and icy as temperatures plunge after sunset."
+      "text": "A band of heavy precipitation with a cold front moves from Tahoe to Mammoth this afternoon into early evening, with a 1–3 hour burst of 1–3 inches per hour snow at the passes and falling snow levels; the Eastern Sierra around Mammoth adds 3–8 inches (6–10 inches near Bridgeport, 4–12 and locally 15 inches around Tahoe), and travel disruptions continue overnight on most mountain roads. Ahead of the front, south winds have gusted 45–65 mph from Reno to Mammoth (64 mph on Highway 395 at Lundy Canyon) with ridgetop gusts of 90–110 mph, and very dry air in southern Mono County could bring critical fire weather to low spots like the Chalfant Valley this afternoon; winds ease this evening as the front passes. In Reno and Minden, rain turns to snow around 5–7 PM with little accumulation, but falling temperatures could leave icy spots on untreated pavement overnight. Winter Storm Warnings run until 10 PM tonight."
     },
     {
       "title": "Short Term",
-      "text": "Conditions improve in the Sierra by late Saturday night, and Sunday into Monday morning brings generally fair weather — a good window for travel. The next storm arrives Monday evening; it isn't especially strong, but it brings 6–12 inches of Sierra snow (up to 14 inches along the crest) by early Tuesday morning, 4–8 inches in northeast California along and west of Highway 395, and another 1–3 inches in the western Nevada foothills above 5,000 feet. It also opens the door to more storms behind it."
+      "text": "Sunday through Monday morning look dry with partly to mostly cloudy skies and light winds — hands-down the best time to travel this week, and the time to prepare and stock up. Truckee could start Sunday with freezing fog. A weaker, more broken-up storm Monday afternoon and night brings mainly light snow to the mountains, with some potential for travel problems, and a rain/snow mix in the valleys."
     },
     {
       "title": "Long Term",
-      "text": "From Tuesday evening through Friday morning (New Year's Day), a prolonged stretch of heavy Sierra snow and strong, gusty winds may produce near-zero visibility and whiteouts in the mountains. Chances of 4 feet or more of snow are 50–70% in the Tahoe Basin and over 80% on the passes; western Nevada valleys have a 15–40% chance of 6 inches or more and the foothills above 5,000 feet a 50–80% chance. Gusts of 58 mph or more have a 40–50% chance in Sierra valleys and 20–30% along the valleys east of the Sierra; travel will be near impossible and very dangerous from Tuesday night into New Year's Day, especially over the Sierra passes and the Highway 395/I-580 corridor, so plan New Year's Eve trips with that in mind."
+      "text": "From Tuesday through Friday an atmospheric river (a long plume of moisture) aimed squarely at the Sierra brings waves of heavy precipitation, with Wednesday the biggest day for snow, rain and wind and a 90–100% chance of 5 or more feet of snow along the crest. Expect prolonged travel disruptions over the Sierra — wherever you are Tuesday is probably where you'll be until Friday or Saturday — along with snowfall too fast for plows, heavy snow loads on roofs, rising avalanche danger and possible blizzard conditions on roads and in mountain communities. Reno, Carson City, Fallon and Yerington likely start as snow Tuesday, switch to rain Wednesday and go back to snow Thursday and possibly Friday (New Year's Day), but a 2-degree shift could mean either cold rain with flooding of poor-drainage areas and small streams or too-heavy-to-shovel wet snow; even Tahoe City has a 15–20% chance of rain Wednesday. More storms are likely the following week, with a signal for a winter storm Sunday, January 3 into Monday, January 4."
     }
   ],
   "watch_for": [
-    "Heavy snow and gusty winds in Mono County Saturday afternoon and evening, with icy roads after dark",
-    "Using the Sunday–Monday morning break for any Sierra travel before the Monday evening storm",
-    "Whiteouts and near-impossible travel on Sierra passes and the Highway 395/I-580 corridor Tuesday night through New Year's Day"
+    "Where the rain–snow line sets up Wednesday for Reno, Carson City and Lake Tahoe",
+    "Prolonged Sierra road closures, blizzard conditions and rising avalanche danger Tuesday through Friday",
+    "Another possible winter storm Sunday, January 3 into Monday, January 4"
   ],
-  "confidence": "Forecasters are confident in Saturday's storm (no changes to the warnings) and in an active, stormy pattern next week, with high odds of 4+ feet of snow on the passes; exact valley snow and wind amounts carry more uncertainty."
+  "confidence": "Forecasters have high confidence in a dry Sunday–Monday morning and in a very wet, high-impact pattern Tuesday through Friday, but the heaviest precipitation rates, winds, rain–snow lines and each wave's exact track are still uncertain."
 }
