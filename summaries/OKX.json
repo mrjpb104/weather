@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "bc3cd56e-ac35-45ff-a31f-3f97c432e17e",
-  "afd_issued": "2026-12-25T23:25:00Z",
-  "generated": "2026-12-26T02:25:00Z",
-  "headline": "After a quiet, seasonable Saturday, confidence is increasing in a strong coastal storm late Sunday night into Monday that could bring 2+ inches of heavy rain with flooding, 45–55 mph gusts and moderate, possibly locally major, coastal flooding to the New York City area.",
+  "afd_id": "5f0e5755-8e98-4d5b-8157-0d6db9c77e04",
+  "afd_issued": "2026-12-26T03:20:00Z",
+  "generated": "2026-12-26T08:25:00Z",
+  "headline": "After a quiet, seasonable Saturday, confidence is increasing in a strong coastal storm late Sunday night into Monday that could bring 2 inches or more of heavy rain with flooding, 45–55 mph gusts and moderate, possibly locally major, coastal flooding.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Christmas evening stays dry, with gusty winds of 30–40 mph easing later tonight as high pressure builds in. Fast-responding creeks and streams have crested and are falling, but larger rivers will keep slowly rising into the weekend. Lows tonight are near normal for late December."
+      "text": "The gusty winds die down overnight as high pressure builds in, leaving a dry, seasonable Saturday around New York City with southwest winds gusting up to about 20 mph from late morning into the afternoon. Saturday night stays dry. Fast-responding streams have crested and are falling, but larger rivers will keep slowly rising into the weekend."
     },
     {
       "title": "Short Term",
-      "text": "Saturday is dry with seasonable temperatures and southwest breezes gusting around 20 mph in the afternoon, and Sunday daytime looks dry before rain arrives Sunday night. A storm forming in the South is expected to rapidly strengthen as it moves up the coast, tracking somewhere between well offshore and directly over Long Island, and is likely to bring an 8–12 hour period of heavy rain late Sunday night into Monday morning. There is about a 60% chance of 2 inches or more, a 20–30% chance of more than 3 inches and under a 10% chance of more than 4 inches, with peak rates of a quarter to a half inch per hour; with soils still saturated and rivers still high, runoff will be quick, minor river flooding is likely with 2–2.5 inches, and minor to moderate urban flooding (localized flash flooding) is possible. If the storm tracks over Long Island, gusts of 45 to 55 mph are possible across much of the coastal plain including the city; a track farther offshore would keep the strongest winds near the southeast coast."
+      "text": "Sunday is dry during the day, but rain arrives Sunday night as low pressure strengthens rapidly while tracking north from the Mid-Atlantic coast, on a path now expected between southeast of Long Island and directly over it. A likely 8–12-hour period of heavy rain late Sunday night into Monday morning has about a 60% chance of reaching 2 inches or more, a 20–30% chance of topping 3 inches and under a 10% chance of topping 4 inches; with ground still nearly saturated, minor river flooding is likely with 2–2.5 inches, and peak rates of a quarter to half inch per hour could cause minor to moderate urban and localized flash flooding. A track over Long Island would bring 45–55 mph gusts across much of the coastal plain including the city, while a track farther southeast would confine the strongest winds to southeastern coastal areas; northeast gusts may shift to the northwest Monday afternoon. It should be all rain except perhaps the highest elevations well north and west of the city, where a farther-offshore track could bring a little wet snow (under an inch, under a 30% chance) to the Hudson Highlands and northwestern Orange County hills."
     },
     {
       "title": "Long Term",
-      "text": "The storm is almost all rain, except for a less than 30% chance of under an inch of wet snow in the Hudson Highlands and far northwest hills of Orange County on the back side if it tracks farther offshore. Winds may shift to the northwest Monday afternoon as the storm pulls away, and Tuesday and Wednesday look mainly dry, with no significant weather mentioned for that stretch."
+      "text": "This discussion focuses on the Monday storm and gives little detail beyond it; Tuesday and Wednesday look mainly dry and quiet. Forecasters will refine the rain, wind and coastal-flood details through the weekend."
     }
   ],
-  "coast": "Breaking waves on Long Island's ocean beaches ease to 6–10 feet for this evening's lower high tide, with only minor shoreline impacts and no localized overwashes expected, and waves and water levels keep dropping into Saturday. The bigger concern is Monday's late-morning/early-afternoon high tide: a track over Long Island would bring a longer stretch of easterly wind and widespread moderate (possibly locally major) coastal flooding, while a track southeast of Long Island would favor minor to moderate flooding. With 10–15 foot breakers and elevated tides, another round of widespread dune erosion and localized washovers is possible with Monday morning's tide. On the water, Gale Warnings run until midnight tonight for most waters and until 3 AM Saturday for the ocean waters farther out; conditions settle Sunday, but gale- to storm-force winds are possible on all waters Sunday night through Monday.",
+  "coast": "Breaking waves on Long Island ocean beaches have eased to 6–10 feet and, along with water levels, keep dropping Saturday. The concern is Monday's late-morning/early-afternoon high tides: about 1.5–2 feet of storm surge causes minor flooding and 2.5–3 feet causes moderate flooding; a track over Long Island would favor widespread moderate (possibly locally major) coastal flooding, while a track southeast of Long Island would favor minor to moderate flooding. The Monday morning tide could also bring another round of widespread dune erosion and localized washovers from 10–15-foot breakers. On the water, Gale Warnings end overnight (by midnight to 3 AM), ocean seas stay above 5 feet until Saturday night, conditions drop below advisory levels Sunday, and gale- to storm-force winds are possible on all waters Sunday night through Monday.",
   "watch_for": [
-    "The exact storm track, which controls how much rain, wind and coastal flooding NYC gets Sunday night–Monday",
-    "Flooding from heavy rain on saturated ground late Sunday night into Monday morning, including urban flash flooding",
+    "The storm's track: a path over Long Island means heavier rain, stronger winds and worse coastal flooding than one farther southeast",
+    "Flooding from 2–3 inches of heavy rain late Sunday night into Monday morning on already-saturated ground",
     "Coastal flooding at Monday's late-morning/early-afternoon high tide"
   ],
-  "confidence": "Forecasters are confident in a quiet, seasonable Saturday and increasingly confident a strong coastal storm hits Sunday night–Monday, but the exact track — and so the rain totals, winds and coastal flooding — will be refined over the next 48 hours."
+  "confidence": "Confidence is high in a quiet Saturday and increasing in the Sunday night–Monday coastal storm, with models in good general agreement, but its exact track, strength and timing — and so the rain, wind and coastal-flood details — will be refined over the next two days."
 }
