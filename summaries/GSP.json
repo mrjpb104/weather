@@ -1,27 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "cc87067d-61af-4cd1-b1fa-75d8335d3874",
-  "afd_issued": "2026-12-26T11:05:00Z",
-  "generated": "2026-12-26T17:26:16Z",
-  "headline": "After a cold, quiet Saturday, rain moves into Charlotte and the Piedmont on Sunday — likely just rain, since it should hold off until after daybreak — while the North Carolina mountains get a rain-snow mix with accumulating snow only at the highest elevations; next week's two weak systems look unlikely to cause problems.",
+  "afd_id": "2676feb4-24ee-4732-9087-43dac12e0751",
+  "afd_issued": "2026-12-26T19:13:00Z",
+  "generated": "2026-12-26T20:26:30Z",
+  "headline": "A quick storm Sunday brings a cold rain to Charlotte and the lower elevations and accumulating snow to the North Carolina mountains, where Winter Weather Advisories are in effect, followed by a quieter week with only weak systems.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Saturday is another mostly quiet, dry day around Charlotte and across the region after a frigid start in the low 20s, with light winds and thin high clouds thickening by late afternoon or evening. Saturday night a storm system approaches from the west and moisture starts streaming in, but dry, cold air left behind should delay the rain for most of the night, with the latest short-range computer models keeping anything more than token light rain away until after daybreak Sunday."
+      "text": "Saturday afternoon and tonight stay dry, with high clouds increasing and light to calm winds. Most of the region is very likely to drop below freezing by Sunday morning, but dry air should hold off any meaningful rain or snow until after daybreak Sunday; an earlier, predawn start could bring some sleet or freezing rain, though that now looks less likely."
     },
     {
       "title": "Short Term",
-      "text": "Most of the region is very likely to dip below freezing early Sunday morning, so a brief rain-snow mix can't be entirely ruled out east of the mountains, including Charlotte, if precipitation starts early — and an earlier start could even bring sleet or freezing rain — but a later start, which looks far more likely, means all rain for the lower elevations. In the North Carolina mountains, expect rain in the valleys, snow at the highest peaks and possibly a snow-sleet mix on the slopes, with Asheville and the lower mountain elevations possibly seeing snow Sunday morning before changing to rain in the afternoon; meaningful snow accumulation should stay confined to the higher elevations of the Smokies and Blue Ridge, peaking in the early afternoon. Rain and snow wind down by late Sunday evening as a cold front moves east, though light snow may linger along the NC-Tennessee border Sunday night with only limited extra accumulation, and Monday looks mostly dry."
+      "text": "Rain spreads from west to east Sunday morning into the afternoon, and with the delayed start it should be all rain for Charlotte and the lower elevations, with the heaviest rates and mountain snow accumulations in the early afternoon. Snow may mix with rain and could briefly accumulate east of the mountains Sunday evening, mainly along and north of I-40. In the mountains, valleys mostly see rain, the highest peaks of the Smokies and Blue Ridge get the impactful snow, and slopes may get a snow-sleet mix; Winter Weather Advisories cover the North Carolina mountains and northeast Georgia mountains from 8 AM to 7 PM Sunday, and the counties along the NC-Tennessee border from 8 AM Sunday to 1 AM Monday, where light snow may linger Sunday night with little extra accumulation. Precipitation ends by late Sunday evening as a cold front pushes east."
     },
     {
       "title": "Long Term",
-      "text": "A fast-moving storm system crosses the Carolinas Tuesday and Tuesday evening, but rain chances look low for most of the area, with only about 10–15% of long-range model runs showing light rain east of the mountains. A brief round of light snow is somewhat more likely along the NC-Tennessee border, but any accumulation would be limited and low-impact, with low chances of more than a trace. Another weak system may cross late in the week, as early as Thursday morning or as late as Thursday night, but it looks even drier and is unlikely to cause impacts."
+      "text": "A fast-moving disturbance crosses the Carolinas Tuesday and Tuesday evening, but rain chances look low for most areas — only about 10–15% of computer model runs show light rain east of the mountains. Along the NC-Tennessee border, a brief round of light snow is more likely, though any accumulation would be limited and low-impact, and the chance of more than a trace is low. Another weak system may cross as early as Thursday morning or as late as Thursday night, but it looks even drier and unlikely to cause problems."
     }
   ],
   "watch_for": [
-    "Timing of Sunday's rain onset — an earlier, pre-dawn start could bring a brief wintry mix or icy spots east of the mountains",
-    "Snow at the higher elevations of the Smokies and Blue Ridge on Sunday, peaking early afternoon"
+    "Any earlier-than-expected start Sunday morning, which could bring sleet or freezing rain while temperatures are below freezing",
+    "Snow mixing in and briefly accumulating east of the mountains Sunday evening, mainly along and north of I-40",
+    "Accumulating snow and slick roads in the higher NC mountains Sunday into Sunday night"
   ],
-  "confidence": "Forecasters are fairly confident Sunday's rain arrives after daybreak, meaning mostly rain at low elevations, though early-morning timing still varies; long-range models agree on Tuesday's fast-moving system, and confidence is low on the late-week system."
+  "confidence": "Confidence is increasing in accumulating snow in the mountains Sunday and a delayed, mostly-rain start elsewhere, while forecasters have low confidence in the timing of the late-week system, which looks unlikely to matter much."
 }
