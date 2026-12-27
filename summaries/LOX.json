@@ -1,14 +1,14 @@
 {
   "office": "LOX",
   "office_name": "Los Angeles",
-  "afd_id": "e55d89a5-ccd0-4039-8230-3ffa55a0164e",
-  "afd_issued": "2026-12-26T22:26:00Z",
-  "generated": "2026-12-26T23:27:23Z",
+  "afd_id": "ca8e5fc5-b967-4481-a57b-717f54abd0f2",
+  "afd_issued": "2026-12-26T23:33:00Z",
+  "generated": "2026-12-27T05:25:01Z",
   "headline": "A dry, warm Sunday (low to mid 70s at the coast and valleys) gives way to light rain Monday evening and then a major storm Wednesday through Friday, peaking New Year's Eve night into New Year's morning with 2–5 inches for the coast and valleys and 6–12 inches in the foothills and mountains.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Los Angeles County, including Glendale and the San Fernando Valley, stays dry Saturday and tonight with gradually warming temperatures and no wind issues expected. A weak cold front sliding through central California brings light rain as far south as San Luis Obispo, Santa Maria and Lompoc through early evening, with scattered showers and low clouds on the Central Coast overnight."
+      "text": "Los Angeles County, including Glendale and the Burbank area, stays dry and clear this evening and tonight with no marine layer and no wind issues expected. A weak cold front sliding through central California brings light rain as far south as Santa Maria and Lompoc through early evening, and scattered showers with low clouds linger on the Central Coast overnight, with dense low clouds or fog likely around Paso Robles from about 2 to 8 AM Sunday."
     },
     {
       "title": "Short Term",
@@ -16,14 +16,14 @@
     },
     {
       "title": "Long Term",
-      "text": "A wet pattern continues Wednesday through at least Friday night as a moderate atmospheric river (a long plume of tropical moisture) reaches the Central Coast and a weaker one reaches LA, peaking Thursday night into Friday morning (New Year's Eve into New Year's morning). The coast and valleys should get 2–5 inches, with local amounts up to 6 inches mainly near the mountains, and periods of very heavy rain with significant impacts can't be ruled out at lower elevations given ocean temperatures near 70 (over 10 degrees above normal); the foothills and mountains could see 6–12 inches with rain rates of at least 1 inch per hour and a 10–20% chance of 2 inches per hour. Anyone planning New Year's outdoor activities, including in the Pasadena area, should prepare and possibly consider another option. Snow levels mostly stay at 8,000 feet or higher, keeping heavy snow near resort level, but they drop to 6,000–7,000 feet starting January 1, which could mean miles of snow-covered roads; a Winter Storm Watch is being strongly considered."
+      "text": "A wet pattern continues Wednesday through at least Friday night as a moderate atmospheric river (a long plume of tropical moisture) reaches the Central Coast and a strong-end weak one reaches LA, peaking Thursday night into Friday morning (New Year's Eve into New Year's morning). The coast and valleys should get 2–5 inches, with local amounts up to 6 inches mainly near the mountains, and periods of very heavy rain with significant impacts can't be ruled out at lower elevations given ocean temperatures near 70 (over 10 degrees above normal); the foothills and mountains could see 6–12 inches with rain rates of at least 1 inch per hour and a 10–20% chance of 2 inches per hour. Anyone planning New Year's outdoor activities, including in the Pasadena area, should prepare and possibly consider another option. Snow levels mostly stay at 8,000 feet or higher, keeping significant snow at or above resort levels, but they drop to 6,000–7,000 feet starting January 1, which could mean miles of snow-covered roads; a Winter Storm Watch is being strongly considered."
     }
   ],
-  "coast": "Sunday's morning high tide of 6.3–6.7 feet plus high surf could cause minor coastal flooding, with Coastal Flood Advisories until 1 PM Sunday for the Central Coast and Ventura County coast. A large west swell brings 12–16 foot breakers to the Central Coast (High Surf Advisory through 4 PM Monday, likely extended, with surf up to 20 feet possible later in the week) and 6–10 feet on west-facing Ventura County beaches; Los Angeles County beaches have a Beach Hazards Statement through late tonight for 4–6 foot surf, then a High Surf Advisory from early Sunday through 4 PM Monday for surf up to 7 feet, likely extended. Elevated to high surf continues through much of next week, with possible High Surf Warnings by Tuesday or Wednesday and again Friday. On the water, the outer waters stay at Small Craft Advisory levels through Tuesday, then there's a 50–60% chance of gale-force south-southwest winds Tuesday night through Thursday night with seas up to 17–18 feet; nearshore waters south of Point Conception stay calmer through Tuesday (20% chance of advisory-level northeast gusts from south of Ventura to Santa Monica Sunday night into Monday morning) before a 40–50% chance of gales and seas up to 10 feet Tuesday night through Thursday night.",
+  "coast": "Sunday's morning high tide of 6.3–6.7 feet plus high surf could cause minor coastal flooding, with Coastal Flood Advisories until 1 PM Sunday for the Central Coast and Ventura County coast. A large west swell brings 12–16 foot breakers to the Central Coast (High Surf Advisory through 4 PM Monday, likely extended, with surf up to 20 feet possible later in the week) and 6–10 feet on west-facing Ventura County beaches; Los Angeles County beaches have a Beach Hazards Statement through late tonight for 4–6 foot surf, then a High Surf Advisory from 4 AM Sunday through 4 PM Monday for surf up to 7 feet, likely extended. Elevated to high surf continues through much of next week, with possible High Surf Warnings by Tuesday or Wednesday and again Friday. On the water, the outer waters stay at Small Craft Advisory levels through Tuesday, then there's a 50–60% chance of gale-force south-southwest winds Tuesday night through Thursday night with seas up to 17–18 feet; nearshore waters south of Point Conception stay calmer through Tuesday (20% chance of advisory-level northeast gusts from south of Ventura to Santa Monica Sunday night into Monday morning) before a 40–50% chance of gales and seas up to 10 feet Tuesday night through Thursday night.",
   "watch_for": [
     "Heavy rain and flooding New Year's Eve night into New Year's morning, especially in the foothills and near the mountains",
     "A possible Winter Storm Watch, with snow-covered mountain roads as snow levels drop to 6,000–7,000 feet on January 1",
     "Changes in the late-week storm's timing and strength — it is still 4–5 days out"
   ],
-  "confidence": "Forecasters are confident in the dry, warm weekend and light Monday rain, while the New Year's storm is very likely to bring periods of heavy rain but its timing, strength and rain rates are still uncertain, with the latest models running 5–10% lower on totals."
+  "confidence": "Forecasters are highly confident in a dry, warm weekend for LA and light Monday rain, while the New Year's storm is very likely to bring periods of heavy rain but its timing, strength and rain rates are still uncertain, with the latest models running 5–10% lower on totals."
 }
