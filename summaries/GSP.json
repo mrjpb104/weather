@@ -1,28 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "6090f08d-e28e-4dac-b901-29a7c21fa5ab",
-  "afd_issued": "2026-12-27T11:26:00Z",
-  "generated": "2026-12-27T17:27:19Z",
-  "headline": "A developing storm brings a cold rain to the Charlotte area Sunday, with a brief burst of snow possible north of I-85 during heavier precipitation from about 10 AM to 3 PM, while the North Carolina mountains get several inches of snow; the rest of the week looks mostly dry and near to slightly below normal.",
+  "afd_id": "cae2be3d-c496-47e6-9189-0aaf1344ca5a",
+  "afd_issued": "2026-12-27T18:27:00Z",
+  "generated": "2026-12-27T23:26:58Z",
+  "headline": "Sunday's storm brings rain to Charlotte and the Piedmont and snow to the mountains before drying out by midnight, followed by gusty winds tonight and a dry, seasonable stretch through New Year's Day apart from snow showers along the Tennessee border Tuesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Rain develops Sunday morning around Charlotte and across the Piedmont as a new low-pressure center forms near the South Carolina coast, with low clouds and poor visibility into the afternoon. Between roughly 10 AM and 3 PM a band of heavier precipitation crosses the region that could chill the air enough for a brief period of snow north of I-85, but only very limited accumulation is expected outside the mountains and it may simply stay a very cold rain; no winter weather alerts are out east of the mountains. In the mountains, a brief snow/sleet mix turns to all snow, with several inches at higher elevations and up to an inch in the valleys, under Winter Weather Advisories until 7 PM Sunday for parts of the North Carolina and northeast Georgia mountains and until 1 AM Monday for others. Rain tapers off Sunday evening (lingering a bit longer in North Carolina) and gusty north to northwest winds develop overnight; one widely shared model run shows a second round of snow over the I-77 corridor tonight, but it is an outlier, and forecasters favor keeping that snow to the northeast over the Virginia Piedmont or the Triad, though accumulating snow in the North Carolina Piedmont tonight is not impossible."
+      "text": "Rain continues across Charlotte and the rest of the Piedmont and foothills Sunday afternoon, with some sleet mixed in across the northern Upstate north of I-85 and a brief rain-snow mix possible north of I-85, especially in the North Carolina foothills, though no accumulation is expected there. In the mountains, 2–4 inches of snow is possible above 3,000 feet, with a dusting to about an inch in lower valleys including the Asheville area, under Winter Weather Advisories until 7 PM Sunday or 1 AM Monday. Rain and snow taper off from west to east this afternoon and evening, and most places are dry before midnight, though patchy fog may linger briefly. Winds pick up overnight behind a cold front, with gusts up to 50 mph in Avery County and parts of Yancey, Mitchell and Buncombe Counties above 3,500 feet (Wind Advisory 1 AM to 1 PM Monday)."
     },
     {
       "title": "Short Term",
-      "text": "Monday through Wednesday looks mostly dry, apart from some lingering low clouds in the mountains Monday morning. A compact upper-level low passes to the north over the Ohio Valley on Tuesday but lacks moisture, bringing at most a few snow showers to the North Carolina mountains with little or no accumulation, and likely no rain or snow at all around Charlotte and the lower terrain. Temperatures stay near or just a bit below normal."
+      "text": "Monday starts gusty, especially in the mountains, and turns dry, with only a few lingering snow showers along the Tennessee border through daybreak adding little snow. A fast-moving upper-level disturbance on Tuesday brings scattered snow showers to the Tennessee border, where a couple of inches can't be ruled out at the usual high-elevation spots, possibly approaching advisory levels. Elsewhere, including Charlotte, Monday through Wednesday stay dry with temperatures near normal for late December."
     },
     {
       "title": "Long Term",
-      "text": "Another weak, moisture-starved disturbance arrives between Wednesday night and Thursday morning (more likely Thursday morning), with little if any meaningful rain or snow. These passing disturbances keep things on the cool side, with temperatures near or slightly below normal through the end of the week and no major impacts expected."
+      "text": "Dry weather with near-normal temperatures continues through the end of the week and New Year's Day. There are hints of a wetter pattern returning next weekend into early the following week as the active West Coast storms move east, but computer models disagree considerably."
     }
   ],
   "watch_for": [
-    "A brief burst of snow north of I-85 Sunday midday if heavier precipitation cools the air enough",
-    "Small chance the evening snow band sets up over the I-77 corridor and Charlotte area Sunday night instead of farther northeast",
-    "Several inches of snow in the higher North Carolina mountains, with advisories until 7 PM Sunday or 1 AM Monday"
+    "Gusty winds tonight into Monday morning, strongest in the high mountains above 3,500 feet",
+    "Snow showers along the Tennessee border Tuesday that could reach advisory levels",
+    "A possible return to wetter weather next weekend"
   ],
-  "confidence": "Forecasters have good confidence in the mountain snow and the timing of Sunday's heavier band, low confidence in whether any snow falls or sticks outside the mountains, and confidence in a mostly dry, uneventful week afterward."
+  "confidence": "Forecasters are confident the storm wraps up Sunday evening and that the week stays dry and seasonable, with moderate uncertainty in Tuesday's border snow amounts and low confidence in a wetter pattern next weekend."
 }
