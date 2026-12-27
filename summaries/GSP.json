@@ -1,27 +1,28 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "1124250a-1f06-4aa8-9ae8-c095976e4652",
-  "afd_issued": "2026-12-27T06:25:00Z",
-  "generated": "2026-12-27T11:26:48Z",
-  "headline": "A strong developing storm brings snow to the North Carolina and northeast Georgia mountains on Sunday, while the Charlotte area most likely gets a cold rain with only a brief chance of snow, followed by a mostly dry, near-normal week.",
+  "afd_id": "6090f08d-e28e-4dac-b901-29a7c21fa5ab",
+  "afd_issued": "2026-12-27T11:26:00Z",
+  "generated": "2026-12-27T17:27:19Z",
+  "headline": "A developing storm brings a cold rain to the Charlotte area Sunday, with a brief burst of snow possible north of I-85 during heavier precipitation from about 10 AM to 3 PM, while the North Carolina mountains get several inches of snow; the rest of the week looks mostly dry and near to slightly below normal.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Precipitation arrives after daybreak Sunday as a strong storm redevelops near the South Carolina coast. For Charlotte and the Piedmont, temperatures are borderline: most likely this is a very cold rain, but a band of heavier precipitation crossing the area roughly 10 AM to 3 PM could briefly cool the air enough for snow, mainly north of I-85, with only very limited accumulation expected outside the mountains and no advisory there. One widely shared model run showing a second round of snow over the I-77 corridor tonight is an outlier; the favored outcome keeps tonight's snow to the northeast over the Virginia Piedmont or perhaps the Triad, though accumulating snow over the North Carolina Piedmont tonight isn't impossible. In the mountains, a Winter Weather Advisory runs 8 AM to 7 PM Sunday for the North Carolina and northeast Georgia mountains (until 1 AM Monday for some North Carolina mountain zones), with several inches of snow at higher elevations and up to an inch in mountain valleys after a brief snow/sleet mix; precipitation tapers in South Carolina Sunday evening but lingers in North Carolina, and winds turn northwest and gusty."
+      "text": "Rain develops Sunday morning around Charlotte and across the Piedmont as a new low-pressure center forms near the South Carolina coast, with low clouds and poor visibility into the afternoon. Between roughly 10 AM and 3 PM a band of heavier precipitation crosses the region that could chill the air enough for a brief period of snow north of I-85, but only very limited accumulation is expected outside the mountains and it may simply stay a very cold rain; no winter weather alerts are out east of the mountains. In the mountains, a brief snow/sleet mix turns to all snow, with several inches at higher elevations and up to an inch in the valleys, under Winter Weather Advisories until 7 PM Sunday for parts of the North Carolina and northeast Georgia mountains and until 1 AM Monday for others. Rain tapers off Sunday evening (lingering a bit longer in North Carolina) and gusty north to northwest winds develop overnight; one widely shared model run shows a second round of snow over the I-77 corridor tonight, but it is an outlier, and forecasters favor keeping that snow to the northeast over the Virginia Piedmont or the Triad, though accumulating snow in the North Carolina Piedmont tonight is not impossible."
     },
     {
       "title": "Short Term",
-      "text": "Monday dries out as the storm departs, with low clouds possibly lingering around Asheville into the morning. Tuesday, a compact upper-level low passing over the Ohio Valley brings only token chances of snow showers on the northwest-facing North Carolina mountain slopes, with little to no accumulation and likely no precipitation at all in the lower terrain including Charlotte. Wednesday looks mostly dry."
+      "text": "Monday through Wednesday looks mostly dry, apart from some lingering low clouds in the mountains Monday morning. A compact upper-level low passes to the north over the Ohio Valley on Tuesday but lacks moisture, bringing at most a few snow showers to the North Carolina mountains with little or no accumulation, and likely no rain or snow at all around Charlotte and the lower terrain. Temperatures stay near or just a bit below normal."
     },
     {
       "title": "Long Term",
-      "text": "Another weak, moisture-starved disturbance arrives sometime Wednesday night or, more likely, Thursday morning, but is expected to produce little meaningful precipitation. These passing disturbances keep temperatures near or just a hair below normal all week, with no major impacts expected."
+      "text": "Another weak, moisture-starved disturbance arrives between Wednesday night and Thursday morning (more likely Thursday morning), with little if any meaningful rain or snow. These passing disturbances keep things on the cool side, with temperatures near or slightly below normal through the end of the week and no major impacts expected."
     }
   ],
   "watch_for": [
-    "Whether the late-morning to mid-afternoon band of heavier precipitation turns rain to brief snow in the Charlotte area and north of I-85 on Sunday",
-    "Snow in the North Carolina and northeast Georgia mountains Sunday, lasting into early Monday in some North Carolina mountain zones"
+    "A brief burst of snow north of I-85 Sunday midday if heavier precipitation cools the air enough",
+    "Small chance the evening snow band sets up over the I-77 corridor and Charlotte area Sunday night instead of farther northeast",
+    "Several inches of snow in the higher North Carolina mountains, with advisories until 7 PM Sunday or 1 AM Monday"
   ],
-  "confidence": "Forecasters are confident in several inches of snow in the higher mountains and a mostly dry, uneventful week, but confidence is low on whether any snow sticks outside the mountains on Sunday because it depends on precipitation intensity."
+  "confidence": "Forecasters have good confidence in the mountain snow and the timing of Sunday's heavier band, low confidence in whether any snow falls or sticks outside the mountains, and confidence in a mostly dry, uneventful week afterward."
 }
