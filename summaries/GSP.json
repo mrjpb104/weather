@@ -1,28 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "818ec283-e1af-4fd1-929d-4aff02b75cf4",
-  "afd_issued": "2026-12-28T06:25:00Z",
-  "generated": "2026-12-28T08:26:00Z",
-  "headline": "Gusty mountain winds and patchy black ice greet Monday morning after the storm, then a brief round of mountain snow along the Tennessee border Tuesday and Tuesday night gives way to dry, near-normal weather through New Year's Day.",
+  "afd_id": "4cc700e5-3c40-4694-a7b5-862871513c62",
+  "afd_issued": "2026-12-28T11:05:00Z",
+  "generated": "2026-12-28T20:25:00Z",
+  "headline": "Gusty northwest winds this morning give way to a quiet, dry, near-normal week around Charlotte through New Year's Day, with mountain snow along the NC/TN border Tuesday into Tuesday night and an uncertain storm possible this weekend.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "The storm has pulled away and rain and snow are over for Charlotte and the Piedmont; the second round of snow once feared for the I-77 corridor overnight will not happen. Dense fog in parts of upstate South Carolina and low clouds in Charlotte should clear before daybreak Monday as northwest winds pick up, but roads in sheltered spots may stay wet and leave patchy black ice for the Monday morning commute. Monday turns breezy from the northwest across the region, with gusts dropping off by late afternoon or early evening and light winds Monday night. In the mountains, snow showers along the Tennessee border end early Monday, and a Wind Advisory runs until 1 PM for much of the North Carolina mountains (Avery, Yancey, Mitchell, Buncombe, Henderson and the higher parts of Haywood and Transylvania), where there is a 90% or higher chance of advisory-level gusts on the high ridges."
+      "text": "Around Charlotte, skies stay mostly clear with a few clouds, and northwest winds turn gusty this morning as the air mixes, then die down by late afternoon. In the North Carolina mountains, a Wind Advisory runs until 1 PM for the higher elevations of Yancey, Mitchell, Haywood and Transylvania counties and all of Avery, Buncombe and Henderson counties, with a 90% or better chance of advisory-level gusts on the high ridges; valleys may see little more than a breeze. A mountain flurry is possible early, but no significant new snow is expected, and tonight stays dry under a brief ridge of high pressure."
     },
     {
       "title": "Short Term",
-      "text": "High pressure gives a brief quiet spell Monday night before the next storm system crosses the mountains Tuesday into Tuesday night. Around Charlotte and the Piedmont it stays dry, while snow showers return to the mountains along the North Carolina–Tennessee border from Tuesday afternoon through early Wednesday, with amounts now looking more impressive than earlier forecasts and possibly raised further; the discussion does not give totals. The snow ends quickly after daybreak Wednesday as dry air settles in."
+      "text": "A strong upper-level disturbance diving out of the Great Plains crosses the mountains Tuesday into Tuesday night, bringing a round of northwest-flow snow (snow wrung out as cold northwest winds push moisture up the western slopes) along the NC/TN border. Snow from Tuesday afternoon through early Wednesday now looks heavier than earlier forecasts suggested and could be raised further, though the discussion gives no amounts. The snow tapers quickly after daybreak Wednesday as dry, cold air settles in, while Charlotte and the Piedmont stay dry with near-normal temperatures."
     },
     {
       "title": "Long Term",
-      "text": "Dry weather with near-normal temperatures continues Wednesday through Friday (New Year's Day); a weak system crossing the East on Thursday or Thursday night is expected to be too dry to bring meaningful rain or snow. The weekend is uncertain: about a quarter of long-range computer forecasts show a strong storm developing along the coast Friday night into Saturday, while most show a weaker system with little happening until another, stronger storm approaches early next week."
+      "text": "A weak disturbance crosses the East Thursday or Thursday night, but it looks too dry to produce meaningful rain or snow over the Carolinas, so dry, near-normal weather continues through Friday (New Year's Day). The weekend is uncertain: about a quarter of long-range computer forecasts show a strong system developing Friday night into Saturday, with a low forming near the coast as energy transfers from inland, while most show a weaker pattern until another, stronger system approaches around Sunday."
     }
   ],
   "watch_for": [
-    "Patchy black ice on untreated or shaded roads Monday morning",
-    "How much snow falls along the NC–TN border Tuesday afternoon into early Wednesday, which could be raised",
-    "Whether a coastal storm develops Friday night into Saturday (only about a 1-in-4 chance in long-range forecasts)"
+    "Mountain snow totals along the NC/TN border Tuesday afternoon into early Wednesday, which could be raised",
+    "Whether a strong storm develops Friday night into Saturday (about a 1-in-4 chance among long-range forecasts)"
   ],
-  "confidence": "Forecasters are confident the storm is over and that the week stays dry with near-normal temperatures, have growing but still evolving confidence in Tuesday's mountain snow amounts, and have low confidence in the weekend pattern."
+  "confidence": "Forecasters have good agreement on today's winds, Tuesday's mountain snow and the dry midweek stretch, but the weekend pattern is poorly handled by long-range forecasts."
 }
