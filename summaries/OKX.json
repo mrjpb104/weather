@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "a27c1a12-9a93-47f9-918e-606febeb2799",
-  "afd_issued": "2026-12-27T23:31:00Z",
-  "generated": "2026-12-28T02:27:14Z",
-  "headline": "A rapidly strengthening coastal storm brings 1.5–2.5 inches of heavy rain, damaging winds gusting 55–65 mph near the coast and widespread moderate coastal flooding on Monday, followed by a quiet, dry stretch from Tuesday through New Year's Day.",
+  "afd_id": "959d49e4-6a57-48d3-ad26-53fc655eb045",
+  "afd_issued": "2026-12-28T06:26:00Z",
+  "generated": "2026-12-28T08:26:00Z",
+  "headline": "A powerful nor'easter hits New York City Monday with 1.5–2.5 inches of rain (locally 3–4), damaging gusts of 55–65 mph near the coast and widespread moderate coastal flooding at the late-morning and early-afternoon high tide, before a dry, slightly mild stretch Tuesday through New Year's Day.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Sunday evening stays dry, but a rapidly strengthening low-pressure system moves up the coast from the Carolinas overnight. Rain spreads from south to north late tonight, and most areas, including New York City, should have moderate rain by 6–9 AM Monday, with northeast winds increasing through the night to gusts near 35–40 mph by the morning commute. A Flood Watch covers the entire area from 1 AM Monday through Tuesday morning, and a High Wind Warning for New York City and the rest of the coast starts at 4 AM."
+      "text": "Monday, a rapidly strengthening coastal storm brings moderate to locally heavy rain to New York City by 6–9 AM, with bands of heavy rain (0.25–0.5 inch per hour) continuing into early afternoon before turning showery; the heaviest rain and strongest winds come from late morning to mid-afternoon. Northeast gusts of 55–65 mph are expected in coastal areas, including the city, under a High Wind Warning until 7 PM, with 45–55 mph gusts inland under a Wind Advisory; with soils still soaked, even 45–55 mph gusts may bring down more trees than usual. A Flood Watch covers the whole area through Tuesday morning, with 1.5–2.5 inches of rain, locally 3–4 inches, and fast runoff from saturated ground, already-high streams and rivers still in flood. Winds ease late afternoon as they shift to the north and then northwest, picking up again (though weaker) tonight, with lighter wrap-around showers continuing overnight; the track keeps the storm warm enough that no snow will accumulate, though wet flakes may mix in well north and west of the city before it ends."
     },
     {
       "title": "Short Term",
-      "text": "Monday is a high-impact day: the heaviest rain and strongest winds hit from late morning to mid-afternoon, with bands of moderate to locally heavy rain falling at 0.25–0.5 inch per hour and storm totals of 1.5–2.5 inches, locally 3–4 inches. With soils still saturated, bigger rivers likely still in flood and streams running high, runoff will be quick, and flooding is a concern especially near the coast where high tide coincides with heavy rain. Northeast gusts of 55–65 mph are expected in New York City and other coastal areas (High Wind Warning 4 AM–7 PM), with 45–55 mph inland (Wind Advisory), and even advisory-level gusts may bring down more trees than usual on soaked ground; winds ease late afternoon, turn north and then northwest in the evening and pick back up somewhat from the northwest. The storm stays far enough west that no accumulating snow is expected, though wet flakes may mix in well north and west of the city before the rain ends; lingering showers last into Tuesday morning before it dries out, with west gusts around 15–30 mph Tuesday."
+      "text": "Showers end Tuesday morning as the storm moves away to the northeast, then it turns dry with west winds gusting around 17–29 mph. Wednesday stays dry with northwest gusts around 23 mph, and temperatures run slightly above normal."
     },
     {
       "title": "Long Term",
-      "text": "Wednesday through Friday (New Year's Day) is an extended stretch of dry, quiet weather as the storm moves away to the northeast. Temperatures run slightly above normal, with a northwest breeze gusting near 20–25 mph Wednesday and lighter winds Thursday and Friday."
+      "text": "Quiet, dry weather continues Thursday (New Year's Eve) and Friday (New Year's Day), with temperatures slightly above normal. The discussion does not mention any further storms through Friday."
     }
   ],
-  "coast": "Coastal Flood Advisories cover Manhattan and Brooklyn (10 AM–2 PM Monday) and coastal Middlesex and New London counties in Connecticut, and Coastal Flood Warnings cover all other coastlines for Monday's late-morning to early-afternoon high tide. Widespread moderate flooding, 1.5–2.5 feet of water above ground, is expected, with the worst along western Long Island Sound shorelines, the twin forks and the south shore bays of New York City and western Long Island, and locally major flooding possible in southern Nassau and on the twin forks, especially north- and east-facing shores. Minor to locally moderate flooding lingers with the Monday night high tide along Long Island's south shore bays (advisory 10 PM Monday–6 AM Tuesday), and 8–12-foot breaking waves bring another round of widespread beach flooding, dune erosion and localized washovers, though waves will not be as high as in the Christmas Eve storm. On the water, a Storm Warning covers all waters from 1 AM to 7 PM Monday, with gales late tonight and storm-force winds Monday morning into evening; ocean waves build to 10–17 feet near shore and possibly 18 feet farther out, with 7–9 feet in central Long Island Sound Monday night and up to 12 feet at its eastern entrance, before winds and waves ease Monday night, though waves of 5 feet or more may linger on the eastern ocean waters into Wednesday.",
+  "coast": "Coastal Flood Warnings and Advisories cover the shoreline Monday: widespread moderate coastal flooding (1.5–2.5 feet of water above ground) is expected at the late-morning/early-afternoon high tide, with Coastal Flood Warnings or Advisories in effect for various coastal zones between about 10 AM and 5 PM. The south shores of NYC and western Long Island, western Long Island Sound and the twin forks are favored for moderate flooding, with locally major flooding possible in southern Nassau and on the twin forks, especially north- and east-facing shores. Minor to locally moderate flooding is likely again at tonight's high tide in Long Island's south shore bays (advisory 10 PM–6 AM for the eastern areas). Breakers of 8–12 feet bring widespread beach flooding and dune erosion with localized washovers where dunes are weakened, adding to damage from recent storms. A Storm Warning covers all waters until 7 PM, with ocean waves of 10–17 feet near shore and up to 18 feet farther out, 7–9 feet in the central Sound and up to 12 feet at its eastern entrance; conditions improve tonight and Tuesday, though 5-foot-plus seas may linger on the eastern ocean into Wednesday.",
   "watch_for": [
-    "Flash and urban flooding during Monday's heaviest rain, especially where it lines up with the midday high tide",
-    "Damaging wind gusts of 55–65 mph near the coast Monday bringing down trees and power lines on saturated ground",
-    "Moderate to locally major coastal flooding with Monday's late-morning to early-afternoon high tide"
+    "Flash and urban flooding where heavy rain lines up with Monday's late-morning to early-afternoon high tide",
+    "Downed trees and power lines from 55–65 mph gusts on saturated ground, mainly late morning to mid-afternoon",
+    "Exact storm track: a slight shift west would raise coastal flooding, an earlier wind shift to the north would lower it"
   ],
-  "confidence": "Forecasters are confident in a wet, windy, high-impact Monday and a quiet Tuesday through Friday; computer models still differ somewhat on the storm's exact track, and the coastal flood forecast deliberately leans toward a reasonable worst case."
+  "confidence": "Forecasters are confident in heavy rain, damaging winds and moderate coastal flooding Monday, though the storm's exact track (and so the size of the tidal surge) is still a little uncertain, and confidence is high in dry weather Tuesday through Friday."
 }
