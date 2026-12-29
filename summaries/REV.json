@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "b910f88f-9ba0-413d-bf57-cac9320aa53f",
-  "afd_issued": "2026-12-28T09:52:00Z",
-  "generated": "2026-12-28T20:25:00Z",
-  "headline": "A major to extreme multi-day Sierra blizzard runs Tuesday evening through Friday, with 6–10 feet of snow possible in the high country around Mammoth and Tahoe, ridge gusts over 100 mph and life-threatening travel, so be where you plan to stay by Tuesday.",
+  "afd_id": "09f75c28-b316-4800-bf0b-aeefc0f8b7af",
+  "afd_issued": "2026-12-28T21:00:00Z",
+  "generated": "2026-12-29T02:27:35Z",
+  "headline": "A rare, potentially life-threatening Sierra blizzard runs from Tuesday through New Year's Day with 6–10 feet of snow and ridge gusts over 100 mph; travel is not recommended, and anyone in the mountains Tuesday evening may be stuck there through Friday or Saturday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A weaker storm brings light to moderate snow to the Sierra this afternoon through tonight, aimed mainly at the Tahoe area, where a Winter Weather Advisory runs from 4 PM Monday to 4 AM Tuesday. Mountain terrain gets 1–6 inches by early Tuesday, with the higher amounts toward Tahoe and lighter amounts toward the Eastern Sierra around Mammoth, falling at up to an inch per hour, while ridgetop gusts reach 50–75 mph (up to 85 mph around Lake Tahoe). Western Nevada stays mostly in the Sierra's shadow, with only a few light rain and snow showers and little or no accumulation, mainly in the foothills west of Reno and Carson City; a brief rain-snow mix reaches Reno around 7 PM."
+      "text": "A smaller lead-in storm moves through tonight, bringing 1–6 inches of snow to the Sierra at up to an inch an hour, with eastern Sierra totals trending down a couple of inches and Mammoth's airport expected to see under an inch. Ridgetop gusts reach 50–75 mph (up to 85 mph around Tahoe), and a Winter Weather Advisory covers the Tahoe area until 4 AM Tuesday. Western Nevada has under a 10% chance of any accumulation, though a brief rain/snow mix is possible around Reno this evening and overnight."
     },
     {
       "title": "Short Term",
-      "text": "Lighter snow showers near the crest Tuesday increase through the afternoon, then around sunset the snow ramps up quickly, with nearly continuous snow and strong winds through much of Friday; Winter Storm Watches cover the Sierra from Lassen to Tahoe to Mammoth from late Tuesday morning through Friday night. Storm totals of 6–10 feet are possible in the high country through Saturday morning, with the heaviest bursts of 2–4 inches per hour, plus isolated thunder, most likely Tuesday night, Wednesday afternoon and much of Thursday (New Year's Eve); don't count on lulls. Gusts of 30–50 mph in communities and over 100 mph on ridges (over 110 mph at the crest Tuesday night into Wednesday) will cause blizzard and whiteout conditions even in towns, along with heavy wet snow loading, power outages and rising avalanche danger, and snow levels in the Mammoth area may rise to around 7,000 feet Wednesday afternoon, possibly into Thursday afternoon. In Reno, Carson City and Minden (also under Winter Storm Watches), snow is favored Tuesday night into early Wednesday, rain Wednesday, then a change back to mainly snow Thursday into Friday, with 2–4 inches of total precipitation (25% to over half a normal year's rain in three days), possibly 6–12 inches or more of snow in town if it stays snow longer, 2-plus feet likely in higher foothills like Virginia City, and flooding possible in poor-drainage areas and small streams."
+      "text": "Snow showers are hit-or-miss Tuesday morning and become widespread Tuesday afternoon, under a Blizzard Warning for the Tahoe area and Mono County (including Mammoth Lakes) from 10 AM Tuesday to 4 AM Saturday. Snow falls at 2–4 inches per hour Tuesday night into Wednesday morning, when the strongest winds (gusts over 100–110 mph on the Sierra crest and 40–50 mph at lower elevations) bring whiteouts; Wednesday also has a 20% chance of thundersnow, and another wave of heavy snow arrives late Wednesday night into Thursday morning. Snow levels rise to around 6,500–7,000 feet (near 7,000 feet in the eastern Sierra) by Wednesday afternoon, possibly into Thursday afternoon, and storm totals reach 6–10 feet, locally 11 feet, by Saturday morning, with power outages, avalanches, heavy snow loads on roofs and snow sliding off roofs all concerns. In western Nevada, expect snow Tuesday night into early Wednesday, more rain Wednesday (when flooding of small streams, city streets, poor-drainage areas and recent burn scars is most likely, under a Flood Watch from Tuesday evening through late Thursday night), then a change back to mainly snow Thursday into Friday, with 6–12 inches or more possible in Reno-area cities if it stays snow longer and 2 feet or more likely in higher foothills like Virginia City."
     },
     {
       "title": "Long Term",
-      "text": "Snow and wind continue into Friday as the main series of storms winds down, with travel likely disrupted region-wide; forecasters say wherever you are on Tuesday is probably where you'll stay through Friday or even Saturday. A brief break follows Saturday into Sunday morning. Another light-to-moderate, colder storm may move in Sunday night into Monday with mostly snow even in western Nevada's lower elevations, affecting holiday return travel and the Monday morning commute."
+      "text": "Yet another wave of heavy Sierra snow arrives New Year's Eve evening into New Year's Day, with the warnings running until 4 AM Saturday, and wraparound snow bands could reach Mineral, southern Lyon and southern Churchill counties Friday night into Saturday morning. A brief break comes Saturday into Sunday morning before a colder, weaker-to-moderate storm Sunday into Monday brings snow to nearly all elevations and possible travel trouble Monday morning for people returning from the holidays. More winter storms may follow through the first week or two of January."
     }
   ],
   "watch_for": [
-    "When the heaviest snow bursts (2–4 inches per hour) hit Tuesday night through Thursday",
-    "Rain versus heavy wet snow in Reno, Carson City and Minden, where a few degrees decides the outcome",
-    "The colder Sunday night–Monday storm for return travel"
+    "The rain-versus-snow line in western Nevada (around 4,500–5,500 feet), which decides between flooding and heavy snow in Reno-area cities",
+    "Power outages, avalanches and roof snow slides during the multi-day blizzard",
+    "The colder storm Sunday into Monday, which could snarl holiday return travel"
   ],
-  "confidence": "Forecasters have high confidence in major to extreme Sierra impacts Tuesday evening through early Friday, but lower confidence in rain versus snow for western Nevada's cities and in the exact timing of the most intense snowfall."
+  "confidence": "Forecasters are confident in a major, prolonged Sierra blizzard, but confidence is low on rain versus snow below about 5,500 feet in western Nevada and on the exact timing and location of the heaviest bursts of snow."
 }

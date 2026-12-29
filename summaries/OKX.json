@@ -1,29 +1,28 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "f49f157a-e4c0-4767-a6c4-77ad41be0ffe",
-  "afd_issued": "2026-12-28T17:27:00Z",
-  "generated": "2026-12-28T20:25:00Z",
-  "headline": "A strong nor'easter brings heavy rain, flooding and damaging gusts of 55–65 mph around New York City into this afternoon before easing to showers tonight, followed by a mainly dry, slightly milder-than-normal stretch through New Year's Day.",
+  "afd_id": "64716467-1ced-4d29-b5fb-9b760bf1fa29",
+  "afd_issued": "2026-12-29T00:16:00Z",
+  "generated": "2026-12-29T02:27:35Z",
+  "headline": "The nor'easter is pulling away tonight with showers and gusts easing, followed by a long stretch of mostly dry weather into early next week apart from a chance of light rain or snow late Tuesday night into early Wednesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A strong coastal storm passes over or just east of eastern Long Island this evening, with the heaviest rain and strongest winds lasting into this afternoon; rain is falling at 1/4 to 1/2 inch per hour, heaviest on Long Island, where very small hail has even been reported. Storm totals of 1.5–2.5 inches are expected, locally over 3 inches, and with soils still soaked, big rivers likely still in flood and streams running high, runoff will be quick, so a Flood Watch covers the entire area through Tuesday morning. Northeast gusts of 55–65 mph (isolated 70 mph) are expected near the coast, including New York City, under a High Wind Warning until 7 PM, with 45–55 mph gusts inland under a Wind Advisory; on saturated ground even 45–55 mph gusts may bring down more trees than usual. Gusts drop off late this afternoon and evening as winds turn north, then pick back up somewhat from the northwest tonight while the rain turns showery."
+      "text": "The heavy rain from the nor'easter has ended as the storm passes just south and east of Long Island this evening, but bands of light to moderate showers are still possible tonight, especially this evening. Winds keep easing as they turn north and then northwest; wind alerts have expired, though isolated gusts of 40–45 mph are still possible, mainly inland. A Flood Watch remains until 7 AM Tuesday for much of the area, including New York City, Long Island, the lower Hudson Valley, northeast New Jersey and southern Connecticut."
     },
     {
       "title": "Short Term",
-      "text": "A few showers may linger into Tuesday morning, then it turns dry, with west winds gusting around 15–25 knots (roughly 17–29 mph) Tuesday. A passing upper-level disturbance brings a chance of light rain and snow late Tuesday night into early Wednesday, followed by northwest gusts near 20 knots (about 23 mph) Wednesday. Thursday looks dry, and temperatures run slightly above normal from Tuesday on."
+      "text": "The storm heads off to the northeast late tonight into Tuesday morning; low clouds may hang on into Tuesday, and gusts of about 30–35 mph early tonight settle to around 23 mph before dropping off late Tuesday afternoon. A passing disturbance brings a chance of light rain and snow late Tuesday night into early Wednesday, with up to half an inch of snow possible, mainly inland. Wednesday brings northwest gusts near 23 mph and highs near normal."
     },
     {
       "title": "Long Term",
-      "text": "Mainly dry weather with slightly above-normal temperatures continues through the end of the week, including Friday (New Year's Day). No widespread significant rain or snow is expected Tuesday through Friday, and the outlook stays dry into Saturday."
+      "text": "After early Wednesday, an extended stretch of mainly dry weather is expected through New Year's and into early next week. Highs should be a few degrees above normal Thursday and Friday (New Year's Day), near normal this weekend, then a few degrees above normal again early next week."
     }
   ],
-  "coast": "Widespread moderate coastal flooding is expected with today's late-morning/early-afternoon high tide, with Coastal Flood Warnings and Advisories in effect until 2–5 PM across the coast, including New York City; the western Long Island Sound shoreline, the forks of Long Island and the south shore bays of NYC and western Long Island are most at risk, with locally major flooding possible in southern Nassau County and on the twin forks, especially north- and east-facing shorelines. Tonight's high tide brings lingering minor to locally moderate flooding along Long Island's south shore bays (including the eastern Great South Bay), where water drains slowly. Breakers of 8–12 feet will cause another round of widespread dune erosion and localized washovers; waves are not as high as in the Christmas Eve storm but add to damage from several recent storms. On the water, a Storm Warning covers all waters until 7 PM with northeast gusts of 58–63 mph and ocean seas of 11–18 feet near shore and up to 19–20 feet farther out (7–9 feet on central Long Island Sound tonight, up to 12 feet at its entrance); conditions ease tonight, Sound and harbor waters drop below advisory levels by Tuesday, and near-shore ocean seas fall below 5 feet Thursday.",
+  "coast": "With poor tidal drainage, water levels could again touch minor flood levels with tonight's late high tide along Long Island's south shore, and possibly in tidal wetlands of northeast New Jersey along Newark Bay and the lower Hackensack River; a Coastal Flood Warning continues until 8 PM this evening and a Coastal Flood Advisory until 6 AM Tuesday for parts of Long Island. More minor beach erosion is possible with tonight's high tide, adding to damage from several recent storms, though breaking waves won't be as high as in the Christmas Eve storm. Seas are near their peak tonight at 12–18 feet on the ocean, 6–8 feet on most of Long Island Sound and 8–11 feet on western Block Island Sound, with a Gale Warning until 8 PM this evening for part of the waters and Small Craft Advisories ending between midnight tonight and 6 AM Wednesday. Seas on most protected waters fall below 5 feet by Tuesday morning (later east of Orient Point), but nearshore ocean seas may stay above 5 feet until Thursday.",
   "watch_for": [
-    "Downed trees and power lines from 55–65 mph gusts on saturated ground this afternoon",
-    "Quick flooding of streams and low spots, especially where heavy rain coincides with high tide",
-    "A chance of light rain and snow late Tuesday night into early Wednesday"
+    "Minor flooding with tonight's late high tide along Long Island's south shore and northeast New Jersey tidal areas",
+    "Light rain or snow late Tuesday night into early Wednesday, with up to half an inch of snow mainly inland"
   ],
-  "confidence": "Forecasters are confident in today's high-impact storm, with models now agreeing better on the strong northeast winds at high tide, and in a mainly dry pattern for the rest of the week."
+  "confidence": "Forecasters sound confident the storm is winding down and that mainly dry weather follows into early next week; the main uncertainty is lingering low clouds Tuesday and the light rain or snow chance late Tuesday night."
 }
