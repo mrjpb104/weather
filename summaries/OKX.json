@@ -1,28 +1,28 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "bceb25e7-baa6-491d-ae3c-905b756e9bdc",
-  "afd_issued": "2026-12-29T14:34:00Z",
-  "generated": "2026-12-29T17:27:07Z",
-  "headline": "The coastal storm is pulling away, leaving a brief light snow or rain-snow mix early Wednesday morning, then a long stretch of mainly dry weather with near-normal temperatures into early next week.",
+  "afd_id": "a212caec-9bdf-4317-84e2-4bcbe0a42e1f",
+  "afd_issued": "2026-12-29T22:03:00Z",
+  "generated": "2026-12-29T23:26:16Z",
+  "headline": "A brief bit of light snow or a rain-snow mix early Wednesday morning will leave little more than a dusting, then it stays dry and seasonably cool through New Year's Day, with only a slim chance of light rain or snow Saturday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Most of the precipitation in and around New York City has ended as the storm moves off to the northeast, with west-northwest winds gusting around 23–29 mph this morning before easing early this afternoon; clouds may thicken for a time this afternoon. Tonight colder air and a weak passing disturbance bring a brief period of light snow or a light rain-snow mix, mainly between about 3 AM and 8 AM Wednesday. Accumulations are mostly a tenth to two-tenths of an inch, with a few spots possibly a bit more but no more than half an inch."
+      "text": "West-northwest winds of about 12–17 mph ease this evening. A weak disturbance brings light snow, possibly mixed with rain, mainly between about 3 and 8 AM Wednesday, often coming down as just flurries or sprinkles. A dusting to 0.3 inch of snow is forecast, and more than half an inch looks unlikely; the ground may be too warm for it to stick to most surfaces, especially roads, with any coating most likely on colder surfaces away from the immediate coast. Lows will be near freezing, but New York City itself should stay above freezing."
     },
     {
       "title": "Short Term",
-      "text": "Any light snow or mix ends early Wednesday morning, followed by dry weather and gusty northwest winds of about 23–29 mph. Thursday (New Year's Eve) and Friday (New Year's Day) look mainly dry, with daytime highs close to normal for this time of year."
+      "text": "After the early-morning flakes end, Wednesday turns breezy with northwest gusts of about 23–29 mph. A large dip in the jet stream stays parked over the East with high pressure at the surface, keeping Wednesday through New Year's Day (Friday) dry. Highs are seasonable, in the low to mid 40s, with lows below freezing, mostly in the 20s each night."
     },
     {
       "title": "Long Term",
-      "text": "The mainly dry pattern continues through the weekend and into early next week, with no widespread significant precipitation expected. Daytime highs stay close to normal across the region."
+      "text": "Another weak disturbance swings in from Ontario on Saturday, but computer models disagree on its track — some bring it through the area while others keep it farther south. For now there is a low chance of rain near the coast and a rain-snow mix inland, with no significant amounts expected because the system will be weak and fairly dry. Sunday looks dry."
     }
   ],
-  "coast": "Water levels could reach minor coastal flooding thresholds in spots along the south shore of Long Island and in tidal parts of northeast New Jersey around this morning's and tonight's high tides, because water is draining out of the bays slowly. Additional minor beach erosion is possible; waves are smaller than in the Christmas Eve storm but add to damage from several recent storms. Ocean seas around 12 feet ease to 6–7 feet tonight but likely stay above 5 feet until Wednesday night, so a Small Craft Advisory remains for the ocean waters until 6 PM Wednesday (and for one remaining nearshore zone until 6 PM today); advisories for Long Island Sound and the other protected waters have been cancelled, and calmer conditions are expected Thursday through the first half of the weekend.",
+  "coast": "A Small Craft Advisory covers the ocean waters until 6 PM Wednesday (and one nearby zone until 6 PM this evening), and it could be extended into Wednesday night for continued 5-foot waves. By Thursday all waters drop below advisory levels, though borderline advisory conditions could return on the ocean waters Saturday night into Sunday.",
   "watch_for": [
-    "Timing and amounts of the light snow or rain-snow mix early Wednesday morning",
-    "Minor tidal flooding along Long Island's south shore and northeast New Jersey at high tide"
+    "Timing of the light snow early Wednesday morning and whether it coats roads outside the city",
+    "The track of Saturday's weak system, which could bring light rain or snow"
   ],
-  "confidence": "Forecasters are fairly confident in the dry, near-normal pattern through early next week, with the main uncertainty being the exact timing of early Wednesday's light snow."
+  "confidence": "Forecasters are confident in only minor snow, if any, tonight and a dry, cool stretch through New Year's Day, but uncertain whether Saturday's system will reach the area."
 }
