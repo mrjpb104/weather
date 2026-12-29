@@ -1,28 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "509cc818-412f-4470-9dc5-9e95d27f95b6",
-  "afd_issued": "2026-12-29T06:20:00Z",
-  "generated": "2026-12-29T11:26:42Z",
-  "headline": "Charlotte stays mostly dry this week apart from a breezy Tuesday with a slight chance of a passing shower, while snow showers hit the mountains near the Tennessee border Tuesday afternoon and evening, and a more uncertain storm could affect the region this weekend into early next week.",
+  "afd_id": "424b2754-b680-468e-8a75-173397cdad00",
+  "afd_issued": "2026-12-29T16:34:00Z",
+  "generated": "2026-12-29T17:27:07Z",
+  "headline": "Light snow coats the mountains along the Tennessee border this afternoon, but Charlotte and the rest of the region stay mostly dry through the end of the week as temperatures warm back to near normal.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around Charlotte, low clouds spread in during the day Tuesday and a few light rain showers could drift through Hickory, Charlotte and Concord in the afternoon, though the chance is low; gusty west-northwest to northwest winds develop in the afternoon and ease by early evening, and clouds break up by late afternoon or evening. In the North Carolina mountains, snow showers develop along the Tennessee border this afternoon, heaviest in the late afternoon and evening (especially north of I-40), then taper to flurries overnight and end by Wednesday morning. Up to 2 inches may accumulate at higher elevations on west-facing slopes, with isolated higher totals, which is too little for a Winter Weather Advisory; an isolated snow shower could reach the foothills along and north of I-40 with little or no accumulation."
+      "text": "Around Charlotte and the North Carolina Piedmont, a stray rain shower is possible this afternoon but most places stay dry, with gusty winds through the day that ease overnight to light northwest breezes. In the mountains, snow showers peak between about noon and 3 PM and wind down by 7 PM, bringing 2–4 inches to peaks above 4,000 feet along the Tennessee border, 1–2 inches right along the border and a dusting to half an inch farther east in Madison, Yancey, Mitchell and Avery Counties (a Special Weather Statement is out). A stray snow shower could reach parts of Buncombe County but should have little or no impact."
     },
     {
       "title": "Short Term",
-      "text": "Wednesday through early Friday afternoon looks dry for Charlotte and most of the region. A weak, moisture-starved disturbance crosses Thursday (New Year's Eve) with little effect. More moisture returns late Friday afternoon or Friday evening into Saturday, mainly bringing low clouds and possibly precipitation to the mountains; the discussion does not give specific temperatures."
+      "text": "A huge area of high pressure settles over the region Wednesday through Friday, bringing dry air; a weak, moisture-starved disturbance Wednesday adds little more than some high clouds. Temperatures start out below normal and gradually warm to near or slightly above normal by Friday, New Year's Day, with dry weather through at least Friday afternoon."
     },
     {
       "title": "Long Term",
-      "text": "A stronger disturbance arrives Saturday, though computer models disagree on its timing and strength; there is a decent chance of another round of snow showers along the Tennessee border. After that, a deepening storm system drifting off the Rockies Sunday could affect the Carolinas early next week, but there is no agreement yet on what it will do, so impacts are possible but the timing and details are unclear."
+      "text": "The forecast becomes much less certain this weekend into next week as the active storm pattern now hitting California and the Pacific Northwest shifts east across the country. Some rain may return by the weekend and especially next week, but computer models disagree widely on timing and details."
     }
   ],
   "watch_for": [
-    "Mountain snow totals along the Tennessee border Tuesday evening, which are borderline and could prompt a special weather statement",
-    "Timing and strength of Saturday's disturbance and whether it brings more mountain snow showers",
-    "The storm system coming off the Rockies Sunday, which could bring impacts to the Carolinas early next week"
+    "A quick burst of moderate snow between noon and 3 PM in the mountains along the Tennessee border",
+    "When rain returns this weekend or next week, which is still highly uncertain"
   ],
-  "confidence": "Forecasters are fairly confident in Tuesday's mountain snow showers and a quiet midweek, but confidence in the weekend and early next week is very low, with the details described as about as clear as pea soup."
+  "confidence": "Confidence is high in this afternoon's light mountain snow and the dry stretch through Friday, but low for the weekend and next week."
 }

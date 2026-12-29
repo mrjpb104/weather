@@ -1,28 +1,28 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "0809471b-1329-450a-aef6-bb35d638d0c3",
-  "afd_issued": "2026-12-29T06:29:00Z",
-  "generated": "2026-12-29T11:25:46Z",
-  "headline": "The coastal storm is pulling away this morning, leaving a breezy Tuesday, a brief round of light snow or a rain-snow mix tonight into early Wednesday (mostly under half an inch), and then a long mostly dry stretch with near-normal temperatures into early next week.",
+  "afd_id": "bceb25e7-baa6-491d-ae3c-905b756e9bdc",
+  "afd_issued": "2026-12-29T14:34:00Z",
+  "generated": "2026-12-29T17:27:07Z",
+  "headline": "The coastal storm is pulling away, leaving a brief light snow or rain-snow mix early Wednesday morning, then a long stretch of mainly dry weather with near-normal temperatures into early next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Light to locally moderate rain around New York City tapers off and ends around daybreak as the storm off Montauk moves away to the north-northeast, and the Flood Watch has been cancelled since the heavy rain is over. Northwest winds gust to about 30–35 mph early this morning, easing to gusts of 23–29 mph Tuesday and diminishing through the afternoon, with low clouds possibly lingering much of the day. Colder air arrives tonight along with a weak disturbance, bringing a brief period of light snow or a rain-snow mix overnight; most places get only 0.1–0.2 inch, with a few spots possibly a bit more but no more than half an inch."
+      "text": "Most of the precipitation in and around New York City has ended as the storm moves off to the northeast, with west-northwest winds gusting around 23–29 mph this morning before easing early this afternoon; clouds may thicken for a time this afternoon. Tonight colder air and a weak passing disturbance bring a brief period of light snow or a light rain-snow mix, mainly between about 3 AM and 8 AM Wednesday. Accumulations are mostly a tenth to two-tenths of an inch, with a few spots possibly a bit more but no more than half an inch."
     },
     {
       "title": "Short Term",
-      "text": "Any leftover light snow or rain-snow mix ends Wednesday morning, followed by mainly dry weather with northwest gusts near 23 mph. Thursday (New Year's Eve) and Friday (New Year's Day) look dry, with daytime highs close to normal for late December and early January."
+      "text": "Any light snow or mix ends early Wednesday morning, followed by dry weather and gusty northwest winds of about 23–29 mph. Thursday (New Year's Eve) and Friday (New Year's Day) look mainly dry, with daytime highs close to normal for this time of year."
     },
     {
       "title": "Long Term",
-      "text": "The mainly dry stretch continues through the weekend and into early next week, with no widespread significant rain or snow expected. Daytime highs stay close to normal for this time of year."
+      "text": "The mainly dry pattern continues through the weekend and into early next week, with no widespread significant precipitation expected. Daytime highs stay close to normal across the region."
     }
   ],
-  "coast": "A Coastal Flood Advisory covers southern Nassau and southern Suffolk counties on Long Island until 6 AM this morning, and because water is draining poorly from the back bays, water levels could again touch minor flood levels with the next high tide in spots along Long Island's south shore and possibly in tidal wetlands of northeast New Jersey along Newark Bay and the lower Hackensack River. More minor beach erosion is possible with that high tide; breaking waves won't be as high as in the Christmas Eve storm but add to the damage from several recent storms. On the water, Small Craft Advisories cover all waters: they end on most protected waters by 6 AM, on one eastern zone at 6 PM this evening, and on the ocean waters at 6 PM Wednesday. Ocean seas around 12 feet fall to about 6–7 feet tonight and likely stay above 5 feet until Wednesday night, with calmer conditions Thursday through the first half of the weekend.",
+  "coast": "Water levels could reach minor coastal flooding thresholds in spots along the south shore of Long Island and in tidal parts of northeast New Jersey around this morning's and tonight's high tides, because water is draining out of the bays slowly. Additional minor beach erosion is possible; waves are smaller than in the Christmas Eve storm but add to damage from several recent storms. Ocean seas around 12 feet ease to 6–7 feet tonight but likely stay above 5 feet until Wednesday night, so a Small Craft Advisory remains for the ocean waters until 6 PM Wednesday (and for one remaining nearshore zone until 6 PM today); advisories for Long Island Sound and the other protected waters have been cancelled, and calmer conditions are expected Thursday through the first half of the weekend.",
   "watch_for": [
-    "Light snow or a rain-snow mix late tonight into early Wednesday, with a few spots possibly getting slightly more than the 0.1–0.2 inch expected",
-    "Minor tidal flooding and beach erosion along Long Island's south shore and northeast New Jersey tidal areas with the next high tide"
+    "Timing and amounts of the light snow or rain-snow mix early Wednesday morning",
+    "Minor tidal flooding along Long Island's south shore and northeast New Jersey at high tide"
   ],
-  "confidence": "Forecasters are confident the storm is departing and that the period after Wednesday stays mainly dry, while snow amounts tonight are small but could run slightly higher in a few spots."
+  "confidence": "Forecasters are fairly confident in the dry, near-normal pattern through early next week, with the main uncertainty being the exact timing of early Wednesday's light snow."
 }
