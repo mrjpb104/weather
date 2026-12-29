@@ -1,28 +1,28 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "64716467-1ced-4d29-b5fb-9b760bf1fa29",
-  "afd_issued": "2026-12-29T00:16:00Z",
-  "generated": "2026-12-29T02:27:35Z",
-  "headline": "The nor'easter is pulling away tonight with showers and gusts easing, followed by a long stretch of mostly dry weather into early next week apart from a chance of light rain or snow late Tuesday night into early Wednesday.",
+  "afd_id": "0809471b-1329-450a-aef6-bb35d638d0c3",
+  "afd_issued": "2026-12-29T06:29:00Z",
+  "generated": "2026-12-29T11:25:46Z",
+  "headline": "The coastal storm is pulling away this morning, leaving a breezy Tuesday, a brief round of light snow or a rain-snow mix tonight into early Wednesday (mostly under half an inch), and then a long mostly dry stretch with near-normal temperatures into early next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "The heavy rain from the nor'easter has ended as the storm passes just south and east of Long Island this evening, but bands of light to moderate showers are still possible tonight, especially this evening. Winds keep easing as they turn north and then northwest; wind alerts have expired, though isolated gusts of 40–45 mph are still possible, mainly inland. A Flood Watch remains until 7 AM Tuesday for much of the area, including New York City, Long Island, the lower Hudson Valley, northeast New Jersey and southern Connecticut."
+      "text": "Light to locally moderate rain around New York City tapers off and ends around daybreak as the storm off Montauk moves away to the north-northeast, and the Flood Watch has been cancelled since the heavy rain is over. Northwest winds gust to about 30–35 mph early this morning, easing to gusts of 23–29 mph Tuesday and diminishing through the afternoon, with low clouds possibly lingering much of the day. Colder air arrives tonight along with a weak disturbance, bringing a brief period of light snow or a rain-snow mix overnight; most places get only 0.1–0.2 inch, with a few spots possibly a bit more but no more than half an inch."
     },
     {
       "title": "Short Term",
-      "text": "The storm heads off to the northeast late tonight into Tuesday morning; low clouds may hang on into Tuesday, and gusts of about 30–35 mph early tonight settle to around 23 mph before dropping off late Tuesday afternoon. A passing disturbance brings a chance of light rain and snow late Tuesday night into early Wednesday, with up to half an inch of snow possible, mainly inland. Wednesday brings northwest gusts near 23 mph and highs near normal."
+      "text": "Any leftover light snow or rain-snow mix ends Wednesday morning, followed by mainly dry weather with northwest gusts near 23 mph. Thursday (New Year's Eve) and Friday (New Year's Day) look dry, with daytime highs close to normal for late December and early January."
     },
     {
       "title": "Long Term",
-      "text": "After early Wednesday, an extended stretch of mainly dry weather is expected through New Year's and into early next week. Highs should be a few degrees above normal Thursday and Friday (New Year's Day), near normal this weekend, then a few degrees above normal again early next week."
+      "text": "The mainly dry stretch continues through the weekend and into early next week, with no widespread significant rain or snow expected. Daytime highs stay close to normal for this time of year."
     }
   ],
-  "coast": "With poor tidal drainage, water levels could again touch minor flood levels with tonight's late high tide along Long Island's south shore, and possibly in tidal wetlands of northeast New Jersey along Newark Bay and the lower Hackensack River; a Coastal Flood Warning continues until 8 PM this evening and a Coastal Flood Advisory until 6 AM Tuesday for parts of Long Island. More minor beach erosion is possible with tonight's high tide, adding to damage from several recent storms, though breaking waves won't be as high as in the Christmas Eve storm. Seas are near their peak tonight at 12–18 feet on the ocean, 6–8 feet on most of Long Island Sound and 8–11 feet on western Block Island Sound, with a Gale Warning until 8 PM this evening for part of the waters and Small Craft Advisories ending between midnight tonight and 6 AM Wednesday. Seas on most protected waters fall below 5 feet by Tuesday morning (later east of Orient Point), but nearshore ocean seas may stay above 5 feet until Thursday.",
+  "coast": "A Coastal Flood Advisory covers southern Nassau and southern Suffolk counties on Long Island until 6 AM this morning, and because water is draining poorly from the back bays, water levels could again touch minor flood levels with the next high tide in spots along Long Island's south shore and possibly in tidal wetlands of northeast New Jersey along Newark Bay and the lower Hackensack River. More minor beach erosion is possible with that high tide; breaking waves won't be as high as in the Christmas Eve storm but add to the damage from several recent storms. On the water, Small Craft Advisories cover all waters: they end on most protected waters by 6 AM, on one eastern zone at 6 PM this evening, and on the ocean waters at 6 PM Wednesday. Ocean seas around 12 feet fall to about 6–7 feet tonight and likely stay above 5 feet until Wednesday night, with calmer conditions Thursday through the first half of the weekend.",
   "watch_for": [
-    "Minor flooding with tonight's late high tide along Long Island's south shore and northeast New Jersey tidal areas",
-    "Light rain or snow late Tuesday night into early Wednesday, with up to half an inch of snow mainly inland"
+    "Light snow or a rain-snow mix late tonight into early Wednesday, with a few spots possibly getting slightly more than the 0.1–0.2 inch expected",
+    "Minor tidal flooding and beach erosion along Long Island's south shore and northeast New Jersey tidal areas with the next high tide"
   ],
-  "confidence": "Forecasters sound confident the storm is winding down and that mainly dry weather follows into early next week; the main uncertainty is lingering low clouds Tuesday and the light rain or snow chance late Tuesday night."
+  "confidence": "Forecasters are confident the storm is departing and that the period after Wednesday stays mainly dry, while snow amounts tonight are small but could run slightly higher in a few spots."
 }
