@@ -1,27 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "9726223c-4255-4b08-84d7-8f04be4a20af",
-  "afd_issued": "2026-12-30T06:36:00Z",
-  "generated": "2026-12-30T11:26:45Z",
-  "headline": "Charlotte and the rest of the region stay dry and chilly through New Year's Day and most of the weekend, with only a chance of light mountain snow showers Saturday morning and possible light rain as early as Monday afternoon.",
+  "afd_id": "961b6043-9227-4231-92cb-667c3b083441",
+  "afd_issued": "2026-12-30T17:05:00Z",
+  "generated": "2026-12-30T20:27:05Z",
+  "headline": "Dry weather with warming temperatures continues around Charlotte through New Year's Day and most of the weekend, with only a brief chance of mountain rain Saturday morning before rain chances return early next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around Charlotte, Wednesday is dry with light winds turning north-northwest after daybreak and thin high clouds increasing through the day into the evening. Flurries along the North Carolina–Tennessee border are ending early this morning with no more accumulation, and north-northwest gusts of about 23–29 mph in the higher mountains taper off later this morning."
+      "text": "The gusty winds from Wednesday morning have died down as high pressure moves in from the west, and skies stay dry around Charlotte and across the region with some high, thin clouds passing through into the evening. Winds stay light from the north to northwest tonight."
     },
     {
       "title": "Short Term",
-      "text": "High pressure keeps Thursday and Friday, New Year's Day, quiet and dry; a weak disturbance or two passing overhead should bring little more than some thin high clouds. Temperatures run near or just below normal, with chilly highs in the low 50s and lows in the mid 20s even in the lower elevations."
+      "text": "High pressure stays in place through Friday, New Year's Day, keeping things dry, and temperatures rise each day thanks to high pressure building aloft and plenty of sunshine. Winds turn lightly from the north and northeast on Thursday. A weak disturbance passing to the north on Saturday could bring a brief period of rain to the mountains Saturday morning, mainly along the Tennessee border; temperatures should be above freezing, so it would be almost all rain, and the Charlotte area stays dry."
     },
     {
       "title": "Long Term",
-      "text": "A cold front passing to the north could bring a brief round of light snow showers to the mountains Saturday morning, but the weekend is otherwise mostly dry. Early next week, high pressure over New England and Quebec may wedge a weak layer of cool air against the east side of the mountains; most long-range computer runs keep moisture to the south and west and the area dry through the end of the 7-day period, while a less likely scenario lets light rain develop as early as Monday afternoon."
+      "text": "Dry weather continues Sunday as strong high pressure over Quebec noses down the East Coast, which could trap a shallow layer of cool, damp air against the east side of the mountains. A weak cold front then moves into the Southeast early next week, bringing chances of light rain across the area that linger into midweek; some computer models show a little wintry precipitation along the Blue Ridge escarpment and in sheltered spots at the start, but confidence in any impacts is low. With more clouds, afternoon highs early next week will likely be below normal and overnight lows slightly above normal."
     }
   ],
   "watch_for": [
-    "Light mountain snow showers Saturday morning",
-    "Whether light rain returns Monday afternoon or holds off through next week"
+    "Whether any wintry mix develops along the Blue Ridge escarpment when precipitation starts early next week",
+    "The timing of rain chances returning early next week"
   ],
-  "confidence": "Forecasters are confident in dry, chilly weather through the weekend, while early next week is uncertain with the drier outcome favored but lots of room for changes."
+  "confidence": "Forecasters are confident in dry weather through Friday, with low confidence in the details of next week's light precipitation and any wintry mix."
 }
