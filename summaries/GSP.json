@@ -1,27 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "424b2754-b680-468e-8a75-173397cdad00",
-  "afd_issued": "2026-12-29T16:34:00Z",
-  "generated": "2026-12-29T17:27:07Z",
-  "headline": "Light snow coats the mountains along the Tennessee border this afternoon, but Charlotte and the rest of the region stay mostly dry through the end of the week as temperatures warm back to near normal.",
+  "afd_id": "ecae1494-c291-46f5-a6fb-50d06a4ed8f7",
+  "afd_issued": "2026-12-30T00:01:00Z",
+  "generated": "2026-12-30T05:26:01Z",
+  "headline": "Charlotte and the rest of the region stay dry through New Year's Day as temperatures warm from below normal back to near or slightly above normal, while lingering light snow and gusty winds in the mountains along the Tennessee border wind down tonight and Wednesday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around Charlotte and the North Carolina Piedmont, a stray rain shower is possible this afternoon but most places stay dry, with gusty winds through the day that ease overnight to light northwest breezes. In the mountains, snow showers peak between about noon and 3 PM and wind down by 7 PM, bringing 2–4 inches to peaks above 4,000 feet along the Tennessee border, 1–2 inches right along the border and a dusting to half an inch farther east in Madison, Yancey, Mitchell and Avery Counties (a Special Weather Statement is out). A stray snow shower could reach parts of Buncombe County but should have little or no impact."
+      "text": "Around Charlotte and elsewhere east of the mountains, tonight is clear and dry with lighter west to west-northwest winds. Along the North Carolina–Tennessee border, light snow showers continue this evening but add very little, and should end later this evening; the Special Weather Statement for the border counties expired at 7 PM. Where snow did accumulate along the border, melting and refreezing could leave roads and bridges slippery through at least Wednesday morning, and gusty winds continue tonight across the mountains outside sheltered areas."
     },
     {
       "title": "Short Term",
-      "text": "A huge area of high pressure settles over the region Wednesday through Friday, bringing dry air; a weak, moisture-starved disturbance Wednesday adds little more than some high clouds. Temperatures start out below normal and gradually warm to near or slightly above normal by Friday, New Year's Day, with dry weather through at least Friday afternoon."
+      "text": "A huge area of high pressure moves in from the Great Plains Wednesday through Friday, bringing dry air; a weak, moisture-starved disturbance Wednesday adds little more than some high, thin clouds, and winds east of the mountains turn northwest but stay light. Mountain winds gradually ease Wednesday, and most spots along the Tennessee border climb above freezing by early afternoon, though the highest peaks stay near or below freezing all day. Temperatures start out below normal and gradually warm to near or slightly above normal by Friday, New Year's Day, with dry weather through at least Friday."
     },
     {
       "title": "Long Term",
-      "text": "The forecast becomes much less certain this weekend into next week as the active storm pattern now hitting California and the Pacific Northwest shifts east across the country. Some rain may return by the weekend and especially next week, but computer models disagree widely on timing and details."
+      "text": "The forecast becomes much less certain this weekend into next week as the active storm pattern now hitting California and the Pacific Northwest shifts east across the country. Wet weather could reach the mountains as early as Friday night into Saturday, and some rain may return to the region this weekend and especially next week, but computer models disagree widely on timing and details."
     }
   ],
   "watch_for": [
-    "A quick burst of moderate snow between noon and 3 PM in the mountains along the Tennessee border",
+    "Slick spots on roads and bridges along the Tennessee border through Wednesday morning",
     "When rain returns this weekend or next week, which is still highly uncertain"
   ],
-  "confidence": "Confidence is high in this afternoon's light mountain snow and the dry stretch through Friday, but low for the weekend and next week."
+  "confidence": "Confidence is high in the dry stretch through Friday, but low for the weekend and next week."
 }
