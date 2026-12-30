@@ -1,27 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "ecae1494-c291-46f5-a6fb-50d06a4ed8f7",
-  "afd_issued": "2026-12-30T00:01:00Z",
-  "generated": "2026-12-30T05:26:01Z",
-  "headline": "Charlotte and the rest of the region stay dry through New Year's Day as temperatures warm from below normal back to near or slightly above normal, while lingering light snow and gusty winds in the mountains along the Tennessee border wind down tonight and Wednesday.",
+  "afd_id": "9726223c-4255-4b08-84d7-8f04be4a20af",
+  "afd_issued": "2026-12-30T06:36:00Z",
+  "generated": "2026-12-30T11:26:45Z",
+  "headline": "Charlotte and the rest of the region stay dry and chilly through New Year's Day and most of the weekend, with only a chance of light mountain snow showers Saturday morning and possible light rain as early as Monday afternoon.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around Charlotte and elsewhere east of the mountains, tonight is clear and dry with lighter west to west-northwest winds. Along the North Carolina–Tennessee border, light snow showers continue this evening but add very little, and should end later this evening; the Special Weather Statement for the border counties expired at 7 PM. Where snow did accumulate along the border, melting and refreezing could leave roads and bridges slippery through at least Wednesday morning, and gusty winds continue tonight across the mountains outside sheltered areas."
+      "text": "Around Charlotte, Wednesday is dry with light winds turning north-northwest after daybreak and thin high clouds increasing through the day into the evening. Flurries along the North Carolina–Tennessee border are ending early this morning with no more accumulation, and north-northwest gusts of about 23–29 mph in the higher mountains taper off later this morning."
     },
     {
       "title": "Short Term",
-      "text": "A huge area of high pressure moves in from the Great Plains Wednesday through Friday, bringing dry air; a weak, moisture-starved disturbance Wednesday adds little more than some high, thin clouds, and winds east of the mountains turn northwest but stay light. Mountain winds gradually ease Wednesday, and most spots along the Tennessee border climb above freezing by early afternoon, though the highest peaks stay near or below freezing all day. Temperatures start out below normal and gradually warm to near or slightly above normal by Friday, New Year's Day, with dry weather through at least Friday."
+      "text": "High pressure keeps Thursday and Friday, New Year's Day, quiet and dry; a weak disturbance or two passing overhead should bring little more than some thin high clouds. Temperatures run near or just below normal, with chilly highs in the low 50s and lows in the mid 20s even in the lower elevations."
     },
     {
       "title": "Long Term",
-      "text": "The forecast becomes much less certain this weekend into next week as the active storm pattern now hitting California and the Pacific Northwest shifts east across the country. Wet weather could reach the mountains as early as Friday night into Saturday, and some rain may return to the region this weekend and especially next week, but computer models disagree widely on timing and details."
+      "text": "A cold front passing to the north could bring a brief round of light snow showers to the mountains Saturday morning, but the weekend is otherwise mostly dry. Early next week, high pressure over New England and Quebec may wedge a weak layer of cool air against the east side of the mountains; most long-range computer runs keep moisture to the south and west and the area dry through the end of the 7-day period, while a less likely scenario lets light rain develop as early as Monday afternoon."
     }
   ],
   "watch_for": [
-    "Slick spots on roads and bridges along the Tennessee border through Wednesday morning",
-    "When rain returns this weekend or next week, which is still highly uncertain"
+    "Light mountain snow showers Saturday morning",
+    "Whether light rain returns Monday afternoon or holds off through next week"
   ],
-  "confidence": "Confidence is high in the dry stretch through Friday, but low for the weekend and next week."
+  "confidence": "Forecasters are confident in dry, chilly weather through the weekend, while early next week is uncertain with the drier outcome favored but lots of room for changes."
 }
