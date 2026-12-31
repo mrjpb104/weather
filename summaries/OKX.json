@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "c4e2a802-3250-4ef6-aa35-a20b2be9ebe1",
-  "afd_issued": "2026-12-30T19:57:00Z",
-  "generated": "2026-12-31T02:24:53Z",
-  "headline": "Dry, seasonably cool weather lasts through New Year's Day, with a quick, light round of snow and rain on Saturday that should bring little or no accumulation in the city.",
+  "afd_id": "c8ed7386-89bd-4376-b953-bb6beb447ffb",
+  "afd_issued": "2026-12-31T01:25:00Z",
+  "generated": "2026-12-31T05:25:19Z",
+  "headline": "New Year's Eve and New Year's Day stay dry and seasonably cool in New York City, with about 40 degrees and light winds near midnight, before a quick, weak system brings a little rain and snow Saturday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Northwest winds gusting 20–25 mph this afternoon ease this evening as high pressure from Canada builds in. Skies stay dry. Lows tonight are in the lower to mid 30s in New York City and the nearby New Jersey metro, and in the 20s elsewhere."
+      "text": "Tonight is dry as cold Canadian high pressure builds in. Lows drop to the lower to mid 30s in New York City and the New Jersey metro, generally the 20s elsewhere and the teens in outlying areas. Northwest winds around 10 mph with a few early-evening gusts near 20 mph ease overnight."
     },
     {
       "title": "Short Term",
-      "text": "Thursday (New Year's Eve) and Friday stay dry with highs in the lower to mid 40s. At midnight on New Year's Eve it should be around 40 degrees with light winds in the city; outlying areas could drop into the teens overnight under clear, calm skies. A quick, fast-moving storm from Canada (an \"Alberta clipper\") arrives Saturday morning with light precipitation, likely 0.10 to under 0.25 inch; along I-95 and toward the coast, including the city, expect a rain–snow mix that may turn to snow before ending Saturday afternoon, with little if any accumulation (at most a light coating on grass). North of I-95 it should be all snow, with a quick half inch to an inch, locally 2 inches on higher ground."
+      "text": "Thursday, New Year's Eve, and Friday, New Year's Day, stay dry with highs in the lower to mid 40s; temperatures should be around 40 with light winds in the city near midnight on New Year's Eve, while outlying areas fall into the teens under clear skies that night. A quick, weak, moisture-starved storm dives in Saturday morning with light precipitation of about a tenth to a quarter inch of melted water: the interior north of I-95 gets all snow, likely a quick coating of half an inch to an inch (locally 2 inches on higher ground), while I-95, the city and the coast get a rain/snow mix that may turn to snow before ending Saturday afternoon. Little if any accumulation is expected in the city and along the coast, with a low chance of a light coating under an inch on grassy surfaces, and overall impacts should be low; gusty northwest winds of 25–35 mph follow Saturday afternoon and night."
     },
     {
       "title": "Long Term",
-      "text": "Gusty northwest winds of 25–35 mph develop Saturday afternoon and night behind the storm, bringing in dry, seasonably chilly air for Saturday night and Sunday. Monday and Tuesday stay dry and seasonably chilly as a stalled weather pattern parks Canadian high pressure over the region."
+      "text": "Saturday night and Sunday turn dry and seasonably chilly behind the departing storm. Monday and Tuesday stay dry and seasonably chilly as a stalled weather pattern keeps Canadian high pressure over the region."
     }
   ],
-  "coast": "Small Craft Advisories continue on the ocean waters into early Thursday (until 6 AM for most ocean zones, 1 AM for one), with seas of 4–6 feet within 20 miles of shore through this evening; conditions drop below advisory levels late tonight through New Year's Day. The storm Saturday mostly strengthens well offshore, so heavier precipitation stays out at sea, but advisory-level winds are likely again on the ocean (and possibly all waters) Saturday night into Sunday, with ocean seas building to 5 feet or more.",
+  "coast": "A Small Craft Advisory is in effect until 6 AM Thursday for ocean waters out to 20 miles, with seas of 3–6 feet. Winds and seas stay below advisory levels late tonight through New Year's Day. Advisory conditions are likely again on the ocean, and possibly all waters, Saturday night into Sunday as the storm strengthens offshore, with ocean seas building to 5 feet or more.",
   "watch_for": [
-    "Exact timing and strength of Saturday's quick storm, which could bring a brief burst of heavier snow, mainly on eastern Long Island",
-    "A light coating of snow on grassy surfaces in the city and along the coast Saturday if a snow band sets up",
+    "Saturday morning's rain/snow mix in the city — a brief band of heavier snow could leave a light coating on grass",
+    "Exact timing and track of Saturday's storm, which could shift snow amounts, with a low chance of heavier totals over far eastern Long Island",
     "Gusty northwest winds of 25–35 mph Saturday afternoon and night"
   ],
-  "confidence": "Forecasters are confident in dry, seasonable weather through New Year's Day and good agreement on a light, low-impact storm Saturday, with only small timing and strength differences that affect how much falls."
+  "confidence": "Confidence is high in dry, seasonable weather through New Year's Day; computer models agree Saturday's system will be weak and quick, though small differences in its timing and strength affect how much falls, and confidence is good in dry, chilly weather Sunday through Tuesday."
 }
