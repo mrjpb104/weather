@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "69f2da0a-b54b-4301-9406-f550a5043fc6",
-  "afd_issued": "2026-12-30T11:00:00Z",
-  "generated": "2026-12-30T20:27:05Z",
-  "headline": "A strong, compact low brushing the coast this afternoon and evening brings gusty winds (to 35 mph along Puget Sound and 45 mph north of Admiralty Inlet), lowland rain, mountain snow and minor coastal flooding, before a brief dry break Friday and Saturday and a return of wet weather Sunday.",
+  "afd_id": "6f18a748-70ae-4947-bfae-eba15f959648",
+  "afd_issued": "2026-12-30T23:14:00Z",
+  "generated": "2026-12-31T02:24:53Z",
+  "headline": "Showers, mountain snow and some lingering shoreline flooding continue tonight into Thursday, then things dry out for New Year's Day Friday and a dry Saturday before a stormy stretch starts Saturday night and runs into next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Another round of lowland rain and mountain snow crosses western Washington Wednesday as a strong low tracks north along the coast this afternoon and evening. Winds pick up this afternoon: 15–25 mph with gusts to 35 mph along Puget Sound, and stronger north of Admiralty Inlet toward the Strait at 20–30 mph with gusts to 45 mph, peaking this afternoon and easing tonight. Snow levels of 2,000–3,000 feet today fall to 1,000–2,000 feet overnight, and a Winter Weather Advisory runs 7 PM tonight to 10 AM Thursday for the Olympics and the Lake Crescent area including US-101. A Coastal Flood Advisory runs 7 AM to 1 PM today for Puget Sound, Hood Canal, the San Juans and the eastern Strait of Juan de Fuca shoreline."
+      "text": "Showers keep spreading across the Strait shore and Puget Sound lowlands this evening, with heavier bands in the Olympics and Cascades. Interior winds stay breezy from the southwest this evening with gusts of only about 25–35 mph, stronger farther north around the San Juans and Bellingham. Snow levels fall to about 1,000–1,500 feet tonight; a Winter Weather Advisory runs 7 PM tonight to 10 AM Thursday for the Olympics and the Lake Crescent area on US-101, where 3–4 inches is possible by Thursday morning. Heavier showers could bring a few flakes to lower elevations elsewhere on the Peninsula, but little or nothing should stick."
     },
     {
       "title": "Short Term",
-      "text": "Showers continue Thursday and become more thundery, and heavier bursts could briefly drop snow to 500–1,000 feet or lower on the Olympic Peninsula, with a 30–40% chance of an inch of snow near Lake Crescent along US-101 early Thursday (isolated slick spots also possible in the Willapa Hills, Black Hills and higher ground along Hood Canal such as Lake Cushman); any snow should melt quickly Thursday. Through Thursday afternoon, Hurricane Ridge likely gets 6–9 inches of snow and the tallest Olympic peaks 1–2 feet, while the Cascade passes see only 1–3 inches and the high slopes of Mt. Baker and Mt. Rainier 6–10 inches. Showers taper Thursday night into Friday, bringing a brief break. The Skokomish River is back in minor flood stage and should hover near flood stage through Thursday; no other river flooding is expected over the next 7 days."
+      "text": "Showers gradually wind down Thursday into Friday and become confined mostly to the coast, with lingering clouds; Friday (New Year's Day) is the best bet for a few peeks of sun. There's about a 10% chance of up to an inch of snow in spots like Forks, Neilton, Porter and Hoodsport, and the Mt. Baker ski area roads could see 3–4 inches, more higher up. Lowland highs run in the mid 40s with lows in the 30s (20s and teens in the mountains), coldest Friday night. The Skokomish River hovers near flood stage through Thursday, then briefly drops in the dry spell."
     },
     {
       "title": "Long Term",
-      "text": "A brief area of high pressure keeps most of Saturday dry. A wetter storm follows quickly late Saturday into Sunday, and more storms are expected Monday and Tuesday. The Skokomish River recedes during the dry Friday–Saturday break but is forecast to return to flood stage next week."
+      "text": "A brief area of high pressure should keep Saturday dry. Wet, active weather returns Saturday night and continues into next week as a series of storms moves through. The strongest looks to be Tuesday and Wednesday, with potential for widespread gusty winds and heavy mountain snow, and the Skokomish River is expected to climb well into flood stage early next week."
     }
   ],
-  "coast": "Along the Pacific coast, southeast winds of 20–30 mph with gusts to 55 mph are most likely this afternoon and evening (Wind Advisory 10 AM–10 PM for the north coast and Grays Harbor County coast), with a 35–45% chance of gusts over 60 mph on parts of the coast and coastal waters; isolated thunderstorms with lightning, small hail, gusty winds and downpours are possible along the coast this afternoon and evening. Minor coastal flooding is possible at high tide today and Thursday along most Washington shorelines, because low pressure and storm surge are holding water levels up even though the highest tides of the month have passed; the risk is lowest Friday through Sunday and returns early next week with higher tides and stormier weather. On the water, Gale Warnings run today until 10 PM for the coastal waters, the Strait of Juan de Fuca, Admiralty Inlet and the northern inland waters including the San Juan Islands, with a Small Craft Advisory for Puget Sound and Hood Canal (10 AM–10 PM); a brief burst of storm-force wind is possible over the coastal waters early this evening near the storm's core. Seas peak at 18–22 feet this afternoon, fall to 12–16 feet overnight and stay above 10 feet into Friday, briefly calm Friday night into early Saturday, then build again with another strong front over the weekend.",
+  "coast": "A Wind Advisory runs until 10 PM tonight for the north coast and Grays Harbor County coast, with gusts of 45–50 mph, and a couple of rumbles of thunder are possible along the coast this evening. Shoreline flooding continues into Thursday along the inner waterways, including the Strait of Juan de Fuca and Puget Sound: not as bad as Wednesday, but still likely 2–3 feet of water above ground along shorelines and low-lying coastal spots, and the discussion says the Coastal Flood Advisory continues into Thursday. Tides ease late this week, but coastal flooding becomes a concern again next week as storms return. On the water, Gale Warnings run until 10 PM tonight for the coastal waters, the Strait, Admiralty Inlet and the northern inland waters including the San Juans, with isolated storm-force gusts possible on the outer coastal waters; Puget Sound and Hood Canal have a Small Craft Advisory until 10 PM, and the Grays Harbor Bar until 1 PM Thursday. Seas near 15 feet and very steep today stay elevated, drop to about 10 feet Friday night into early Saturday, then build to 15–20 feet with a strong front this weekend.",
   "watch_for": [
-    "The low's exact track this afternoon, which controls how strong coast and Strait winds get",
-    "Light snow near Lake Crescent on US-101 early Thursday",
-    "The Skokomish River, hovering near flood stage through Thursday and likely flooding again next week"
+    "Light snow at low elevations on the Olympic Peninsula with heavier showers tonight (3–4 inches near Lake Crescent)",
+    "Shoreline flooding of 2–3 feet at high tide Thursday along the Strait and Puget Sound",
+    "A potentially windy, snowy storm next Tuesday–Wednesday and the Skokomish River returning to flood"
   ],
-  "confidence": "Forecasters have some uncertainty about the low's exact track and the resulting winds today, but are confident in a brief dry break Friday into Saturday before an active, wet pattern returns Sunday into next week."
+  "confidence": "Forecasters are fairly confident in the tapering showers Thursday and a dry break Friday into Saturday; details of next week's storms, especially the stronger Tuesday–Wednesday system, are still being worked out."
 }

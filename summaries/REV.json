@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "ceefcb90-1fe6-4ecc-8155-ed7863e6721e",
-  "afd_issued": "2026-12-30T10:58:00Z",
-  "generated": "2026-12-30T20:27:05Z",
-  "headline": "A major Sierra blizzard peaks today through this evening, with 2–4 feet of snow in the mountains around Mammoth through Thursday afternoon, snowfall rates of 1.5–3 inches per hour and ridge gusts up to 110 mph — travel is not recommended.",
+  "afd_id": "946df327-4262-43ae-b406-1aa06360351f",
+  "afd_issued": "2026-12-30T20:47:00Z",
+  "generated": "2026-12-31T02:24:53Z",
+  "headline": "A major winter storm is near its peak in the Sierra, with blizzard conditions, 1–4 inches of snow per hour and ridge gusts of 80–120 mph through tonight, a short lull Thursday afternoon and night, then another round of heavy snow Friday that now looks focused on Mono County, including Mammoth.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "In the Sierra including the Mammoth Lakes area, the heaviest snow and strongest winds of the storm arrive from midday Wednesday through late this evening, with snowfall rates of 1.5–3 inches per hour, southwest gusts up to 110 mph over the ridges, a 15–30% chance of thunder through early evening (highest in southern Mono County) and snow levels near 7,000 feet this morning falling so that it's all snow in the mountains after sunset. Blizzard Warnings in the Sierra run until 4 AM Saturday; expect possible power outages from snow-loaded lines, rising avalanche danger (Backcountry Avalanche Watches) and snow sliding off roofs. In the Reno–Carson City area, today is mostly rain below about 5,500 feet, with the greatest risk of flooding in urban areas, poor-drainage spots, small streams and the Hawk, Bug, Stallion and Elephant burn scars; colder air then changes rain to snow down to most valleys this evening (around 8 PM in Reno), with snow bands through much of tonight into Thursday morning bringing the most accumulation and travel trouble of the storm. A Wind Advisory runs until 10 PM tonight and a Flood Watch through late Thursday night for western Nevada."
+      "text": "Full-blown blizzard conditions are expected in the Sierra, including the Mammoth Lakes area, through late tonight: snow falling 1–4 inches per hour (peaking at 3–4 inches per hour this evening), ridge-top gusts of 80–120 mph, near-zero visibility, and a 15–30% chance of thundersnow, highest in southern Mono County. Snow levels around 6,500–7,000 feet in the Eastern Sierra this afternoon may briefly rise to 7,500 feet, then fall below 6,000 feet by 10 PM. In western Nevada, valley rain turns to snow down to the valley floors tonight, with the biggest valley travel impacts tonight into Thursday morning and heavy, dense snow in foothill towns like Virginia City, Galena and Verdi; a risk of localized urban and small-stream flooding peaks this afternoon before the change to snow (Flood Watch through late Thursday night). Blizzard and Winter Storm Warnings cover the Sierra and parts of western Nevada and northeastern California, mostly until 4 PM Friday or 4 AM Saturday."
     },
     {
       "title": "Short Term",
-      "text": "Snow and wind ease somewhat Thursday — snowfall rates drop to mainly 1–2 inches per hour and ridge gusts to 60–80 mph — but conditions stay hazardous at least into the afternoon, with storm totals of 2–4 feet across the Sierra backcountry (12–18 inches along US-395 in the Bridgeport area). Thursday late afternoon and night bring lighter snow and possibly a break. Friday into Friday night is a wild card: one scenario brings another swath of heavy snow to the Sierra and spreads it into far western Nevada and northeast California, while a weaker one leaves only light snow lingering over Mono County; Mammoth has the best chance of another round of snow Friday afternoon and night. Along US-95 east of Reno, expect mostly rain until Friday night, with brief chances of snow or a rain-snow mix early Thursday and Friday mornings, mainly from Lovelock north; main rivers will rise significantly but are not expected to reach flood stage."
+      "text": "Through Thursday afternoon, expect 18–36 inches across the Sierra, locally up to 5 feet on the highest Eastern Sierra peaks around Mammoth, as snow slowly eases (winds dropping to 60–80 mph gusts). A lull Thursday late afternoon into Thursday night brings under 6 more inches to the Eastern Sierra but not much of a travel window. Another round of heavy snow arrives Friday into early Saturday morning, now likely concentrated over Mono County: 6–14 inches in the Eastern Sierra, locally up to 2 feet on the highest peaks, falling 1–2 inches per hour with snow levels below 5,500 feet (Tahoe 3–8 inches); up to 5 feet more is possible along the crest through Friday. Heavy, wet snow could bring down trees and power lines, causing widespread, prolonged outages, and roof snow loading and slides off roofs are a risk; backcountry avalanche warnings run through 7 AM Thursday, so stay off avalanche terrain."
     },
     {
       "title": "Long Term",
-      "text": "Wrap-around rain and snow bands may linger into Saturday morning, mainly in west-central Nevada, followed by a brief break Saturday into Saturday night. The next storm arrives sooner, by Sunday morning, and moves through during the day; it will be weaker but colder, with snow down to most valley floors in far western Nevada and travel impacts for people returning from the holiday weekend. More winter storms are likely at times through the first week or two of January."
+      "text": "A brief dry spell Saturday may offer a travel window. Another, weaker storm arrives Sunday morning with colder air that drops snow back into the valleys and could renew travel problems for people heading home. Long-range outlooks favor an active, wet pattern through the first week or two of January."
     }
   ],
   "watch_for": [
-    "Friday–Friday night, when another round of heavy snow could return to the Sierra (best chance near Mammoth) — or only light snow",
-    "Power outages, avalanches and heavy roof snow loads in the mountains",
-    "Sunday's colder storm bringing snow to the valleys during holiday return travel"
+    "The track of Friday's storm: a stronger path spreads heavy snow over the Tahoe Sierra and western Nevada, a weaker southern path keeps it mostly over Mono County",
+    "Prolonged power outages and roof snow loading from heavy, wet snow",
+    "Sunday's colder storm bringing snow back to valley floors for return travel"
   ],
-  "confidence": "Forecasters are confident in the blizzard today through Thursday afternoon, but confidence is reduced for Thursday night through Friday night because computer models diverge on how the next low tracks across California."
+  "confidence": "Forecasters are confident in the extreme Sierra conditions through Thursday, but confidence in Thursday night through Friday night has dropped as models disagree on the track of the next low; how much snow sticks on valley floors tonight is also uncertain."
 }
