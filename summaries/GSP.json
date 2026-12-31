@@ -1,27 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "c948f099-550c-484b-aafe-35b6bb8b2caf",
-  "afd_issued": "2026-12-30T23:20:00Z",
-  "generated": "2026-12-31T02:24:53Z",
-  "headline": "Dry weather with warming temperatures continues through New Year's Day, with only a brief chance of light mountain rain Saturday and light rain possibly returning early next week.",
+  "afd_id": "ba7dfef9-2a7c-408e-97a4-66021a6ee02a",
+  "afd_issued": "2026-12-31T11:35:00Z",
+  "generated": "2026-12-31T14:27:09Z",
+  "headline": "Dry, warming weather under high pressure through New Year's Day, with only a brief bit of mountain rain Saturday morning, then cooler, cloudier weather and rain chances returning Monday afternoon into midweek.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Winds that were gusty earlier today have calmed down as high pressure moves in. Skies stay dry tonight around Charlotte and across the region, with only thin high clouds passing over. Winds turn light from the north or northeast, or variable."
+      "text": "High pressure keeps New Year's Eve dry around Charlotte and across the region, with only thin high clouds passing overhead. Light northeast winds this morning turn light and variable this afternoon into tonight as the center of the high moves overhead."
     },
     {
       "title": "Short Term",
-      "text": "High pressure stays in place through Friday (New Year's Day), keeping things dry while temperatures warm under plenty of sunshine; the discussion gives no specific temperatures. Charlotte and the Piedmont should stay dry through the weekend. On Saturday morning, a weak disturbance could bring a brief period of mostly rain to the mountains, mainly right along the Tennessee border, with temperatures above freezing."
+      "text": "Friday, New Year's Day, stays dry as temperatures keep warming. Early Saturday, a weak disturbance passing to the north brings a brief round of precipitation to the North Carolina mountains, mainly along the Tennessee border; temperatures stay above freezing, so it's mostly rain, with a few flurries possible on the highest peaks and ridges but accumulation unlikely. Dry weather returns Sunday."
     },
     {
       "title": "Long Term",
-      "text": "A strong area of high pressure over Quebec should push cooler air down the east side of the mountains (a weak \"wedge\" of cold air) late in the weekend. A weak cold front then brings a chance of light rain early next week, and it is slow to clear out, keeping rain chances in the forecast into midweek. Some models hint at a bit of wintry precipitation along the Blue Ridge Escarpment and sheltered spots at the start, but confidence in any impacts is low; with more clouds, highs early next week likely run below normal and lows slightly above normal."
+      "text": "Another strong Canadian high spreads down the East Coast early next week, likely wedging cool air against the east side of the mountains (a pattern called cold-air damming). Light precipitation is expected to start Monday afternoon or evening, and some models show very light, spotty wintry precipitation at the start along the Blue Ridge Escarpment and in sheltered spots, though confidence in that is low. A front lingering over the region through midweek keeps rain chances going, and with more clouds and the cool wedge, afternoon highs stay below normal while overnight lows run slightly above normal for the first half of next week."
     }
   ],
   "watch_for": [
-    "Light rain chances returning early next week",
-    "A low-confidence chance of some wintry precipitation along the Blue Ridge Escarpment at the start of next week's rain"
+    "Possible light, spotty wintry precipitation along the escarpment when precipitation starts Monday afternoon or evening",
+    "How long the cool-air wedge and lingering front keep things cloudy, damp and chilly through midweek"
   ],
-  "confidence": "Forecasters are confident in dry weather through the weekend, and models agree fairly well on the pattern early next week, but confidence is low on any wintry weather."
+  "confidence": "Forecasters are confident in dry weather through the weekend apart from Saturday morning's brief mountain rain; confidence is low on any wintry precipitation at the start of next week's rain."
 }
