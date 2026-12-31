@@ -1,27 +1,26 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "ba7dfef9-2a7c-408e-97a4-66021a6ee02a",
-  "afd_issued": "2026-12-31T11:35:00Z",
-  "generated": "2026-12-31T14:27:09Z",
-  "headline": "Dry, warming weather under high pressure through New Year's Day, with only a brief bit of mountain rain Saturday morning, then cooler, cloudier weather and rain chances returning Monday afternoon into midweek.",
+  "afd_id": "271c1669-46d1-4a9b-9c50-db1c55d3badf",
+  "afd_issued": "2026-12-31T17:09:00Z",
+  "generated": "2026-12-31T20:25:39Z",
+  "headline": "A quiet, mostly dry stretch rings in the New Year around Charlotte and the western Carolinas, with only a brief chance of light rain in the mountains Saturday morning.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "High pressure keeps New Year's Eve dry around Charlotte and across the region, with only thin high clouds passing overhead. Light northeast winds this morning turn light and variable this afternoon into tonight as the center of the high moves overhead."
+      "text": "New Year's Eve stays dry around Charlotte and across the area after a soggy December, with just a few high clouds passing over. Light northeast winds this afternoon go calm overnight."
     },
     {
       "title": "Short Term",
-      "text": "Friday, New Year's Day, stays dry as temperatures keep warming. Early Saturday, a weak disturbance passing to the north brings a brief round of precipitation to the North Carolina mountains, mainly along the Tennessee border; temperatures stay above freezing, so it's mostly rain, with a few flurries possible on the highest peaks and ridges but accumulation unlikely. Dry weather returns Sunday."
+      "text": "New Year's Day, Friday, stays dry with light winds turning southwesterly. A weak disturbance dropping in from the northwest Saturday morning could squeeze out a little light precipitation in the mountains, mainly rain even along the Tennessee border, with a few flakes possible on the highest peaks above 5,000 feet, while Charlotte and the rest of the area stay mostly dry through the weekend."
     },
     {
       "title": "Long Term",
-      "text": "Another strong Canadian high spreads down the East Coast early next week, likely wedging cool air against the east side of the mountains (a pattern called cold-air damming). Light precipitation is expected to start Monday afternoon or evening, and some models show very light, spotty wintry precipitation at the start along the Blue Ridge Escarpment and in sheltered spots, though confidence in that is low. A front lingering over the region through midweek keeps rain chances going, and with more clouds and the cool wedge, afternoon highs stay below normal while overnight lows run slightly above normal for the first half of next week."
+      "text": "A stuck, blocked weather pattern keeps dry north to northwest winds over the western Carolinas and northeast Georgia into early next week. As that pattern breaks down early to middle next week, moisture may return with rain chances, but confidence in the timing is low."
     }
   ],
   "watch_for": [
-    "Possible light, spotty wintry precipitation along the escarpment when precipitation starts Monday afternoon or evening",
-    "How long the cool-air wedge and lingering front keep things cloudy, damp and chilly through midweek"
+    "When rain chances return early to middle next week, which forecasters say is still uncertain"
   ],
-  "confidence": "Forecasters are confident in dry weather through the weekend apart from Saturday morning's brief mountain rain; confidence is low on any wintry precipitation at the start of next week's rain."
+  "confidence": "Forecasters are confident in dry weather through the weekend aside from Saturday morning's brief mountain precipitation, but confidence is below normal for early to middle next week."
 }
