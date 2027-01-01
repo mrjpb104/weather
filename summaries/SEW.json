@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "0881e132-bc81-4e6d-9509-f09e5dd9a005",
-  "afd_issued": "2026-12-31T22:42:00Z",
-  "generated": "2027-01-01T02:26:40Z",
-  "headline": "New Year's is a quiet break with a cold, possibly frosty or foggy Saturday morning, before a wetter, windier pattern returns Sunday into next week with mountain snow, coastal flooding and possible river flooding by midweek.",
+  "afd_id": "fa33e217-1145-4501-b678-e10ad7c08c81",
+  "afd_issued": "2027-01-01T04:24:00Z",
+  "generated": "2027-01-01T11:26:51Z",
+  "headline": "New Year's is a quiet break with a cold, possibly frosty or foggy Saturday morning, before a wetter, windier pattern returns Sunday into next week with mountain snow, coastal flooding and river flooding on the Skokomish by midweek.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "A few light to moderate showers continue along the coast and around the Olympics this evening, with snow levels up at 2,000–2,500 feet, so the low-elevation snow threat around the Olympics has ended. There's about a 10–15% chance of an isolated thunderstorm near the coast this evening; otherwise clouds lower overnight, and light winds could allow a few pockets of fog or low clouds in prone spots such as Bremerton and Olympia. It will be chilly for anyone outside celebrating the New Year, so bundle up."
+      "text": "A few showers continue tonight (New Year's Eve) along the coast and the Olympic Peninsula, including the north Olympic Peninsula, with snow levels around 2,000–2,500 feet, while Puget Sound and the interior stay mostly dry at midnight. Seattle stays dry with only a 5–10% chance of a stray shower, light east-southeast winds and mid to high clouds. Breaks in the clouds overnight could let patchy fog form, especially around Olympia and possibly Bremerton, and it will be chilly for anyone outside celebrating, so bundle up."
     },
     {
       "title": "Short Term",
-      "text": "Showers linger into New Year's Day, Friday, but gradually die out through the day under mostly overcast skies. Saturday morning is the driest and coldest of the stretch as high pressure passes overhead and clouds break up, with lows in the low 30s in most lowland areas and teens and 20s in the mountains. Calm winds could bring patches of fog, freezing fog or frost Saturday morning, so watch for slick spots."
+      "text": "Showers linger into New Year's Day, Friday, mainly on the Olympic Peninsula, but gradually die out through the day under mostly overcast skies. Saturday morning is the driest and coldest of the stretch as high pressure passes overhead and clouds break up, with lows in the low 30s in most lowland areas and teens and 20s in the mountains. Calm winds could bring patches of fog, freezing fog or frost Saturday morning, so watch for slick spots."
     },
     {
       "title": "Long Term",
-      "text": "An atmospheric river-like pattern (a stream of Pacific moisture aimed at the region) takes shape Sunday into next week. Sunday's system brings snow levels rising from around 1,000 to 2,000 feet, the most snow in the Olympics and modest snow in the Cascades, breezy southeast gusts along the Pacific coast, the Strait of Juan de Fuca shore and in the Cascades, and steady coastal rain with a slight chance of thunderstorms. Another system Monday brings more rain inland (heaviest in the Olympics) and more thunder chances on the coast, and the Tuesday–Wednesday system looks wettest, with more mountain snow, more widespread gusty winds and possible rises on rivers; the Skokomish River, hovering around 16 feet, is forecast to flood again and reach well above moderate flood stage around midweek. Temperatures climb through the week, with highs back in the mid 50s by Wednesday."
+      "text": "An atmospheric river-like pattern (a stream of Pacific moisture aimed at the region) takes shape Sunday into next week. Sunday's system brings snow levels rising from around 1,000 to 2,000 feet, the most snow in the Olympics and modest snow in the Cascades, breezy southeast gusts along the Strait of Juan de Fuca shore, the Pacific coast and in the Cascades, and steady coastal rain with a slight chance of thunderstorms. Another system Monday brings more rain inland (heaviest in the Olympics) and more thunder chances on the coast, and the Tuesday–Wednesday system looks wettest, with more mountain snow, more widespread gusty winds and possible rises on rivers; the Skokomish River, hovering around 16 feet, is forecast to flood again and reach well above moderate flood stage around midweek. Temperatures climb through the week, with highs back in the mid 50s by Wednesday."
     }
   ],
-  "coast": "Coastal flooding could begin as early as Sunday as tides strengthen through the week along with the storms, with the highest tides on Thursday. On the water, a Small Craft Advisory runs until 10 PM tonight for the eastern Strait of Juan de Fuca, until 10 AM Friday for the Grays Harbor Bar and until 6 PM Friday for the coastal waters, where seas stay around 15 feet even as winds ease. After a brief lull Friday night, the next strong front brings gales to the coastal waters and eastern Strait on Saturday (about a 55% chance of 46 mph gusts, mainly over the coastal waters), with several more rounds of gales possible Monday through Thursday and seas up to about 20 feet around Monday–Tuesday, staying above 10 feet most of the week.",
+  "coast": "Coastal flooding could begin as early as Sunday as tides strengthen through the week along with the storms, with the highest tides on Thursday. On the water, winds ease below about 23 mph tonight with a few gusts near 29 mph, but seas stay around 15 feet, so Small Craft Advisories run until 10 PM tonight for the eastern Strait of Juan de Fuca, 10 AM Friday for the Grays Harbor Bar and 6 PM Friday for the coastal waters. After a brief lull Friday night, the next strong front brings gales to the coastal waters and eastern Strait on Saturday (about a 55% chance of 46 mph gusts, mainly over the coastal waters), with several more rounds of gales possible Monday through Thursday and seas up to about 20 feet around Monday–Tuesday, staying above 10 feet most of the week.",
   "watch_for": [
     "Fog, freezing fog or frost and slick spots Saturday morning",
     "Skokomish River flooding and possible rises on other rivers around midweek",
     "Coastal flooding starting as early as Sunday, peaking with Thursday's high tides"
   ],
-  "confidence": "Forecasters are confident in quiet weather through Saturday and in an active pattern next week, but the tracks and strength of next week's individual storms are still uncertain."
+  "confidence": "Forecasters made no changes tonight and are confident in quiet weather through Saturday and an active pattern next week, but the tracks and strength of next week's individual storms are still uncertain."
 }

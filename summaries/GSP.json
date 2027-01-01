@@ -1,27 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "50a9f993-dc32-4774-aa77-22bbbe112f02",
-  "afd_issued": "2026-12-31T23:43:00Z",
-  "generated": "2027-01-01T02:26:40Z",
-  "headline": "A quiet, dry stretch rings in the New Year around Charlotte and the western Carolinas, with only a brief chance of light rain in the mountains Saturday morning and uncertain rain chances returning early to mid next week.",
+  "afd_id": "c8bccd21-f973-423f-b8bd-23b34affb811",
+  "afd_issued": "2027-01-01T05:57:00Z",
+  "generated": "2027-01-01T11:26:51Z",
+  "headline": "Dry, quiet weather with near-normal temperatures holds around Charlotte for New Year's Day and the weekend, with only a brief chance of light rain in the North Carolina mountains Saturday morning and rain chances returning in the second half of next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "New Year's Eve stays dry around Charlotte and across the region after a soggy December, with just a few high clouds streaming overhead. Winds are light and variable or calm overnight."
+      "text": "New Year's Day, Friday, stays dry around Charlotte and across the region under broad high pressure, with temperatures near normal. Winds start out calm and pick up from the southwest around midday, with high thin clouds and possibly a mid-level cloud deck during the day that thin out again by sunset, and winds stay light into the evening."
     },
     {
       "title": "Short Term",
-      "text": "New Year's Day, Friday, stays dry, with calm morning winds turning light southwesterly in the afternoon. A weak disturbance dropping in from the northwest Saturday morning could squeeze out a little light precipitation in the mountains, mostly rain even along the Tennessee border, with a few flakes possible on peaks above 5,000 feet, while Charlotte and the rest of the area stay mostly dry through the weekend."
+      "text": "A weak disturbance passing to the northeast early Saturday now looks weaker and farther north than earlier forecasts showed, so Saturday is trending drier. A brief bit of light precipitation is still possible in the North Carolina mountains, mainly along the Tennessee border, but amounts would be minimal and mostly rain with temperatures above freezing; a few flurries can't be ruled out on the highest peaks and ridges, but accumulations are unlikely. Charlotte and the rest of the area stay dry through the weekend as a strong, stuck weather pattern sets up and another strong Canadian high-pressure system spreads south down the East Coast Sunday into Monday."
     },
     {
       "title": "Long Term",
-      "text": "A stuck, blocked weather pattern keeps dry north to northwest winds over the western Carolinas and northeast Georgia into early next week. As that pattern breaks down early to mid next week, moisture may return along with rain chances, but confidence is below normal."
+      "text": "Early next week, that high pressure likely sets up a weak wedge of cool air trapped against the east side of the mountains, and a cold front approaching from the west is expected to stall on Monday, keeping the area dry; the forecast for early next week is trending drier overall. The blocked pattern looks to break down by the middle of the week, allowing moisture to return, and rain chances increase for the second half of next week, though the timing and amounts are still uncertain."
     }
   ],
   "watch_for": [
-    "When rain chances return early to mid next week, which is still uncertain",
-    "Brief light rain or a few flakes in the mountains Saturday morning"
+    "When rain returns in the second half of next week, which is still uncertain",
+    "Brief light rain or a few flurries in the North Carolina mountains Saturday morning"
   ],
-  "confidence": "Forecasters are confident in dry weather through the weekend but have low confidence in the pattern heading into early to mid next week."
+  "confidence": "Forecasters are confident in dry weather through the weekend and into early next week, but have low confidence in the timing and amounts of rain later next week."
 }

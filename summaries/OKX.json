@@ -1,27 +1,28 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "78fb934a-f8ba-4720-bf89-e45f257ecd95",
-  "afd_issued": "2027-01-01T00:07:00Z",
-  "generated": "2027-01-01T02:26:40Z",
-  "headline": "New Year's stays dry and quiet around New York City, with only a low chance of light snow or rain early Saturday and no significant weather expected through the middle of next week.",
+  "afd_id": "8b7c7ee3-271b-4264-9711-93cc111c0cf9",
+  "afd_issued": "2027-01-01T08:23:00Z",
+  "generated": "2027-01-01T11:26:51Z",
+  "headline": "New Year's Day stays dry around New York City, then light snow inland and light rain or a rain/snow mix near the coast are possible late tonight into Saturday morning (30–70% chance), with a tenth of an inch of precipitation or less and limited impacts.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "New Year's Eve stays dry under high pressure, with a few high clouds inland clearing overnight to mostly clear skies. Light winds let temperatures drop into the 20s for most spots after midnight, while the New York City metro area may only fall to around freezing by sunrise Friday."
+      "text": "New Year's Day, Friday, is dry under high pressure around New York City, with light north winds turning south-southwest this afternoon or staying light and variable. The first half of tonight stays dry, then chances for light precipitation begin late tonight as a developing low approaches from the northwest, and clouds may lower toward daybreak Saturday around the city and the Lower Hudson Valley."
     },
     {
       "title": "Short Term",
-      "text": "New Year's Day, Friday, is dry and slightly warmer than normal, with highs in the lower to middle 40s. A disturbance passing early Saturday could touch off some light precipitation, with a 30–40% chance mainly in the southwestern part of the area Saturday morning, quickly shifting offshore in the afternoon; it would be light snow northwest of I-95 and light rain or a rain/snow mix toward the coast, with a coating to a few tenths of an inch possible inland, though recent trends suggest it may miss to the south and west. Saturday night into Sunday turns breezy with north winds gusting to around 20 mph."
+      "text": "Saturday morning has the best chance of precipitation as the low passes through or just southwest of the area, with chances of about 30–70% (highest in the southern and western parts of the area), lingering into the afternoon mainly east of the city; amounts are around a tenth of an inch of melted precipitation or less. It falls as light snow northwest of I-95 and light rain or a rain/snow mix down to the coast, with a coating to a few tenths of an inch of snow inland, up to about an inch on the highest ground well north and west, and at most a light coating on colder, untreated surfaces near the coast. Untreated surfaces could be slippery Saturday morning, mainly well northwest of the city, and Saturday night into Sunday turns dry and breezy with north winds gusting to about 23 mph as the storm heads out to sea."
     },
     {
       "title": "Long Term",
-      "text": "High pressure builds over the Northeast Sunday and should keep things dry through at least Tuesday and possibly into midweek. Temperatures run close to normal Sunday and Monday, then trend above normal into the middle of the week."
+      "text": "High pressure keeps things dry from Saturday night through at least Tuesday night and likely through Wednesday, with highs near normal through Tuesday. Highs warm to 45–50 in many areas Wednesday and Thursday, and a weak cold front may bring light rain showers Wednesday night into Thursday."
     }
   ],
-  "coast": "Winds and seas stay below Small Craft Advisory levels on the waters through Saturday morning. Small craft conditions likely return late Saturday into Sunday, especially on the ocean, as low pressure strengthens offshore; with that low trending farther southeast, the chance of gales has dropped and would only be on the ocean 20–60 nautical miles east of Moriches Inlet. Winds ease Sunday, but leftover swells keep ocean seas elevated into early next week.",
+  "coast": "Winds and seas stay below Small Craft Advisory levels on the waters through Saturday morning. Small craft conditions likely return Saturday afternoon into Sunday, especially on the ocean, as the low strengthens over the western Atlantic; with that low trending farther southeast, the chance of gales has dropped, and any would be on the ocean 20–60 nautical miles east of Moriches Inlet late Saturday night into Sunday. Winds ease Sunday night into early Monday, but leftover swells keep ocean seas elevated into early next week.",
   "watch_for": [
-    "Whether light snow or a rain/snow mix develops early Saturday morning, mainly southwest and inland"
+    "Slippery untreated surfaces Saturday morning, mainly well northwest of the city",
+    "How much light snow or rain/snow mix falls late tonight into Saturday morning"
   ],
-  "confidence": "Forecasters are confident in dry weather through Friday and from Sunday through at least Tuesday, with lower confidence in whether any light precipitation reaches the area Saturday morning."
+  "confidence": "Forecasters made no significant changes overnight and expect only a low-impact event Saturday; they are confident in dry weather Saturday night through Tuesday night, slightly less so for Wednesday, and the Wednesday night–Thursday showers are only a possibility."
 }
