@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "9963c41c-772e-4a1a-9b67-75b74ce247e8",
-  "afd_issued": "2026-12-31T22:14:00Z",
-  "generated": "2027-01-01T02:26:40Z",
-  "headline": "Heavy Sierra snow continues, with a 60–70% chance of 18 inches in Mammoth Lakes through Friday afternoon and another band lifting north Friday that could add a foot or more along the Sierra, before a brief Saturday break and another, lighter storm Saturday night into Sunday.",
+  "afd_id": "f83196e6-02b4-4f7a-ad2d-f7211c2db722",
+  "afd_issued": "2027-01-01T10:14:00Z",
+  "generated": "2027-01-01T17:26:51Z",
+  "headline": "Heavy snow hits Mammoth Lakes and Mono County on New Year's Day morning, with 8–12 more inches in town and 1–2 feet along the crest, followed by a brief travel break Saturday, a quicker storm Sunday, and a much warmer, wetter pattern next week that brings rain on snow and flooding concerns.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Around Mammoth Lakes and southern Mono County, heavy snow that fell at 1–3 inches per hour this afternoon slows to an inch per hour or less after 6 PM, with snow levels dropping to about 5,500 feet this evening; 4–18 more inches is possible in the eastern Sierra through early Friday morning, highest southwest of Mammoth Lakes and lower along US-395. Ridge-top gusts that reached 70–90 mph this afternoon ease to 40–60 mph tonight, and Blizzard Warnings for the Sierra remain in effect until 4 AM Saturday. In the Reno area, another 1–2 inches is possible early this evening before snow tapers, with snow levels falling to valley floors, so New Year's revelers should watch for slick spots after midnight."
+      "text": "The final round of this atmospheric river storm (a long plume of moist subtropical air) brings heavy snow to Mono County this morning, falling at 1–2+ inches per hour through mid-morning, with an additional 8–12 inches along US-395 and in Mammoth Lakes (around a foot at the Mammoth airport) and well over 1–2 feet along the Sierra crest; travel will be hazardous, and a Winter Storm Warning runs until 4 AM Saturday. Farther north, snow reaches Lake Tahoe and Reno-Sparks between 4 and 6 AM and becomes widespread light to moderate snow by 10–11 AM, with 1–4 inches on the Reno-Carson-Minden valley floors, 4–8 inches in foothills above 5,500 feet, 2–10 inches in the Tahoe-area mountains, and 1–4 inches of slushy snow in valleys farther east across Nevada (4–8 inches on higher passes); Lassen and northern Washoe counties get their snow between 10 AM and 2 PM. Snow tapers from west to east between 10 PM tonight and 4 AM Saturday, leaving low clouds and patchy freezing fog overnight."
     },
     {
       "title": "Short Term",
-      "text": "On New Year's Day, Friday, a band of snow forms as the storm lifts northeast, reaching the Mammoth area first and then US-50 by daybreak and I-80 by mid-morning, with rates of 1–2 inches per hour: 6–14 inches for the eastern Sierra (locally up to 2 feet on the highest peaks), 4–10 inches in the Tahoe Basin, 1–5 inches in lower valleys south of US-50 and 1–3 inches north of US-50, snarling the Friday morning commute in the south and the afternoon commute farther north. Gusts run 30–50 mph Friday, and snow tapers as it moves east Friday night into early Saturday. Saturday offers a window for cleanup and travel before a faster, drier system brings 3–8 inches west of US-395, about a foot on the Sierra crest and 1–2 inches for Reno, Carson City and Minden late Saturday night into Sunday, with a brief rise in snow levels Sunday afternoon possibly mixing rain in at the lowest elevations."
+      "text": "Saturday brings a welcome break and a short travel window as weak high pressure builds in: morning fog and low clouds clear, with highs in the 30s in the Sierra and the upper 30s to low 40s in western Nevada valleys. Another fast-moving storm follows: ridgetop winds ramp up quickly after 10 PM Saturday with gusts of 50–65+ mph, and Sierra snow increases rapidly between 2 and 5 AM Sunday, spreading into the Tahoe Basin and northeast California Sunday morning and western Nevada by midday. It is quicker and less wet than this week's storm but still brings 8–12 inches along the Sierra crest, 4–8 inches in Sierra communities including Mammoth Lakes, and a slushy trace to 2 inches in western Nevada valleys before rain mixes in Sunday afternoon."
     },
     {
       "title": "Long Term",
-      "text": "More storms are likely early to mid next week, bringing more rounds of Sierra snow and valley rain or snow. Those storms look somewhat warmer with rising snow levels, which, on top of the large snowpack, low-elevation snow and wet soils, could raise flooding concerns, though it's too soon to say when or where."
+      "text": "Monday is a relative lull, with a few snow showers lingering in the Sierra and mostly dry lower valleys. Tuesday through Thursday, forecast models strongly agree that a much warmer, subtropical moisture feed will send a series of atmospheric rivers into California and northern Nevada, pushing snow levels from about 4,500–6,000 feet early Tuesday to 7,000–8,500 feet Wednesday into Thursday and warming western Nevada highs into the mid 40s to low 50s, so valleys and lower foothills get all rain. With an exceptionally deep, soggy snowpack at lower elevations and already wet soils, rain falling on snow raises the risk of runoff into streams, creeks and rivers, which will need close watching through the middle and end of next week."
     }
   ],
   "watch_for": [
-    "Hazardous Sierra travel and blizzard conditions through early Saturday, including Mammoth Lakes and US-395",
-    "Exact timing and placement of Friday's snow band, which could hit the morning and afternoon commutes",
-    "Possible flooding with warmer storms next week"
+    "Heavy snow and difficult travel around Mammoth Lakes and US-395 this morning",
+    "Sunday's storm: ridge gusts of 50–65+ mph Saturday night and 4–8 more inches in Mammoth Lakes",
+    "Rain on snow and rising creeks and rivers Tuesday through Thursday"
   ],
-  "confidence": "Forecasters are confident in heavy snow continuing for Mammoth and the Sierra through Friday, but less confident in exactly when and where Friday's heavier snow bands set up, and next week's details are uncertain."
+  "confidence": "Forecasters are confident in today's snow, Saturday's break and the warmer pattern next week, but exact rain amounts and where next week's moisture plumes aim remain uncertain."
 }

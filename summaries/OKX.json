@@ -1,28 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "8b7c7ee3-271b-4264-9711-93cc111c0cf9",
-  "afd_issued": "2027-01-01T08:23:00Z",
-  "generated": "2027-01-01T11:26:51Z",
-  "headline": "New Year's Day stays dry around New York City, then light snow inland and light rain or a rain/snow mix near the coast are possible late tonight into Saturday morning (30–70% chance), with a tenth of an inch of precipitation or less and limited impacts.",
+  "afd_id": "e723265c-38a6-4115-9e24-57abbfba8e2a",
+  "afd_issued": "2027-01-01T11:38:00Z",
+  "generated": "2027-01-01T17:26:51Z",
+  "headline": "After a dry New Year's Day, a quick, weak storm may bring light rain or a rain-snow mix to New York City and light snow inland late tonight into Saturday morning with limited impacts, followed by a dry stretch into the middle of next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "New Year's Day, Friday, is dry under high pressure around New York City, with light north winds turning south-southwest this afternoon or staying light and variable. The first half of tonight stays dry, then chances for light precipitation begin late tonight as a developing low approaches from the northwest, and clouds may lower toward daybreak Saturday around the city and the Lower Hudson Valley."
+      "text": "Friday stays dry as high pressure builds in and gradually weakens, with light north winds under about 10 mph. The first half of tonight is dry, then chances of light rain or snow begin late tonight toward daybreak Saturday as a weak low approaches from the northwest."
     },
     {
       "title": "Short Term",
-      "text": "Saturday morning has the best chance of precipitation as the low passes through or just southwest of the area, with chances of about 30–70% (highest in the southern and western parts of the area), lingering into the afternoon mainly east of the city; amounts are around a tenth of an inch of melted precipitation or less. It falls as light snow northwest of I-95 and light rain or a rain/snow mix down to the coast, with a coating to a few tenths of an inch of snow inland, up to about an inch on the highest ground well north and west, and at most a light coating on colder, untreated surfaces near the coast. Untreated surfaces could be slippery Saturday morning, mainly well northwest of the city, and Saturday night into Sunday turns dry and breezy with north winds gusting to about 23 mph as the storm heads out to sea."
+      "text": "The low passes through or just southwest of the area Saturday, with the best chance of precipitation Saturday morning (about 30–70% across the area, highest in southern and western parts) and chances lingering into the afternoon, mainly east of the city. Amounts are light, a tenth of an inch of water or less: around New York City and the coast it is light rain or a rain-snow mix, mostly too warm to stick except maybe a light coating on colder or untreated surfaces, while northwest of I-95 it falls as light snow, with a coating to a few tenths of an inch inland and up to about an inch on the highest ground well north and west; untreated surfaces could be slippery Saturday morning, mainly well northwest of the city. The storm strengthens well out to sea Saturday night and heads east, leaving dry weather Saturday night through Monday with north winds gusting to about 20 mph Sunday and highs near normal."
     },
     {
       "title": "Long Term",
-      "text": "High pressure keeps things dry from Saturday night through at least Tuesday night and likely through Wednesday, with highs near normal through Tuesday. Highs warm to 45–50 in many areas Wednesday and Thursday, and a weak cold front may bring light rain showers Wednesday night into Thursday."
+      "text": "High pressure keeps the area dry through at least Tuesday night and likely through Wednesday, with highs near normal through Tuesday. A weak cold front may bring light rain showers Wednesday night into Thursday, and highs warm to 45–50 for many areas Wednesday and Thursday."
     }
   ],
-  "coast": "Winds and seas stay below Small Craft Advisory levels on the waters through Saturday morning. Small craft conditions likely return Saturday afternoon into Sunday, especially on the ocean, as the low strengthens over the western Atlantic; with that low trending farther southeast, the chance of gales has dropped, and any would be on the ocean 20–60 nautical miles east of Moriches Inlet late Saturday night into Sunday. Winds ease Sunday night into early Monday, but leftover swells keep ocean seas elevated into early next week.",
+  "coast": "Conditions on the waters stay below Small Craft Advisory levels through Saturday morning. Small-craft-advisory winds and seas will likely return Saturday afternoon into Sunday, especially on the ocean, as the storm strengthens over the western Atlantic; no advisory has been issued yet. The chance of gales (about 39 mph or more) has dropped because the storm has trended farther southeast, and if any occur they would be on the ocean 20–60 nautical miles east of Moriches Inlet late Saturday night into Sunday. Winds ease Sunday night into early Monday, but ocean seas likely stay elevated into early next week from lingering swells.",
   "watch_for": [
     "Slippery untreated surfaces Saturday morning, mainly well northwest of the city",
-    "How much light snow or rain/snow mix falls late tonight into Saturday morning"
+    "Whether the light rain-snow mix reaches the city Saturday morning (30–70% chance)",
+    "Possible gales on the ocean east of Moriches Inlet late Saturday night into Sunday"
   ],
-  "confidence": "Forecasters made no significant changes overnight and expect only a low-impact event Saturday; they are confident in dry weather Saturday night through Tuesday night, slightly less so for Wednesday, and the Wednesday night–Thursday showers are only a possibility."
+  "confidence": "Forecasters made no significant changes and expect a low-impact event Saturday, though how much precipitation falls has trended slightly up and the gale threat offshore depends on the storm's final track."
 }
