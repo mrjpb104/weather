@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "b4a0bb59-b778-4d8b-837a-3d41f9eb1099",
-  "afd_issued": "2026-12-31T10:28:00Z",
-  "generated": "2026-12-31T14:27:09Z",
-  "headline": "Heavy Sierra snow and blizzard-like conditions on exposed peaks continue through this afternoon, then a break tonight for most areas, but snow around Mammoth may not stop before the storm's heaviest Mono County round arrives Friday; another colder storm follows Sunday.",
+  "afd_id": "9963c41c-772e-4a1a-9b67-75b74ce247e8",
+  "afd_issued": "2026-12-31T22:14:00Z",
+  "generated": "2027-01-01T02:26:40Z",
+  "headline": "Heavy Sierra snow continues, with a 60–70% chance of 18 inches in Mammoth Lakes through Friday afternoon and another band lifting north Friday that could add a foot or more along the Sierra, before a brief Saturday break and another, lighter storm Saturday night into Sunday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Though the strongest winds have passed, snow picks back up in the Sierra this morning at 1–2 inches per hour, with a brief burst up to 3 inches per hour from late morning through mid-afternoon, and ridge-top gusts of 60–80 mph bring whiteout, blizzard-like conditions to higher elevations until mid-afternoon; travel stays poor to impossible much of today, and the Mammoth/June Lakes and Crowley Lake areas may see snow continue right through to Friday. Elsewhere tonight most areas get a break, but steady, mostly light snow falls in central and southern Mono and Mineral counties as 2026 turns to 2027, spreading north toward US-50 by early morning and possibly near I-80 by daybreak Friday. In western Nevada, light to moderate snow this morning mixes with rain at times in cities below 5,000 feet (mainly rain along US-95), a heavier band crosses Reno-Carson around midday (another 1–2 inches at the Reno airport by 7 PM), and snow tapers by late afternoon. Snow levels fall to most valley floors tonight and icy patches may form on roads as temperatures drop below freezing, so use extra caution heading out for New Year's Eve; Blizzard and Winter Storm Warnings remain in effect, the longest until 4 AM Saturday."
+      "text": "Around Mammoth Lakes and southern Mono County, heavy snow that fell at 1–3 inches per hour this afternoon slows to an inch per hour or less after 6 PM, with snow levels dropping to about 5,500 feet this evening; 4–18 more inches is possible in the eastern Sierra through early Friday morning, highest southwest of Mammoth Lakes and lower along US-395. Ridge-top gusts that reached 70–90 mph this afternoon ease to 40–60 mph tonight, and Blizzard Warnings for the Sierra remain in effect until 4 AM Saturday. In the Reno area, another 1–2 inches is possible early this evening before snow tapers, with snow levels falling to valley floors, so New Year's revelers should watch for slick spots after midnight."
     },
     {
       "title": "Short Term",
-      "text": "Friday, New Year's Day, Mono County gets the storm's heaviest Sierra snow from early morning through the afternoon, which could let Mammoth-area totals catch up to the Tahoe basin by the time the storm wraps up Friday night; backcountry areas could see another 15–30 inches through Friday evening, up to 4 feet on the highest Eastern Sierra terrain, with brief 3-inch-per-hour rates Friday morning and southwest gusts of 30–40 mph on Eastern Sierra ridges. South of US-50 there's a 40–70% chance of 1–5 inches for most valleys and locally 8+ inches over passes like Montgomery Pass (US-6), Anchorite Pass (NV-359) and Sweetwater Summit (NV-338), while light snow could fall in Reno-Carson City and the Tahoe Basin until about midday and northeastern California and northwestern Nevada see anywhere from none to a couple of inches; how far north the snow holds together is the main question. Snow showers fade Friday night (possibly lingering east of US-95 into early Saturday), and Saturday is mainly dry, offering a travel window; backcountry avalanche warnings remain in effect."
+      "text": "On New Year's Day, Friday, a band of snow forms as the storm lifts northeast, reaching the Mammoth area first and then US-50 by daybreak and I-80 by mid-morning, with rates of 1–2 inches per hour: 6–14 inches for the eastern Sierra (locally up to 2 feet on the highest peaks), 4–10 inches in the Tahoe Basin, 1–5 inches in lower valleys south of US-50 and 1–3 inches north of US-50, snarling the Friday morning commute in the south and the afternoon commute farther north. Gusts run 30–50 mph Friday, and snow tapers as it moves east Friday night into early Saturday. Saturday offers a window for cleanup and travel before a faster, drier system brings 3–8 inches west of US-395, about a foot on the Sierra crest and 1–2 inches for Reno, Carson City and Minden late Saturday night into Sunday, with a brief rise in snow levels Sunday afternoon possibly mixing rain in at the lowest elevations."
     },
     {
       "title": "Long Term",
-      "text": "Another faster, colder storm arrives by early Sunday morning and lasts much of the day; it won't be as intense, but its timing could hit travelers returning from the holiday weekend, with roughly 3–8 inches west of US-395 in eastern California including the Tahoe basin, around a foot near the Sierra crest, and up to an inch or two in Reno-Carson City. More storms could follow early to mid next week, piling up more Sierra snow and bringing rain or a rain-snow mix to western Nevada valleys, though they may be warmer with snow levels of 7,000–8,000 feet. Longer-range outlooks keep an active storm pattern going through the first half of January."
+      "text": "More storms are likely early to mid next week, bringing more rounds of Sierra snow and valley rain or snow. Those storms look somewhat warmer with rising snow levels, which, on top of the large snowpack, low-elevation snow and wet soils, could raise flooding concerns, though it's too soon to say when or where."
     }
   ],
   "watch_for": [
-    "How far north Friday's snow band holds together, and how much falls along US-95 in west-central Nevada",
-    "Icy roads in western Nevada valleys tonight as temperatures drop below freezing",
-    "Sunday's colder storm affecting holiday return travel over the Sierra"
+    "Hazardous Sierra travel and blizzard conditions through early Saturday, including Mammoth Lakes and US-395",
+    "Exact timing and placement of Friday's snow band, which could hit the morning and afternoon commutes",
+    "Possible flooding with warmer storms next week"
   ],
-  "confidence": "Forecasters are confident more Sierra snow falls through Friday night, especially in Mono County, but confidence drops from Friday morning on because models disagree on the track of Friday's system and how much snow reaches northern areas."
+  "confidence": "Forecasters are confident in heavy snow continuing for Mammoth and the Sierra through Friday, but less confident in exactly when and where Friday's heavier snow bands set up, and next week's details are uncertain."
 }

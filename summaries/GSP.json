@@ -1,26 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "271c1669-46d1-4a9b-9c50-db1c55d3badf",
-  "afd_issued": "2026-12-31T17:09:00Z",
-  "generated": "2026-12-31T20:25:39Z",
-  "headline": "A quiet, mostly dry stretch rings in the New Year around Charlotte and the western Carolinas, with only a brief chance of light rain in the mountains Saturday morning.",
+  "afd_id": "50a9f993-dc32-4774-aa77-22bbbe112f02",
+  "afd_issued": "2026-12-31T23:43:00Z",
+  "generated": "2027-01-01T02:26:40Z",
+  "headline": "A quiet, dry stretch rings in the New Year around Charlotte and the western Carolinas, with only a brief chance of light rain in the mountains Saturday morning and uncertain rain chances returning early to mid next week.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "New Year's Eve stays dry around Charlotte and across the area after a soggy December, with just a few high clouds passing over. Light northeast winds this afternoon go calm overnight."
+      "text": "New Year's Eve stays dry around Charlotte and across the region after a soggy December, with just a few high clouds streaming overhead. Winds are light and variable or calm overnight."
     },
     {
       "title": "Short Term",
-      "text": "New Year's Day, Friday, stays dry with light winds turning southwesterly. A weak disturbance dropping in from the northwest Saturday morning could squeeze out a little light precipitation in the mountains, mainly rain even along the Tennessee border, with a few flakes possible on the highest peaks above 5,000 feet, while Charlotte and the rest of the area stay mostly dry through the weekend."
+      "text": "New Year's Day, Friday, stays dry, with calm morning winds turning light southwesterly in the afternoon. A weak disturbance dropping in from the northwest Saturday morning could squeeze out a little light precipitation in the mountains, mostly rain even along the Tennessee border, with a few flakes possible on peaks above 5,000 feet, while Charlotte and the rest of the area stay mostly dry through the weekend."
     },
     {
       "title": "Long Term",
-      "text": "A stuck, blocked weather pattern keeps dry north to northwest winds over the western Carolinas and northeast Georgia into early next week. As that pattern breaks down early to middle next week, moisture may return with rain chances, but confidence in the timing is low."
+      "text": "A stuck, blocked weather pattern keeps dry north to northwest winds over the western Carolinas and northeast Georgia into early next week. As that pattern breaks down early to mid next week, moisture may return along with rain chances, but confidence is below normal."
     }
   ],
   "watch_for": [
-    "When rain chances return early to middle next week, which forecasters say is still uncertain"
+    "When rain chances return early to mid next week, which is still uncertain",
+    "Brief light rain or a few flakes in the mountains Saturday morning"
   ],
-  "confidence": "Forecasters are confident in dry weather through the weekend aside from Saturday morning's brief mountain precipitation, but confidence is below normal for early to middle next week."
+  "confidence": "Forecasters are confident in dry weather through the weekend but have low confidence in the pattern heading into early to mid next week."
 }
