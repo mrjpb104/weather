@@ -1,27 +1,27 @@
 {
   "office": "GSP",
   "office_name": "Greenville-Spartanburg",
-  "afd_id": "259dda78-a80d-489b-8b74-86032e136b3a",
-  "afd_issued": "2027-01-01T11:41:00Z",
-  "generated": "2027-01-01T17:26:51Z",
-  "headline": "Charlotte and the rest of the region stay mostly dry through the weekend and early next week, with only a brief chance of light mountain rain Saturday morning and rain chances returning in the second half of next week.",
+  "afd_id": "c52b5cd8-25cd-456e-9ca9-9859bb17694b",
+  "afd_issued": "2027-01-01T18:06:00Z",
+  "generated": "2027-01-01T23:26:45Z",
+  "headline": "Charlotte stays dry through the weekend, with Saturday turning much warmer than normal, while rain chances return mid to late next week with low confidence on how widespread they'll be.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "New Year's Day is dry around Charlotte and across the region under broad high pressure, with temperatures near normal. Patchy haze from overnight fireworks smoke should clear quickly this morning, though with such light winds it could take until about 9 AM, and southwest breezes pick up around midday under high, thin clouds. Tonight stays dry with light winds, though some low clouds may spill over the North Carolina mountains near the Tennessee border."
+      "text": "Charlotte and the rest of the Piedmont stay dry with only thin high clouds at times, and winds go calm to light this evening. Late tonight a cold front sliding in from the northeast brings a brief chance (15–24%) of scattered showers along the North Carolina–Tennessee border; it will be mostly rain, with a brief wintry mix possible above 3,500 feet but no accumulation, and the showers aren't expected to reach Asheville."
     },
     {
       "title": "Short Term",
-      "text": "Saturday morning brings a brief chance of light precipitation in the North Carolina mountains, mainly along the Tennessee border, but amounts will be minimal at best; with temperatures above freezing it would be mostly rain, with a few flurries possible on the highest peaks and ridges but accumulation unlikely, and forecasts have trended drier. Charlotte and the rest of the region stay dry through the weekend as a strong high-pressure system from Canada spreads south down the East Coast. Early next week that high likely sets up a weak wedge of cool air against the mountains, and a cold front approaching from the west is expected to stall before reaching the area Monday, keeping things dry."
+      "text": "Saturday is much warmer, with highs 5–10 or more degrees above normal and north-northwest winds east of the mountains. A stalled, blocking weather pattern keeps dry high pressure in control through Monday. Starting Sunday, cool air gets trapped against the east side of the mountains, bringing highs back down to near normal into early next week."
     },
     {
       "title": "Long Term",
-      "text": "The forecast becomes more uncertain after Monday: the large stuck weather pattern over the central and eastern U.S. looks to break down by the middle of next week, letting moisture return and bringing the chance of rain, but it is unclear how long the high pressure will linger. Rain chances increase for the second half of next week, though forecasters have low confidence in the timing and amounts."
+      "text": "The blocking pattern breaks down Monday night into Tuesday, and rain may return Tuesday mainly in the mountains, with low confidence on that and on any wintry mix in the North Carolina mountains. A disturbance crossing the Carolinas Wednesday night into Thursday brings another chance of rain mid to late week, again with low confidence on where and how much. Temperatures warm to well above normal on Thursday and Friday."
     }
   ],
   "watch_for": [
-    "Whether Saturday morning's light mountain rain or flurries along the NC/TN border amounts to anything",
-    "Timing and amounts of rain returning in the second half of next week"
+    "Possible rain and a mountain wintry mix Tuesday",
+    "Rain chances for Charlotte Wednesday night into Thursday"
   ],
-  "confidence": "Forecasters are confident in dry weather through the weekend and Monday but have low confidence in when and how much rain returns later next week."
+  "confidence": "Forecasters are confident in a dry weekend but have low confidence in the coverage of rain and any wintry weather next week."
 }

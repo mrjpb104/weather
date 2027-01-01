@@ -1,28 +1,28 @@
 {
   "office": "REV",
   "office_name": "Reno",
-  "afd_id": "f83196e6-02b4-4f7a-ad2d-f7211c2db722",
-  "afd_issued": "2027-01-01T10:14:00Z",
-  "generated": "2027-01-01T17:26:51Z",
-  "headline": "Heavy snow hits Mammoth Lakes and Mono County on New Year's Day morning, with 8–12 more inches in town and 1–2 feet along the crest, followed by a brief travel break Saturday, a quicker storm Sunday, and a much warmer, wetter pattern next week that brings rain on snow and flooding concerns.",
+  "afd_id": "863a8f22-100b-4dba-9edf-714a9f75a5d6",
+  "afd_issued": "2027-01-01T21:02:00Z",
+  "generated": "2027-01-01T23:26:45Z",
+  "headline": "Heavy snow continues in the Sierra today—another 8–12 inches for the town of Mammoth Lakes and 1–2 feet along the Mono County crest—before Saturday's break, the best window for travel, and another quick storm Sunday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "The final round of this atmospheric river storm (a long plume of moist subtropical air) brings heavy snow to Mono County this morning, falling at 1–2+ inches per hour through mid-morning, with an additional 8–12 inches along US-395 and in Mammoth Lakes (around a foot at the Mammoth airport) and well over 1–2 feet along the Sierra crest; travel will be hazardous, and a Winter Storm Warning runs until 4 AM Saturday. Farther north, snow reaches Lake Tahoe and Reno-Sparks between 4 and 6 AM and becomes widespread light to moderate snow by 10–11 AM, with 1–4 inches on the Reno-Carson-Minden valley floors, 4–8 inches in foothills above 5,500 feet, 2–10 inches in the Tahoe-area mountains, and 1–4 inches of slushy snow in valleys farther east across Nevada (4–8 inches on higher passes); Lassen and northern Washoe counties get their snow between 10 AM and 2 PM. Snow tapers from west to east between 10 PM tonight and 4 AM Saturday, leaving low clouds and patchy freezing fog overnight."
+      "text": "Snow falls at 1–2 inches per hour at times along the Sierra crest today, adding 1–2 feet along the Mono County crest and 8–12 inches in the town of Mammoth Lakes (up to a foot at the Mammoth airport through early Saturday), with snow levels at 4,000–5,000 feet. Travel stays treacherous around the Tahoe Basin and Donner Pass, while Reno, Carson City and Minden get another 1–4 inches, the foothills above 5,500 feet 4–8 inches, and other Nevada valleys 1–4 inches below 5,500 feet and 4–8 inches above. Morning gusts of 40–50 mph ease to 20–30 mph this afternoon as winds turn westerly, and thunder chances drop below 5% by evening. Snow tapers this evening and overnight—in Reno around 7 PM—followed by low clouds and freezing fog into Saturday morning; Winter Storm Warnings for the Sierra run until 4 AM Saturday."
     },
     {
       "title": "Short Term",
-      "text": "Saturday brings a welcome break and a short travel window as weak high pressure builds in: morning fog and low clouds clear, with highs in the 30s in the Sierra and the upper 30s to low 40s in western Nevada valleys. Another fast-moving storm follows: ridgetop winds ramp up quickly after 10 PM Saturday with gusts of 50–65+ mph, and Sierra snow increases rapidly between 2 and 5 AM Sunday, spreading into the Tahoe Basin and northeast California Sunday morning and western Nevada by midday. It is quicker and less wet than this week's storm but still brings 8–12 inches along the Sierra crest, 4–8 inches in Sierra communities including Mammoth Lakes, and a slushy trace to 2 inches in western Nevada valleys before rain mixes in Sunday afternoon."
+      "text": "Saturday is a dry break and the best travel window, but the heavy, wet snow will take time to clear, so expect slick, snow-covered roads and check road conditions before post-holiday trips; morning freezing fog and low clouds clear in the afternoon. Winds gust 50–65 mph along the ridges late Saturday night before snow arrives overnight into Sunday morning, bringing another 8–12 inches to the Sierra crest, 4–8 inches in Sierra valleys, and up to 2 inches of wet, slushy snow in western Nevada valleys before it turns to a rain/snow mix (Winter Storm Watch Saturday evening through Sunday evening). That storm ends by early Monday but could slow the Monday morning commute, and another wave renews Sierra snow early Monday, mostly staying in the mountains, with 1–5 inches possible in the foothills on the Nevada side."
     },
     {
       "title": "Long Term",
-      "text": "Monday is a relative lull, with a few snow showers lingering in the Sierra and mostly dry lower valleys. Tuesday through Thursday, forecast models strongly agree that a much warmer, subtropical moisture feed will send a series of atmospheric rivers into California and northern Nevada, pushing snow levels from about 4,500–6,000 feet early Tuesday to 7,000–8,500 feet Wednesday into Thursday and warming western Nevada highs into the mid 40s to low 50s, so valleys and lower foothills get all rain. With an exceptionally deep, soggy snowpack at lower elevations and already wet soils, rain falling on snow raises the risk of runoff into streams, creeks and rivers, which will need close watching through the middle and end of next week."
+      "text": "After Monday, warmer storms move in, and snow levels jump to 7,000–8,000 feet Tuesday through Thursday. Rain falling on the existing heavy, wet snowpack below that level could cause runoff and flooding concerns midweek."
     }
   ],
   "watch_for": [
-    "Heavy snow and difficult travel around Mammoth Lakes and US-395 this morning",
-    "Sunday's storm: ridge gusts of 50–65+ mph Saturday night and 4–8 more inches in Mammoth Lakes",
-    "Rain on snow and rising creeks and rivers Tuesday through Thursday"
+    "Snow-covered roads during Saturday's travel window",
+    "Sunday's storm and its effect on the Monday morning commute",
+    "Rain on the snowpack and possible flooding Tuesday through Thursday"
   ],
-  "confidence": "Forecasters are confident in today's snow, Saturday's break and the warmer pattern next week, but exact rain amounts and where next week's moisture plumes aim remain uncertain."
+  "confidence": "Forecasters are confident in today's snow and Saturday's break, fairly confident in a quick Sunday storm, and see a low chance that Monday's wave spills snow into the western Nevada valleys."
 }

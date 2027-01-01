@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "fe4921f6-377c-4dc4-bda1-10e67d80cf75",
-  "afd_issued": "2027-01-01T16:40:00Z",
-  "generated": "2027-01-01T17:26:51Z",
-  "headline": "A cool, showery New Year's Day and a dry break Saturday give way to a wet, active stretch starting Saturday night, with an atmospheric river (a long plume of moist subtropical air) Tuesday bringing warmer rain, renewed flooding on the Skokomish River and a risk of more coastal flooding.",
+  "afd_id": "907dfe8c-4ff0-42f0-8fb3-cc86d3b56eb2",
+  "afd_issued": "2027-01-01T22:06:00Z",
+  "generated": "2027-01-01T23:26:45Z",
+  "headline": "A short dry break tonight and Saturday, with possible freezing fog Saturday morning, gives way to a wet, stormy first full week of 2027 as atmospheric-river conditions (a long plume of tropical moisture) return starting Sunday.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Showers keep going west of Puget Sound today, including the Olympic Peninsula and Strait shore around Sequim and Port Angeles, while the Puget Sound lowlands east of the Sound see very little after the morning band moves through; skies stay mostly cloudy with highs in the mid to upper 40s. A Coastal Flood Advisory covers the eastern Strait of Juan de Fuca, including Port Angeles, until 1 PM, with possible flooding of 2 to 2.5 feet above ground in low-lying shoreline areas. Tonight stays mostly cloudy with a few evening showers, mainly along the coast, and lows in the 30s; fog may form where skies clear, such as around Olympia and Bremerton."
+      "text": "Showers linger along the coast and offshore this afternoon (thunder chance under 5%), while a few north-interior showers have moved into British Columbia and the rest of western Washington, including the Strait shore and Puget Sound, has dried out under a mix of clouds and some sun. Tonight partial clearing and light winds let temperatures drop into the low 30s, and patchy fog—some of it possibly freezing—may form by Saturday morning, most likely south of Puget Sound but briefly possible elsewhere, including around Seattle roughly 5–8 AM, though chances there are trending lower."
     },
     {
       "title": "Short Term",
-      "text": "Saturday is a short dry break under weak high pressure, with highs in the mid 40s. The next storm's rain moves inland Saturday evening and night, with breezier winds along the coast and over the northwest interior, though not strong enough for advisories; shallow cold air trapped along Hood Canal could drop snow levels below 1,000 feet overnight, with a chance of an inch or two of snow in places like Brinnon and Quilcene, and lows mostly in the mid 30s (low 30s along Hood Canal). A weakening cold front crosses Sunday morning with few showers behind it, highs in the mid 40s, and less than 6 inches of new snow in the Cascades, with snow levels staying below pass level."
+      "text": "Saturday is generally dry with clouds increasing through the day and highs in the mid 40s, with locally breezy winds arriving Saturday evening ahead of the next front. On Sunday that front brings most of its rain and snow to the Olympics and the Pacific coast (close to half an inch of rain on the coast, with a 15% chance of thunderstorms), while the Puget Sound lowlands and most of the Cascades get only a tenth or two of an inch. Snow levels are around 2,000 feet, with 3–5 inches likely at Hurricane Ridge and more higher up, and with Sunday morning temperatures in the mid 30s some snow could mix down to lower elevations of the Olympics, especially around Lake Crescent. Southeast winds gust 35–45 mph on the coast and 25–35 mph in the Cascade foothills, while the interior stays mostly sheltered."
     },
     {
       "title": "Long Term",
-      "text": "Forecast models agree on an active, wet pattern through the end of next week: highs in the 40s Monday warm to the low to mid 50s Tuesday through Thursday. An atmospheric river arrives Tuesday into Tuesday night, raising snow levels to 5,000–6,000 feet and bringing heavier rain; it moves out Wednesday, and another strong front is timed for Thursday. The Skokomish River, hovering near 16 feet this weekend, is expected to flood again from Tuesday through the end of the week and could approach major flood stage Wednesday (Hydrologic Outlook for Mason County), and other rivers, especially the Chehalis and Skookumchuck, will rise and need watching though no flooding is forecast there yet."
+      "text": "The atmospheric-river pattern continues all week, with rounds of moderate to heavy rain and mountain snow Monday and again Tuesday into Wednesday, plus more widespread gusty winds and a slight chance of thunderstorms on the coast Monday and Tuesday. Snow stays heavy enough to cause problems in the mountains because snow levels don't climb above the passes until Wednesday, and heavy rain will push rivers up—the Skokomish River may reach moderate flood stage (just short of major) by Tuesday, with more rises likely through the week as snow levels climb and snowmelt adds water. Forecast models keep the wet pattern going into the second half of the week but disagree on how the storms move inland."
     }
   ],
-  "coast": "The Coastal Flood Advisory for the eastern Strait of Juan de Fuca (Port Angeles) runs until 1 PM Friday, with possible inundation of 2 to 2.5 feet; lower pressure, wind and higher seas could bring more coastal flooding starting Monday. On the water, a Small Craft Advisory covers the outer coast until 8 AM Saturday and the Grays Harbor Bar until 1 AM Saturday, with seas of 10–15 feet; another covers the eastern entrance of the Strait of Juan de Fuca for southeast gusts until about 10 AM Friday. Seas ease briefly Saturday morning and afternoon, then gales arrive Saturday evening over the coastal waters and the eastern Strait, with about a 55% chance of gusts to 46 mph, especially offshore. More rounds of gales are possible over the coastal waters Monday through Thursday, with seas possibly reaching 20 feet around Monday or Tuesday and likely staying above 10 feet most of next week.",
+  "coast": "Small Craft Advisories cover the coastal waters and Grays Harbor Bar until 8 AM Saturday with 10–15 foot seas, easing to 7–9 feet Saturday. A Gale Watch is in effect Saturday afternoon through Sunday morning for the eastern Strait of Juan de Fuca and Saturday afternoon through late Saturday night for the outer coastal waters, with a 50–60% chance of gusts reaching about 46 mph; seas build to 11–16 feet by Sunday. Next week brings several more rounds of gales on the coast and possibly the central and eastern Strait, with seas as high as 20 feet Monday and Tuesday, possible beach erosion from high surf Monday and Tuesday, and coastal flooding likely returning by midweek as tides increase.",
   "watch_for": [
-    "An inch or two of snow possible around Hood Canal (Brinnon, Quilcene) Saturday night",
-    "Skokomish River flooding Tuesday through the end of the week, possibly near major flood stage Wednesday; Chehalis and Skookumchuck rising",
-    "Return of coastal flooding along the Strait starting Monday"
+    "Patchy freezing fog Saturday morning, mainly south of Puget Sound",
+    "Gale-force gusts on the eastern Strait of Juan de Fuca Saturday afternoon into Sunday morning",
+    "Heavy rain, mountain snow and rising rivers Monday through Wednesday (Skokomish River possibly at moderate flood by Tuesday)"
   ],
-  "confidence": "Forecasters are confident in a quiet Friday and Saturday and in an active, wet pattern next week, with models in good agreement; whether Hood Canal gets snow Saturday night is less certain."
+  "confidence": "Forecasters are fairly confident in the dry break and Sunday's system and in an active, wet week ahead, but confidence is low on which other rivers might flood and on how the late-week storms evolve."
 }
