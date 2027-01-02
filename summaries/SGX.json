@@ -1,29 +1,29 @@
 {
   "office": "SGX",
   "office_name": "San Diego",
-  "afd_id": "84ab708d-1be1-4929-8abb-d799404a074d",
-  "afd_issued": "2027-01-02T00:21:00Z",
-  "generated": "2027-01-02T05:25:59Z",
-  "headline": "Heavy showers and embedded thunderstorms keep soaking the coast and valleys this evening under a High Risk (the top level, 4 of 4) of flash flooding, easing a little after about 10 PM and tapering off from northwest to southeast on Saturday.",
+  "afd_id": "ed916ffc-d966-4682-9a7a-e0ec632732c7",
+  "afd_issued": "2027-01-02T09:25:00Z",
+  "generated": "2027-01-02T11:26:34Z",
+  "headline": "Showers taper off this morning and a short dry break follows tonight, but another round of showers Sunday afternoon into Monday could cause nuisance flooding on already-soaked ground, especially in Orange County, while high surf and a morning coastal flood threat continue at the beaches.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Heavy showers and embedded thunderstorms are still hitting the whole region this evening, with the entire coastal basin under a High Risk (greater than 70% chance) of flash flooding across the coast, valleys, foothills and cities; rain fell at 0.75–1 inch per hour at times today, locally more in thunderstorms and on coastal mountain slopes, and many rivers are flooding (check water.noaa.gov). Roads will be hazardous from flooding, with rock and mud slides in the mountains and debris flows in and below burn scars; a Severe Thunderstorm Watch for damaging gusts and brief tornadoes ran for Orange and San Diego Counties until 3 PM. Gusts of 30–40 mph are widespread and 50–65 mph in the mountains and deserts, with Wind Advisories for the Orange and San Diego County coast until 8 PM, the valleys and Inland Empire until 10 PM, and the San Diego County mountains and deserts until 2 AM Sunday; winds ease overnight as they turn westerly. The rain weakens a little after about 10 PM, while the heaviest resort-level snow falls this evening into tonight as snow levels drop to 6,500–7,000 feet (Winter Storm Warning for the San Bernardino and Riverside County mountains until 4 AM Saturday)."
+      "text": "Light to locally moderate showers early this Saturday morning are heaviest over San Diego County and weaken, ending from north to south by about 8 AM; after that only isolated light showers linger from the mountains to the coast through this evening. Additional rain runs about 0.10–0.25 inch in San Diego County (near 0.5 inch in the mountains) and 0.10 inch or less farther north; the Flood Watch ends at 8 AM, but many main rivers keep flooding through tonight (check water.noaa.gov). It stays cool with breezy west winds: gusts near 30 mph on the San Diego County coast and valleys this afternoon, and about 30–45 mph on desert slopes and in the deserts (55–70 mph in wind-prone spots) through this evening. Snow levels drop to 4,500–5,500 feet by late morning (lowest in the San Bernardino Mountains) with 1–3 more inches of snow after the Winter Storm Warning ends at 4 AM, and tonight brings a brief dry break."
     },
     {
       "title": "Short Term",
-      "text": "Showers continue into Saturday morning and then become scattered and gradually end from northwest to southeast during the day; a Flood Watch covers most of the region through Saturday morning and rivers keep flooding into Saturday. West winds stay breezy Saturday, picking up again especially in the Coachella Valley around Palm Springs and Thermal, before weakening Saturday night. Storm totals through Saturday night run about 2.5–3.5 inches on the coast and in the valleys, 3–6 inches in the mountains (up to 8 inches on south-facing coastal slopes), 0.5–2 inches in the high desert and 0.5–1 inch in the low desert (up to 2 inches near the San Gorgonio Pass); with snow levels falling to 5,500–6,000 feet Saturday morning, resorts get about 8–15 inches, peaks above 10,000 feet 3–4 feet, and 1–2 inches falls down around 5,500–6,000 feet. A brief dry break follows Saturday night into Sunday."
+      "text": "The dry break lasts into Sunday morning, then two weak disturbances bring another round of widespread showers Sunday afternoon and Monday, mainly from the coast to the mountains. From Sunday morning to early Tuesday there is an 80–95% chance of at least a tenth of an inch from the coast to the mountains (5–20% in the deserts) and a 15–60% chance of half an inch or more, highest farther north. Far northwest San Diego County into Orange County has a 30–40% chance of an inch or more, and the Inland Empire 15–25%. These amounts would normally be minor, but with saturated soils they could cause real runoff and at least nuisance flooding, especially across Orange County into the San Gabriel Mountains."
     },
     {
       "title": "Long Term",
-      "text": "A pair of weak disturbances brings more rounds of showers late Sunday into early Tuesday, with about a quarter to half an inch of rain from the mountains to the coast (locally up to 0.75 inch) and high snow levels of 7,000–8,000 feet. Wednesday looks dry, and the range of forecast models points to more light rain on Thursday."
+      "text": "Dry weather returns late Tuesday and Wednesday as the main moisture plume (an atmospheric river, a long band of tropical moisture) shifts toward Northern California, and by Wednesday highs could reach the low 70s west of the mountains and in the low deserts. A weak disturbance Thursday brings a 15–35% chance of light showers. On Friday, winds turn offshore (blowing from land toward the sea), bringing more warming and dry weather."
     }
   ],
-  "coast": "A High Surf Advisory covers all Orange and San Diego County beaches until 4 PM Saturday: a 10–14 foot west swell brings 8–12 foot surf (possibly higher at times), biggest on west-facing beaches this evening into Saturday; stay off rocks and jetties and never turn your back on the ocean. High tides top 6 feet Saturday morning, and combined with the surf could cause coastal flooding (Coastal Flood Advisory until 10 AM Saturday). A slight chance of thunderstorms over the water lasts into Saturday morning, with possible waterspouts. A Gale Warning runs until 1 AM Sunday: gusts above 39 mph are likely and will top 46 mph at times into early Saturday, with a 10–15% chance of storm-force winds above 54 mph into early Saturday and rough, choppy seas of 10–15 feet; winds ease Saturday afternoon into early Sunday.",
+  "coast": "A High Surf Advisory covers all Orange and San Diego County beaches until 4 PM Saturday: a 10–14 foot west swell keeps surf at 8–12 feet (possibly higher at times), biggest on west-facing beaches, and high surf continues through the weekend; stay off rocks and jetties and never turn your back on the ocean. High tides top 6 feet Saturday morning, and together with the surf could cause coastal flooding (Coastal Flood Advisory until 10 AM Saturday). Offshore, steep seas of 10–15 feet and west winds gusting about 30–40 mph (locally near 46 mph) continue through Saturday under a Gale Warning until 1 AM Sunday, slowly easing Saturday night; there is a 10–15% chance of thunderstorms over the water and beaches through Saturday morning.",
   "watch_for": [
-    "Flash flooding and river flooding tonight and Saturday (check water.noaa.gov)",
-    "Coastal flooding around the Saturday morning high tide",
-    "Mountain snow and slides making travel dangerous into Saturday morning"
+    "River flooding continuing through tonight (check water.noaa.gov)",
+    "Coastal flooding around this morning's high tide",
+    "Runoff and nuisance flooding from Sunday–Monday showers on saturated ground, especially in Orange County"
   ],
-  "confidence": "Forecasters are confident the storm weakens tonight and clears out Saturday, though models differed by 2–3 hours on timing; next week's showers look much lighter."
+  "confidence": "Forecasters expect this morning's showers to end on schedule and are confident in another round of showers Sunday afternoon into Monday (80–95% chance west of the mountains), though how much falls is less certain, and Thursday's light showers are only a 15–35% chance."
 }

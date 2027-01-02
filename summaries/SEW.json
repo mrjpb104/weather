@@ -1,29 +1,29 @@
 {
   "office": "SEW",
   "office_name": "Seattle",
-  "afd_id": "907dfe8c-4ff0-42f0-8fb3-cc86d3b56eb2",
-  "afd_issued": "2027-01-01T22:06:00Z",
-  "generated": "2027-01-01T23:26:45Z",
-  "headline": "A short dry break tonight and Saturday, with possible freezing fog Saturday morning, gives way to a wet, stormy first full week of 2027 as atmospheric-river conditions (a long plume of tropical moisture) return starting Sunday.",
+  "afd_id": "98ac72da-cdef-4a71-a083-7e30a8b4a937",
+  "afd_issued": "2027-01-02T05:58:00Z",
+  "generated": "2027-01-02T11:26:34Z",
+  "headline": "Saturday is a quiet, mostly dry day after possible freezing fog in the morning (and a Coastal Flood Advisory along the eastern Strait of Juan de Fuca from 7 AM to 1 PM), before a stormy, wet first full week of 2027 begins Sunday as atmospheric-river conditions (long plumes of tropical moisture) return.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "Showers linger along the coast and offshore this afternoon (thunder chance under 5%), while a few north-interior showers have moved into British Columbia and the rest of western Washington, including the Strait shore and Puget Sound, has dried out under a mix of clouds and some sun. Tonight partial clearing and light winds let temperatures drop into the low 30s, and patchy fog—some of it possibly freezing—may form by Saturday morning, most likely south of Puget Sound but briefly possible elsewhere, including around Seattle roughly 5–8 AM, though chances there are trending lower."
+      "text": "After a night in the low 30s with light winds, patchy fog is possible this Saturday morning and some of it may be freezing; it is most likely south of Puget Sound, where thick low clouds and fog are expected to linger through the early morning, but it could briefly form elsewhere, including near Seattle roughly 5–8 AM. Saturday is generally dry around the Strait and the Puget Sound lowlands, with clouds increasing through the day and highs in the mid 40s. A frontal system moving ashore Saturday evening brings locally breezy winds."
     },
     {
       "title": "Short Term",
-      "text": "Saturday is generally dry with clouds increasing through the day and highs in the mid 40s, with locally breezy winds arriving Saturday evening ahead of the next front. On Sunday that front brings most of its rain and snow to the Olympics and the Pacific coast (close to half an inch of rain on the coast, with a 15% chance of thunderstorms), while the Puget Sound lowlands and most of the Cascades get only a tenth or two of an inch. Snow levels are around 2,000 feet, with 3–5 inches likely at Hurricane Ridge and more higher up, and with Sunday morning temperatures in the mid 30s some snow could mix down to lower elevations of the Olympics, especially around Lake Crescent. Southeast winds gust 35–45 mph on the coast and 25–35 mph in the Cascade foothills, while the interior stays mostly sheltered."
+      "text": "On Sunday the first of several storms crosses the region, dropping most of its rain and snow on the Olympics and the Pacific coast (close to half an inch of rain on the coast, with a 15% chance of thunderstorms that could add more), while the interior, including the Strait shore and Puget Sound, and most of the Cascades get only a tenth or two of an inch. Snow levels sit near 2,000 feet, with 3–5 inches likely at Hurricane Ridge and more higher up, and with Sunday morning temperatures in the mid 30s some snow may mix in at lower elevations of the Olympics, especially around Lake Crescent. Southeast winds gust 35–45 mph along the Pacific coast and 25–35 mph in the Cascade foothills, while the interior should be largely sheltered from wind."
     },
     {
       "title": "Long Term",
-      "text": "The atmospheric-river pattern continues all week, with rounds of moderate to heavy rain and mountain snow Monday and again Tuesday into Wednesday, plus more widespread gusty winds and a slight chance of thunderstorms on the coast Monday and Tuesday. Snow stays heavy enough to cause problems in the mountains because snow levels don't climb above the passes until Wednesday, and heavy rain will push rivers up—the Skokomish River may reach moderate flood stage (just short of major) by Tuesday, with more rises likely through the week as snow levels climb and snowmelt adds water. Forecast models keep the wet pattern going into the second half of the week but disagree on how the storms move inland."
+      "text": "The atmospheric-river pattern continues Monday through Friday, with rounds of moderate to heavy rain and mountain snow Monday and again Tuesday into Wednesday, the strongest disturbance passing Monday into Tuesday. Expect heavy rain that may cause area rivers to rise, impactful snow in the mountains and over the passes (snow levels don't climb above pass level until Wednesday), and more widespread gusty winds, plus a slight chance of thunderstorms on the Pacific coast Monday and Tuesday. Forecast models keep it wet through the second half of the week but disagree on how the storm system offshore will move or weaken as it comes inland."
     }
   ],
-  "coast": "Small Craft Advisories cover the coastal waters and Grays Harbor Bar until 8 AM Saturday with 10–15 foot seas, easing to 7–9 feet Saturday. A Gale Watch is in effect Saturday afternoon through Sunday morning for the eastern Strait of Juan de Fuca and Saturday afternoon through late Saturday night for the outer coastal waters, with a 50–60% chance of gusts reaching about 46 mph; seas build to 11–16 feet by Sunday. Next week brings several more rounds of gales on the coast and possibly the central and eastern Strait, with seas as high as 20 feet Monday and Tuesday, possible beach erosion from high surf Monday and Tuesday, and coastal flooding likely returning by midweek as tides increase.",
+  "coast": "A Coastal Flood Advisory covers the eastern Strait of Juan de Fuca shoreline from 7 AM to 1 PM Saturday. Small Craft Advisories run until 8 AM Saturday for the coastal waters and Grays Harbor Bar, where seas of 10–15 feet ease briefly to 7–9 feet Saturday. A Gale Watch covers the East Strait of Juan de Fuca (Saturday afternoon through Sunday morning) and the outer coastal waters (Saturday afternoon through late Saturday night), with a 50–60% chance of gusts near 46 mph as a strong front passes; seas rebuild above 10 feet Saturday evening and to 11–16 feet Sunday. Next week brings repeated gales offshore, seas as high as 20 feet Monday and Tuesday and above 10 feet all week, possible gales in the central and eastern Strait, possible beach erosion from high surf Monday and Tuesday, and likely renewed coastal flooding by midweek as tides rise.",
   "watch_for": [
-    "Patchy freezing fog Saturday morning, mainly south of Puget Sound",
-    "Gale-force gusts on the eastern Strait of Juan de Fuca Saturday afternoon into Sunday morning",
-    "Heavy rain, mountain snow and rising rivers Monday through Wednesday (Skokomish River possibly at moderate flood by Tuesday)"
+    "Patchy freezing fog on roads Saturday morning",
+    "Coastal flooding on the eastern Strait Saturday late morning and again by midweek",
+    "Heavy rain, river rises and mountain-pass snow Monday through Wednesday"
   ],
-  "confidence": "Forecasters are fairly confident in the dry break and Sunday's system and in an active, wet week ahead, but confidence is low on which other rivers might flood and on how the late-week storms evolve."
+  "confidence": "Forecasters are confident in a dry Saturday and a wet, stormy week ahead, have low confidence in exactly where Saturday morning's fog forms, and note that models disagree on the details late in the week."
 }
