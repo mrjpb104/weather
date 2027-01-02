@@ -1250,10 +1250,12 @@ function renderPlain(v) {
 }
 
 // Office-wide climate products: every NWS forecast office issues PNS and RER, and NOWData covers all offices.
+// Storm rainfall totals are usually in the PNS, but some offices post them as hydrologic data (RRM) instead.
+const RAIN_PRODUCT = { SGX: 'RRM' };
 function climateLinks(v) {
   const o = v.office, prod = c => `https://forecast.weather.gov/product.php?site=${o}&issuedby=${o}&product=${c}&format=CI&version=1&glossary=0`;
   return [
-    ['Storm rainfall totals', prod('PNS')],
+    ['Storm rainfall totals', prod(RAIN_PRODUCT[o] || 'PNS')],
     ['Newly set records', prod('RER')],
     ['NOWData (more climate tables)', `https://www.weather.gov/wrh/climate?wfo=${o.toLowerCase()}`],
   ];
