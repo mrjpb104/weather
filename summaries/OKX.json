@@ -1,29 +1,29 @@
 {
   "office": "OKX",
   "office_name": "New York",
-  "afd_id": "eee9dbaf-5a1c-4ef3-9b05-1fafbbf42be0",
-  "afd_issued": "2027-01-01T20:52:00Z",
-  "generated": "2027-01-01T23:26:45Z",
+  "afd_id": "d3d2113c-1dd3-4090-9f8b-a598a6d9fc7b",
+  "afd_issued": "2027-01-02T01:00:00Z",
+  "generated": "2027-01-02T05:25:59Z",
   "headline": "A quick round of light snow or a rain/snow mix late tonight into Saturday morning should leave under an inch, mostly on grass, around New York City, followed by a quiet, dry week that warms up late.",
   "sections": [
     {
       "title": "Today & Tonight",
-      "text": "It stays dry through this evening. Late tonight a weak storm passing just southwest of the area brings light snow or rain, and the latest forecasts trended a bit colder, so mainly light snow is expected in New York City and most places, with rain changing to snow or a mix across much of Long Island. Totals stay under an inch, and because ground-level temperatures in the city, the New Jersey urban area, coastal Connecticut and Long Island will be just above freezing, any snow that sticks will be mainly on colder and grassy surfaces, much like the light snow two days ago. Some light plain rain is also possible near eastern Long Island tonight."
+      "text": "It stays dry through the first half of tonight with light winds. Late tonight a weak storm passing just southwest of the area brings light precipitation, and the latest forecasts trended a bit colder, so mainly light snow is expected in New York City and most places, with rain changing to snow or a mix across much of Long Island. Totals stay under an inch, and because ground-level temperatures in the city, the New Jersey urban area, coastal Connecticut and Long Island will be just above freezing, any snow that sticks will be mainly on colder and grassy surfaces, much like the light snow two days ago. Some light plain rain is also possible near eastern Long Island tonight."
     },
     {
       "title": "Short Term",
-      "text": "Light snow or a mix continues into Saturday morning, with low clouds and poor visibility possible around the New York City airports roughly 8–11 AM, and a heavier band could bring slightly higher snow totals near Long Island's south shore about 7 AM to noon. Once the storm moves away and strengthens far offshore, Saturday afternoon turns dry with north winds gusting about 25–30 mph, easing Sunday morning. High pressure builds in Saturday night and keeps things dry, with highs near normal through Tuesday."
+      "text": "Light snow or a mix continues into Saturday morning, with poor visibility possible at times roughly 8 AM to noon around the New York City airports and Islip, though around the city it may clear out sooner than forecast. A heavier band could bring a bit more accumulating snow somewhere on Long Island, most likely near the south shore around Islip, about 8 AM to noon, but its exact location is uncertain and it could end up farther east or just offshore. The storm then strengthens far offshore, with north winds of about 12–17 mph gusting near 20 mph Saturday afternoon and gusts of 17–29 mph Saturday night and Sunday (up to about 35 mph near the coast); high pressure builds in Saturday night, keeping things dry with highs near normal through Tuesday."
     },
     {
       "title": "Long Term",
-      "text": "High pressure stays in control through the middle of next week. A weak cold front may bring light rain showers Wednesday night into Thursday, and a warming trend Wednesday through Friday could push highs into the low to mid 50s by Friday."
+      "text": "High pressure stays in control through the middle of next week, with dry weather Monday through Wednesday. A weak cold front may bring light rain showers after midnight Wednesday night into Thursday, and a warming trend Wednesday through Friday could push highs into the low to mid 50s by Friday."
     }
   ],
-  "coast": "Gusty north-northeast winds build on the water as the storm strengthens offshore: a Small Craft Advisory covers the ocean waters out to 20 miles from 11 AM Saturday to 6 AM Sunday, and the bays and eastern Long Island Sound from 6 PM Saturday to 6 AM Sunday, with gusts of about 29–35 mph and 8–10 foot seas on the ocean. A Gale Watch covers the ocean waters 20–60 miles off Moriches Inlet to Montauk Point from late Saturday night through late Sunday night for gusts near 40 mph, and seas farther offshore could reach 10–15 feet. Conditions gradually improve next week, though small-craft advisories may linger into Monday.",
+  "coast": "Gusty north-northeast winds build on the water as the storm strengthens offshore: a Small Craft Advisory covers the ocean waters out to 20 miles from 11 AM Saturday to 6 AM Sunday, and the bays and Long Island Sound east of the mouth of the Connecticut River from 6 PM Saturday to 6 AM Sunday, with gusts of about 29–35 mph and 8–10 foot seas on the ocean. A Gale Watch covers the ocean waters 20–60 miles off Moriches Inlet to Montauk Point from late Saturday night through late Sunday night for gusts near 40 mph, and seas 20–60 miles out could reach 10–15 feet. Conditions gradually improve next week, though small-craft advisories will likely linger into the start of the week.",
   "watch_for": [
-    "Whether a heavier snow band sets up on Long Island's south shore Saturday morning",
+    "Where a heavier snow band sets up on Long Island Saturday morning",
     "Whether temperatures cool enough in the city for snow to stick beyond grassy surfaces",
     "Light rain showers Wednesday night into Thursday"
   ],
-  "confidence": "The main uncertainty is ground-level temperatures in New York City and Long Island tonight, which decide rain versus snow and how much sticks; forecasters are confident in a quiet, dry pattern next week."
+  "confidence": "The main uncertainty is ground-level temperatures in New York City and Long Island tonight, which decide rain versus snow and how much sticks, along with the location of any heavier band; forecasters are confident in a quiet, dry pattern next week."
 }
